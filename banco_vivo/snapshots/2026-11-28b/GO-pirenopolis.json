@@ -1,0 +1,929 @@
+{
+  "id": "GO-pirenopolis",
+  "nome": "Pirenópolis",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5217302",
+  "municipios_ibge": [
+    "5217302"
+  ],
+  "coordenadas": {
+    "lat": -15.85264,
+    "lon": -48.95891
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 28292,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5217302.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5217302 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística do Ouro.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 91.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Santa Genoveva (SBGO, Goiânia-Goiás), 13036 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.85264, -48.95891.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 22.48,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 26690 hab. (IBGE) = 22.48 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 40.27,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 31 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        213.6,
+        215.8,
+        181.9,
+        97.2,
+        12.7,
+        0.9,
+        0.5,
+        3.2,
+        18.2,
+        119.4,
+        207.0,
+        202.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.85264&longitude=-48.95891&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.85264, -48.95891 (célula com elevação 768.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.8,
+        23.8,
+        23.8,
+        23.8,
+        23.0,
+        22.6,
+        22.7,
+        24.9,
+        27.2,
+        26.3,
+        24.2,
+        24.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.85264&longitude=-48.95891&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.85264, -48.95891 (célula com elevação 768.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        281.7,
+        238.4,
+        254.7,
+        155.3,
+        28.5,
+        6.4,
+        1.8,
+        11.1,
+        37.0,
+        134.9,
+        239.8,
+        277.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83376 PIRENÓPOLIS-GO (alt. 766.92 m), a 0.8 km das coordenadas do destino. Anual 1667 mm; Open-Meteo 2015–2024 = 1273 mm (-24%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 40,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5217302. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 57,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5217302. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior goiano, sem litoral; só banho em poços de cachoeira e no Rio das Almas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade ao pé da Serra dos Pireneus: sede a 770 m, borda do planalto acima de 1.200 m; Pico dos Pireneus no parque estadual. Sem clima de serra (mês mais frio com média de 22,6 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (7) está em extra.serra_relevo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "migrar_serra_clima"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mais de 80 cachoeiras (Secretaria de Turismo), Santuário Vagafogo e Parque Estadual dos Pireneus; atrativo principal ao lado do centro histórico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.cidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro histórico do séc. XVIII tombado pelo Iphan (1989/90), Matriz do Rosário, museus e Festa do Divino (patrimônio imaterial). Não é Patrimônio Mundial.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Conjunto colonial tombado e dezenas de cachoeiras de cerrado; ~1 milhão de visitantes (2022), 64% de Brasília/Goiânia: entre regional e nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://ohoje.com/2026/02/18/menina-de-9-anos-morre-apos-ficar-20-minutos-submersa-em-cachoeira-de-pirenopolis/",
+          "titulo": "Menina de 9 anos morre após ficar 20 minutos submersa em cachoeira de Pirenópolis – O Hoje (18/02/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia diz cidade segura, com furtos raros; cautela com batedores no pico e carros. Riscos naturais: tromba d'água (out–abr) e afogamento em cachoeira (fev/2026).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/pirenopolis",
+          "titulo": "Hotéis em Pirenópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~8 mil leitos em hotéis e pousadas; muitas pousadas de charme (R$ 500–800) e resorts Pousada dos Pireneus e Quinta Santa Bárbara; sem rede de luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~105–120 km de Goiânia (aeroporto GYN) via BR-060/BR-153/GO-431 e ~124–150 km de Brasília; ônibus diários; sem voos próprios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas até as cachoeiras (Dragões, Abade, Rosário), Vagafogo e Pico dos Pireneus; trilhas longas pedem guia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.mergulho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só banho em poços naturais de cachoeiras (Rosário, Vagafogo), sem flutuação ou mergulho organizado citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeio de barco; o rafting citado (operadora com site inativo) conta como esporte radical.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Circuito do Vagafogo com rapel, tirolesa, arvorismo e pêndulo; voo de balão (a partir de R$ 690); operadora de rafting e rapel.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rua do Lazer (do Rosário) e Rua do Bonfim com bares, música ao vivo e cervejaria; Carnaval e Réveillon lotados de jovens do DF.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro pequeno e caminhável, considerado seguro, ônibus de Brasília; mas cachoeiras distantes pedem carro (às vezes 4x4) e guia para solo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Muitas pousadas de charme, inclusive só para adultos com spa, gastronomia na Rua do Lazer e voo de balão.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://ohoje.com/2026/02/18/menina-de-9-anos-morre-apos-ficar-20-minutos-submersa-em-cachoeira-de-pirenopolis/",
+          "titulo": "Menina de 9 anos morre após ficar 20 minutos submersa em cachoeira de Pirenópolis – O Hoje (18/02/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada dos Pireneus com parque aquático infantil, meia-entrada para crianças e circuito a partir de 6 anos; cuidado com pedras (afogamento infantil em 2026).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.panrotas.com.br/mercado/economia-e-politica/2023/10/as-conquistas-e-desafios-de-pirenopolis-na-voz-da-secretaria-de-turismo_199559.html",
+          "titulo": "As conquistas e desafios de Pirenópolis na voz da Secretaria de Turismo – Panrotas (02/10/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras, bares da Rua do Lazer e feriados (Carnaval, Réveillon) cheios de grupos jovens de Brasília e Goiânia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        6,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/quando-ir-a-pirenopolis-234-3062-p.html",
+          "titulo": "Quando ir a Pirenópolis – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Seca de maio a set; Festa do Divino/Cavalhadas (50 dias após a Páscoa; 24–26/05/2026) e férias de julho, pico citado. Feriados e fins de semana também lotam.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pirenopolis",
+          "titulo": "Hotéis em Pirenópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada simples R$ 120/2 (R$ 60; momondo R$ 100–130) + comida R$ 52 (QCV Goiânia baixo custo, proxy) + 3 cachoeiras Lázaro/Santa Maria/Véu R$ 60; 2026. Sem o passeio (issue #67): 170 − 60 = 110.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/pirenopolis",
+          "titulo": "Hotéis em Pirenópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada econômica R$ 230/2 (R$ 115; Villa das Pedras a partir de R$ 226) + comida R$ 52 (proxy Goiânia) + cachoeiras R$ 60; 2026. Sem o passeio (issue #67): 230 − 60 = 170.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 220,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pirenopolis",
+          "titulo": "Hotéis em Pirenópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada média R$ 260/2 (R$ 130; Betta R$ 206, Nobre Vista R$ 247, Vila Cintra R$ 294) + comida R$ 90 (QCV Goiânia, proxy) + Rosário/Abade R$ 70; 2026. Sem o passeio (issue #67): 290 − 70 = 220.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada conforto R$ 420/2 (R$ 210; Arvoredo R$ 414, Sô Vigário R$ 410) + comida R$ 90 (proxy) + cachoeira R$ 70; 2026. Sem o passeio (issue #67): 370 − 70 = 300.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 500,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/pirenopolis",
+          "titulo": "Hotéis em Pirenópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor topo local: Quinta Santa Bárbara/Ananda R$ 585–870, ~R$ 700/2 (R$ 350) + comida R$ 149 (QCV conforto) + circuito Vagafogo R$ 150; 2026. Sem o passeio (issue #67): 650 − 150 = 500.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 650,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-pirenopolis/",
+          "titulo": "Pousadas em Pirenópolis 2026: as 15 mais charmosas com preços – Mala de Aventuras (atual. 26/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada dos Pireneus (meia pensão) R$ 998 ou Lado de Lá/Vereda R$ 789, ~R$ 1.000/2 (R$ 500) + comida R$ 149 (proxy) + circuito R$ 150; 2026. Sem o passeio (issue #67): 800 − 150 = 650.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 70,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pirenopolis",
+          "titulo": "Hotéis em Pirenópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio a Rosário/Abade, R$ 70 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "extra.serra_relevo": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Pirenópolis",
+          "titulo": "Pirenópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.seguroviagem.srv.br/blog/pirenopolis-goias/",
+          "titulo": "Pirenópolis, Goiás: guia de viagem – Seguro Viagem (10/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade ao pé da Serra dos Pireneus: sede a 770 m, borda do planalto acima de 1.200 m; Pico dos Pireneus no parque estadual.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q988797 (P625)."
+}

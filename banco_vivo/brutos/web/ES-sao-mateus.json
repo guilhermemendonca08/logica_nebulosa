@@ -1,0 +1,575 @@
+{
+ "id": "ES-sao-mateus",
+ "sessao": "coleta-04",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/desbrave-urussuquara-praia-do-es-e-destino-para-colocar-na-lista-de-viagens-0225",
+     "titulo": "Desbrave Urussuquara – A Gazeta (10/02/2025)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "43 km de litoral com cerca de doze praias; Guriri é o balneário mais conhecido do norte capixaba; Barra Nova e Urussuquara também no município.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Município litorâneo de planície e restinga; nenhuma fonte cita serra ou montanha como atrativo (nota por ausência de menção).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/desbrave-urussuquara-praia-do-es-e-destino-para-colocar-na-lista-de-viagens-0225",
+     "titulo": "Desbrave Urussuquara – A Gazeta (10/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/iema-participa-de-programacao-de-ferias-com-atividades-educativas-no-centro-tamar-guriri",
+     "titulo": "Iema participa de programação de férias no Centro Tamar Guriri – Governo ES (14/01/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Manguezais do Mariricu e Barra Nova, restinga da Reserva da Biosfera, desova de tartarugas e Centro Tamar em Guriri; litoral na zona de amortecimento de Abrolhos.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/governo-entrega-obra-de-requalificacao-urbana-do-sitio-historico-do-porto-de-sao-mateus",
+     "titulo": "Governo entrega requalificação do Sítio Histórico do Porto de São Mateus – Governo ES (24/07/2025)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Sítio Histórico do Porto, tombado pelo estado, à beira do rio Cricaré, ligado ao tráfico de escravizados; requalificado em 2025 (R$ 10,9 mi). Atrativo secundário frente à praia.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/desbrave-urussuquara-praia-do-es-e-destino-para-colocar-na-lista-de-viagens-0225",
+     "titulo": "Desbrave Urussuquara – A Gazeta (10/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Praias de restinga de alcance regional; a água turquesa de Urussuquara está ficando rara (canal fechado). Fontes não indicam destaque nacional.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/muita-chuva-muita-violencia-famoso-balneario-do-es-pede-socorro-1222",
+     "titulo": "Muita chuva, muita violência: famoso balneário do ES pede socorro – A Gazeta (26/12/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/policia/video-tiroteio-correria-e-morte-na-praia-de-guriri-em-sao-mateus-0122",
+     "titulo": "Tiroteio, correria e morte na praia de Guriri – A Gazeta (06/01/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Guriri teve 16 homicídios em jan–nov/2022 e um assassinato a tiros na praia (jan/2022); há salva-vidas na orla. Nenhum relato específico contra turistas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousada-em-guriri/",
+     "titulo": "Pousada em Guriri: preços – Quero Viajar Mais (atual. 29/09/2026; preços de jun/2022)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Cerca de 30 opções no momondo, sobretudo casas de temporada e pousadas simples (R$ 143–413); ibis Styles e Go Inn na sede; nenhum hotel de luxo.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/economia/aeroporto-de-sao-mateus-tambem-quer-receber-voos-comerciais-1120",
+     "titulo": "Aeroporto de São Mateus também quer receber voos comerciais – A Gazeta",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://deonibus.com/passagens-de-onibus/vitoria-es-para-sao-mateus-es",
+     "titulo": "Passagem de ônibus Vitória–São Mateus – DeÔnibus",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "~218 km de Vitória (aeroporto VIX) pela BR-101; ônibus Águia Branca 4h30–5h; aeroporto local sem voos comerciais desde 2004; Linhares (74,5 km) tem poucos voos.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.es.gov.br/Noticia/iema-participa-de-programacao-de-ferias-com-atividades-educativas-no-centro-tamar-guriri",
+     "titulo": "Iema participa de programação de férias no Centro Tamar Guriri – Governo ES (14/01/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Só a Trilha do Sagui, curta e educativa, no Centro Tamar Guriri; nenhum roteiro de trilha nas fontes.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/desbrave-urussuquara-praia-do-es-e-destino-para-colocar-na-lista-de-viagens-0225",
+     "titulo": "Desbrave Urussuquara – A Gazeta (10/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Flutuação nas piscinas naturais de Urussuquara, junto ao farol; nenhuma operadora de mergulho citada.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/desbrave-urussuquara-praia-do-es-e-destino-para-colocar-na-lista-de-viagens-0225",
+     "titulo": "Desbrave Urussuquara – A Gazeta (10/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Barqueiros oferecem passeio pelo manguezal do rio Mariricu a partir de Barra Nova; atividade existente, mas secundária e informal.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita rapel, tirolesa, kitesurf ou rafting no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/cotidiano/carnaval-de-guriri-tera-proibicao-de-bebidas-em-garrafas-de-vidros-e-outras-restricoes-0225",
+     "titulo": "Carnaval de Guriri terá proibição de garrafas de vidro – A Gazeta (27/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Carnaval de Guriri recebe cerca de 100 mil turistas e é dos mais animados do estado; fora do verão o balneário é tranquilo.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Balneário de veraneio voltado a famílias e grupos em casas de temporada; poucos hostels (um listado) e atrativos culturais limitados.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/desbrave-urussuquara-praia-do-es-e-destino-para-colocar-na-lista-de-viagens-0225",
+     "titulo": "Desbrave Urussuquara – A Gazeta (10/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Pousadas simples e praias sossegadas como Urussuquara; sem hotéis de charme ou alto padrão nas fontes.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/iema-participa-de-programacao-de-ferias-com-atividades-educativas-no-centro-tamar-guriri",
+     "titulo": "Iema participa de programação de férias no Centro Tamar Guriri – Governo ES (14/01/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Mar morno com salva-vidas e passarelas acessíveis, Centro Tamar com programação de férias e muitas casas de temporada com piscina.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/es/cotidiano/carnaval-de-guriri-tera-proibicao-de-bebidas-em-garrafas-de-vidros-e-outras-restricoes-0225",
+     "titulo": "Carnaval de Guriri terá proibição de garrafas de vidro – A Gazeta (27/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-conheca-guriri-a-praia-mais-agitada-do-litoral-norte-do-es-0122",
+     "titulo": "Deu praia: conheça Guriri, a praia mais agitada do litoral norte do ES – A Gazeta (13/01/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Carnaval com ~100 mil foliões, jovens frequentando Guriri e casas de temporada para grupos.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/cotidiano/carnaval-de-guriri-tera-proibicao-de-bebidas-em-garrafas-de-vidros-e-outras-restricoes-0225",
+     "titulo": "Carnaval de Guriri terá proibição de garrafas de vidro – A Gazeta (27/02/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Mateus_(Espírito_Santo)",
+     "titulo": "São Mateus (Espírito Santo) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "momondo Guriri: dezembro é o mês mais caro (R$ 542) e junho o mais barato (R$ 190); verão e Carnaval concentram os turistas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 140,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Guriri: kitnet/hostel ~R$ 160/2 (R$ 80; momondo R$ 143–182) + comida R$ 58 (QCV Vitória baixo custo, proxy) + passeio R$ 0 (praia, Tamar, sítio histórico); 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 200,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Guriri em dezembro: casa/pousada simples ~R$ 280/2 (R$ 140; média de dezembro R$ 542, junho R$ 190) + comida R$ 60 (proxy Vitória) + passeio R$ 0; 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 240,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousada-em-guriri/",
+     "titulo": "Pousada em Guriri: preços – Quero Viajar Mais (atual. 29/09/2026; preços de jun/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Guriri: pousada ~R$ 300/2 (R$ 150; Vila Real R$ 353, Maresias R$ 369, ibis R$ 259) + comida R$ 90 (QCV Vitória econômico); barco sem preço; 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 345,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Guriri em dezembro: pousada ~R$ 500/2 (R$ 250; dezembro ~2,8× junho) + comida R$ 95 (proxy Vitória); barco sem preço; 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousada-em-guriri/",
+     "titulo": "Pousada em Guriri: preços – Quero Viajar Mais (atual. 29/09/2026; preços de jun/2022)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: suítes/casas R$ 413–622 → ~R$ 450/2 (R$ 225) + comida R$ 135 (QCV Vitória conforto); 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 515,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guriri",
+     "titulo": "Hotéis em Guriri (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-mateus",
+     "titulo": "Hotéis em São Mateus (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: casa/pousada de topo ~R$ 750/2 em dezembro (R$ 375) + comida R$ 140 (proxy Vitória); 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  }
+ },
+ "notas": "Localidade representada: balneário de Guriri (ilha com Barra Nova e Urussuquara), onde está a hospedagem turística; tipo.cidade usa o Sítio Histórico do Porto, na sede (~12 km). Itaúnas fica em Conceição da Barra (fora do município; não usada). momondo /hoteis/sao-mateus confirmado como São Mateus-ES; kayak.com.br Hoteis-Sao-Mateus.11866 era Chonburi (Tailândia): descartado. Na página da sede o mês mais caro é outubro (R$ 350), provavelmente demanda não turística; a temporada usa a página de Guriri. Preço do passeio de barco no Mariricu e ingresso do Centro Tamar não encontrados: passeio = R$ 0 nas diárias (atrativos gratuitos), o que pode subestimar o custo. Alimentação sem preço local: proxy Quanto Custa Viajar Vitória (sem data). Segurança: só reportagens de 2022 sobre homicídios em Guriri; Carnaval regulado por TAC do MP (2025). folhavitoria e esbrasil não acessados (bloqueio conhecido). Nenhuma instrução embutida encontrada."
+}

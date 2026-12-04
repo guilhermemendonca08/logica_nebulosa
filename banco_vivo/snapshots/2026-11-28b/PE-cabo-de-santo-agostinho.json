@@ -1,0 +1,779 @@
+{
+  "id": "PE-cabo-de-santo-agostinho",
+  "nome": "Cabo de Santo Agostinho",
+  "uf": "PE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2602902",
+  "municipios_ibge": [
+    "2602902"
+  ],
+  "coordenadas": {
+    "lat": -8.28694,
+    "lon": -35.035
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 219044,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2602902.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2602902 na categorização vigente (classes nominais adotadas em 2025); região turística: Rota 60 - Litoral Sul.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        89.5,
+        94.7,
+        154.6,
+        140.8,
+        219.9,
+        220.2,
+        184.7,
+        113.2,
+        74.3,
+        57.8,
+        57.8,
+        77.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.28694&longitude=-35.035&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.28694, -35.035 (célula com elevação 13.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.2,
+        26.5,
+        26.3,
+        26.1,
+        25.4,
+        24.5,
+        23.8,
+        23.9,
+        24.4,
+        25.3,
+        26.0,
+        26.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.28694&longitude=-35.035&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.28694, -35.035 (célula com elevação 13.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 21.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "AEROPORTO INTERNACIONAL RECIFE/GUARARAPES - GILBERTO FREYRE (SBRF, Recife-Pernambuco), 35926 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -8.28694, -35.035.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 66.36,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 135 homicídios registrados (SIM) / 203440 hab. (IBGE) = 66.36 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 71.73,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 447 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.praia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Oito praias (Paiva, Itapuama, Xaréu, Enseada dos Corais, Gaibu, Calhetas, Paraíso, Suape), com piscinas naturais e enseadas entre rochas: principal atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só os morros do promontório do cabo (Nazaré) e de Gaibu, usados como mirantes; nenhuma fonte cita serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cabo_de_Santo_Agostinho",
+          "titulo": "Cabo de Santo Agostinho – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Metropolitano Armando de Holanda Cavalcanti (trilhas e mirantes), Reserva do Paiva, Ilha do Amor deserta e banho de lama em reserva de Mata Atlântica.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cabo_de_Santo_Agostinho",
+          "titulo": "Cabo de Santo Agostinho – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Igreja de Nazaré (séc. XVIII) com ruínas do convento, ruínas de forte em Gaibu e farol; atrativos históricos secundários.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Calhetas com água azul-turquesa entre rochas e coqueirais; destaque regional. Blog acha Porto de Galinhas (fora) mais bonito e o Cabo bom para 1–2 dias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2025/04/ataque-a-tiros-deixa-seis-feridos-na-orla-da-praia-de-gaibu-no-cabo.html",
+          "titulo": "Ataque a tiros deixa seis feridos na orla da praia de Gaibu – Diário de Pernambuco (21/04/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11727360-justica-nega-indenizacao-a-surfista-atacado-por-tubarao-em-olinda.html",
+          "titulo": "Justiça nega indenização a surfista atacado por tubarão em Olinda – Diário de Pernambuco (out. 2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tiroteio feriu seis pessoas na orla de Gaibu (abr/2025); surfe vetado por risco de tubarão em trecho até o Cabo (decreto 1999); acesso a Calhetas por vielas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/rede-vila-gale-na-semana-do-cliente-16set26",
+          "titulo": "Rede Vila Galé na Semana do Cliente – Melhores Destinos (16/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Resort all inclusive Vila Galé Eco do Cabo, Intercity Suape, Reserva do Paiva Suites e pousadas em Gaibu e Enseada dos Corais; poucas opções de luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cabo_de_Santo_Agostinho",
+          "titulo": "Cabo de Santo Agostinho – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto internacional do Recife a ~35 km das praias pela BR-101; o trecho final até Calhetas é estrada de terra ruim de ~2 km.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/praia-de-calhetas-tirolesa-pernambuco",
+          "titulo": "Praia de Calhetas e a tirolesa sobre o mar – Esse Mundo é Nosso (preços de 2017)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas e mirantes no Parque Armando de Holanda Cavalcanti (Nazaré) e trilha fácil de 20 min de Gaibu a Calhetas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.mergulho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Snorkel em Calhetas (água calma e clara) e flutuação nas piscinas naturais de Paiva, Enseada dos Corais e Gaibu; sem operadoras de mergulho citadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Catamarã até banco de areia no porto de Suape, incluído em bate-volta do Recife, e travessia à Ilha do Amor; blog achou o catamarã fraco.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/praia-de-calhetas-tirolesa-pernambuco",
+          "titulo": "Praia de Calhetas e a tirolesa sobre o mar – Esse Mundo é Nosso (preços de 2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11727360-justica-nega-indenizacao-a-surfista-atacado-por-tubarao-em-olinda.html",
+          "titulo": "Justiça nega indenização a surfista atacado por tubarão em Olinda – Diário de Pernambuco (out. 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa de 200 m de Calhetas que termina no mar e surfe em Gaibu e Itapuama (há decreto estadual de 1999 vetando surfe em trecho até o Cabo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias só citam quiosques e bares de praia (Gaibu, Suape); nenhuma vida noturna descrita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias espalhadas, com acesso de carro ou bate-volta de agência saindo do Recife; possível, com restrições.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/rede-vila-gale-na-semana-do-cliente-16set26",
+          "titulo": "Rede Vila Galé na Semana do Cliente – Melhores Destinos (16/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Calhetas e Praia do Paraíso como enseadas reservadas, pousadas e resort all inclusive; funciona bem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cabo_de_Santo_Agostinho",
+          "titulo": "Cabo de Santo Agostinho – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/rede-vila-gale-na-semana-do-cliente-16set26",
+          "titulo": "Rede Vila Galé na Semana do Cliente – Melhores Destinos (16/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Enseada dos Corais é a mais indicada para famílias (piscinas calmas na maré baixa) e o Vila Galé Eco Resort é indicado para famílias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/cabo-de-santo-agostinho/",
+          "titulo": "Cabo de Santo Agostinho: 8 praias, pontos turísticos e dicas de hospedagem – Viagens e Caminhos (16/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/praia-de-calhetas-tirolesa-pernambuco",
+          "titulo": "Praia de Calhetas e a tirolesa sobre o mar – Esse Mundo é Nosso (preços de 2017)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa, surfe e quiosques em Gaibu e Calhetas; Calhetas lota nos fins de semana. Funciona bem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.diariodepernambuco.com.br/economia/2025/12/11703975-pernambuco-registra-alta-de-26-na-ocupacao-hoteleira-para-o-reveillon-2025.html",
+          "titulo": "Pernambuco registra alta de 26% na ocupação hoteleira para o Réveillon 2025 – Diário de Pernambuco (30/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-cabo-de-santo-agostinho-pe/",
+          "titulo": "Cabo de Santo Agostinho: a complete tourist guide – bahia.ws (atual. 24/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ocupação de 86,6% no Réveillon 2025 (Empetur); meses secos de set. a mar. e abr–jul chuvosos; verão de dez–fev como alta (estimado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/praia-de-calhetas-tirolesa-pernambuco",
+          "titulo": "Praia de Calhetas e a tirolesa sobre o mar – Esse Mundo é Nosso (preços de 2017)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, Gaibu/Enseada: Pousada Águas Marinhas R$ 225/noite (momondo) ÷2 (R$ 113) + comida R$ 70 (referência do Recife) + tirolesa ~R$ 40 (R$ 20 em 2017). Sem o passeio (issue #67): 220 − 40 = 180.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/economia/2025/12/11703975-pernambuco-registra-alta-de-26-na-ocupacao-hoteleira-para-o-reveillon-2025.html",
+          "titulo": "Pernambuco registra alta de 26% na ocupação hoteleira para o Réveillon 2025 – Diário de Pernambuco (30/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, verão: pousada simples ~R$ 330/noite ÷2 (R$ 165) + comida R$ 80 + tirolesa R$ 40. Alta estimada. Sem o passeio (issue #67): 290 − 40 = 250.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2023-26: Intercity Suape R$ 335/noite (momondo) ÷2 (R$ 168) + comida R$ 130 + bate-volta com buggy e catamarã R$ 170 (dez/2023). Sem o passeio (issue #67): 470 − 170 = 300.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2023-26, verão: hotel 3–4 estrelas ~R$ 500/noite ÷2 (R$ 250) + comida R$ 150 + bate-volta R$ 170. Alta estimada. Sem o passeio (issue #67): 570 − 170 = 400.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 730,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/rede-vila-gale-na-semana-do-cliente-16set26",
+          "titulo": "Rede Vila Galé na Semana do Cliente – Melhores Destinos (16/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026: Vila Galé Eco do Cabo all inclusive R$ 1.454–1.462/noite para 2 (momondo; promoção set/2026) ÷2 (R$ 730, refeições incluídas) + passeio R$ 170. Sem o passeio (issue #67): 900 − 170 = 730.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1000,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/rede-vila-gale-na-semana-do-cliente-16set26",
+          "titulo": "Rede Vila Galé na Semana do Cliente – Melhores Destinos (16/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/economia/2025/12/11703975-pernambuco-registra-alta-de-26-na-ocupacao-hoteleira-para-o-reveillon-2025.html",
+          "titulo": "Pernambuco registra alta de 26% na ocupação hoteleira para o Réveillon 2025 – Diário de Pernambuco (30/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, verão: resort all inclusive ~R$ 2.000/noite para 2 ÷2 (R$ 1.000, refeições incluídas) + passeio R$ 170. Alta estimada (sem preço de alta publicado). Sem o passeio (issue #67): 1170 − 170 = 1000.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 14,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2602902. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 35,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2602902. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cabo-de-santo-agostinho.ksp",
+          "titulo": "Hotéis em Cabo de Santo Agostinho – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/como-e-o-passeio-bate-volta-para-cabo-de-santo-agostinho-pe/",
+          "titulo": "O que fazer em Cabo de Santo Agostinho? – Viciada em Viajar (atual. 10/04/2024; preço de dez/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bate-volta com buggy e catamarã, R$ 170 por pessoa (dez/2023). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1637538 (P625)."
+}

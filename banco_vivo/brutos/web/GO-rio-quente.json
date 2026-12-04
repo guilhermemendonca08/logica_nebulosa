@@ -1,0 +1,532 @@
+{
+ "id": "GO-rio-quente",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/hot-park-rio-quente/",
+     "titulo": "Hot Park – o maior parque de águas quentes naturais do mundo – Viagens e Caminhos (18/10/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Rio_Quente",
+     "titulo": "Rio Quente – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem praia natural; a 'Praia do Cerrado' do Hot Park é uma piscina de ondas artificial com água termal, não praia (R1).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Rio_Quente",
+     "titulo": "Rio Quente – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Município ao pé da Serra de Caldas (663 m de altitude); a serra não é atrativo explorado no complexo turístico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Rio_Quente",
+     "titulo": "Rio Quente – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nascentes naturais de água quente (18 fontes a ~37,5 °C no Parque das Fontes) em área de cerrado, porém dentro de complexo de resort.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Rio_Quente",
+     "titulo": "Rio Quente – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Município de ~4,7 mil habitantes; turismo concentrado no complexo da Esplanada, sem atrativo urbano relevante.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/hot-park-rio-quente/",
+     "titulo": "Hot Park – o maior parque de águas quentes naturais do mundo – Viagens e Caminhos (18/10/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Rio e nascentes de águas quentes naturais em ambiente de cerrado têm destaque regional; a fama nacional é do parque aquático (estrutura), não da paisagem.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://goias.gov.br/seguranca/governo-de-goias-cria-1o-batalhao-turistico-da-pm-em-caldas-novas/",
+     "titulo": "Governo de Goiás cria 1º Batalhão Turístico da PM em Caldas Novas – goias.gov.br",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Turismo em complexo fechado de resort; Batalhão Turístico da PM cobre a região. Riscos: toboáguas radicais com limites de altura/peso, água quente.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Seis hotéis do Rio Quente Resorts (R$ 645–2.204, meia pensão) mais flats e hotéis simples na Esplanada (~R$ 200–300); poucas opções no meio-termo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Rio_Quente",
+     "titulo": "Rio Quente – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto de Caldas Novas (CLV) a ~28 km, com 2 voos diários de Guarulhos; Goiânia ~180 km e Brasília 316 km; transfer dos hotéis.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias do complexo não citam trilhas; as trilhas guiadas da Serra de Caldas ficam no parque estadual em Caldas Novas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/hot-park-rio-quente/",
+     "titulo": "Hot Park – o maior parque de águas quentes naturais do mundo – Viagens e Caminhos (18/10/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota vem de snorkel: 'Mergulho Ecológico' no lago de águas quentes do Hot Park (9 mil m², pirarucus), atividade artificial e secundária.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/hot-park-rio-quente/",
+     "titulo": "Hot Park – o maior parque de águas quentes naturais do mundo – Viagens e Caminhos (18/10/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Só caiaque no lago de águas quentes do Hot Park; não há passeios de barco.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/hot-park-rio-quente/",
+     "titulo": "Hot Park – o maior parque de águas quentes naturais do mundo – Viagens e Caminhos (18/10/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Mega Tirolesa de 1.110 m (40 m de altura), Tirolesa Hot Fly e arvorismo no Hot Park; relevante, mas pago à parte e dentro do parque.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Rio_Quente",
+     "titulo": "Rio Quente – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Shows noturnos nos hotéis e Parque das Fontes 24 h; a cidade é pequena e sem vida noturna própria.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Resort familiar com diária por quarto em meia pensão (R$ 645–2.204); pouco adequado e caro para quem viaja sozinho.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/resorts-em-caldas-novas/",
+     "titulo": "Resorts em Caldas Novas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Refúgio Grand Premium (ex-Hotel Turismo) indicado para casais, com jantar à la carte; piscinas termais do Parque das Fontes 24 h.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/hot-park-rio-quente/",
+     "titulo": "Hot Park – o maior parque de águas quentes naturais do mundo – Viagens e Caminhos (18/10/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hot Park (2º melhor parque aquático do Brasil para leitores do Melhores Destinos), recreação infantil, Hotel Pousada estruturado para famílias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Funciona para grupos (Hotel Luupi com suítes para 5–7 pessoas, tirolesas, toboáguas), mas sem vida noturna; perfil é familiar.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Melhores Destinos aponta dez–mar (férias e calor) como pico; guias regionais de Caldas Novas/Hot Park somam julho (férias escolares).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 260,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024-26, Esplanada: hotel simples/flat ~R$ 210/2 (R$ 105) + comida R$ 80 + day-use Hot Park R$ 159 rateado em 2 dias (R$ 80).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 350,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024-26, Esplanada: flat ~R$ 320/2 (R$ 160) + comida R$ 90 + day-use Hot Park R$ 199 rateado em 2 dias (R$ 100).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 450,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Eco Chalés (fora do complexo, ~4 km): R$ 645/2 (R$ 323, café + parques incluídos) + almoço/jantar R$ 130.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 600,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Eco Chalés: ~R$ 900/2 na alta (R$ 450; +40% estimado) + almoço/jantar R$ 150; parques incluídos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 800,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Rio Quente Resorts (Hotel Pousada, dentro do complexo): R$ 1.328/2 (R$ 664, meia pensão + parques) + jantar R$ 120.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1300,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/rio-quente-resorts.html",
+     "titulo": "Rio Quente Resorts: guia completo – Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/onde-ficar-em-rio-quente",
+     "titulo": "Onde ficar em Rio Quente: hotéis e pousadas com preços – Esse Mundo é Nosso (atual. 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Refúgio Grand Premium: R$ 2.204/2 (R$ 1.102, meia pensão + parques) + jantar R$ 150 + Mega Tirolesa ~R$ 50.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa municipal de visitação encontrada para Rio Quente; a TPA de 2024 era de Caldas Novas (revogada em 01/2025). Não há fonte afirmando explicitamente a ausência.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Destino dominado pelo complexo Rio Quente Resorts/Hot Park (bairro Esplanada); as notas refletem o complexo. Águas termais (R1): a Praia do Cerrado é piscina de ondas artificial (não conta como praia); as piscinas termais não contam como mergulho; o 'Mergulho Ecológico' (snorkel num lago do Hot Park) foi aceito como flutuação/snorkel, mas é artificial; o peso das águas foi para passeio.familia e passeio.casal. Custos: Melhores Destinos (página com data do dia; preços 'a partir de' recentes, ~2025-26) e Esse Mundo é Nosso (2024) são consistentes (Pousada R$ 1.328–1.400; Giardino R$ 1.200–1.238; Eco Chalés R$ 645–727). Diárias dos hotéis do complexo já incluem meia pensão e acesso ao Hot Park/Parque das Fontes, por isso a parcela de passeio é zero ou pequena nos níveis moderado e luxo. A alta do moderado (+40%) é estimativa sem fonte direta. Kayak deu médias incoerentes (agosto R$ 3.864; dias úteis R$ 2.006 vs fim de semana R$ 453) e não foi usado. Atividades citadas só em snippets (quadriciclo, rafting, jipe, sem local preciso; Acquatirolesa de 85 m) não pesaram nas notas. en.wikivoyage.org/wiki/Rio_Quente deu 404. mercadoeeventos.com.br (bloqueado) não foi usado. Nenhuma instrução embutida encontrada."
+}

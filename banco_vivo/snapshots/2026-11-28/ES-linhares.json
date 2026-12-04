@@ -1,0 +1,839 @@
+{
+  "id": "ES-linhares",
+  "nome": "Linhares",
+  "uf": "ES",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3203205",
+  "municipios_ibge": [
+    "3203205"
+  ],
+  "coordenadas": {
+    "lat": -19.39866,
+    "lon": -40.06506
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 185621,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3203205.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 3203205 na categorização vigente (classes nominais adotadas em 2025); região turística: Do Verde e das Águas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 4.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Municipal de Linhares (SNLN, Linhares-Espírito Santo), 140 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -19.39866, -40.06506.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 36.57,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 61 homicídios registrados (SIM) / 166786 hab. (IBGE) = 36.57 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 42.62,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 223 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        142.9,
+        120.6,
+        77.5,
+        52.2,
+        50.1,
+        28.6,
+        24.8,
+        35.3,
+        30.1,
+        105.0,
+        179.5,
+        193.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.39866&longitude=-40.06506&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -19.39866, -40.06506 (célula com elevação 31.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.3,
+        26.4,
+        26.3,
+        25.2,
+        23.5,
+        22.4,
+        21.7,
+        22.1,
+        23.5,
+        24.6,
+        24.7,
+        25.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.39866&longitude=-40.06506&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -19.39866, -40.06506 (célula com elevação 31.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 30,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3203205. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 118,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3203205. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.praia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-curta-as-delicias-de-pontal-do-ipiranga-em-linhares-0122",
+          "titulo": "Deu praia: curta as delícias de Pontal do Ipiranga – A Gazeta (28/01/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pontal do Ipiranga (orla de ~25 km, balneário mais movimentado no verão) e Regência (vila de surfe na foz do Rio Doce).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Linhares",
+          "titulo": "Linhares – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita serra ou montanha; atrativos são lagoas, praias e mata de baixada (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Linhares",
+          "titulo": "Linhares – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "69 lagoas (Juparanã, ~26 km), Reserva Natural Vale (~23 mil ha, trilhas), foz do Rio Doce com base do Tamar em Regência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Linhares",
+          "titulo": "Linhares – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede com Praça 22 de Agosto e Igrejinha Velha; cultura do congo e casaca em Regência; atrativos urbanos secundários.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Linhares",
+          "titulo": "Linhares – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/es/cotidiano/seis-anos-apos-desastre-rio-doce-ainda-sofre-impactos-da-lama-no-es-1121",
+          "titulo": "Seis anos após desastre, Rio Doce ainda sofre impactos da lama no ES – A Gazeta (11/2021)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lagoa Juparanã, mata atlântica e foz do Rio Doce de destaque regional; foz ainda afetada pela lama da barragem de 2015.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/agora/confronto-entre-pm-e-suspeitos-termina-com-um-morto-em-linhares-0826",
+          "titulo": "Confronto entre PM e suspeitos termina com um morto em Linhares – A Gazeta (05/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/es/policia/turista-mineiro-morre-afogado-em-praia-de-linhares-1224",
+          "titulo": "Turista mineiro morre afogado em praia de Linhares – A Gazeta (12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-curta-as-delicias-de-pontal-do-ipiranga-em-linhares-0122",
+          "titulo": "Deu praia: curta as delícias de Pontal do Ipiranga – A Gazeta (28/01/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://ijsn.es.gov.br/Media/IJSN/PublicacoesAnexos/IJSN_Especial/IJSN%20Especial%20-%20Vitimas%20Afogamento.pdf",
+          "titulo": "Pesquisa de Prevenção Aquática e Vítimas por Afogamento – IJSN (jul/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias sem alerta a turistas; confronto PM–tráfico em Pontal (ago/2026); afogamento de turista (2024) e 1 óbito na Operação Verão 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Linhares",
+          "titulo": "Linhares – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis de negócios na sede (Days Inn, Ameris Design, Linhatur) e pousadas simples em Regência e Pontal; sem hotel de luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Linhares",
+          "titulo": "Linhares – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-curta-as-delicias-de-pontal-do-ipiranga-em-linhares-0122",
+          "titulo": "Deu praia: curta as delícias de Pontal do Ipiranga – A Gazeta (28/01/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/tema/aeroporto-de-linhares",
+          "titulo": "Aeroporto de Linhares (página de tema) – A Gazeta",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.es.gov.br/Noticia/novo-aeroporto-regional-de-linhares-recebe-com-exito-os-primeiros-voos-comerciais",
+          "titulo": "Novo aeroporto regional de Linhares recebe os primeiros voos comerciais – Governo do ES",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-101 corta a sede (~135 km de Vitória); aeroporto local com poucos voos regulares (BH) e queda de passageiros; Pontal pela ES-358.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-conheca-as-trilhas-ecologicas-de-pontal-do-ipiranga-em-linhares-0123",
+          "titulo": "Verão 2023: trilhas ecológicas de Pontal do Ipiranga – A Gazeta (25/01/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas da Reserva Natural Vale (torre de observação), Trilha da Tartaruga em Pontal e Trilha do Porto em Regência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-curta-as-delicias-de-pontal-do-ipiranga-em-linhares-0122",
+          "titulo": "Deu praia: curta as delícias de Pontal do Ipiranga – A Gazeta (28/01/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mar aberto e agitado na costa; nenhuma fonte cita mergulho ou flutuação (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barco pelo Rio Doce até a foz em Regência (R$ 30–40, 2024) e passeios/esportes náuticos na Lagoa Juparanã.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/esportes/2025/09/es-ganha-ainda-mais-destaque-no-cenario-nacional-do-surf-com-etapa-inedita-em-regencia/",
+          "titulo": "ES ganha destaque no surf com etapa inédita em Regência – ES Hoje (09/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/outra-cidade-do-es-tera-voo-panoramico-de-balao-1-teste-ja-foi-feito-1124",
+          "titulo": "Outra cidade do ES terá voo panorâmico de balão – A Gazeta (18/11/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Surfe em Regência (etapa da Taça Brasil em 2025) e voo de balão Magic Balloon na sede (R$ 699–790, 2024).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-da-regiao-turistica-do-verde-e-das-aguas",
+          "titulo": "Verão: conheça as praias da região turística do Verde e das Águas – Governo do ES",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pontal do Ipiranga tem a vida noturna mais agitada do município (bares, Luau Elétrico no verão); fora da temporada é calma.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/esportes/2025/09/es-ganha-ainda-mais-destaque-no-cenario-nacional-do-surf-com-etapa-inedita-em-regencia/",
+          "titulo": "ES ganha destaque no surf com etapa inédita em Regência – ES Hoje (09/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vila de surfe em Regência e um hostel na sede (Hostel Nativos); atrativos dispersos pedem carro.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/outra-cidade-do-es-tera-voo-panoramico-de-balao-1-teste-ja-foi-feito-1124",
+          "titulo": "Outra cidade do ES terá voo panorâmico de balão – A Gazeta (18/11/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vila tranquila de Regência (Casa Valls), voo de balão romântico e pôr do sol na Juparanã; pouca hotelaria de charme.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-curta-as-delicias-de-pontal-do-ipiranga-em-linhares-0122",
+          "titulo": "Deu praia: curta as delícias de Pontal do Ipiranga – A Gazeta (28/01/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pontal com quiosques, duchas e guarda-vidas (manhã indicada para crianças); praias de lagoa e Centro Ecológico do Tamar.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-da-regiao-turistica-do-verde-e-das-aguas",
+          "titulo": "Verão: conheça as praias da região turística do Verde e das Águas – Governo do ES",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/esportes/2025/09/es-ganha-ainda-mais-destaque-no-cenario-nacional-do-surf-com-etapa-inedita-em-regencia/",
+          "titulo": "ES ganha destaque no surf com etapa inédita em Regência – ES Hoje (09/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=888694",
+          "titulo": "Entre lagoas, praias e Mata Atlântica: descubra os encantos de Linhares – ES Hoje (24/08/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Surfe em Regência, bares e Luau Elétrico em Pontal no verão e camping na Lagoa Juparanã.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/deu-praia-curta-as-delicias-de-pontal-do-ipiranga-em-linhares-0122",
+          "titulo": "Deu praia: curta as delícias de Pontal do Ipiranga – A Gazeta (28/01/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-da-regiao-turistica-do-verde-e-das-aguas",
+          "titulo": "Verão: conheça as praias da região turística do Verde e das Águas – Governo do ES",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo: dezembro é o mês mais caro (R$ 515, +76%) e abril o mais barato; Pontal lota no verão e Carnaval.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Localidade: sede e Regência. Hotel simples R$ 150/2 (R$ 75; momondo R$ 113–161) + comida R$ 57 (QCV Vitória, proxy) + barco Rio Doce R$ 30; 2024–26. Sem o passeio (issue #67): 160 − 30 = 130.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 175,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Localidade: sede e Regência. Hotel simples ~R$ 230/2 (R$ 115; dezembro +76%) + comida R$ 60 (QCV Vitória, proxy) + barco R$ 30; 2024–26. Sem o passeio (issue #67): 205 − 30 = 175.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 225,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Localidade: sede. Hotel 3–4* R$ 270/2 (R$ 135; Ameris R$ 256, Days Inn R$ 286) + comida R$ 90 (QCV Vitória, proxy) + barco R$ 40; 2024–26. Sem o passeio (issue #67): 265 − 40 = 225.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Localidade: sede/Pontal. Hotel ~R$ 450/2 (R$ 225; dezembro média R$ 515) + comida R$ 95 (proxy) + barco R$ 40; 2024–26. Sem o passeio (issue #67): 360 − 40 = 320.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 395,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo (Regência): Casa Valls R$ 524/2 (R$ 262; momondo) + comida R$ 134 (QCV Vitória, proxy) + barco R$ 40; 2024–26. Sem o passeio (issue #67): 435 − 40 = 395.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 540,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: ~R$ 800/2 (R$ 400; dezembro +76%, estimado) + comida R$ 140 (proxy) + barco R$ 40; 2024–26. Sem o passeio (issue #67): 580 − 40 = 540.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/linhares",
+          "titulo": "Hotéis em Linhares – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+          "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/muito-alem-do-surfe-o-que-fazer-em-regencia-distrito-de-linhares-1024",
+          "titulo": "Muito além do surfe: o que fazer em Regência – A Gazeta (04/10/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de barco, R$ 40 por pessoa (2024-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1755402 (P625)."
+}

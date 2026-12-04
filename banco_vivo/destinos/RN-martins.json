@@ -1,0 +1,740 @@
+{
+  "id": "RN-martins",
+  "nome": "Martins",
+  "uf": "RN",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2407401",
+  "municipios_ibge": [
+    "2407401"
+  ],
+  "coordenadas": {
+    "lat": -6.08778,
+    "lon": -37.91083
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 8420,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2407401.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 2407401 na categorização vigente (classes nominais adotadas em 2025); região turística: IGR ROTA DO FRIO.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        98.0,
+        146.6,
+        224.2,
+        171.2,
+        53.9,
+        36.3,
+        21.7,
+        5.1,
+        0.9,
+        2.0,
+        12.1,
+        33.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.08778&longitude=-37.91083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -6.08778, -37.91083 (célula com elevação 704.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.6,
+        24.2,
+        23.5,
+        23.4,
+        23.7,
+        23.3,
+        23.3,
+        24.3,
+        25.2,
+        25.9,
+        26.0,
+        25.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.08778&longitude=-37.91083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -6.08778, -37.91083 (célula com elevação 704.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 117.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pedro Vieira Moreira (SJZA, Cajazeiras-Paraíba), 130 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -6.08778, -37.91083.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 8179 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 27.21,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 7 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2407401. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2407401. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Serra no oeste potiguar, sem litoral e sem praia fluvial citada (a cachoeira não é praia).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destino serrano conhecido (Princesa Serrana, mirantes, Casa de Pedra), com teto 4: o mês mais frio medido é 23,3 °C. O relevo está em extra.serra_relevo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.serra_relevo": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acima de 700 m, com mirantes, Pedra do Sapo, cachoeira da Umarizeira e a Casa de Pedra (caverna de mármore de 100 m); seria o atrativo principal, barrado pelo clima.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O relevo entra aqui: Monumento Natural Cavernas de Martins (Casa de Pedra), cachoeira, mirantes e trilhas na serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Centro histórico com matriz, capela do Rosário, três museus e festa da padroeira; o motivo principal da visita é a serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destaque regional do interior potiguar (alcunha Campos do Jordão do RN), por mirantes e serra; sem lista internacional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Fontes de turismo não trazem alerta a visitantes; nota só pela ausência de alerta, no teto de 7.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Várias pousadas bem avaliadas (Encanto dos Colibris, Serrano, Chalé Lagoa dos Ingás, Rancho da Serra), com piscina; sem hotel de luxo distinto.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A 370 km de Natal por rodovia. O aeroporto regular mais próximo é Pedro Vieira Moreira (SJZA, Cajazeiras), regional, a cerca de 118 km.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Caminhadas e trilhas até a cachoeira da Umarizeira, a Pedra do Sapo e os mirantes, no próprio município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Banho de cachoeira no período de chuva; as fontes não citam flutuação nem mergulho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Açudes locais, sem passeio de barco citado nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O portal local cita rappel na serra, sem operador nem preço; atividade secundária.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festival gastronômico e bares de mirante; sem polo de vida noturna turística.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mirantes, centro histórico e trilhas curtas funcionam para quem viaja só; a cidade é pequena.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas com piscina na serra (Chalé, Rancho da Serra, Serrano) e mirantes; perfil comum de fim de semana.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas familiares e passeios curtos (mirantes, centro, cachoeira na chuva) dentro do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Fim de semana de serra, trilhas e o festival gastronômico de julho; estrutura de pousadas para grupo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        7,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Kayak: julho é o mês mais caro (média R$ 402; março, R$ 272) e é férias. A festa da padroeira (27/12 a 6/1) reúne milhares de fiéis da região e de outros estados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 176,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada Encanto dos Colibris R$ 163/2 (R$ 81,50) + alimentação R$ 94 (QCV Natal baixo custo, proxy: 16+37+41) = R$ 175,50, arredondado a R$ 176; nov/2026. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 176 × fator 1.31 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 251,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Serrano R$ 247/2 (R$ 123,50) + alimentação R$ 127 (QCV Natal econômico, proxy: 25+48+54) = R$ 250,50, arredondado a R$ 251; nov/2026. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 328,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média Kayak de julho R$ 402, dentro da faixa de diárias individuais lidas (R$ 163–455); R$ 402/2 (R$ 201) + alimentação R$ 127 (QCV Natal econômico, proxy) = R$ 328; 2026. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 251,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (251).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 328,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Martins-Hoteis_Ultima-hora.Lhotel.70956.hotel.ksp",
+          "titulo": "Hotéis de última hora em Martins – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (328).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Martins_(Rio_Grande_do_Norte)",
+          "titulo": "Martins (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.martins-rn.com.br/turismo.htm",
+          "titulo": "Pontos turísticos – Martins RN",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mirantes, igrejas, praças e a cachoeira não têm ingresso nas fontes lidas; guias locais aparecem sem preço.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q599726 (P625)."
+}

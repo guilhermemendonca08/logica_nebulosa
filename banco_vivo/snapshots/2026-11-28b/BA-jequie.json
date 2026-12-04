@@ -1,0 +1,762 @@
+{
+  "id": "BA-jequie",
+  "nome": "Jequié",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2918001",
+  "municipios_ibge": [
+    "2918001"
+  ],
+  "coordenadas": {
+    "lat": -13.85778,
+    "lon": -40.08389
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 169623,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2918001.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2918001 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos do Sudoeste.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        91.5,
+        74.3,
+        79.0,
+        79.3,
+        42.1,
+        44.8,
+        47.5,
+        48.2,
+        31.6,
+        58.3,
+        121.0,
+        101.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.85778&longitude=-40.08389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -13.85778, -40.08389 (célula com elevação 221.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.0,
+        26.3,
+        26.1,
+        25.2,
+        23.8,
+        22.5,
+        21.6,
+        22.0,
+        23.3,
+        25.1,
+        25.3,
+        26.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.85778&longitude=-40.08389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -13.85778, -40.08389 (célula com elevação 221.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 147.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Glauber de Andrade Rocha (SBVC, Vitória Da Conquista-Bahia), 1804 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -13.85778, -40.08389.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 83.75,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 133 homicídios registrados (SIM) / 158813 hab. (IBGE) = 83.75 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 62.6,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 295 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade do interior (sudoeste baiano), a 365 km de Salvador; sem litoral.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/noticia/309716-prefeito-ze-coca-confirma-avancos-em-projeto-de-novo-aeroporto-regional-no-sudoeste-da-bahia",
+          "titulo": "Zé Cocá confirma avanços em projeto de novo aeroporto regional – Bahia Notícias (20/10/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade cercada por morros (prefeito, sobre limite do aeroporto), altitude 215 m; nenhuma fonte cita serra como atrativo turístico.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Principal atrativo natural é a Cachoeira do Rio das Pedras (distrito de Florestal); Rio de Contas; transição caatinga–mata; pouca descrição em guias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.caravela.info/municipios/ba/jequie-ba",
+          "titulo": "Jequié — BA – Caravela (dados MTur)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Polo comercial regional (~159 mil hab.); Museu Regional (2006); poucos atrativos urbanos citados; polo turístico Caminhos do Sudoeste.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fontes citam poucos atrativos (cachoeira, museu, Praça da Bíblia; obelisco demolido); sem destaque paisagístico regional. Entre 'pouco atrativo' e 'interesse local'.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://atarde.com.br/bahia/forcas-de-seguranca-intensificam-operacao-contra-faccoes-em-jequie-1302078",
+          "titulo": "Forças de segurança intensificam operação contra facções em Jequié – A Tarde (06/01/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/45832-sao-joao-de-jequie-segue-com-clima-de-tranquilidade-e-sem-crimes-graves-no-circuito-da-festa",
+          "titulo": "São João de Jequié segue sem crimes graves no circuito – Bahia Notícias (24/06/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Reportagens recorrentes de violência entre facções e operação policial especial (jan/2025); São João 2025 sem crimes graves no circuito, só furtos de celular.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis e studios simples (R$ 133–283/noite), alguns 4★ (média R$ 524); lotação de 100% no São João mostra oferta limitada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/noticia/309716-prefeito-ze-coca-confirma-avancos-em-projeto-de-novo-aeroporto-regional-no-sudoeste-da-bahia",
+          "titulo": "Zé Cocá confirma avanços em projeto de novo aeroporto regional – Bahia Notícias (20/10/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "365 km de Salvador pelas BR-116/BR-330; aeroporto local sem voos regulares e inviável para ampliação (2025); ônibus interestaduais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só a ida à Cachoeira do Rio das Pedras; nenhum roteiro de trilha documentado em guias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Interior sem mar, grutas ou rios de flutuação citados; nenhuma menção a mergulho ou snorkel.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Rio de Contas assoreado, não mais navegável; nenhum passeio de barco citado. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Wikipédia cita provas de ciclismo extremo (No Rastro); nenhuma oferta de rapel, tirolesa, parapente ou rafting encontrada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/45832-sao-joao-de-jequie-segue-com-clima-de-tranquilidade-e-sem-crimes-graves-no-circuito-da-festa",
+          "titulo": "São João de Jequié segue sem crimes graves no circuito – Bahia Notícias (24/06/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "São João é um dos maiores do interior baiano (shows de Alok e Gusttavo Lima, ~90 mil na 1ª noite em 2025); fora de junho, sem fonte.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/forcas-de-seguranca-intensificam-operacao-contra-faccoes-em-jequie-1302078",
+          "titulo": "Forças de segurança intensificam operação contra facções em Jequié – A Tarde (06/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hospedagem barata, mas poucos atrativos turísticos e reportagens de violência urbana; visitantes vêm sobretudo a negócios ou ao São João.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem pousadas de charme ou roteiros românticos citados; atrativos limitados a cachoeira e museu.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.buser.com.br/destinos/jequie-ba",
+          "titulo": "Sobre Jequié – BA – Buser",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/45832-sao-joao-de-jequie-segue-com-clima-de-tranquilidade-e-sem-crimes-graves-no-circuito-da-festa",
+          "titulo": "São João de Jequié segue sem crimes graves no circuito – Bahia Notícias (24/06/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cachoeira com bar/restaurante e festa junina em praça pública; pouca estrutura turística para famílias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/45832-sao-joao-de-jequie-segue-com-clima-de-tranquilidade-e-sem-crimes-graves-no-circuito-da-festa",
+          "titulo": "São João de Jequié segue sem crimes graves no circuito – Bahia Notícias (24/06/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Grupos lotam a cidade no São João (100% de ocupação, permanência média de 3 dias); fora da festa, pouca oferta.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/45832-sao-joao-de-jequie-segue-com-clima-de-tranquilidade-e-sem-crimes-graves-no-circuito-da-festa",
+          "titulo": "São João de Jequié segue sem crimes graves no circuito – Bahia Notícias (24/06/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pico de visitantes de lazer no São João (junho), com 100% de ocupação hoteleira; momondo aponta janeiro como mês mais caro (R$ 536).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro de Jequié: studio/pousada R$ 140/2 (R$ 70; momondo R$ 133–177) + comida R$ 75 (QCV Salvador, proxy) + táxi/app R$ 30; 2026. Sem o passeio (issue #67): 175 − 30 = 145.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 220,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro, São João: pousada simples R$ 280/2 (R$ 140; hotéis lotados, momondo mês caro R$ 536) + comida R$ 80 + transporte R$ 30; 2026. Sem o passeio (issue #67): 250 − 30 = 220.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel 3★ R$ 260/2 (R$ 130; momondo 3★ R$ 257; Bizzon R$ 283) + comida R$ 115 + táxi à cachoeira/transporte R$ 50; 2026. Sem o passeio (issue #67): 295 − 50 = 245.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro, São João: hotel 3★ R$ 450/2 (R$ 225) + comida R$ 120 + transporte R$ 50; preços 2026. Sem o passeio (issue #67): 395 − 50 = 345.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 415,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: hotel 4★ R$ 520/2 (R$ 260; momondo 4★ R$ 524) + comida R$ 155 + transporte R$ 50; 2026. Sem o passeio (issue #67): 465 − 50 = 415.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 560,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/39878-sao-joao-2024-jequie-atinge-a-marca-de-100-de-ocupacao-hoteleira",
+          "titulo": "São João 2024: Jequié atinge 100% de ocupação hoteleira – Bahia Notícias (12/06/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: hotel 4★ R$ 800/2 (R$ 400) no São João + comida R$ 160 + transporte R$ 50; 2026. Sem o passeio (issue #67): 610 − 50 = 560.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2918001. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2918001. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jequie",
+          "titulo": "Hotéis em Jequié – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jequié",
+          "titulo": "Jequié – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Táxi à cachoeira e transporte, ~R$ 50, sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q630203 (P625)."
+}

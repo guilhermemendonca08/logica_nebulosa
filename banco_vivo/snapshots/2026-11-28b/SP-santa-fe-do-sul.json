@@ -1,0 +1,679 @@
+{
+  "id": "SP-santa-fe-do-sul",
+  "nome": "Santa Fé do Sul",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3546603",
+  "municipios_ibge": [
+    "3546603"
+  ],
+  "coordenadas": {
+    "lat": -20.21083,
+    "lon": -50.92583
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 36458,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3546603.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3546603 na categorização vigente (classes nominais adotadas em 2025); região turística: Entre Rios.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        177.1,
+        137.6,
+        116.0,
+        48.2,
+        34.1,
+        14.6,
+        7.3,
+        19.4,
+        33.7,
+        86.7,
+        120.8,
+        170.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.21083&longitude=-50.92583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.21083, -50.92583 (célula com elevação 401.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.7,
+        26.5,
+        26.4,
+        25.5,
+        23.0,
+        22.1,
+        22.4,
+        24.0,
+        27.2,
+        27.6,
+        26.9,
+        27.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.21083&longitude=-50.92583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.21083, -50.92583 (célula com elevação 401.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 116.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Araçatuba (SBAU, Araçatuba-São Paulo), 611 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.21083, -50.92583.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 11.5,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 4 homicídios registrados (SIM) / 34794 hab. (IBGE) = 11.50 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 7.99,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 8 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3546603. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3546603. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do interior sem litoral; lazer aquático nos reservatórios dos Grandes Lagos e no Parque Ecoturístico das Águas Claras.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Relevo plano do extremo noroeste paulista (370 m de altitude); nenhuma fonte cita serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estância Turística 'Capital dos Grandes Lagos' (próxima à confluência Grande/Paranaíba no reservatório de Ilha Solteira), Parque Ecoturístico das Águas Claras e Mata dos Macacos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade planejada com praças centrais remodeladas, monumentos, pórticos, Museu a Céu Aberto (Bela Vista) e eventos festivos sazonais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destaque regional: Estância Turística banhada pelos Grandes Lagos, Parque das Águas Claras e praças centrais urbanizadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alertas de violência contra turistas em guias ou reportagens (nota limitada a 7 por ausência de menção; cuidados urbanos comuns).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://grandeslagos.com.br/faq/",
+          "titulo": "Perguntas Frequentes – Grandes Lagos Resorts",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotéis urbanos simples/intermediários no município (Portal da Mata R$ 241, Noroeste Comfort R$ 297, San Gennaro R$ 370) e casas de temporada; Grandes Lagos Resorts fica em Santa Clara d'Oeste.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acesso rodoviário pela SP-320 (Euclides da Cunha) e SP-595, a 626 km da capital; aeroporto comercial mais próximo em Araçatuba (SBAU, 116,1 km).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque Ecoturístico das Águas Claras e Mata dos Macacos (remanescente de mata secundária); sem trilhas longas descritas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Banho nos lagos e represas; nenhuma fonte cita mergulho ou flutuação estruturados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Principal vocação da Estância: pesca esportiva (tucunaré, apaiari), passeios náuticos em balsa, barco e lancha e campeonatos de jet-ski nos Grandes Lagos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Campeonatos de jet-ski nos Grandes Lagos citados na Wikipédia; sem outras atividades radicais descritas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Movimento concentrado nos fins de semana, Carnaval e épocas festivas (população aumenta até 50%, segundo Wikipédia); cotidiano moderado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade planejada com hotéis urbanos acessíveis (a partir de R$ 241 no momondo) e praças; perfil predominante é familiar e de pesca em grupo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeios náuticos, Parque das Águas Claras e praças centrais; hospedagem urbana simples no município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://grandeslagos.com.br/faq/",
+          "titulo": "Perguntas Frequentes – Grandes Lagos Resorts",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estância Turística estruturada com Parque das Águas Claras, Mata dos Macacos e praças, além do Grandes Lagos Parque Aquático no município vizinho (Santa Clara d'Oeste).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Muito procurada nos fins de semana e Carnaval para pesca esportiva, passeios de lancha/jet-ski e casas de temporada (ex. Casa Lamparina).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Wikipédia registra aumento de até 50% da população no Carnaval e épocas festivas de fim de ano/verão (dez–fev).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 174,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Portal da Mata 3*: R$ 241/2 (R$ 120,50; momondo, nov/2026) + alimentação R$ 53 (QCV Campinas, proxy regional, ano não informado) + passeio R$ 30 (estimativa; parques urbanos gratuitos/lazer náutico simples). Sem o passeio (issue #67): 204 − 30 = 174.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 174 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel San Gennaro: R$ 370/2 (R$ 185; momondo, nov/2026; Noroeste Comfort R$ 297) + alimentação R$ 90 (QCV Campinas, proxy regional, ano não informado) + passeio R$ 30 (estimativa; passeio náutico/parque). Sem o passeio (issue #67): 305 − 30 = 275.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 373,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (275).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 373,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (373).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/santa-fe-do-sul",
+          "titulo": "Hotéis em Santa Fé do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_F%C3%A9_do_Sul",
+          "titulo": "Santa Fé do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio náutico/parque estimado em R$ 30 sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1648142 (P625)."
+}

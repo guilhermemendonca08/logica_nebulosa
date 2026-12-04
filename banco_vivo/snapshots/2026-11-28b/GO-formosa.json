@@ -1,0 +1,903 @@
+{
+  "id": "GO-formosa",
+  "nome": "Formosa",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5208004",
+  "municipios_ibge": [
+    "5208004"
+  ],
+  "coordenadas": {
+    "lat": -15.53694,
+    "lon": -47.33389
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 122613,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5208004.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5208004 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Encantos do Planalto Central.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 72.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Presidente Juscelino Kubitschek (SBBR, Brasília-Distrito Federal), 60055 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.53694, -47.33389.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 30.2,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 35 homicídios registrados (SIM) / 115901 hab. (IBGE) = 30.20 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 20.81,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 76 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        208.6,
+        171.2,
+        154.4,
+        74.5,
+        11.6,
+        1.5,
+        0.3,
+        6.6,
+        16.2,
+        87.8,
+        203.5,
+        202.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.53694&longitude=-47.33389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.53694, -47.33389 (célula com elevação 914.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.3,
+        23.1,
+        23.1,
+        22.8,
+        21.6,
+        20.8,
+        20.6,
+        22.6,
+        25.2,
+        25.5,
+        23.3,
+        23.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.53694&longitude=-47.33389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.53694, -47.33389 (célula com elevação 914.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        222.9,
+        197.3,
+        211.0,
+        92.8,
+        19.5,
+        3.9,
+        0.2,
+        7.6,
+        27.7,
+        101.8,
+        207.8,
+        246.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83379 FORMOSA-GO (alt. 938.68 m), a 1.5 km das coordenadas do destino. Anual 1339 mm; Open-Meteo 2015–2024 = 1139 mm (-15%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5208004. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 21,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5208004. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município no Planalto Central, sem litoral; banho só em cachoeiras, poços e na Lagoa Feia (lagoa natural, não praia).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Altitude de 916 m e rampa de voo livre a ~1.300 m sobre o Vale do Paranã; relevo de chapada, sem fama de destino serrano.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Principal atrativo: Salto do Itiquira (168 m), Lagoa Feia, Buraco das Araras e das Andorinhas, Bisnau, Indaiá, Lajedo e grutas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Casarões do séc. XVIII, Catedral, Museu Couros e Festa do Divino; 42 sítios arqueológicos, sem infraestrutura turística.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Salto do Itiquira, citado entre as quedas mais altas do país (168 m), e dolinas com mata; destaque regional no entorno de Brasília.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Formosa_(Brazil)",
+          "titulo": "Formosa (Brazil) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2026/10/13/policia-indicia-tres-por-emboscada-que-matou-quatro-pessoas-em-formosa/",
+          "titulo": "Polícia indicia três por emboscada que matou quatro pessoas em Formosa – O Hoje (13/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Guias sem alertas a turistas; noticiário de crimes locais (chacina por dívidas, out/2026); Buraco das Andorinhas perigoso, exige guia e equipamento.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotéis simples e 3 estrelas urbanos (Solaris, Sofisticatto, R$ 370–470) e chalés no Itiquira; nenhum hotel de luxo na cidade.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Formosa_(Brazil)",
+          "titulo": "Formosa (Brazil) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "75–100 km de Brasília pela BR-020; ônibus Expresso Vila Rica; carro alugado no aeroporto de Brasília (72,8 km). Alguns atrativos ruins na chuva.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Quatro trilhas no Parque Indaiá, trilha guiada de 1,6 km no Itiquira, trilha de 4 km dentro d'água até a Água Fria.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Formosa_(Brazil)",
+          "titulo": "Formosa (Brazil) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Flutuação/banho em poços e no Poço Azul (nascente clara de 9 m); mergulho citado de passagem, sem operadora identificada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Canoagem, stand up paddle e jet ski na Lagoa Feia; sem passeio de barco estruturado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.radical": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/?p=23957",
+          "titulo": "Goiás recebe pilotos para o Circuito Centro-Oeste de Parapente – Goiás Turismo (16/04/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Voo livre no Vale do Paranã (etapas nacionais de parapente), rapel no Bisnau (~100 m) e nos buracos, escalada e canionismo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Formosa_(Brazil)",
+          "titulo": "Formosa (Brazil) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita vida noturna; só restaurantes no centro e na Lagoa Feia (nota por ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Vários atrativos exigem guia local e carro; hospedagem urbana simples; possível, com restrições.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cachoeiras e chalés no Parque do Itiquira; poucas pousadas de charme nas fontes.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Formosa_(Goiás)",
+          "titulo": "Formosa (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parque do Itiquira tem caminho pavimentado acessível, piscinas, playground e chalés; trilha superior vetada a menores de 12.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/formosa-em-goias",
+          "titulo": "Quer aventura e adrenalina? Então vá para Formosa – Quanto Custa Viajar (26/12/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/formosa-go-e-destino-de-paisagens-lindas-e-amantes-de-esportes/",
+          "titulo": "Formosa (GO) é destino de paisagens lindas e para amantes de esportes – Catraca Livre (07/03/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Aventura em grupo: rapel, voo livre, espeleoturismo, trilhas e esportes na Lagoa Feia, a ~1h30 de Brasília.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/?p=23957",
+          "titulo": "Goiás recebe pilotos para o Circuito Centro-Oeste de Parapente – Goiás Turismo (16/04/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Kayak/momondo: maio é o mês mais caro (R$ 510–516, +97%); etapas de parapente em mai–jun (2024, 2025). Sem dado de ocupação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Preços 2024–26, Centro: hotel simples R$ 165 p/2 (R$ 83) + comida R$ 70 (Numbeo Brasília, proxy) + Itiquira R$ 20 e carro R$ 30. Sem o passeio (issue #67): 205 − 50 = 155.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 195,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Mesma composição com hotel simples R$ 250 p/2 (R$ 125): maio +97% na média do Kayak; aplicado +50% (estimativa); 2026. Sem o passeio (issue #67): 245 − 50 = 195.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Preços 2024–26: Rio Preto/Conviver/Sofisticatto ~R$ 300 p/2 (R$ 150) + comida R$ 110 (Numbeo Brasília, proxy) + Itiquira e carro R$ 50. Sem o passeio (issue #67): 310 − 50 = 260.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 335,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotel R$ 450 p/2 (R$ 225; +50% sobre baixa, Kayak indica maio +97%) + comida R$ 110 + passeio R$ 50; 2026. Sem o passeio (issue #67): 385 − 50 = 335.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 415,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sem luxo: melhor hotel local, Solaris 3★ ~R$ 470 p/2 (R$ 235; nov/2026) + comida R$ 180 (Numbeo Brasília) + passeio R$ 50. Sem o passeio (issue #67): 465 − 50 = 415.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 530,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Melhor hotel local (Solaris) ~R$ 700 p/2 (R$ 350; +50% estimado) + comida R$ 180 + passeio R$ 50; 2026. Sem o passeio (issue #67): 580 − 50 = 530.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa municipal por pessoa encontrada; só ingressos de atrativos (Itiquira R$ 15–20), já incluídos no passeio.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-formosa-em-goias/",
+          "titulo": "Hotéis em Formosa em Goiás – Quero Viajar Mais (preços abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.kayak.com.br/Formosa-Hoteis.108271.hotel.ksp",
+          "titulo": "Hotéis em Formosa (GO) – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/formosa-goias",
+          "titulo": "Hotéis em Formosa (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Brasilia",
+          "titulo": "Cost of Living in Brasília – Numbeo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/salto-do-itiquira-formosa-goias/",
+          "titulo": "Salto do Itiquira, Formosa (GO) – Quanto Custa Viajar (14/01/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Itiquira (R$ 20) mais carro (R$ 30), R$ 50 por pessoa (2024-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1003392 (P625)."
+}

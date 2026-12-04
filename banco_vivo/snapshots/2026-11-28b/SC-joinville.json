@@ -1,0 +1,812 @@
+{
+  "id": "SC-joinville",
+  "nome": "Joinville",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4209102",
+  "municipios_ibge": [
+    "4209102"
+  ],
+  "coordenadas": {
+    "lat": -26.30389,
+    "lon": -48.84583
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 673980,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4209102.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 4209102 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminho dos Príncipes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        266.0,
+        246.6,
+        190.8,
+        121.2,
+        140.5,
+        122.1,
+        80.5,
+        98.3,
+        122.2,
+        194.9,
+        172.1,
+        210.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.30389&longitude=-48.84583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -26.30389, -48.84583 (célula com elevação 8.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.2,
+        24.8,
+        24.1,
+        22.2,
+        19.4,
+        17.5,
+        17.0,
+        17.6,
+        19.5,
+        20.8,
+        22.1,
+        24.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.30389&longitude=-48.84583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -26.30389, -48.84583 (célula com elevação 8.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 10.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lauro Carneiro de Loyola (SBJV, Joinville-Santa Catarina), 2294 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -26.30389, -48.84583.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 9.57,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 59 homicídios registrados (SIM) / 616317 hab. (IBGE) = 9.57 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 7.42,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 135 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 33,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4209102. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 156,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4209102. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Única praia é a Vigorelli, na Baía da Babitonga, com pouca areia; praias oceânicas ficam em São Francisco do Sul (outro município).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.joinville.sc.gov.br/wp-content/uploads/2017/01/Guia-Turístico-de-Joinville-5ª-edição-janeiro-de-2016.pdf",
+          "titulo": "Guia Turístico de Joinville, 5ª edição (jan/2016) - Prefeitura de Joinville",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Serra Dona Francisca (Serra do Mar) com roteiro rural Caminhos de Dona Francisca; serra é secundária frente ao turismo urbano e de eventos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Caieira (Mata Atlântica e baía), Morro do Finder, Mirante da Boa Vista, Baía da Babitonga e turismo rural na Estrada Bonita.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Herança alemã: Rua das Palmeiras, Escola do Teatro Bolshoi, Museu da Imigração, Museu da Dança; cidade sobretudo industrial.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destaque regional: Baía da Babitonga com 14 ilhas, Rua das Palmeiras e arquitetura enxaimel; sem fama nacional de paisagem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/indice-10-vezes-menor-que-a-media-do-brasil-a-cidade-catarinense-mais-segura-para-criar-filhos/",
+          "titulo": "Índice 10 vezes menor que a média do Brasil: a cidade catarinense mais segura para criar filhos - O Antagonista",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não trazem alertas a turistas; reportagem cita Joinville entre as cidades mais seguras de SC (Atlas da Violência 2025).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "13 hostels, pousadas (R$ 94–121) e redes médias (Blue Tree, Mercure); hotel mais caro listado R$ 413 (Le Canard); sem luxo propriamente dito.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto de Joinville com voos frequentes de São Paulo, sem ônibus direto ao centro; rodoviária e BR-101 ligam a Curitiba e Florianópolis.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas no Parque Caieira, Morro do Finder (caminhada e mountain bike), acesso a pé ao Mirante da Boa Vista e caminhadas no passeio rural.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: guias não citam mergulho, snorkel nem flutuação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/barco-principe-joinville-sao-francisco-do-sul/",
+          "titulo": "Barco Príncipe: o passeio entre Joinville e São Francisco do Sul - Esse Mundo é Nosso (atualizado 07/10/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco Príncipe pela Baía da Babitonga (14 ilhas, com almoço) saindo do píer de Espinheiros; balsa da Vigorelli a São Francisco do Sul.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: guias citam só mountain bike; nenhum rapel, tirolesa ou rafting no município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares concentrados na Rua Visconde de Taunay e poucas casas noturnas listadas; sem fama de vida noturna.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há hostels e atrativos gratuitos, mas city tours oficiais exigem mínimo de 10 pessoas; oferta voltada a negócios e eventos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco Príncipe com almoço, roteiro rural e gastronomia alemã; sem hotéis de luxo nem fama romântica.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://visitejoinville.com.br/en/cia-do-turismo",
+          "titulo": "Tours, routes - Visite Joinville (portal de turismo de Joinville)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco Príncipe (criança até 5 anos grátis), Zoobotânico gratuito e passeio rural com pôneis; funciona bem para famílias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Festival de Dança em julho, festas de outubro e novembro e Biergarten; vida noturna modesta fora dos eventos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Julho: Festival de Dança (cerca de 10 dias no fim de julho) e mês mais caro no momondo (R$ 656 vs. R$ 286 em fevereiro).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 115,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro: pousada/hostel R$ 110 (Pousada São José R$ 110) /2 = R$ 55 + comida R$ 60 (QCV R$ 57–136) + ônibus e atrativos gratuitos R$ 15. Sem o passeio (issue #67): 130 − 15 = 115.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Joinville",
+          "titulo": "Joinville - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro em julho (Festival): quarto simples R$ 220/2 = R$ 110 + comida R$ 70 + ingresso do Festival ~R$ 60 (faixa R$ 12–110, sem data). Sem o passeio (issue #67): 240 − 60 = 180.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro: hotel 3* R$ 260 (QCV 2025; Hotel Mattes R$ 248) /2 = R$ 130 + comida R$ 110 + Barco Príncipe dia útil R$ 194 (promo 2026). Sem o passeio (issue #67): 430 − 194 = 236.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 394,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro em julho: hotel R$ 550 (média de julho R$ 656) /2 = R$ 275 + comida R$ 120 + Barco Príncipe fim de semana R$ 226. Sem o passeio (issue #67): 620 − 226 = 394.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 504,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro/Glória: melhor hotel 4* R$ 500 (4* médio R$ 526; Le Canard R$ 413) /2 = R$ 250 + comida R$ 250 + Barco Príncipe R$ 226. Sem o passeio (issue #67): 730 − 226 = 504.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 724,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro/Glória em julho: 4* superior R$ 900/2 = R$ 450 + comida R$ 280 + Barco Príncipe R$ 226; julho custa ~2x fevereiro. Sem o passeio (issue #67): 950 − 226 = 724.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 194,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville",
+          "titulo": "Quanto custa viajar para Joinville - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/joinville",
+          "titulo": "Hotéis em Joinville - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://barcoprincipe.com.br/",
+          "titulo": "Barco Príncipe - site oficial (preços promocionais válidos até 22/03/2027)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio no Barco Príncipe em dia útil, R$ 194 por pessoa (promoção 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q156819 (P625)."
+}

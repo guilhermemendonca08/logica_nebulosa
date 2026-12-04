@@ -1,0 +1,655 @@
+{
+  "id": "SC-timbo",
+  "nome": "Timbó",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4218202",
+  "municipios_ibge": [
+    "4218202"
+  ],
+  "coordenadas": {
+    "lat": -26.82278,
+    "lon": -49.27194
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 50613,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4218202.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        256.7,
+        224.6,
+        164.8,
+        105.6,
+        138.8,
+        105.6,
+        78.9,
+        101.4,
+        128.7,
+        196.7,
+        165.9,
+        205.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.82278&longitude=-49.27194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -26.82278, -49.27194 (célula com elevação 68.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.7,
+        24.2,
+        23.5,
+        21.4,
+        18.5,
+        16.5,
+        16.2,
+        17.1,
+        19.2,
+        20.4,
+        21.6,
+        23.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-26.82278&longitude=-49.27194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -26.82278, -49.27194 (célula com elevação 68.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 61.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ministro Victor Konder (SBNF, Navegantes-Santa Catarina), 8174 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -26.82278, -49.27194.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.51,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 46099 hab. (IBGE) = 6.51 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 3.66,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 5 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        257.3,
+        179.6,
+        146.0,
+        105.5,
+        110.8,
+        126.2,
+        125.9,
+        108.9,
+        164.4,
+        175.1,
+        153.0,
+        161.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83872 INDAIAL-SC (alt. 72.28 m), a 10.1 km das coordenadas do destino. Anual 1814 mm; Open-Meteo 2015–2024 = 1873 mm (+3%).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4218202. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4218202. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Timb%C3%B3_(Santa_Catarina)",
+          "titulo": "Timbó (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do interior no Vale do Itajaí (68 m de altitude), sem litoral; praias mais próximas ficam a ~92 km em Balneário Camboriú, fora do município.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Timb%C3%B3_(Santa_Catarina)",
+          "titulo": "Timbó (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sede em vale baixo (68 m), com inverno ameno; o Morro Azul (758 m, a 18 km do centro) oferece mirante e clima de altura, mas é atrativo secundário.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Parque Ecológico Freymund Germer (Morro Azul, 40 ha de mata e trilhas), Jardim Botânico Franz Damm, Parque Henry Paul, Rio Benedito e rota de cicloturismo Vale Europeu.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Timb%C3%B3_(Santa_Catarina)",
+          "titulo": "Timbó (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Colonização alemã e italiana expressa em construções enxaimel, Complexo Jardim do Imigrante, Casa do Artesão, Museu da Música, Museu do Imigrante e Festa do Imigrante.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaque regional no Vale Europeu: Complexo Jardim do Imigrante com represa e ponte enxaimel, parques urbanos bem cuidados e panorâmica do Morro Azul.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nota por ausência de alertas para turistas nas fontes lidas; guia destaca cidade tranquila e bem posicionada em qualidade de vida, com cuidados comuns.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta pequena porém bem avaliada (Blue Hill Hotel 8,9, Timbó Park Hotel 8,9, pousadas rurais enxaimel e hostels); sem hotéis de luxo 5 estrelas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso fácil por estrada no Vale do Itajaí, a 30 km de Blumenau e 78 km rodoviários do Aeroporto de Navegantes (voos regulares), 105 km de Joinville.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilhas das Bromélias (800 m) e das Araucárias (400 m) no Morro Azul, trilha ecológica no Bosque da Saudade (Parque Henry Paul) e cicloturismo no Vale Europeu.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a mergulho ou flutuação; município sem litoral nem rios de águas cristalinas voltados a snorkel.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Parque Henry Paul conta com rampa no Rio Benedito para pequenas embarcações, jet-ski, stand up paddle e caiaque; atividade secundária.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Morro Azul (758 m) abriga prática de voo livre (parapente e asa-delta) e Balanço Infinito; cidade também é referência em cicloturismo no Vale Europeu.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Restaurantes e choperias típicas (como Thapyoka) no centro; cidade pacata com vida noturna secundária, mais animada durante a Festa do Imigrante.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona bem para viajantes solos: centro seguro e caminhável, parques, museus e estrutura voltada a cicloturistas no Vale Europeu.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Arquitetura enxaimel, pousadas rurais charmosas, gastronomia alemã/italiana, Jardim Botânico e pôr ou nascer do sol no Morro Azul.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Muito adequado a famílias: Parque Central, Parque Henry Paul e Jardim Botânico com playgrounds e gramados, Eco do Avencal e museus.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bom para grupos de cicloturismo, camping e voo livre no Morro Azul, choperias e a Festa do Imigrante em outubro.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        10
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Guia destaca outubro pela Festa do Imigrante, um dos maiores eventos da cidade (coincidindo com a Oktoberfest da vizinha Blumenau).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 157,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nov/2026: Hostel Uziel/Cantinho do lar R$ 144/2 (R$ 72; faixa econômica momondo R$ 111–167) + alimentação econômica R$ 85 (Numbeo Brasil 2026, proxy nacional).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 213,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 157 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 295,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nov/2026: média Blue Hill Hotel (R$ 278) e Timbó Park Hotel (R$ 361) = R$ 320/2 (R$ 160; momondo) + alimentação moderada R$ 135 (Numbeo Brasil 2026, proxy nacional).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 401,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 295 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 295,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (295).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 401,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/timbo",
+          "titulo": "Hotéis em Timbó – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (401).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/timbo-sc/",
+          "titulo": "O que fazer em Timbó SC: Pontos turísticos e dicas – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativos principais gratuitos (Parque Central, Jardim do Imigrante, Parque Henry Paul, Jardim Botânico Franz Damm e Morro Azul); Eco do Avencal sem tarifa publicada lida.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q773783 (P625)."
+}

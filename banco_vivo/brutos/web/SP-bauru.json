@@ -1,0 +1,441 @@
+{
+ "id": "SP-bauru",
+ "sessao": "lote-14",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do interior paulista a ~526 m de altitude, sem praia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Clima tropical de altitude, sem serra citada como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Jardim Botânico com trilhas, zoológico, Horto Florestal, Estação Ecológica e Floresta Estadual de Pederneiras (1.941 ha); áreas urbanas ou periféricas, secundárias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sanduíche Bauru (símbolo municipal), Museu Ferroviário e de História, Teatro Municipal, calçadão e shopping; cidade universitária e de passagem.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local: parques urbanos, zoológico e centro; nenhuma paisagem de destaque citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias lidos não trazem alerta; resumo de busca (não lido) cita >400 furtos/mês no centro em 2025 (SSP-SP, fonte secundária). Taxa oficial sozinha não baixa de 6.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/bauru",
+     "titulo": "Hotéis em Bauru – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hostel (R$ 88–106), hotéis de rede (Astron, Alfa R$ 235) e 4 estrelas (Biazi, Vitória Régia R$ 347–353); sem hotel de luxo de ponta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Grande entroncamento rodoviário (Marechal Rondon, SP-294, SP-321, SP-225), ~335 km de São Paulo; aeroporto de Bauru/Arealva a ~17 km, com poucos voos (1 diário a Viracopos no guia).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Jardim Botânico Municipal com trilhas ecológicas; atrativo urbano pequeno, sem trilha de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem rio, lago ou ponto de mergulho citado; por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum passeio de barco citado nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma atividade radical citada nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bares universitários nas avenidas Getúlio Vargas e Nações Unidas, chopes premiados e Aeroclube movimentado; impulso da população de USP e Unesp.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Atrativos urbanos (museus, zoo, jardim botânico) e bares; hostel a partir de R$ 88.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/bauru",
+     "titulo": "Hotéis em Bauru – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis 4 estrelas e restaurantes, mas sem roteiro romântico específico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bauru",
+     "titulo": "Bauru – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Zoológico (~150 mil visitantes/ano), Jardim Botânico, Parque Vitória Régia e shopping.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bauru",
+     "titulo": "Bauru – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+     "titulo": "O que fazer em Bauru – São Paulo Secreto",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bares universitários e festas; vida noturna ativa por causa dos estudantes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer: cidade universitária e de negócios; o mês mais caro do momondo (março, +20%) serve só de apoio",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 153,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/bauru",
+     "titulo": "Hotéis em Bauru – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+     "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hostel Bauru (unidade 2) R$ 106/2 (53; momondo, 2026; o preço pode ser por quarto) + alimentação R$ 100 (2 refeições a R$ 45 + cappuccino; Numbeo Ribeirão Preto, proxy regional) + passeio R$ 0 (Jardim Botânico gratuito segundo resumo de busca, não lido).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 273,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/bauru",
+     "titulo": "Hotéis em Bauru – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+     "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Astron Hotel Bauru R$ 235/2 (117,5; momondo, 2026) + alimentação R$ 155 (almoço R$ 45 + jantar médio R$ 102,50 + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 0 (Jardim Botânico).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 391,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/bauru",
+     "titulo": "Hotéis em Bauru – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+     "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local (4 estrelas, não luxo): Biazi Plaza R$ 353/2 (176,5; momondo, 2026) + alimentação R$ 214 (2 refeições médias + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 0.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  }
+ },
+ "notas": "Município único; notas representam a sede e arredores urbanos (zoo ~9 km do centro, Jardim Botânico). Cidade universitária e de negócios: sem temporada de lazer. momondo (nov/2026): média R$ 357; mais caro março R$ 368, mais barato janeiro R$ 239 (apoio). O luxo é o melhor hotel local (4 estrelas, R$ 347–353), dito na evidência. Alimentação: proxy Numbeo Ribeirão Preto (a página Numbeo de Bauru não existe). Passeio: sem ingresso observado, fixado em R$ 0. Wikivoyage en tem preços antigos (Arco Hotel R$ 190), usado só como contexto. Fatos só de resumo de busca (não lidos): zoológico com mais de 170 espécies, Jardim Botânico com entrada gratuita, furtos no centro (site noticias-do-brasil.news, pouco conhecido). Nenhuma instrução embutida encontrada."
+}

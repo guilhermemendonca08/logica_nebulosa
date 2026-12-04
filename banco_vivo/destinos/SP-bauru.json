@@ -1,0 +1,740 @@
+{
+  "id": "SP-bauru",
+  "nome": "Bauru",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3506003",
+  "municipios_ibge": [
+    "3506003"
+  ],
+  "coordenadas": {
+    "lat": -22.31472,
+    "lon": -49.06056
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 394028,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3506003.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3506003 na categorização vigente (classes nominais adotadas em 2025); região turística: Coração Paulista.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        186.2,
+        139.7,
+        129.4,
+        56.9,
+        52.0,
+        35.9,
+        16.1,
+        34.1,
+        39.0,
+        89.9,
+        141.3,
+        146.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.31472&longitude=-49.06056&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.31472, -49.06056 (célula com elevação 521.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.8,
+        24.5,
+        24.3,
+        22.8,
+        20.2,
+        19.0,
+        19.1,
+        20.3,
+        23.3,
+        24.0,
+        23.9,
+        24.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.31472&longitude=-49.06056&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.31472, -49.06056 (célula com elevação 521.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 17.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bauru/Arealva (SBAE, Bauru-São Paulo), 475 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.31472, -49.06056.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 7.65,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 29 homicídios registrados (SIM) / 379146 hab. (IBGE) = 7.65 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 101 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 20,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3506003. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 55,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3506003. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do interior paulista a ~526 m de altitude, sem praia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Clima tropical de altitude, sem serra citada como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Jardim Botânico com trilhas, zoológico, Horto Florestal, Estação Ecológica e Floresta Estadual de Pederneiras (1.941 ha); áreas urbanas ou periféricas, secundárias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sanduíche Bauru (símbolo municipal), Museu Ferroviário e de História, Teatro Municipal, calçadão e shopping; cidade universitária e de passagem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local: parques urbanos, zoológico e centro; nenhuma paisagem de destaque citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias lidos não trazem alerta; resumo de busca (não lido) cita >400 furtos/mês no centro em 2025 (SSP-SP, fonte secundária). Taxa oficial sozinha não baixa de 6.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hostel (R$ 88–106), hotéis de rede (Astron, Alfa R$ 235) e 4 estrelas (Biazi, Vitória Régia R$ 347–353); sem hotel de luxo de ponta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Grande entroncamento rodoviário (Marechal Rondon, SP-294, SP-321, SP-225), ~335 km de São Paulo; aeroporto de Bauru/Arealva a ~17 km, com poucos voos (1 diário a Viracopos no guia).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Jardim Botânico Municipal com trilhas ecológicas; atrativo urbano pequeno, sem trilha de destaque.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem rio, lago ou ponto de mergulho citado; por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco citado nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares universitários nas avenidas Getúlio Vargas e Nações Unidas, chopes premiados e Aeroclube movimentado; impulso da população de USP e Unesp.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativos urbanos (museus, zoo, jardim botânico) e bares; hostel a partir de R$ 88.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis 4 estrelas e restaurantes, mas sem roteiro romântico específico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Zoológico (~150 mil visitantes/ano), Jardim Botânico, Parque Vitória Régia e shopping.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares universitários e festas; vida noturna ativa por causa dos estudantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Bauru",
+          "titulo": "Bauru – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-bauru/",
+          "titulo": "O que fazer em Bauru – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: cidade universitária e de negócios; o mês mais caro do momondo (março, +20%) serve só de apoio",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 153,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hostel Bauru (unidade 2) R$ 106/2 (53; momondo, 2026; o preço pode ser por quarto) + alimentação R$ 100 (2 refeições a R$ 45 + cappuccino; Numbeo Ribeirão Preto, proxy regional) + passeio R$ 0 (Jardim Botânico gratuito segundo resumo de busca, não lido).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 273,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Astron Hotel Bauru R$ 235/2 (117,5; momondo, 2026) + alimentação R$ 155 (almoço R$ 45 + jantar médio R$ 102,50 + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 0 (Jardim Botânico).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 391,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local (4 estrelas, não luxo): Biazi Plaza R$ 353/2 (176,5; momondo, 2026) + alimentação R$ 214 (2 refeições médias + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 0.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 273,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 273 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 153,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 153 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 391,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 391 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bauru",
+          "titulo": "Hotéis em Bauru – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bauru",
+          "titulo": "Bauru – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio R$ 0; a gratuidade do Jardim Botânico veio só de um resumo de busca, não lido.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q241645 (P625)."
+}

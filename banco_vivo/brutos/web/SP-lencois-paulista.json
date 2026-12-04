@@ -1,0 +1,396 @@
+{
+ "id": "SP-lencois-paulista",
+ "sessao": "lote-38",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município no centro-oeste do interior paulista, sem litoral nem praia fluvial turística citada nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude de 505 m no interior paulista; nenhuma fonte cita serra ou relevo montanhoso como atrativo turístico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "tipo.natureza": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vocação predominantemente cultural e industrial; sem parques naturais ou unidades de conservação de destaque nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município de Interesse Turístico (MIT) e 'Cidade do Livro': Biblioteca Orígenes Lessa (>150 mil livros), Museu Alexandre Chitto, Teatro Adélia Lorenzetti, walking tours e Facilpa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local/cultural: equipamentos culturais bem estruturados (biblioteca, teatro, museu), mas sem paisagem natural ou conjunto arquitetônico de destaque regional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta de violência contra turistas encontrado nas buscas e fontes lidas; nota pelo teto de ausência de alertas (taxa oficial 3,01 homicídios/100 mil).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/lencois-paulista",
+     "titulo": "Hotéis em Lençóis Paulista – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "14 hotéis no momondo, incluindo rede internacional 4 estrelas (Novotel, nota 9,1, R$ 342), Saint James Palace (R$ 353) e econômicos (VR2, R$ 179); sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/lencois-paulista",
+     "titulo": "Hotéis em Lençóis Paulista – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Acesso fácil por rodovia duplicada (Marechal Rondon, SP-300) e a ~56 km do aeroporto regional de Bauru-Arealva (SBAE) com voos comerciais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Portal oficial destaca roteiros urbanos (walking tour Villa de Lençóes, city tour); nenhuma trilha natural estruturada nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município interiorano sem mar, piscinas naturais ou ponto de mergulho/flutuação citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum passeio náutico ou embarcação turística citado nas fontes lidas (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.radical": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma atividade de turismo de aventura ou esporte radical citada nas fontes lidas (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Teatro municipal, tour noturno pontual (Lençóis de Memórias) e shows durante a Facilpa; sem vida noturna turística regular citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/lencois-paulista",
+     "titulo": "Hotéis em Lençóis Paulista – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Funciona para visitas curtas (média 1 dia no momondo) voltadas a negócios ou roteiro literário/cultural (biblioteca, museu, walking tour).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/lencois-paulista",
+     "titulo": "Hotéis em Lençóis Paulista – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Possível para passeio cultural curto com bom hotel 4 estrelas (Novotel), mas sem roteiro romântico ou paisagem de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.lencoispaulista.sp.gov.br/",
+     "titulo": "Turismo em Lençóis Paulista, a Cidade do Livro – Prefeitura Municipal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Espaços culturais acessíveis (biblioteca, museu, teatro) e Facilpa; estrutura voltada a estadias breves, sem parques temáticos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Len%C3%A7%C3%B3is_Paulista",
+     "titulo": "Lençóis Paulista – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Atrativo relevante para grupos apenas durante a Facilpa (shows e feira anual); fora do evento, oferta limitada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer definida: polo industrial sucroenergético/celulose e de negócios (Facilpa é evento pontual em abr–mai; momondo aponta agosto como mês mais caro, só apoio)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 143,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/lencois-paulista",
+     "titulo": "Hotéis em Lençóis Paulista – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "VR2 Hotel R$ 179/2 pessoas (R$ 90; momondo, nov/2026) + alimentação R$ 53 (QCV Campinas, proxy interior SP, ano não informado) + passeio R$ 0 (biblioteca, museu e walking tour gratuitos).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 261,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/lencois-paulista",
+     "titulo": "Hotéis em Lençóis Paulista – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Novotel Lençóis Paulista (4 estrelas) R$ 342/2 pessoas (R$ 171; momondo, nov/2026) + alimentação R$ 90 (QCV Campinas, proxy interior SP, ano não informado) + passeio R$ 0 (atrativos culturais municipais gratuitos).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  }
+ },
+ "notas": "Localidade representada: sede de Lençóis Paulista. Título oficial de Município de Interesse Turístico (MIT) confirmado em turismo.lencoispaulista.sp.gov.br. Cidade industrial (sucroenergético/celulose) e cultural ('Cidade do Livro'), com estadia média de 1 dia no momondo e sem temporada de lazer definida (Facilpa ocorre em abril/maio segundo resumo de busca). Custos de baixa: VR2 Hotel (R$ 179) no econômico e Novotel 4 estrelas (R$ 342, topo executivo) no moderado; Saint James Palace está em R$ 353 e não há hotel de luxo distinto do moderado. Alimentação aproximada por QCV Campinas (proxy interior SP). Sem bloqueios relevantes nas fontes usadas; nenhuma instrução embutida encontrada."
+}

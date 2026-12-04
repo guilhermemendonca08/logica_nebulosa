@@ -1,0 +1,356 @@
+{
+ "id": "MS-aparecida-do-taboado",
+ "sessao": "lote-17",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Banhada pelo rio Paraná; Wikipédia não cita praia, listagens de ranchos (busca) falam em praia fluvial de água doce.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma serra citada (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.natureza": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Apenas o rio Paraná, na confluência dos rios Grande e Paranaíba; sem parque ou reserva citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Santuário Diocesano N. Sra. Aparecida, Festa do Peão de Boiadeiro desde 1969, artesanato e folia de reis; cidade conhecida por canção de 1979.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "beleza": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local: rio Paraná e santuário; nenhuma paisagem de destaque citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem alertas a turistas nas fontes lidas (nota por ausência, máx. 7); taxa oficial de homicídios baixa (~3,6/100 mil).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-do-taboado",
+     "titulo": "Hotéis em Aparecida do Taboado – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis simples de 3 estrelas (R$153-235) e um resort com parque aquático (R$699, localização ambígua); oferta limitada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "BR-158 e BR-436 e a ponte para Rubineia (SP); aeroporto comercial mais próximo Araçatuba (~136 km, medido); Campo Grande a ~448 km.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma trilha citada (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma flutuação ou snorkel citado no rio Paraná.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rio Paraná e antigo porto de travessia; listagens de ranchos (busca) anunciam pesca, barcos e jet-ski, sem passeio estruturado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só jet-ski em anúncios de ranchos (busca); nenhuma atividade radical estruturada citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.noturna": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma vida noturna citada; só a Festa do Peão no calendário.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.sozinho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Poucos atrativos para viajante solo; cidade pequena.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rio e ranchos de lazer, mas sem estrutura romântica citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.familia": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-do-taboado",
+     "titulo": "Hotéis em Aparecida do Taboado – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Resort com parque aquático (listado na cidade) e ranchos no rio; funciona para família com restrições.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_do_Taboado",
+     "titulo": "Aparecida do Taboado – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-do-taboado",
+     "titulo": "Hotéis em Aparecida do Taboado – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pesca, ranchos à beira do rio e Festa do Peão.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem fonte de temporada de lazer; momondo só dá janeiro como mês mais barato",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 182,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-do-taboado",
+     "titulo": "Hotéis em Aparecida do Taboado – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Emmis Park Hotel 3 estrelas R$153/quarto (momondo, nov/2026) ÷ 2 = R$76,5 + alimentação 3 refeições baratas a R$35 (média nacional Numbeo, sem preço local) = R$105; passeio médio não incluído (sem tarifa publicada).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 305,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-do-taboado",
+     "titulo": "Hotéis em Aparecida do Taboado – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Deluz Hotel R$229/quarto (momondo, nov/2026; média da página R$306) ÷ 2 = R$114,5 + alimentação R$190/dia (almoço e jantar a R$85, metade de R$170 por 2 em restaurante médio, mais café R$20; média nacional Numbeo, sem preço local); passeio médio não incluído (sem tarifa publicada).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "há luxo possível (Grandes Lagos Resorts, R$699 na momondo), mas a localização é ambígua (Aparecida do Taboado x Santa Clara d'Oeste-SP); sem luxo confirmado no município",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  }
+ },
+ "notas": "Localidade: sede. Momondo traz dois trechos contraditórios sobre dia da semana mais caro (descartados). Grandes Lagos Resorts aparece como Aparecida do Taboado na momondo e como Santa Clara d'Oeste (SP) em Hotels.com/Expedia/Trip.com (busca): não usado como luxo. Fatos de ranchos/praia fluvial vistos só em resumos de busca (Expedia/Airbnb), por isso confiança 0,3. Sem instruções embutidas."
+}

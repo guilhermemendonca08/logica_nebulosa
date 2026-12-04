@@ -1,0 +1,719 @@
+{
+  "id": "RS-alegrete",
+  "nome": "Alegrete",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4300406",
+  "municipios_ibge": [
+    "4300406"
+  ],
+  "coordenadas": {
+    "lat": -29.78389,
+    "lon": -55.79111
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 74285,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4300406.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        162.7,
+        76.5,
+        148.2,
+        167.8,
+        182.7,
+        105.7,
+        92.9,
+        102.5,
+        170.3,
+        188.1,
+        153.1,
+        127.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.78389&longitude=-55.79111&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -29.78389, -55.79111 (célula com elevação 105.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.7,
+        25.2,
+        23.2,
+        20.5,
+        16.1,
+        14.5,
+        14.0,
+        15.6,
+        17.3,
+        19.4,
+        22.2,
+        24.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.78389&longitude=-55.79111&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -29.78389, -55.79111 (célula com elevação 105.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 120.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rubem Berta (SBUG, Uruguaiana-Rio Grande do Sul), 178 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -29.78389, -55.79111.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 16.57,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 12 homicídios registrados (SIM) / 72409 hab. (IBGE) = 16.57 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 17.44,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 38 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do pampa a 102 m de altitude, no sudoeste gaúcho; nenhuma fonte cita praia ou balneário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo de campos a 102 m de altitude; sem serra citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Reserva Biológica do Ibirapuitã (351 ha, proteção integral) e APA do Ibirapuitã com objetivo de turismo ecológico, mas sem atrativos de visitação confirmados no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tradição gaúcha: desfile de 20 de setembro com cerca de 8 mil cavaleiros, museus (Mário Quintana, Oswaldo Aranha, Marechal Eneas Galvão) e praça Getúlio Vargas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos atrativos de paisagem descritos; Parque Neytha Ramos e a APA do Ibirapuitã sem destaque regional nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes lidas; nota só pela ausência de alertas (teto 7). Homicídios medidos 16,6/100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Alegrete-Hoteis.51702.hotel.ksp",
+          "titulo": "Hotéis em Alegrete – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Kayak: hotéis 3 estrelas (a partir de R$ 120) e categoria 4 estrelas (a partir de R$ 298), nenhum 5 estrelas; Hotel Alegrete, Apart Hotel, São Jorge e Solar Flores.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto com voos regulares mais próximo a 120 km (Uruguaiana, 178 partidas); o aeroporto local não tem voos regulares segundo o medido. Rodovias não confirmadas nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem trilhas citadas; Rebio de proteção integral e APA sem roteiro de visitação confirmado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rio Ibirapuitã existe na APA, mas nenhuma fonte cita banho ou flutuação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem passeio de barco citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de 74 mil habitantes; nenhuma fonte cita bares ou agenda noturna.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos atrativos estruturados; museus e praça.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Alegrete-Hoteis.51702.hotel.ksp",
+          "titulo": "Hotéis em Alegrete – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem oferta romântica ou de hospedagem de charme citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Neytha Ramos com fonte e museus; estrutura turística modesta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tradição gaúcha (CTGs, desfile e cavalgadas) como motivo de grupo; sem estrutura turística citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikivoyage",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://noticiamarajo.com.br/turismo/pampa-combina-natureza-turismo-rural-e-patrimonio-cultural/",
+          "titulo": "Pampa combina natureza, turismo rural e patrimônio cultural – Notícia Marajó",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: o único pico citado é o desfile de 20 de setembro (evento de um dia); o Kayak dá mensal incoerente (setembro o mais barato e outubro o mais caro, na mesma página).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 164,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Alegrete-Hoteis.51702.hotel.ksp",
+          "titulo": "Hotéis em Alegrete – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Alegrete a partir de R$ 172/2 (R$ 86; momondo, faixa 172-429, nov/2026) + comida econômica de Londrina R$ 78 (proxy, sem preço local) + passeio 0 (museus e praça, sem preço encontrado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 206,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média do Hotel Alegrete (R$ 247) e do Apart Hotel (R$ 266) no momondo, cerca de R$ 255/2 (R$ 128) + comida R$ 78 (proxy Londrina) + passeio 0.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 206,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (206).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 164,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Alegrete-Hoteis.51702.hotel.ksp",
+          "titulo": "Hotéis em Alegrete – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 164 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 206,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 206 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 206,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (206).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4300406. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 28,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4300406. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alegrete/Hotel-Alegrete.mhd2073548.ksp",
+          "titulo": "Hotel Alegrete – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alegrete",
+          "titulo": "Alegrete – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Museus e praça sem preço encontrado; passeio 0 na conta (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q851276 (P625)."
+}

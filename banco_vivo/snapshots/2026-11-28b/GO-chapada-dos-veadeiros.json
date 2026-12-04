@@ -1,0 +1,783 @@
+{
+  "id": "GO-chapada-dos-veadeiros",
+  "nome": "Chapada dos Veadeiros",
+  "uf": "GO",
+  "tipo_destino": "regiao",
+  "municipio_base_ibge": "5200605",
+  "municipios_ibge": [
+    "5200605",
+    "5205307",
+    "5214903",
+    "5220009",
+    "5221080"
+  ],
+  "coordenadas": {
+    "lat": -14.13278,
+    "lon": -47.51
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 42078,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Soma das estimativas IBGE 2026 de 5 municípios: 5200605, 5205307, 5214903, 5220009, 5221080.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 5200605 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Chapada dos Veadeiros.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        241.8,
+        248.7,
+        174.1,
+        113.3,
+        19.4,
+        3.7,
+        0.3,
+        8.6,
+        30.1,
+        120.8,
+        243.6,
+        239.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.13278&longitude=-47.51&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.13278, -47.51 (célula com elevação 1188.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        21.2,
+        21.0,
+        21.1,
+        20.9,
+        20.1,
+        19.1,
+        18.9,
+        20.9,
+        23.2,
+        23.1,
+        21.2,
+        21.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.13278&longitude=-47.51&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.13278, -47.51 (célula com elevação 1188.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 81,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: raio de 40 km em torno de -14.13278, -47.51. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 63,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: raio de 40 km em torno de -14.13278, -47.51. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 198.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Presidente Juscelino Kubitschek (SBBR, Brasília-Distrito Federal), 60055 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -14.13278, -47.51.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 48.52,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 5 homicídios registrados (SIM) / 10306 hab. (IBGE) = 48.52 por 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 34.96,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 9 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Veadeiros",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Região no interior de Goiás, sem litoral; banhos são em rios e cachoeiras.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Veadeiros",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Planalto elevado de chapada com mirantes (Janela, Morro da Baleia) e noites frias na seca; relevo é parte relevante do atrativo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Veadeiros",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Nacional de Cerrado com cânions, saltos de 80 e 120 m do Rio Preto e dezenas de cachoeiras no entorno.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alto Paraíso é cidade pequena de apoio; São Jorge é vila de ruas de terra; atrativos urbanos mínimos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Veadeiros",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Patrimônio Natural da UNESCO desde 2001 (Áreas Protegidas do Cerrado: Chapada dos Veadeiros e Emas).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.buenasdicas.com/quando-ir-chapada-veadeiros-9505/",
+          "titulo": "Quando ir à Chapada dos Veadeiros – Buenas Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem alertas de crime nas fontes; risco de trombas d'água out–abr, com acidentes e mortes sobretudo dez–mar; poços perigosos citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Muitas pousadas bem avaliadas de R$ 160 a R$ 550 e algumas de alto padrão (Vila Cerrado, Estancia Jacy); estilo geralmente rústico.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Brasília (aeroporto) a ~230 km por rodovia asfaltada, ônibus ~3,5 h; vários atrativos por estrada de terra, alguns só com 4x4.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Veadeiros",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pnchapadadosveadeiros.com.br/",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – site oficial da concessão",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Principal atividade: trilhas do parque (Saltos, Cânions, Seriema) e travessias Sete Quedas e São Jorge–Capela, além de trilhas a cachoeiras.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só banho e flutuação em rios e poços; nenhuma fonte cita mergulho recreativo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://travel.com.br/novidades/quanto-custa-viajar-chapada-dos-veadeiros-2025/",
+          "titulo": "Quanto custa viajar para a Chapada dos Veadeiros 2025 – Travel.com.br",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Única menção é a canoa havaiana (R$ 150, 2024); barcos não são atrativo da região.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Wikivoyage lista canionismo e rapel; Cachoeira do Dragão é expedição com travessias a nado em cânion, capacete e guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pnchapadadosveadeiros.com.br/",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – site oficial da concessão",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Poucos bares em São Jorge e casa de cultura com shows ocasionais; parque oferece visitação noturna, mas não há vida noturna expressiva.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels em Alto Paraíso e São Jorge e passeios em grupo saindo do CAT com transporte incluído.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas e chalés de charme bem avaliados, inclusive chalés de alto padrão, em ambiente de natureza.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/quando-ir-chapada-veadeiros-9505/",
+          "titulo": "Quando ir à Chapada dos Veadeiros – Buenas Dicas",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há atrativos fáceis e com guarda-vidas (Segredo), mas trilhas longas, travessias pesadas e trombas d'água limitam.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pnchapadadosveadeiros.com.br/",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – site oficial da concessão",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Veadeiros_National_Park",
+          "titulo": "Chapada dos Veadeiros National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Travessias com camping, canionismo e roteiros de várias cachoeiras favorecem grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        7,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapada-dos-veadeiros/",
+          "titulo": "Chapada dos Veadeiros – 40 dicas, atrações e roteiro – Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/quando-ir-chapada-veadeiros-9505/",
+          "titulo": "Quando ir à Chapada dos Veadeiros – Buenas Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://travel.com.br/novidades/quanto-custa-viajar-chapada-dos-veadeiros-2025/",
+          "titulo": "Quanto custa viajar para a Chapada dos Veadeiros 2025 – Travel.com.br",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lotação na última semana de julho, de meados de dezembro a meados de janeiro e no Carnaval; julho é o pico (férias escolares).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://travel.com.br/novidades/quanto-custa-viajar-chapada-dos-veadeiros-2025/",
+          "titulo": "Quanto custa viajar para a Chapada dos Veadeiros 2025 – Travel.com.br",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada simples em Alto Paraíso R$ 160–200/noite p/2 (R$ 90) + jantinha e refeição simples R$ 55 (preços 2019) + atrativo R$ 40–60 (2024). Sem o passeio (issue #67): 195 − 50 = 145.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://travel.com.br/novidades/quanto-custa-viajar-chapada-dos-veadeiros-2025/",
+          "titulo": "Quanto custa viajar para a Chapada dos Veadeiros 2025 – Travel.com.br",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada econômica topo da faixa R$ 300/noite p/2 (R$ 150) + refeições R$ 55 + atrativo R$ 50. Alta estimada; fonte só diz que preços sobem. Sem o passeio (issue #67): 255 − 50 = 205.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 325,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pnchapadadosveadeiros.com.br/",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – site oficial da concessão",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada R$ 350–500/noite p/2 (R$ 215) + refeições R$ 110 + ingresso do parque R$ 49 + transporte interno R$ 80 (R$ 130). Sem o passeio (issue #67): 455 − 130 = 325.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 385,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pnchapadadosveadeiros.com.br/",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – site oficial da concessão",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada topo da faixa R$ 550/noite p/2 (R$ 275) + refeições R$ 110 + parque com transporte interno R$ 130. Alta estimada. Sem o passeio (issue #67): 515 − 130 = 385.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 550,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://travel.com.br/novidades/quanto-custa-viajar-chapada-dos-veadeiros-2025/",
+          "titulo": "Quanto custa viajar para a Chapada dos Veadeiros 2025 – Travel.com.br",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada alto padrão R$ 600–805/noite p/2 (R$ 350) + refeições R$ 200 (julgamento) + Complexo Águas Lindas e Canjica R$ 150 (2024). Sem o passeio (issue #67): 700 − 150 = 550.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 950,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://travel.com.br/novidades/quanto-custa-viajar-chapada-dos-veadeiros-2025/",
+          "titulo": "Quanto custa viajar para a Chapada dos Veadeiros 2025 – Travel.com.br",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estancia Jacy desde R$ 1.500/noite p/2 (R$ 750) + refeições R$ 200 + passeio R$ 150. Alta estimada pelo topo da faixa. Sem o passeio (issue #67): 1100 − 150 = 950.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-alto-paraiso-de-goias/",
+          "titulo": "Onde ficar em Alto Paraíso de Goiás – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pnchapadadosveadeiros.com.br/",
+          "titulo": "Parque Nacional da Chapada dos Veadeiros – site oficial da concessão",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/dicas-para-economizar-numa-viagem-a-chapada-dos-veadeiros-em-goias/",
+          "titulo": "Dicas para economizar numa viagem à Chapada dos Veadeiros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ingresso do parque (R$ 49) mais transporte interno (R$ 80), R$ 130 por pessoa. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "observacoes": "Região do Parque Nacional da Chapada dos Veadeiros. Base: Alto Paraíso de Goiás. Municípios do parque segundo o Decreto de 5/6/2017, art. 1º: Alto Paraíso de Goiás, Cavalcante, Nova Roma, Teresina de Goiás e São João d'Aliança (Colinas do Sul só aparece na descrição do limite; a Wikipédia o lista com 0,02% da área). Raio de 40 km em torno de Alto Paraíso inclui a vila de São Jorge. Coordenadas: Wikidata Q22060523 (P625)."
+}

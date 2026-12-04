@@ -1,0 +1,763 @@
+{
+  "id": "RJ-mangaratiba",
+  "nome": "Mangaratiba",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3302601",
+  "municipios_ibge": [
+    "3302601"
+  ],
+  "coordenadas": {
+    "lat": -22.96,
+    "lon": -44.04083
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 43677,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3302601.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        249.5,
+        273.5,
+        262.9,
+        186.9,
+        111.5,
+        85.9,
+        63.3,
+        109.2,
+        123.1,
+        178.9,
+        247.0,
+        212.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.96&longitude=-44.04083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.96, -44.04083 (célula com elevação 45.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        26.3,
+        25.7,
+        24.0,
+        22.1,
+        21.2,
+        20.6,
+        21.0,
+        22.8,
+        23.5,
+        23.8,
+        25.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.96&longitude=-44.04083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.96, -44.04083 (célula com elevação 45.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 68.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Jacarepaguá - Roberto Marinho (SBJR, Rio De Janeiro-Rio de Janeiro), 636 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.96, -44.04083.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 4.85,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 2 homicídios registrados (SIM) / 41220 hab. (IBGE) = 4.85 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 18.13,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 24 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3302601. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3302601. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.praia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.blablacar.com.br/passeios/praias-de-mangaratiba-rj",
+          "titulo": "Praias de Mangaratiba – BlaBlaCar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias de Muriqui, Itacuruçá e Conceição de Jacareí (calma) e praias das ilhas de Itacuruçá e Jaguanum, dentro do município; fontes não a tratam como destino de praia consagrado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras de serra entre Itacuruçá e Conceição de Jacareí, mas a serra não é citada como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ilhas da baía de Sepetiba com trilhas ecológicas, piscinas naturais e dezenas de cachoeiras para banho entre Itacuruçá e Conceição de Jacareí.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade pequena (41 mil hab.); só a Igreja Matriz de N. Sra. da Guia é citada como patrimônio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ilhas de águas verde-esmeralda e cachoeiras da Costa Verde, de destaque regional; sem reconhecimento nacional citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fontes lidas não trazem alertas a turistas; nota só da ausência de alertas, limitada a 7. Taxa oficial baixa (4,85/100 mil) é só contexto.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/mangaratiba/Pousada-Do-Leo.mhd3643520.ksp",
+          "titulo": "Pousada do Leo – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Oferta de pousadas simples a intermediárias (R$ 136–290 a diária); guia recomenda reservar cedo no Carnaval e Ano Novo por poucas opções; sem luxo citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Acesso por BR-101 (68,7 km do aeroporto de Jacarepaguá, voos regionais); ilhas exigem barco de Itacuruçá (~20 min). Sem trem de passageiros desde 1982.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas ecológicas nas ilhas e acesso a cachoeiras; fontes não detalham dificuldade nem extensão.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.mergulho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Snorkel/flutuação em piscinas naturais da ilha de Itacuruçá e águas claras de Jaguanum; não há fonte de mergulho autônomo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Itacuruçá é polo náutico com iates clubes e marinas; travessia a Jaguanum (~R$ 50 ida e volta) e passeios pelas ilhas da baía, dentro do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fontes citam toboágua natural em cachoeira e esportes náuticos em Jacareí; nada estruturado de radical.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita vida noturna; Muriqui é descrita como pequena, com poucas opções.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Possível com barco e hostel, mas oferta limitada e sem estrutura voltada a esse perfil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas indicadas para casais (ex.: Reserva do Sahy), praias calmas e passeios de barco às ilhas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas com piscinas e área infantil em Muriqui, praia calma em Conceição de Jacareí e barco curto às ilhas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.climatempo.com.br/noticia/2023/04/19/mangaratiba-explorando-o-paraiso-natural-do-rio-de-janeiro-0175",
+          "titulo": "Mangaratiba: explorando o paraíso natural do Rio de Janeiro – Climatempo (2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de barco, cachoeiras e casas de aluguel nas ilhas funcionam para grupos; pouca vida noturna.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mangaratiba",
+          "titulo": "Mangaratiba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia de pousadas de Muriqui manda reservar cedo para Carnaval (fev/mar) e Ano Novo; sem fonte de meses explícita, por isso confiança 0,3 e Carnaval só em fevereiro.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada São Paulo (Muriqui) a partir de R$ 136/2 = R$ 68 (preço jun/2022) + comida R$ 90 (proxy Numbeo Niterói, 2 refeições simples + lanche) + barco a Jaguanum R$ 50 ida e volta. Sem o passeio (issue #67): 210 − 50 = 160.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 217,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 160 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas Costa dos Corais/Recanto de Itacuruçá/Reserva do Sahy R$ 250–290 (jun/2022) → R$ 270/2 = R$ 135 + comida R$ 115 (proxy Numbeo Niterói) + barco R$ 50; preços possivelmente defasados. Sem o passeio (issue #67): 300 − 50 = 250.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 250 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (250).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (340).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-muriqui/",
+          "titulo": "Pousadas em Muriqui – Quero Viajar Mais (atual. out/2024; preços de jun/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-jaguanum-no-rio-de-janeiro",
+          "titulo": "Ilha de Jaguanum – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Niteroi",
+          "titulo": "Custo de vida em Niterói – Numbeo (atual. 20/11/2026), proxy",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barco a Jaguanum, R$ 50 por pessoa (ida e volta). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q988680 (P625)."
+}

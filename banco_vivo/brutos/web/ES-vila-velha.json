@@ -1,0 +1,606 @@
+{
+ "id": "ES-vila-velha",
+ "sessao": "coleta-04",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Vila_Velha",
+     "titulo": "Vila Velha – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Cerca de 32 km de litoral quase todo de praias (Praia da Costa, Itapuã, Itaparica, Barra do Jucu); praia é o motivo central, com trechos impróprios.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Vila_Velha",
+     "titulo": "Vila Velha – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Só morros costeiros (Morro do Moreno, 274 m; Morro da Penha, 154 m) usados como mirantes; regiões serranas ficam em outros municípios.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Vila_Velha",
+     "titulo": "Vila Velha – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Mata Atlântica do Morro do Moreno, Parque Natural de Jacarenema (346 ha, manguezal) e Ilhas Itatiaia com piscinas naturais; secundários às praias.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Vila_Velha",
+     "titulo": "Vila Velha – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Cidade mais antiga do ES (1535): Convento da Penha (tombado em 1943; Festa da Penha entre as maiores festas religiosas do país), Prainha, Farol, Museu Vale, Fábrica Garoto.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Vila_Velha",
+     "titulo": "Vila Velha – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Destaque regional: vista do Convento da Penha sobre a baía e a Terceira Ponte, orla da Praia da Costa; sem listas nacionais ou internacionais citadas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/es/policia/assaltante-armado-invade-shopping-apos-roubar-idosa-na-praia-da-costa-1125",
+     "titulo": "Assaltante armado invade shopping após roubar idosa na Praia da Costa – A Gazeta (27/11/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Roubos na orla da Praia da Costa (A Gazeta, nov/2025) e relatos de turistas esfaqueados em assaltos em Itapuã/Itaparica; praias com mar forte e trechos impróprios.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha/Praia-da-Costa.mhd868096.ksp",
+     "titulo": "Hotéis na Praia da Costa, Vila Velha – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viajaquepassa.com.br/onde-ficar-em-vila-velha-espirito-santo/",
+     "titulo": "Onde ficar em Vila Velha – Viaja que Passa (28/04/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Ampla oferta de kitnets, hostels, pousadas e hotéis 3–4* (Quality Suites, Tulip Inn, Santorini) na orla; nenhum hotel 5* nas fontes.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Vila_Velha",
+     "titulo": "Vila Velha – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Aeroporto de Vitória a ~9 km, com voos diários das capitais; ônibus 507 aeroporto–terminais e Terceira Ponte ligando a Vitória.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Trilha do Morro do Moreno (~30 min, até 1 km, vista 360°), acesso a pé ao Convento e trilhas curtas às praias da Concha e Secreta.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.mergulho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Flutuação/snorkel nas piscinas naturais das Ilhas Itatiaia (~1 km da costa); nenhuma operadora de mergulho autônomo encontrada no município.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.barco": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Pescadores de Itapuã levam às Ilhas Pituã e Itatiaia (R$ 30, sem data; visitação de outubro a abril); sem escunas regulares citadas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.radical": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Rampa de voo livre e vias de escalada no Morro do Moreno (rapel/tirolesa citados na Wikivoyage) e surfe com campeonatos em Itaparica e Barra do Jucu.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "atividade.noturna": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=465865",
+     "titulo": "O que fazer em Vila Velha – QuintoAndar Guias",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viajaquepassa.com.br/onde-ficar-em-vila-velha-espirito-santo/",
+     "titulo": "Onde ficar em Vila Velha – Viaja que Passa (28/04/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Praça de Itaparica movimentada à noite com barracas; bares e calçadões na orla; Wikivoyage não lista vida noturna; existe, mas secundária.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha/Praia-da-Costa.mhd868096.ksp",
+     "titulo": "Hotéis na Praia da Costa, Vila Velha – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vila_Velha_(Espírito_Santo)",
+     "titulo": "Vila Velha (Espírito Santo) – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Hostels na orla (Casa de Pedra ~R$ 154, Jeremias Hostel Bar), ônibus urbano até Vitória e aeroporto; alertas de roubo na orla.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Restaurantes na Ponta da Sereia, Convento ao entardecer e praias calmas; sem hotelaria de charme ou alto padrão citada.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=465865",
+     "titulo": "O que fazer em Vila Velha – QuintoAndar Guias",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodopara.com.br/diario-de-bordo/um-doce-passeio-pela-historia-dos-chocolates-garoto/",
+     "titulo": "Um doce passeio pela história dos Chocolates Garoto – Diário do Pará",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Praia da Sereia/Praia da Costa de mar calmo, 'boa para crianças', calçadão e ciclovia; Chocotour Garoto (R$ 30, 2025) e Convento.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajaquepassa.com.br/onde-ficar-em-vila-velha-espirito-santo/",
+     "titulo": "Onde ficar em Vila Velha – Viaja que Passa (28/04/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha/Praia-da-Costa.mhd868096.ksp",
+     "titulo": "Hotéis na Praia da Costa, Vila Velha – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Bares e quiosques na orla, surfe e voo livre, hostels e apartamentos para grupos; vida noturna pouco destacada nos guias.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "momondo: dezembro é o mês mais caro (média R$ 691) e agosto o mais barato (R$ 377); guia indica verão (dez–mar) para praias.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Orla (Praia da Costa/Itapuã): hotel 1*/kitnet R$ 180/2 (R$ 90; momondo 1* R$ 180) + comida R$ 58 (QCV Vitória, proxy) + barco às ilhas R$ 30; 2025–26.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 235,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Orla: hotel simples ~R$ 290/2 (R$ 145; dezembro +83% sobre agosto) + comida R$ 60 (proxy) + barco R$ 30; alta estimada; 2025–26.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 335,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha/Praia-da-Costa.mhd868096.ksp",
+     "titulo": "Hotéis na Praia da Costa, Vila Velha – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodopara.com.br/diario-de-bordo/um-doce-passeio-pela-historia-dos-chocolates-garoto/",
+     "titulo": "Um doce passeio pela história dos Chocolates Garoto – Diário do Pará",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Orla: hotel 3* R$ 370/2 (R$ 185; Tulip Inn R$ 369, Hotel da Praia R$ 362) + comida R$ 90 (QCV Vitória, proxy) + Chocotour R$ 30 + barco às ilhas R$ 30; 2025–26.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 460,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodopara.com.br/diario-de-bordo/um-doce-passeio-pela-historia-dos-chocolates-garoto/",
+     "titulo": "Um doce passeio pela história dos Chocolates Garoto – Diário do Pará",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/vila-velha-es/",
+     "titulo": "O que fazer em Vila Velha ES – Viagens e Caminhos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Orla: hotel 3* ~R$ 600/2 (R$ 300; dezembro média R$ 691) + comida R$ 100 (proxy) + Chocotour e barco R$ 60; alta estimada; 2025–26.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha/Praia-da-Costa.mhd868096.ksp",
+     "titulo": "Hotéis na Praia da Costa, Vila Velha – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodopara.com.br/diario-de-bordo/um-doce-passeio-pela-historia-dos-chocolates-garoto/",
+     "titulo": "Um doce passeio pela história dos Chocolates Garoto – Diário do Pará",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: Quality Suites/Itaparica Praia ~R$ 550/2 (R$ 275; momondo R$ 470–595) + comida R$ 135 (QCV conforto, proxy) + passeios R$ 60; 2025–26.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 660,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vila-velha",
+     "titulo": "Hotéis em Vila Velha (ES) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodopara.com.br/diario-de-bordo/um-doce-passeio-pela-historia-dos-chocolates-garoto/",
+     "titulo": "Um doce passeio pela história dos Chocolates Garoto – Diário do Pará",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: hotel de orla ~R$ 900/2 (R$ 450; alta estimada) + comida R$ 150 (proxy) + passeios R$ 60; 2025–26.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa municipal de visitação por pessoa encontrada para Vila Velha nas fontes consultadas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-04"
+  }
+ },
+ "notas": "Localidade representada: orla turística (Praia da Costa, Itapuã, Itaparica), onde se concentram hotéis e restaurantes; Barra do Jucu e Ponta da Fruta como complementos. Atrativos de Vitória (Camburi, Ilha do Boi, centro histórico) e o naufrágio Victory 8B (Guarapari) não contaram. Preços: momondo Vila Velha (1* R$ 180, 2* R$ 411, 3* R$ 566 — médias por estrela só como apoio; agosto R$ 377, dezembro R$ 691; Tulip Inn R$ 369, Itaparica Praia Hotel R$ 523, Hotel da Praia R$ 362) e momondo Praia da Costa (média R$ 287; Quality Suites R$ 470–595; hostels R$ 154–374). Nenhum hotel 5* encontrado: faixa 'luxo' = topo local. Alimentação sem página local (QCV Vila Velha 404): proxy QCV Vitória (sem data), confiança 0,3. Passeios: barco de pescadores às ilhas R$ 30 (Viagens e Caminhos, sem data) e Chocotour Garoto R$ 30 (Diário do Pará, 26/08/2025); Chococoffee R$ 70 só pelo resumo da busca (Folha Vitória, 403 conhecido, não acessada). Valores de alta estimados pela razão dezembro/agosto do momondo. Segurança: A Gazeta (27/11/2025) roubo a idosa e invasão de shopping na Praia da Costa; relatos de turistas de SP e MG esfaqueados em assaltos em Itapuã/Itaparica vieram só de títulos/resumos da Folha Vitória (não acessada; datas incertas, provavelmente 2024); Wikivoyage cita onda de crimes na greve da PM de 2017, já atenuada. Ilhas Itatiaia: visitação permitida de 15/10 a 15/04 (resumo de busca, esbrasil, não acessado); resgate da Marinha de barco de mergulho perto da Ilha dos Pacotes em 30/04/2026 citado em resumo (marinha.mil.br deu 403), o que indica saídas de mergulho, mas sem operadora confirmada. Festa da Penha (abril) é grande evento religioso, mas não o principal motivo de visita: só em tipo.cidade, sem extra.tipo_religioso. Bloqueios: marinha.mil.br/cpes 403; Kayak (URL testada) 404; Wikivoyage 'Vila_Velha' é desambiguação. Nenhuma instrução embutida encontrada."
+}

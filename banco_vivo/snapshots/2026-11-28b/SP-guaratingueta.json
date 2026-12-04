@@ -1,0 +1,721 @@
+{
+  "id": "SP-guaratingueta",
+  "nome": "Guaratinguetá",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3518404",
+  "municipios_ibge": [
+    "3518404"
+  ],
+  "coordenadas": {
+    "lat": -22.81667,
+    "lon": -45.22778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 122100,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3518404.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3518404 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística da Fé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        179.5,
+        165.8,
+        131.9,
+        54.1,
+        39.6,
+        20.6,
+        13.7,
+        35.4,
+        54.6,
+        104.0,
+        160.6,
+        166.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.81667&longitude=-45.22778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.81667, -45.22778 (célula com elevação 525.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.1,
+        23.8,
+        23.4,
+        21.9,
+        19.4,
+        18.2,
+        18.0,
+        19.0,
+        22.1,
+        22.6,
+        22.4,
+        23.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.81667&longitude=-45.22778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.81667, -45.22778 (célula com elevação 525.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 80.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Professor Urbano Ernesto Stumpf (SBSJ, São José Dos Campos-São Paulo), 292 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.81667, -45.22778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 16.1,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 19 homicídios registrados (SIM) / 118044 hab. (IBGE) = 16.10 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 11.82,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 43 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3518404. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 25,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3518404. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior do Vale do Paraíba, banhado pelo rio Paraíba do Sul; nenhuma fonte cita praia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.serra": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Gomeral, na divisa com Campos do Jordão, ao pé da Mantiqueira: caminhadas, mirante Pedra Grande, parapente; secundário frente ao turismo religioso.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rotas de ecoturismo (Gomeral, Pedrinhas, Taquaral, Pilões) e área Mata Viva com 28 km de margem do Paraíba do Sul; atrativo secundário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Turismo religioso (conta em tipo.cidade): berço de Frei Galvão, catedral, gruta, casarões do café, Mercado Municipal de 1889, estação ferroviária; Circuito da Fé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.tipo_religioso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Principal motivo de visita: casa e igreja de Frei Galvão (primeiro santo brasileiro, canonizado em 2007), gruta de Lourdes, Circuito da Fé com Aparecida (fora) e Cachoeira Paulista.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem paisagem de destaque além do mirante Pedra Grande no Gomeral e do patrimônio histórico urbano; interesse local a regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Taxa de homicídios medida acima de 16/100 mil (não baixa a nota abaixo de 6); nenhuma das páginas lidas traz alertas a turistas, nota só pela ausência (máx. 7).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikipédia cita 70+ hotéis e 2.500 leitos; momondo lista 184 acomodações (ibis, Kafe Hotel, Hotel Clube dos 500 a R$ 1.251); poucas opções de alto padrão.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Dutra (BR-116) corta a cidade, a 175 km de São Paulo; rodovias SP-171, SP-62; aeroporto com voos regulares a 80 km (SJC, medido) e aeroclube só para aviação leve.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rotas de ecoturismo no Gomeral e Pilões ao pé da Mantiqueira, com caminhadas; poucas informações de roteiros estruturados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita mergulho, flutuação ou piscinas naturais no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeios de barco; só a margem do Paraíba do Sul na área Mata Viva.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Accor cita parapente e rapel no Gomeral, sem operadora ou estrutura detalhada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só carnaval de tradição regional (blocos e escolas de samba) citado; nenhuma vida noturna turística descrita (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Roteiro histórico-religioso fácil a pé no centro e hotéis baratos (a partir de R$ 94 a 150); pouca vida social para quem viaja só.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativos são religiosos e históricos; sem pousadas de charme ou programas românticos citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Romarias familiares, Mercadão, Parque Ecológico Anthero dos Santos e hotéis com quartos família; sem parques de lazer infantil citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Grupos vão em caravanas religiosas; poucas opções de lazer coletivo além de festas religiosas e carnaval.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/guaratingueta-passeios-obrigatorios-na-cidade-paulista.html",
+          "titulo": "Guaratinguetá: passeios obrigatórios – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer identificável: o fluxo religioso se espalha pelo ano; momondo aponta janeiro como mês mais caro (média R$ 493) e junho o mais barato (R$ 241), mas nenhuma fonte lida descreve al",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 197,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Avenida R$ 176/2 = 88 + alimentação baixo custo R$ 109 (QCV São Paulo, 2025, proxy superestima o interior) = 197; passeio sem preço observado (visitas sem ingresso citado), não incluído; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 197,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 197 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 265,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "ibis Guaratinguetá R$ 247/2 = 124 + alimentação econômica R$ 141 (QCV São Paulo, 2025, proxy) = 265; sem passeio com preço observado; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 265,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 265 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado: Hotel & Golfe Clube dos 500 aparece no momondo a R$ 1.251 em uma única listagem, sem estrelas nem preço de tarifa regular; não adotado",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guaratingueta",
+          "titulo": "Hotéis em Guaratinguetá – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guaratinguetá",
+          "titulo": "Guaratinguetá – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio com preço observado; visitas sem ingresso citado, nada incluído na conta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q905157 (P625)."
+}

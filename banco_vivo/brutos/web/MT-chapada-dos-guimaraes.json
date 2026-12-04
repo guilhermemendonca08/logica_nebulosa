@@ -1,0 +1,528 @@
+{
+ "id": "MT-chapada-dos-guimaraes",
+ "sessao": "lote-08",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikivoyage (en)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Município de planalto no interior de Mato Grosso, sem praias marítimas ou fluviais de destaque; banho apenas em cachoeiras e no Lago do Manso.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.serra": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Parque Nacional da Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.chapadadosguimaraes.mt.gov.br/Turismo/Atrativos-Turistico/18/",
+     "titulo": "Atrativos Turísticos – Prefeitura de Chapada dos Guimarães",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Principal atrativo do destino: paredões de arenito avermelhado, chapadões, mirantes (Cidade de Pedra, Morro de São Jerônimo, Portão do Inferno) e clima ameno.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.natureza": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes",
+     "titulo": "Informações sobre Visitação – Parna Chapada dos Guimarães (ICMBio)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Parque Nacional da Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parque Nacional no Cerrado com cachoeira Véu de Noiva (86 m), Circuito das Cachoeiras, cavernas de arenito (Aroe Jari) e Vale do Rio Claro.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikivoyage (en)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Centrinho histórico pequeno e charmoso com igreja colonial, restaurantes regionais e festivais sazonais; atrativo urbano é secundário frente à natureza.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "beleza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Parque Nacional da Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes",
+     "titulo": "Informações sobre Visitação – Parna Chapada dos Guimarães (ICMBio)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Destaque nacional entre os parques do Cerrado: paredões de arenito, Véu de Noiva (86 m), Cidade de Pedra e maior caverna de arenito do Brasil.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2023/11/11/relatorio-aponta-risco-de-deslizamento-no-portao-do-inferno-e-secretaria-pede-autorizacao-para-reestruturar-trecho-da-mt-251.ghtml",
+     "titulo": "Relatório aponta risco de deslizamento no Portão do Inferno – g1 MT",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes",
+     "titulo": "Informações sobre Visitação – Parna Chapada dos Guimarães (ICMBio)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Vila tranquila sem alertas relevantes de crime urbano; porém há alertas recorrentes de deslizamentos na MT-251 (Portão do Inferno) e cabeças d'água em chuvas.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Boa oferta de pousadas simples no centro, pousadas charmosas e algumas opções boutique/natureza (Pousada do Parque, Penhasco, Casa da Quineira); poucos hotéis de luxo.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikivoyage (en)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2023/11/11/relatorio-aponta-risco-de-deslizamento-no-portao-do-inferno-e-secretaria-pede-autorizacao-para-reestruturar-trecho-da-mt-251.ghtml",
+     "titulo": "Relatório aponta risco de deslizamento no Portão do Inferno – g1 MT",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Acesso fácil de Cuiabá/aeroporto CGB (~65 km pela MT-251 asfaltada, ~1 h); chuvas causam interdições no Portão do Inferno e atrativos pedem carro.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.trilha": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes",
+     "titulo": "Informações sobre Visitação – Parna Chapada dos Guimarães (ICMBio)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.chapadadosguimaraes.mt.gov.br/Turismo/Atrativos-Turistico/18/",
+     "titulo": "Atrativos Turísticos – Prefeitura de Chapada dos Guimarães",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Principal atividade: Circuito das Cachoeiras (6 km), Morro de São Jerônimo (12–15 km), Cidade de Pedra, Aroe Jari e trilhas guiadas no Cerrado.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.mergulho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.chapadadosguimaraes.mt.gov.br/Turismo/Atrativos-Turistico/18/",
+     "titulo": "Atrativos Turísticos – Prefeitura de Chapada dos Guimarães",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikivoyage (en)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Flutuação com máscara e snorkel nas águas cristalinas do Vale do Rio Claro (com peixes) e banhos em poços de cachoeiras; sem mergulho autônomo estruturado.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Passeios de lancha e atividades náuticas ocorrem no Lago do Manso (reservatório no município), atividade secundária frente às trilhas e cachoeiras.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.radical": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.chapadadosguimaraes.mt.gov.br/Turismo/Atrativos-Turistico/18/",
+     "titulo": "Atrativos Turísticos – Prefeitura de Chapada dos Guimarães",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Operadoras privadas oferecem rapel em cachoeiras e paredões, tirolesa sobre vales, passeios 4x4 e voos sazonais de balão nos arredores do parque.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikivoyage (en)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Centrinho com bares, cervejarias artesanais, restaurantes e música ao vivo nos fins de semana e festivais; ritmo tranquilo na maioria dos dias úteis.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Chapada_dos_Guimar%C3%A3es",
+     "titulo": "Chapada dos Guimarães – Wikivoyage (en)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Funciona bem com pousadas econômicas no centro e passeios compartilhados com agências; ausência de transporte público aos atrativos encarece deslocamentos solo.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.casal": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Muito procurado por casais: pousadas de charme na serra com vista panorâmica, clima ameno, mirantes de pôr do sol e boa gastronomia no centrinho.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes",
+     "titulo": "Informações sobre Visitação – Parna Chapada dos Guimarães (ICMBio)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Funciona bem: mirantes de fácil acesso (Véu de Noiva), cachoeiras rasas e pousadas com piscina; trilhas longas exigem preparo físico maior.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.amigos": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.chapadadosguimaraes.mt.gov.br/Turismo/Atrativos-Turistico/18/",
+     "titulo": "Atrativos Turísticos – Prefeitura de Chapada dos Guimarães",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Ótimo para grupos dividirem guias obrigatórios e carro/4x4 em trilhas, cachoeiras, cavernas e bares do centrinho nos fins de semana.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes",
+     "titulo": "Informações sobre Visitação – Parna Chapada dos Guimarães (ICMBio)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Estação seca (maio a setembro) concentra melhor clima, águas cristalinas e pico tarifário nas férias de julho e festivais (KAYAK também cita alta em janeiro).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 250,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Centro, 2025/2026: pousada simples R$ 180/2 (R$ 90) + alimentação R$ 60 + passeio guiado compartilhado R$ 100.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 320,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Centro, 2025/2026: pousada simples R$ 260/2 (R$ 130; alta +40%) + alimentação R$ 70 + passeio compartilhado R$ 120.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 460,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pousada intermediária, 2025/2026: diária R$ 360/2 (R$ 180) + alimentação R$ 100 + passeio de agência R$ 180.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 630,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pousada intermediária, 2025/2026: diária R$ 580/2 (R$ 290; KAYAK R$ 450–800) + alimentação R$ 120 + passeio de agência R$ 220.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 875,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pousada boutique/natureza (Pousada do Parque/Penhasco), 2025/2026: R$ 750/2 (R$ 375) + alimentação R$ 150 + passeio 4x4/privativo R$ 350.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1120,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.pousadavaledojamaca.com.br/roteiros/quanto-custa-viajar-chapada-dos-guimaraes/",
+     "titulo": "Quanto custa viajar para Chapada dos Guimarães – Pousada Vale do Jamacá",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Chapada-dos-Guimaraes-Hoteis.67219.hotel.ksp",
+     "titulo": "Hotéis em Chapada dos Guimarães – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pousada boutique/natureza, 2025/2026: R$ 1.100/2 (R$ 550; KAYAK R$ 900–1.200+) + alimentação R$ 170 + passeio 4x4/privativo R$ 400.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": 30,
+   "unidade": "R$_pessoa",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/mt/mato-grosso/noticia/2024/05/22/conheca-obras-previstas-e-como-funcionara-cobranca-de-ingresso-no-parque-nacional-de-chapada-mt-apos-icmbio-assinar-concessao.ghtml",
+     "titulo": "Como funcionará cobrança de ingresso no Parna Chapada após concessão – g1 MT",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Concessão do Parque Nacional (Parques FIP/ICMBio, 2024) prevê ingresso inicial de R$ 30/pessoa (implementação gradual por portarias; descontos para moradores).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  }
+ },
+ "notas": "Município da Chapada dos Guimarães representa a sede e o Parque Nacional (Véu de Noiva, Circuito das Cachoeiras, Cidade de Pedra, Morro de São Jerônimo), além de fazendas particulares (Aroe Jari, Vale do Rio Claro) e Lago do Manso. Concessão do Parna (g1, mai/2024) prevê ingresso inicial de R$ 30/pessoa com implementação gradual, registrado em extra.taxas_obrigatorias. Segurança: sem alertas relevantes de criminalidade urbana contra turistas (homicídios 15,80/100k), mas há alertas frequentes de deslizamentos/interdições na MT-251 (Portão do Inferno) e cabeças d'água no período chuvoso. Nenhuma fonte bloqueou nos acessos diretos usados; nenhuma instrução embutida encontrada."
+}

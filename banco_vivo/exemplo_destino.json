@@ -1,0 +1,51 @@
+{
+  "_aviso": "EXEMPLO DE FORMATO. Valores, URLs e trechos são ILUSTRATIVOS e não devem ser usados como dados.",
+  "id": "XX-exemplo",
+  "nome": "Destino Exemplo",
+  "uf": "XX",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "0000000",
+  "municipios_ibge": ["0000000"],
+  "coordenadas": {"lat": -10.0, "lon": -40.0},
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "tipo.praia": {
+      "valor": 9, "unidade": "nota_0_10", "metodo": "estimado_llm", "confianca": 0.7,
+      "fontes": [{"url": "https://exemplo.org/guia", "titulo": "Guia de viagem (exemplo)", "acesso": "2026-11-13"}],
+      "evidencia": "Guia descreve mais de 40 praias no município, principal motivo de visita.",
+      "coletado_em": "2026-11-13", "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 12.3, "unidade": "por_100mil_hab", "metodo": "oficial", "confianca": 0.95,
+      "fontes": [{"url": "https://exemplo.gov.br/atlas", "titulo": "Atlas (exemplo)", "acesso": "2026-11-13"}],
+      "evidencia": "Taxa de homicídios de 2022, município base.",
+      "coletado_em": "2026-11-13", "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 412, "unidade": "contagem", "metodo": "medido_api", "confianca": 0.8,
+      "fontes": [{"url": "https://overpass-api.de/api/interpreter", "titulo": "Overpass API", "acesso": "2026-11-13"}],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site na área IBGE:GEOCODIGO=0000000. Cobertura do OSM pode ser incompleta.",
+      "coletado_em": "2026-11-13", "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [180, 170, 160, 110, 90, 70, 80, 90, 120, 140, 150, 170],
+      "unidade": "mm_mes_jan_dez", "metodo": "medido_api", "confianca": 0.9,
+      "fontes": [{"url": "https://archive-api.open-meteo.com/v1/archive", "titulo": "Open-Meteo Historical", "acesso": "2026-11-13"}],
+      "evidencia": "Média mensal de 2014–2023 nas coordenadas do destino.",
+      "coletado_em": "2026-11-13", "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 420, "unidade": "R$_pessoa_dia", "metodo": "pesquisa_web", "confianca": 0.5,
+      "fontes": [{"url": "https://exemplo.com/precos", "titulo": "Página de preços (exemplo)", "acesso": "2026-11-13"}],
+      "evidencia": "Pousada 3 estrelas R$ 500/noite para 2 pessoas (R$ 250 por pessoa) + alimentação R$ 120 + passeio R$ 50.",
+      "coletado_em": "2026-11-13", "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": null, "motivo": "Coordenadas do aeroporto não confirmadas nesta sessão.",
+      "coletado_em": "2026-11-13", "sessao": "coleta-01"
+    }
+  },
+  "observacoes": ""
+}

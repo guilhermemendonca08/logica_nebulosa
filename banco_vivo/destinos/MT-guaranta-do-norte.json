@@ -1,0 +1,695 @@
+{
+  "id": "MT-guaranta-do-norte",
+  "nome": "Guarantã do Norte",
+  "uf": "MT",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5104104",
+  "municipios_ibge": [
+    "5104104"
+  ],
+  "coordenadas": {
+    "lat": -9.78778,
+    "lon": -54.91
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-29",
+  "atributos": {
+    "populacao": {
+      "valor": 31092,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5104104.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 5104104 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Portal da Amazônia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        288.5,
+        295.3,
+        296.1,
+        174.9,
+        40.1,
+        9.1,
+        2.3,
+        10.6,
+        56.2,
+        143.3,
+        241.9,
+        300.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.78778&longitude=-54.91&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.78778, -54.91 (célula com elevação 318.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.7,
+        24.8,
+        24.8,
+        25.0,
+        25.7,
+        25.7,
+        26.0,
+        27.5,
+        27.8,
+        26.6,
+        25.6,
+        25.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.78778&longitude=-54.91&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.78778, -54.91 (célula com elevação 318.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 131.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "PILOTO OSVALDO MARQUES DIAS (SBAT, Alta Floresta-Mato Grosso), 234 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -9.78778, -54.91.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 32.23,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 10 homicídios registrados (SIM) / 31024 hab. (IBGE) = 32.23 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 31.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 33 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-29"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5104104. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-29",
+      "sessao": "lote-27"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-29"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5104104. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-29",
+      "sessao": "lote-27"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município sem litoral. O Balneário Francisco Strege é descrito como praia fluvial de águas calmas; a nota de mar fica no teto baixo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia de água doce do Balneário Francisco Strege, com quiosques e parquinho, é lazer local, não um destino de praia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Há cachoeiras e menção à Serra do Cachimbo na divisa com o Pará, mas o mês mais frio fica em 24,7 °C.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "extra.serra_relevo": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras (Bonita e Três Quedas, esta na divisa com a Serra do Cachimbo, no PA) e corredeiras; relevo secundário e em parte fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nascentes, rios, cachoeiras, pesca de matrinxã e sítio com inscrições rupestres no município; o Cristalino e o Xingu ficam fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade de colonização agrícola na BR-163, com praça da cultura e clube; o turismo urbano é secundário.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rios e cachoeiras de transição amazônica têm interesse regional modesto; não há reconhecimento nacional citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "As páginas de turismo lidas não trazem alerta a visitantes; nota no piso, sem usar a taxa oficial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotéis de beira de estrada (Flor da Mata, Esplanada, Rancho Serra do Cachimbo) sem diária publicada nas páginas lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A BR-163 corta a cidade, a 725 km de Cuiabá; o aeroporto de Alta Floresta (SBAT) fica a 131,2 km, em outro município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "As fontes citam cachoeiras e sítios rupestres, sem quilometragem nem roteiro de trilha estruturado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida descreve mergulho ou flutuação; o banho é de balneário e cachoeira.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Há pesca esportiva em rios do município; as fontes não descrevem passeio de barco organizado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Corredeiras e cachoeiras aparecem como banho e pesca, sem rapel, rafting ou tirolesa com operador.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "As fontes não descrevem vida noturna turística; a cidade é polo agropecuário da BR-163.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A BR-163 permite chegar de carro, mas os atrativos rurais não têm roteiro descrito para quem viaja só.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário, country club e cachoeiras permitem um fim de semana a dois, com hospedagem simples e sem pousada de charme citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Francisco Strege (praia calma e parquinho) e country club com piscina, toboágua e pedalinho, a 5 km pela BR-163.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesca e clube com piscina funcionam para grupo; não há circuito de aventura estruturado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "IntelTur reproduz declaração municipal no SISMAPA/MTur: alta de junho a dezembro; o período de referência não vem informado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "sem diária de hotel publicada",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de alta observada",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "sem diária de hotel moderado publicada",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de alta observada",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-27"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarant%C3%A3_do_Norte",
+          "titulo": "Guarantã do Norte – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://inteltur.com.br/municipio/guaranta-do-norte/",
+          "titulo": "Turismo em Guarantã do Norte – IntelTur (SISMAPA)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://descubramatogrosso.mt.gov.br/pt/destinos/guaranta-do-norte",
+          "titulo": "Guarantã do Norte – Descubra Mato Grosso",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido",
+      "coletado_em": "2026-11-29",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2012390 (P625)."
+}

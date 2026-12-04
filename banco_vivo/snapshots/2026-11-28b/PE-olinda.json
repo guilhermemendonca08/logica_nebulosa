@@ -1,0 +1,847 @@
+{
+  "id": "PE-olinda",
+  "nome": "Olinda",
+  "uf": "PE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2609600",
+  "municipios_ibge": [
+    "2609600"
+  ],
+  "coordenadas": {
+    "lat": -8.00889,
+    "lon": -34.855
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 364087,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2609600.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2609600 na categorização vigente (classes nominais adotadas em 2025); região turística: COSTA NÁUTICA COROA DO AVIÃO.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        85.4,
+        89.7,
+        128.4,
+        131.1,
+        197.6,
+        198.4,
+        154.2,
+        101.1,
+        72.8,
+        52.5,
+        49.6,
+        70.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.00889&longitude=-34.855&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.00889, -34.855 (célula com elevação 42.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        26.8,
+        26.6,
+        26.4,
+        25.8,
+        24.9,
+        24.2,
+        24.3,
+        24.8,
+        25.7,
+        26.4,
+        26.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.00889&longitude=-34.855&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.00889, -34.855 (célula com elevação 42.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 15.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "AEROPORTO INTERNACIONAL RECIFE/GUARARAPES - GILBERTO FREYRE (SBRF, Recife-Pernambuco), 35926 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -8.00889, -34.855.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 32.29,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 113 homicídios registrados (SIM) / 349976 hab. (IBGE) = 32.29 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 20.06,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 228 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        106.6,
+        127.0,
+        197.2,
+        268.9,
+        317.1,
+        390.5,
+        314.8,
+        186.7,
+        93.3,
+        52.8,
+        39.0,
+        61.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82900 RECIFE (CURADO)-PE (alt. 11.3 m), a 12.8 km das coordenadas do destino. Anual 2156 mm; Open-Meteo 2015–2024 = 1331 mm (-38%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2025/12/11702539-todas-as-praias-de-olinda-estao-improprias-para-o-banho-diz-boletim-da-cprh.html",
+          "titulo": "Todas as praias de Olinda estão impróprias para o banho, diz boletim da CPRH – Diário de Pernambuco (dez. 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-olinda/",
+          "titulo": "10 principais pontos turísticos de Olinda – Quero Viajar Mais (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias urbanas (Casa Caiada, Bairro Novo, Carmo, Milagres) frequentemente impróprias pela CPRH; Wikivoyage desaconselha o banho. Casa Caiada é a exceção citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olinda",
+          "titulo": "Olinda – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Planície e colinas baixas (altitude média 16 m); nenhuma fonte cita serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.natureza": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olinda",
+          "titulo": "Olinda – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só restos de Mata Atlântica e mirantes para o mar; atrativos naturais citados (Itamaracá, Coroa do Avião) ficam fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.cidade": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olinda",
+          "titulo": "Olinda – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro histórico colonial (Patrimônio Mundial, 1982): Sé de 1540, Mosteiro de São Bento, Convento de São Francisco, museus e ateliês; é o atrativo principal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olinda",
+          "titulo": "Olinda – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro histórico é Patrimônio Mundial cultural da UNESCO (1982), com casario e igrejas barrocas e vista do Alto da Sé para o mar: destaque nacional (convenção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portaldeprefeitura.com.br/regiao-metropolitana/olinda/video-turistas-sao-assaltados-em-frente-a-casa-de-alceu-valenca/588963/",
+          "titulo": "Turistas são assaltados em frente à casa de Alceu Valença – Portal de Prefeitura (06/02/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2025/12/11701847-brigas-de-galeras-correria-e-tiros-para-o-alto-sao-registrados-apos-dispersao-das-previas-de-olinda-17-pessoas-foram-detidas.html",
+          "titulo": "Brigas, correria e tiros para o alto após prévias de Olinda – Diário de Pernambuco (dez. 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Assalto a casal de turistas no Sítio Histórico (fev/2025), moradores relatam furtos frequentes; guia pede atenção a furtos e arrastões no Carnaval. Há base da CIATur.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-olinda/",
+          "titulo": "Onde ficar em Olinda – 360meridianos (atual. 01/04/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Muitas pousadas históricas bem avaliadas (Quatro Cantos, Amparo, 7 Colinas, nota ~9) e hostels; nenhum hotel de luxo citado (o melhor é 3 estrelas).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-7-Colinas-Olinda.619873.ksp",
+          "titulo": "Hotel 7 Colinas, Olinda – Kayak",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto internacional do Recife a ~15 km (táxi ~R$ 40 pelo Wikivoyage) e ônibus frequentes do Recife; centro a ~7 km do Recife.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias só citam caminhadas pelas ladeiras do centro histórico; nenhuma trilha mencionada. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2025/12/11702539-todas-as-praias-de-olinda-estao-improprias-para-o-banho-diz-boletim-da-cprh.html",
+          "titulo": "Todas as praias de Olinda estão impróprias para o banho, diz boletim da CPRH – Diário de Pernambuco (dez. 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum guia cita mergulho ou flutuação em Olinda; praias urbanas costumam estar impróprias. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-olinda/",
+          "titulo": "10 principais pontos turísticos de Olinda – Quero Viajar Mais (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só caiaque e stand up em Casa Caiada; travessia de barco à Coroa do Avião é em Itamaracá, fora e distante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-olinda/",
+          "titulo": "10 principais pontos turísticos de Olinda – Quero Viajar Mais (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias consultados não citam rapel, tirolesa, parapente ou kitesurf. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.noturna": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olinda",
+          "titulo": "Olinda – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Carnaval de rua famoso (frevo, maracatu, bonecos gigantes), serenatas, forró e samba de coco com ensaios ao longo do ano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-olinda/",
+          "titulo": "Onde ficar em Olinda – 360meridianos (atual. 01/04/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vários hostels bem avaliados (Amorim's 9,7; L'auberge 9,1) e centro compacto para andar a pé; cuidado com furtos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-olinda/",
+          "titulo": "10 principais pontos turísticos de Olinda – Quero Viajar Mais (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas em casarões históricos com piscina e pôr do sol no Alto da Sé; praias pouco aproveitáveis.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-olinda/",
+          "titulo": "10 principais pontos turísticos de Olinda – Quero Viajar Mais (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-olinda/",
+          "titulo": "Onde ficar em Olinda – 360meridianos (atual. 01/04/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Casa dos Bonecos Gigantes e Casa Caiada indicada para família, mas ladeiras exigem esforço, praias impróprias e Carnaval muito barulhento.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.amigos": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Olinda",
+          "titulo": "Olinda – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Carnaval de rua de blocos e vida noturna com forró e maracatu atraem grupos; um dos carnavais mais famosos do país.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/olinda-46823.ksp",
+          "titulo": "Hotéis em Olinda – Mundi",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-olinda/",
+          "titulo": "Onde ficar em Olinda – 360meridianos (atual. 01/04/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikivoyage: reservar em jan–fev e Carnaval triplica preços; momondo e Mundi: fevereiro é o mês mais caro; mar–jul é baixa temporada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-olinda/",
+          "titulo": "10 principais pontos turísticos de Olinda – Quero Viajar Mais (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26: pousada/hostel 1–2 estrelas ~R$ 150/noite (momondo) ÷2 (R$ 75) + comida R$ 70 (porção ~R$ 30) + guia ACNO R$ 150 ÷2 (R$ 75). Sem o passeio (issue #67): 220 − 75 = 145.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 225,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/olinda-46823.ksp",
+          "titulo": "Hotéis em Olinda – Mundi",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26, jan–fev fora do Carnaval: pousada simples ~R$ 300/noite ÷2 (R$ 150) + comida R$ 75 + guia R$ 75. Alta estimada; no Carnaval preços triplicam. Sem o passeio (issue #67): 300 − 75 = 225.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-olinda/",
+          "titulo": "Onde ficar em Olinda – 360meridianos (atual. 01/04/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2024-26: pousada histórica 3 estrelas ~R$ 350/noite ÷2 (R$ 175) + comida R$ 120 + passeio guiado com ingressos ~R$ 150 por pessoa (estimado). Sem o passeio (issue #67): 440 − 150 = 290.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 500,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/olinda-46823.ksp",
+          "titulo": "Hotéis em Olinda – Mundi",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Olinda",
+          "titulo": "Olinda – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26, jan–fev: pousada média ~R$ 700/noite ÷2 (R$ 350) + comida R$ 150 + passeio R$ 150. Alta estimada (fev. média R$ 1.459 inclui Carnaval). Sem o passeio (issue #67): 650 − 150 = 500.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 570,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-7-Colinas-Olinda.619873.ksp",
+          "titulo": "Hotel 7 Colinas, Olinda – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem hotel de luxo; melhor hotel local (7 Colinas, 3 estrelas) R$ 700/noite (Kayak 2026) ÷2 (R$ 350) + comida R$ 220 + guia privativo R$ 150. Sem o passeio (issue #67): 720 − 150 = 570.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 800,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-7-Colinas-Olinda.619873.ksp",
+          "titulo": "Hotel 7 Colinas, Olinda – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local (7 Colinas) quarto superior ~R$ 1.150/noite na alta (Kayak 2026) ÷2 (R$ 575) + comida R$ 225 + passeio R$ 150. Estimado. Sem o passeio (issue #67): 950 − 150 = 800.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 26,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2609600. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 81,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2609600. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/olinda.ksp",
+          "titulo": "Hotéis em Olinda – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-olinda/",
+          "titulo": "Onde ficar em Olinda – 360meridianos (atual. 01/04/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/olinda.html",
+          "titulo": "Guia de Olinda – Melhores Destinos (preços de set. e fim de 2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio guiado com ingressos de ~R$ 150 marcado como estimado, sem operador nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q28301 (P625)."
+}

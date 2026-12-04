@@ -1,0 +1,635 @@
+{
+  "id": "PB-caapora",
+  "nome": "Caaporã",
+  "uf": "PB",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2503001",
+  "municipios_ibge": [
+    "2503001"
+  ],
+  "coordenadas": {
+    "lat": -7.51583,
+    "lon": -34.90778
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 22014,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2503001.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2503001 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa das Falésias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        73.6,
+        93.3,
+        124.9,
+        124.9,
+        156.5,
+        183.2,
+        140.3,
+        69.4,
+        61.0,
+        38.8,
+        36.1,
+        52.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.51583&longitude=-34.90778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.51583, -34.90778 (célula com elevação 25.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        26.9,
+        26.7,
+        26.4,
+        25.7,
+        24.8,
+        24.1,
+        24.2,
+        24.7,
+        25.7,
+        26.4,
+        26.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.51583&longitude=-34.90778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.51583, -34.90778 (célula com elevação 25.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 41.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Presidente Castro Pinto (SBJP, Bayeux-Paraíba), 6500 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -7.51583, -34.90778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 80.22,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 17 homicídios registrados (SIM) / 21193 hab. (IBGE) = 80.22 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 62.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 41 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pitimbu",
+          "titulo": "Pitimbu – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma praia citada em Caaporã; Acaú e Pitimbu, a rota de praia da região, pertencem a Pitimbu (fora do município, teto 4).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipedia (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mata Paraibana, área de baixada com cana-de-açúcar; nenhuma serra citada (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+          "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só 5% da Reserva Extrativista Acaú-Goiana (manguezal e restinga) fica em Caaporã; guia a cita para ecoturismo, sem estrutura de visitação descrita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede ligada à cana, indústria e comércio local; nenhum atrativo urbano, patrimônio ou evento turístico citado nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fontes não citam paisagens de destaque no município; só 'paisagens naturais e tranquilidade' genéricas e parte da reserva extrativista.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://jornaldaparaiba.com.br/_/219834",
+          "titulo": "Acidente na BR-101 em Caaporã (km 116) – Jornal da Paraíba (28/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas encontrado; nota por ausência, limitada a 6 porque a taxa oficial de homicídios é alta (regra do lote). Relato isolado de 2015 não conta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/caapora.html",
+          "titulo": "Hotéis em Caaporã – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Booking lista só 1 hospedagem em Caaporã; as outras 10 'perto de Caaporã' ficam em Goiana (PE) e Pitimbu; oferta local quase inexistente.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://jornaldaparaiba.com.br/_/219834",
+          "titulo": "Acidente na BR-101 em Caaporã (km 116) – Jornal da Paraíba (28/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-101 passa em Caaporã (acidente no km 116, jul/2026); aeroporto de João Pessoa a ~41 km (medido); transporte público limitado, aluguel de carro recomendado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+          "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pitimbu",
+          "titulo": "Pitimbu – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Reserva extrativista sem trilhas descritas; as trilhas e ciclismo citados (Sede Velha) estão em Pitimbu, fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+          "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita flutuação, snorkel ou mergulho em Caaporã (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+          "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Pitimbu",
+          "titulo": "Pitimbu – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estuário do Tracunhaém na reserva é de uso de pescadores; passeio de barco (balsa em Pontinhas) está em Pitimbu; nada organizado em Caaporã.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita esporte radical (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita bares, eventos noturnos ou festas turísticas em Caaporã (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/caapora.html",
+          "titulo": "Hotéis em Caaporã – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem oferta turística local descrita, hospedagem quase inexistente e transporte público limitado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/caapora.html",
+          "titulo": "Hotéis em Caaporã – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem atrativos nem hospedagem de lazer em Caaporã; casais ficariam em Pitimbu/Acaú ou Goiana.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/caapora.html",
+          "titulo": "Hotéis em Caaporã – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem atrativos nem estrutura para turistas descritos no município; praias da região estão em Pitimbu.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/caapora.html",
+          "titulo": "Hotéis em Caaporã – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem oferta de lazer descrita no município; praias com bares em Pitimbu/Acaú, fora de Caaporã.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: nenhuma fonte de turismo sobre o município (a temporada de praia de Acaú/Pitimbu é de outro município)",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hospedagem observado em Caaporã (Booking lista 1 estadia sem preço; o resto é de Goiana/Pitimbu)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hospedagem observado em Caaporã (Booking lista 1 estadia sem preço; o resto é de Goiana/Pitimbu)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado (e sem preço de hospedagem observado em Caaporã)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2503001. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2503001. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caaporã",
+          "titulo": "Caaporã – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+          "titulo": "Caaporã – TravelPal",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): sem custo observado no destino.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1816118 (P625)."
+}

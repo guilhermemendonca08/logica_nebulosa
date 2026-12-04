@@ -1,0 +1,15 @@
+# Normaliza fim de linha (Windows, Linux e Mac no mesmo repo)
+* text=auto eol=lf
+
+# CSVs de qualidade só recebem linhas novas: ao juntar dois ramos, mantém as linhas dos dois
+# (o merge "union" não gera conflito). qualidade.py e reavaliar.py removem duplicatas ao rodar.
+banco_vivo/qualidade/alertas.csv merge=union
+banco_vivo/qualidade/reavaliacao.csv merge=union
+
+# Binários
+*.pdf binary
+*.pptx binary
+*.xlsx binary
+*.xls binary
+*.png binary
+*.jpg binary

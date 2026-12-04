@@ -1,0 +1,779 @@
+{
+  "id": "RJ-itaperuna",
+  "nome": "Itaperuna",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3302205",
+  "municipios_ibge": [
+    "3302205"
+  ],
+  "coordenadas": {
+    "lat": -21.205,
+    "lon": -41.88778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 107322,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3302205.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3302205 na categorização vigente (classes nominais adotadas em 2025); região turística: ÁGUAS DO NOROESTE.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        161.9,
+        160.0,
+        114.7,
+        71.6,
+        43.6,
+        19.1,
+        11.4,
+        24.6,
+        41.1,
+        113.0,
+        197.4,
+        189.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.205&longitude=-41.88778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.205, -41.88778 (célula com elevação 114.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.9,
+        26.2,
+        26.0,
+        24.3,
+        22.2,
+        21.0,
+        20.7,
+        21.5,
+        23.9,
+        24.6,
+        24.4,
+        25.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.205&longitude=-41.88778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.205, -41.88778 (célula com elevação 114.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 109.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Regional de Santo Amaro de Minas (SNJM, Manhuaçu-Minas Gerais), 121 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -21.205, -41.88778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 35.63,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 36 homicídios registrados (SIM) / 101041 hab. (IBGE) = 35.63 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.19,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 115 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        189.9,
+        120.0,
+        150.7,
+        68.8,
+        41.5,
+        21.3,
+        15.4,
+        21.3,
+        61.3,
+        89.8,
+        197.1,
+        227.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83695 ITAPERUNA-RJ (alt. 123.6 m), a 1.8 km das coordenadas do destino. Anual 1205 mm; Open-Meteo 2015–2024 = 1148 mm (-5%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do Noroeste Fluminense, ~325 km do Rio, sem litoral; nenhuma fonte cita praia ou rio balneário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Morro do Castelo (com o Cristo Redentor) e a Pedra Elefantina são formações locais; nenhuma fonte trata o município como destino de serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques de águas minerais de Raposo (Soledade, Fontanário) são o principal atrativo, com natureza secundária; Pedra Elefantina sem detalhe de visita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cristo Redentor de 20 m no Morro do Castelo (2º maior do Brasil), Igreja de Santo Antônio, feira de confecções e Festa dos Carros de Boi em Raposo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mirante do Cristo sobre a área urbana e águas de Raposo; sem reconhecimento além do regional citado nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://tribunadosertao.com.br/rj-em-foco/2026/07/24/945993-onde-mais-se-mata-no-rio-entre-as-maiores-cidades-do-estado-veja-quais-tem-as-maiores-taxas-de-mortes-violentas",
+          "titulo": "Onde mais se mata no Rio entre as maiores cidades – Tribuna do Sertão/O Globo (24/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anuário do FBSP 2026: 47,5 mortes violentas/100 mil em 2025, 1ª entre as cidades do RJ com +100 mil habitantes; sem alertas específicos a turistas encontrados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Raposo tem 8 hotéis e 11 pousadas (1.312 leitos, Wikipédia); sede com ibis budget, Star, Caiçara (R$ 331–340); pousada de topo em Raposo, sem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.acesso": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem voos regulares próximos: aeroporto comercial mais perto a ~110 km (Minas); ~325 km do Rio de Janeiro por estrada; aeroporto regional local sem voos regulares.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só Pedra Elefantina citada, sem informação de trilha ou roteiro; guias focam em parques de águas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques de águas minerais têm piscinas e toboáguas, mas nenhuma fonte cita snorkel ou flutuação em rio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeio de barco; o município não tem litoral nem lago turístico citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Toboáguas dos parques de Raposo são recreação aquática, não esporte radical; nada além disso citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita bares, baladas ou eventos noturnos turísticos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.sozinho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos atrativos urbanos (Cristo e igreja); turismo centrado em parques de águas com perfil de grupo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Spa de águas minerais em Raposo, pousadas e hotel fazenda; oferta de charme limitada e pouco documentada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques de águas de Raposo com piscinas e toboáguas, feira de confecções e hotéis com estrutura de lazer; destino regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques de águas e feira; sem vida noturna turística citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaperuna",
+          "titulo": "Itaperuna – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Guia aponta verão/primavera como melhores épocas para as águas de Raposo, mas isso não é temporada alta de preços ou ocupação; momondo dá maio como mais caro e janeiro como mais barato, contradizendo ",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 195,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel simples (ibis budget R$ 196, mai/2024; momondo mínimo R$ 130)/2=R$ 98 + comida R$ 95 (proxy QCV Maringá R$ 93–163) + passeio R$ 10 (entrada de parque de águas, não verificada); 2024–2026. Sem o passeio (issue #67): 205 − 10 = 195.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 195,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 195 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3 estrelas na sede (Star R$ 300, Caiçara R$ 340, mai/2024)/2=R$ 160 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20 (entrada em parque de águas, não verificada); 2024–2026. Sem o passeio (issue #67): 310 − 20 = 290.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 290 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (290).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (290).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3302205. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3302205. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-raposo-no-rj/",
+          "titulo": "Hotéis em Raposo/Itaperuna – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaperuna",
+          "titulo": "Hotéis em Itaperuna (RJ) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Entrada de parque de águas em R$ 20 não verificada; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1675245 (P625)."
+}

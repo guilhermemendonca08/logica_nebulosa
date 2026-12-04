@@ -1,0 +1,421 @@
+{
+ "id": "MT-alta-floresta",
+ "sessao": "lote-17",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rio Teles Pires para pesca; nenhuma praia citada nas fontes (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude de 283 m, sem serras como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.natureza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Estadual do Cristalino (~184,9 mil ha, dividido com Novo Mundo), ~500-600 espécies de aves; lodge a ~30-42 km da cidade.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.cidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praça da Matriz, Museu de História Natural, teatro, orquidário Recanto das Orquídeas; centro simples, sem patrimônio histórico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "beleza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Floresta amazônica e rio Cristalino com corredeiras, torres de 50 m e 'rios voadores'; destaque para ecoturismo, sem selo internacional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage lista serviços de segurança e não traz alertas a turistas; busca achou facção no garimpo (sem relato a turistas); taxa oficial ~30/100 mil.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/alta-floresta",
+     "titulo": "Hotéis em Alta Floresta – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis 3 estrelas na cidade (R$317-411) mais o Cristalino Lodge, ecolodge de selva com torres de observação; luxo pontual.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto a 2,3 km com voos diários a Cuiabá e Sinop; MT-208 asfaltada; Cuiabá a ~830 km; lodge exige 30 km de estrada de terra e barco.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.trilha": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cerca de 30 km de trilhas no lodge, com torres de observação; parque estadual com trilhas ecológicas (fora da sede, a ~30-42 km).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Banhos de rio incluídos nos passeios do lodge; sem flutuação ou snorkel citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.barco": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Passeios de barco e canoagem no rio Cristalino e pesca esportiva no Teles Pires; lancha é o último trecho até o lodge.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só subida às torres de 50 m; nenhum esporte radical citado (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vários bares e lanchonetes; sem casas noturnas citadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Observação de aves e trilhas atraem viajantes solo, mas o lodge é caro e a cidade tem pouco a fazer.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lodge de selva com deque e fogueira ao entardecer; poucas outras opções.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago da avenida do aeroporto com capivaras e orquidário; lodge e expedições exigem logística longa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Alta_Floresta",
+     "titulo": "Alta Floresta – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pesca esportiva, turismo rural e trilhas ecológicas; vários bares.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/hotel-selva-cristalino-lodge-sul-amazonia/",
+     "titulo": "O hotel de selva Cristalino Lodge, no sul da Amazônia – CNN Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Seca de junho a novembro (rio baixo, setembro ótimo para aves); busca cita maio-setembro; momondo diz setembro mais barato, só apoio.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 264,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/alta-floresta",
+     "titulo": "Hotéis em Alta Floresta – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Menor tarifa R$317/quarto (apto, momondo, nov/2026) ÷ 2 = R$158,5 + alimentação 3 refeições baratas a R$35 (média nacional Numbeo, sem preço local) = R$105; passeio médio não incluído (sem tarifa publicada).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem preço observado em mês de alta (jun-set); derivar_custos completa",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 387,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/alta-floresta",
+     "titulo": "Hotéis em Alta Floresta – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel Mandino R$394/quarto (momondo, nov/2026) ÷ 2 = R$197 + alimentação R$190/dia (almoço e jantar a R$85, metade de R$170 por 2 em restaurante médio, mais café R$20; média nacional Numbeo, sem preço local); passeio médio não incluído (sem tarifa publicada).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem preço observado em mês de alta (jun-set); derivar_custos completa",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "há luxo (Cristalino Lodge), sem preço publicado atual (só reportagem de 2022 citada em busca, não lida)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "há luxo (Cristalino Lodge), sem preço publicado atual",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  }
+ },
+ "notas": "Localidade: sede e arredores; Parque Estadual do Cristalino abrange também Novo Mundo, e o lodge fica a 30-42 km da sede (fontes divergem), tratados como atrativos do entorno. Momondo traz 'média de 2 noites' incoerente (descartada) e diz setembro 41% mais barato, mês de pico de aves. Busca (resumo) citou diária VIP do lodge R$1.000 alta/R$840 baixa em 2022, página não lida: só nesta nota. Facção no garimpo (Agência Brasil via busca): não lida, só nota. Sem instruções embutidas."
+}

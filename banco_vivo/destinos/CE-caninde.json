@@ -1,0 +1,819 @@
+{
+  "id": "CE-caninde",
+  "nome": "Canindé",
+  "uf": "CE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2302800",
+  "municipios_ibge": [
+    "2302800"
+  ],
+  "coordenadas": {
+    "lat": -4.35889,
+    "lon": -39.31194
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 77536,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2302800.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 2302800 na categorização vigente (classes nominais adotadas em 2025); região turística: Sertão Central.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        96.5,
+        136.3,
+        216.7,
+        155.5,
+        57.0,
+        26.6,
+        27.1,
+        2.7,
+        0.7,
+        3.2,
+        8.9,
+        35.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.35889&longitude=-39.31194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -4.35889, -39.31194 (célula com elevação 148.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.4,
+        26.8,
+        26.2,
+        25.9,
+        26.5,
+        26.4,
+        26.5,
+        27.5,
+        28.2,
+        28.7,
+        28.8,
+        28.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.35889&longitude=-39.31194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -4.35889, -39.31194 (célula com elevação 148.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 108.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pinto Martins (SBFZ, Fortaleza-Ceará), 20191 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -4.35889, -39.31194.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 20.22,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 15 homicídios registrados (SIM) / 74174 hab. (IBGE) = 20.22 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 31.89,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 73 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município do sertão central, a ~115 km de Fortaleza e sem litoral; só balneários de açude citados.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede a 148 m de altitude; nenhuma fonte cita serra como atrativo (serras de Baturité ficam em outros municípios).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.guiadasemana.com.br/fortaleza/turismo/estabelecimento/caninde",
+          "titulo": "Canindé – Guia da Semana",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Balneários em torno do Açude São Mateus e zoológico franciscano; roteiros oficiais não incluem atrativo natural.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.cidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.em.com.br/emfoco/2025/10/11/essa-cidade-do-sertao-cearense-esta-emocionando-visitantes-pela-fe-e-tradicao/",
+          "titulo": "Essa cidade do sertão cearense está emocionando visitantes pela fé e tradição – Estado de Minas (11/10/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Turismo religioso urbano: Basílica de São Francisco das Chagas, estátua de 30 m, Casa dos Milagres, Museu de Arte Sacra; 'maior santuário franciscano das Américas' (DN).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.tipo_religioso": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.em.com.br/emfoco/2025/10/11/essa-cidade-do-sertao-cearense-esta-emocionando-visitantes-pela-fe-e-tradicao/",
+          "titulo": "Essa cidade do sertão cearense está emocionando visitantes pela fé e tradição – Estado de Minas (11/10/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.caninde.ce.gov.br/informa/1349/canind-no-mapa-do-turismo-religioso",
+          "titulo": "Canindé no Mapa do Turismo Religioso – Prefeitura de Canindé (10/04/2024; pesquisa Setur 2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Romaria de São Francisco é o principal motivo de visita: até 2 milhões de romeiros/ano (Prefeitura, via Estado de Minas); religiosidade é o motivo de 61,5% (Setur 2023).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Conjunto religioso de interesse regional (basílica com afrescos, estátua monumental, Praça dos Romeiros); paisagem de sertão sem destaque nas fontes.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://oantagonista.com.br/brasil/acidente-de-onibus-derruba-muro-e-deixa-2-mortos-em-caninde/",
+          "titulo": "Acidente de ônibus derruba muro e deixa 2 mortos em Canindé – O Antagonista (05/10/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://urbnews.com.br/2026/07/04/onibus-com-romeiros-tomba-em-caninde-e-deixa-dois-mortos/",
+          "titulo": "Ônibus com romeiros tomba em Canindé e deixa dois mortos – URB News (04/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum alerta de crime contra romeiros achado (nota por ausência, máx. 7); riscos citados: calor >35 °C, ônibus derrubou muro sobre romeiros (out/2024), ônibus tombou (jul/2026).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.guiadasemana.com.br/fortaleza/turismo/estabelecimento/caninde",
+          "titulo": "Canindé – Guia da Semana",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotéis simples, pousadas e casas perto da Basílica (momondo R$ 135–286); nenhum hotel de alto padrão; ocupação de 87% esperada na festa.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/ceara/2024/setembro/operacao-da-prf-reforca-seguranca-de-motociclistas-na-motorromaria-de-caninde",
+          "titulo": "Operação da PRF reforça segurança de motociclistas na motorromaria de Canindé – PRF (12/09/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "A ~110–120 km de Fortaleza (aeroporto Pinto Martins) pela BR-222/BR-020, rota da motorromaria escoltada pela PRF; sem aeroporto próprio.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/terra-de-sabidos/ex-aluna-da-rede-publica-organiza-trilha-em-cidade-sagrada-do-ce-para-apoiar-assentamento-rural-1.3595319",
+          "titulo": "Ex-aluna organiza trilha em cidade sagrada do CE para apoiar assentamento rural – Diário do Nordeste",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só uma trilha comunitária em assentamento rural e a Via Sacra urbana (14 estações) citadas; nenhum roteiro de trilha estruturado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.guiadasemana.com.br/fortaleza/turismo/estabelecimento/caninde",
+          "titulo": "Canindé – Guia da Semana",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Interior semiárido; apenas banho em balneários de açude (São Mateus) citado, sem flutuação ou mergulho.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.guiadasemana.com.br/fortaleza/turismo/estabelecimento/caninde",
+          "titulo": "Canindé – Guia da Semana",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeio de barco; açudes (São Mateus, Salão) só como balneários.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita esporte de aventura no município (nota por ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/megaespetaculo-ao-ar-livre-em-caninde-conta-vida-de-sao-francisco-1.3694432",
+          "titulo": "Megaespetáculo ao ar livre em Canindé conta vida de São Francisco – Diário do Nordeste",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Vida noturna só na festa (megaespetáculo ao ar livre sobre São Francisco, comércio movimentado); nenhuma fonte cita bares ou noite turística fora disso.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Roteiro a pé de um dia (<5 km) entre basílica, museu e zoológico; hospedagem barata; voltado a devotos.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sem pousadas de charme ou gastronomia citadas; atrativo quase só religioso.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.caninde.ce.gov.br/informa/1349/canind-no-mapa-do-turismo-religioso",
+          "titulo": "Canindé no Mapa do Turismo Religioso – Prefeitura de Canindé (10/04/2024; pesquisa Setur 2023)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Roteiro de fé para todas as idades, com cuidado extra com crianças e idosos pelo calor (DN); zoológico visitado por 59% dos romeiros (Setur 2023).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/ceara/2024/setembro/operacao-da-prf-reforca-seguranca-de-motociclistas-na-motorromaria-de-caninde",
+          "titulo": "Operação da PRF reforça segurança de motociclistas na motorromaria de Canindé – PRF (12/09/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://gcmais.com.br/noticias/2026/09/20/40-motorromaria-de-fortaleza-a-caninde-reune-cerca-de-60-mil-participantes",
+          "titulo": "40ª Motorromaria de Fortaleza a Canindé reúne cerca de 60 mil participantes – GC Mais (20/09/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Viagem em grupo é comum como motorromaria de devotos (~20 mil motos em 2024, ~60 mil em 2026); pouca oferta de lazer fora do religioso.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        9,
+        10
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://santuariodecaninde.com/wp-content/uploads/2025/08/PROGRAMACAO_COMPLETA-Festa_de_S._Francisco_das_Chagas_2025-min-1.pdf",
+          "titulo": "Programação completa Festa de S. Francisco das Chagas 2025 – Santuário de Canindé",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.opiniaoce.com.br/ceara/2026/09/29/festa-de-sao-francisco-em-caninde-tera-programacao-de-7-a-17-de-outubro-confira/",
+          "titulo": "Festa de São Francisco em Canindé terá programação de 7 a 17 de outubro – OpiniãoCE (29/09/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.em.com.br/emfoco/2025/10/11/essa-cidade-do-sertao-cearense-esta-emocionando-visitantes-pela-fe-e-tradicao/",
+          "titulo": "Essa cidade do sertão cearense está emocionando visitantes pela fé e tradição – Estado de Minas (11/10/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Festa de São Francisco: 25 set–4 out (2025) e 7–17 out (2026, deslocada pelo calendário eleitoral); Estado de Minas cita set–out como pico.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/o-que-fazer-em-caninde-em-um-dia-confira-roteiro-de-fe-1.3795805",
+          "titulo": "O que fazer em Canindé em um dia? Roteiro de fé – Diário do Nordeste (03/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Casa/apto simples perto da Basílica R$ 130/2 (R$ 65; março média R$ 130) + comida R$ 92 (QCV Fortaleza baixo custo, proxy) + visitas sem ingresso citado; 2025–2026.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Festa: pousada simples ~R$ 250/2 (R$ 125; mês mais caro média R$ 358) + comida R$ 92 (QCV Fortaleza, proxy); 2025–2026.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotel Califórnia/Palhoça Hotel R$ 220–286, ~R$ 250/2 (R$ 125) + comida R$ 122 (QCV Fortaleza médio, proxy); 2025–2026.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Festa: hotel ~R$ 358/2 (R$ 179; média do mês mais caro) + comida R$ 122 (QCV Fortaleza, proxy); 2025–2026.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (245).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (300).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2302800. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2302800. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caninde",
+          "titulo": "Hotéis em Canindé (CE) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar (abr/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canindé_(Ceará)",
+          "titulo": "Canindé (Ceará) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Nenhum passeio na conta; só hospedagem e alimentação, visitas sem ingresso citado (2025-2026). Sem preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1008278 (P625)."
+}

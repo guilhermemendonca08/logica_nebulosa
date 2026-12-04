@@ -1,0 +1,792 @@
+{
+  "id": "SC-florianopolis",
+  "nome": "Florianópolis",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4205407",
+  "municipios_ibge": [
+    "4205407"
+  ],
+  "coordenadas": {
+    "lat": -27.59328,
+    "lon": -48.55305
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 598370,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4205407.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 4205407 na categorização vigente (classes nominais adotadas em 2025); região turística: Grande Florianópolis.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        169.3,
+        183.8,
+        143.7,
+        94.2,
+        128.7,
+        101.8,
+        79.1,
+        80.2,
+        106.1,
+        168.7,
+        140.6,
+        160.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.59328&longitude=-48.55305&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.59328, -48.55305 (célula com elevação 21.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.2,
+        24.9,
+        24.1,
+        22.2,
+        19.3,
+        17.3,
+        16.5,
+        17.2,
+        18.9,
+        20.3,
+        21.6,
+        23.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.59328&longitude=-48.55305&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.59328, -48.55305 (célula com elevação 21.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 8.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hercílio Luz (SBFL, Florianópolis-Santa Catarina), 17708 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -27.59328, -48.55305.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 8.94,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 48 homicídios registrados (SIM) / 537211 hab. (IBGE) = 8.94 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 10.24,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 160 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fecomercio-sc.com.br/wp-content/uploads/2026/03/Temporada-de-Verao-2026.pdf",
+          "titulo": "Fecomércio SC – Turismo de Verão no Litoral Catarinense 2026",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cerca de 100 praias na ilha e continente (42 bem conhecidas); praias são o principal motivo de visita citado por turistas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilha tem morros florestados e trilhas sobre a serra costeira, mas não é destino de serra/montanha; relevo é secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lagoa do Peri, Lagoa da Conceição, dunas da Joaquina, praias isoladas só por trilha (Lagoinha do Leste, Naufragados); natureza é atrativo central junto às praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital estadual com centro histórico, Mercado Público, ponte Hercílio Luz e vida urbana; presente e relevante, mas secundária às praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.fecomercio-sc.com.br/wp-content/uploads/2026/03/Temporada-de-Verao-2026.pdf",
+          "titulo": "Fecomércio SC – Turismo de Verão no Litoral Catarinense 2026",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Beleza natural e das praias é a justificativa mais citada pelos turistas no NPS; destaque nacional, sem título natural da UNESCO (âncora 8).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fecomercio-sc.com.br/wp-content/uploads/2026/03/Temporada-de-Verao-2026.pdf",
+          "titulo": "Fecomércio SC – Turismo de Verão no Litoral Catarinense 2026",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Descrita como mais segura que a maioria das grandes cidades, mas com furtos; correntes fortes nas praias do leste (mai–set); turistas citam sensação de segurança.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Oferta de hostels, pousadas, hotéis médios e luxo (resort Costão do Santinho, Majestic Palace, hotéis de design).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fecomercio-sc.com.br/wp-content/uploads/2026/03/Temporada-de-Verao-2026.pdf",
+          "titulo": "Fecomércio SC – Turismo de Verão no Litoral Catarinense 2026",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto internacional Hercílio Luz a ~12 km do centro, voos diretos de SP, Rio e Buenos Aires; BR-101/BR-282; trânsito pesado no verão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Várias trilhas: Lagoinha do Leste, Naufragados, Costa da Lagoa (~2 h), Boa Vista até Galheta; abundantes e relevantes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mergulho com saídas regulares para a Reserva Marinha do Arvoredo e pontos na Praia Mole, Santinho e Ingleses; presente, não é o atrativo principal.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barcos para Costa da Lagoa, Ilha do Campeche e fortaleza de Anhatomirim; passeios de escuna oferecidos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Surfe (Joaquina, Mole), kitesurf e windsurf na Lagoa da Conceição, parapente na Praia Mole, sandboard nas dunas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Página descreve a cidade como 'repleta de vida noturna': bares e clubes na Lagoa da Conceição, festas em Jurerê Internacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels (Selina, 433 Backpackers), público jovem na Lagoa, trilhas e transporte público; bem estruturado para mochileiros.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias variadas, pousadas e hotéis de charme, gastronomia de frutos do mar (ostras no Ribeirão da Ilha).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.fecomercio-sc.com.br/wp-content/uploads/2026/03/Temporada-de-Verao-2026.pdf",
+          "titulo": "Fecomércio SC – Turismo de Verão no Litoral Catarinense 2026",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias de água calma no norte (Ingleses) com apelo familiar, resort Costão do Santinho; ressalva para correntes no leste.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vida noturna na Lagoa e Jurerê, surfe e esportes, eventos de verão; destino muito procurado por grupos jovens.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Florian%C3%B3polis",
+          "titulo": "Florianópolis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta temporada no verão: dez–fev (Jovem Pan; Wikivoyage diz dez–mar). Julho também citado como alta pelas férias escolares.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Florianopolis-Hoteis_Pousada.Tinn.29399.hotel.ksp",
+          "titulo": "KAYAK – Pousadas em Florianópolis (médias de buscas dos últimos 12 meses)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025–2026. Pousada simples ~R$ 139–160/noite p/ 2 no mês mais barato (R$ 80/pessoa) + alimentação R$ 70 + passeio R$ 60 (tour panorâmico).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 330,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026. Hospedagem econômica R$ 150/pessoa (teto da faixa econômica) + alimentação R$ 120 + passeio R$ 60. Faixa econômica do guia: R$ 170–310/dia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 430,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Florianopolis-Hoteis_Pousada.Tinn.29399.hotel.ksp",
+          "titulo": "KAYAK – Pousadas em Florianópolis (médias de buscas dos últimos 12 meses)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025. Hotel/pousada confortável ~R$ 300/noite p/ 2 (R$ 150) + alimentação R$ 150 + passeio R$ 130 (city tour/parapente).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 655,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Florianopolis-Hoteis_Pousada.Tinn.29399.hotel.ksp",
+          "titulo": "KAYAK – Pousadas em Florianópolis (médias de buscas dos últimos 12 meses)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025–2026. Pousada ~R$ 650/noite p/ 2 em dezembro (R$ 325) + alimentação R$ 200 + passeio R$ 130. Guia: intermediário R$ 400–750/dia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1050,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025. Hotel de design a partir de R$ 1.000/noite p/ casal (R$ 500) + alimentação R$ 300 + passeio R$ 250 (barco à Ilha do Campeche).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1510,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/quanto-custa-viajar-florianopolis",
+          "titulo": "Mala de Aventuras – Quanto custa viajar para Florianópolis (atualizado 30/01/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/guia-de-precos-quanto-custa-uma-semana-em-florianopolis/",
+          "titulo": "Jovem Pan – Guia de preços: quanto custa uma semana em Florianópolis (10/04/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025. Hotel boutique a partir de R$ 1.920/noite p/ casal (R$ 960) + alimentação R$ 300 + passeio R$ 250. Guia: luxo a partir de R$ 950/dia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 260,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4205407. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 692,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4205407. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        241.3,
+        198.3,
+        180.4,
+        115.8,
+        126.2,
+        86.3,
+        100.8,
+        93.0,
+        146.9,
+        153.2,
+        146.6,
+        177.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83897 FLORIANÓPOLIS-SC (alt. 4.64 m), a 6.7 km das coordenadas do destino. Anual 1766 mm; Open-Meteo 2015–2024 = 1557 mm (-12%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q132997 (P625)."
+}

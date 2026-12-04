@@ -1,0 +1,695 @@
+{
+  "id": "SP-santa-barbara-doeste",
+  "nome": "Santa Bárbara dOeste",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3545803",
+  "municipios_ibge": [
+    "3545803"
+  ],
+  "coordenadas": {
+    "lat": -22.75389,
+    "lon": -47.41389
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 189562,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3545803.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3545803 na categorização vigente (classes nominais adotadas em 2025); região turística: Bem Viver.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        205.2,
+        157.7,
+        115.8,
+        54.0,
+        45.5,
+        31.9,
+        19.9,
+        35.8,
+        43.2,
+        103.9,
+        144.0,
+        173.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.75389&longitude=-47.41389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.75389, -47.41389 (célula com elevação 563.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.5,
+        24.1,
+        23.9,
+        22.5,
+        19.9,
+        18.4,
+        18.4,
+        19.7,
+        23.0,
+        23.5,
+        23.3,
+        24.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.75389&longitude=-47.41389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.75389, -47.41389 (célula com elevação 563.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 40.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Viracopos (SBKP, Campinas-São Paulo), 54230 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.75389, -47.41389.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 7.09,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 13 homicídios registrados (SIM) / 183347 hab. (IBGE) = 7.09 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 4.36,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 25 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3545803. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 32,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3545803. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município interiorano da Região Metropolitana de Campinas, na bacia do Rio Piracicaba, sem praias.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Wikipédia descreve relevo de colinas suaves e baixa declividade; nenhuma fonte cita serra como atrativo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque dos Ipês (7,2 ha com lagoa), Parque Araçariguama (70 mil m²) e cachoeira no bairro rural Santo Antônio do Sapezeiro; áreas verdes urbanas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Patrimônio singular da imigração norte-americana (Cemitério do Campo e Museu da Imigração em prédio de 1896), Complexo Usina Santa Bárbara, Estação Cultural e Tivoli Shopping.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Interesse local: parques urbanos, prédios históricos e patrimônio da imigração; nenhuma fonte cita destaque paisagístico regional ou nacional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem alertas a turistas; Wikipédia destaca a cidade entre as mais seguras do país (1º em SP no IECV 2020 e 6º no Brasil no 17º Anuário FBSP 2023).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://hotelgalead.com.br/",
+          "titulo": "Hotel Galead – site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Booking lista 10 opções locais de R$ 207 a R$ 400 (Hotel em SBO, CasaBlanca 4 estrelas, Hotel Galead); sem hotel de luxo, rede maior na vizinha Americana.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cortada pela Rodovia dos Bandeirantes (SP-348) na RMC e a 40,1 km do Aeroporto Internacional de Viracopos (SBKP).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Apenas pistas de caminhada nos parques urbanos dos Ipês e Araçariguama; nenhuma trilha de ecoturismo estruturada nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a mergulho ou flutuação nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de oferta de passeios de barco no município nas fontes lidas (hidrovia Tietê-Paraná citada na Wikipédia fica a 35 km, fora do município).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a esportes radicais nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pizzarias com som ao vivo, bares, Tivoli Shopping e festivais anuais como o Santa Bárbara Rock Fest; vida noturna moderada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Bom acesso rodoviário, cidade bem avaliada em segurança e roteiro cultural curto de museus e parques; perfil sobretudo industrial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeios culturais no Museu da Imigração, Estação Cultural e parques urbanos; sem pousadas de charme ou hotelaria de alto padrão.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque dos Ipês com espaço infantil e 'Reino dos Dinossauros', Parque Araçariguama, Tivoli Shopping e visita ao Museu da Imigração.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pizzarias, bares e eventos anuais como o Santa Bárbara Rock Fest e Festa dos Americanos; poucas atrações regulares para grupos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade industrial da RMC sem temporada de lazer definida; eventos como Festa dos Americanos e Santa Bárbara Rock Fest são pontuais",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 157,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel em SBO - Centro/São Francisco R$ 207/2 (R$ 104; Booking nov/2026) + alimentação R$ 53 (QCV Campinas baixo custo, proxy regional) + passeio R$ 20 (estimativa; parques públicos gratuitos). Sem o passeio (issue #67): 177 − 20 = 157.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 157,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 157 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Galead R$ 329/2 (R$ 165; Hotel CasaBlanca 4 estrelas R$ 265, Booking nov/2026) + alimentação R$ 90 (QCV Campinas econômico, proxy regional) + passeio R$ 30 (estimativa cultural/cinema). Sem o passeio (issue #67): 285 − 30 = 255.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 255 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (255).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (255).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/santa-barbara-doeste.pt-br.html",
+          "titulo": "Hotéis em Santa Bárbara d'Oeste – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_B%C3%A1rbara_d%27Oeste",
+          "titulo": "Santa Bárbara d'Oeste – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio cultural/cinema estimado em R$ 30 sem serviço nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q983747 (P625)."
+}

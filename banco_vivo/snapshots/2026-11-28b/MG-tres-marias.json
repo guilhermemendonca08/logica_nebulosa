@@ -1,0 +1,786 @@
+{
+  "id": "MG-tres-marias",
+  "nome": "Três Marias",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3169356",
+  "municipios_ibge": [
+    "3169356"
+  ],
+  "coordenadas": {
+    "lat": -18.20583,
+    "lon": -45.24194
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 30040,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3169356.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3169356 na categorização vigente (classes nominais adotadas em 2025); região turística: Lago de Três Marias.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        169.7,
+        154.9,
+        78.1,
+        35.4,
+        16.4,
+        2.6,
+        0.3,
+        5.6,
+        9.2,
+        91.1,
+        172.5,
+        177.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.20583&longitude=-45.24194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.20583, -45.24194 (célula com elevação 536.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        25.3,
+        25.5,
+        24.8,
+        22.6,
+        21.6,
+        21.4,
+        23.1,
+        26.2,
+        27.1,
+        25.2,
+        25.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.20583&longitude=-45.24194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.20583, -45.24194 (célula com elevação 536.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 141.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Patos de Minas (SNPD, Patos De Minas-Minas Gerais), 144 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -18.20583, -45.24194.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 27.69,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 8 homicídios registrados (SIM) / 28895 hab. (IBGE) = 27.69 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 34.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 33 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3169356. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3169356. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7440994-o-que-fazer-em-tres-marias-um-roteiro-pela-doce-praia-de-minas.html",
+          "titulo": "O que fazer em Três Marias: um roteiro pela 'doce praia de Minas' – Estado de Minas (jun/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Prainha de Três Marias (Praia Mar de Minas) com faixa de areia, águas calmas e quiosques no Lago de Três Marias; praia lacustre, não oceânica. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (6) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Marias_(Minas_Gerais)",
+          "titulo": "Três Marias (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município de cerrado e planalto (~536 m) na mesorregião Central Mineira; nenhuma fonte cita serra como atrativo turístico.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Usina_Hidrel%C3%A9trica_de_Tr%C3%AAs_Marias",
+          "titulo": "Usina Hidrelétrica de Três Marias – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7440994-o-que-fazer-em-tres-marias-um-roteiro-pela-doce-praia-de-minas.html",
+          "titulo": "O que fazer em Três Marias – Estado de Minas (jun/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Imenso reservatório de 21 bilhões m³ no Rio São Francisco cercado pelo cerrado mineiro, com veredas, pesca esportiva e cachoeiras na região.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Marias_(Minas_Gerais)",
+          "titulo": "Três Marias (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade emancipada em 1963 junto à usina; destaque cultural fica no distrito rural de Andrequicé (32 km), com Museu Manuelzão e Capela séc. XVIII.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7440994-o-que-fazer-em-tres-marias-um-roteiro-pela-doce-praia-de-minas.html",
+          "titulo": "O que fazer em Três Marias – Estado de Minas (jun/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destaque regional ('Doce Mar de Minas'): amplo espelho d'água da represa no Rio São Francisco em meio ao cerrado e pôr do sol fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mg/grande-minas/noticia/2025/12/23/bombeiros-resgatam-corpo-de-jovem-que-se-afogou-na-represa-de-tres-marias.ghtml",
+          "titulo": "Bombeiros resgatam corpo de jovem que se afogou na represa de Três Marias – g1 (dez/2025)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://g1.globo.com/mg/minas-gerais/mg1/video/barco-afunda-e-familia-de-turistas-nada-15-km-ate-ilha-para-se-salvar-na-represa-de-tres-marias-em-mg-13027030.ghtml",
+          "titulo": "Barco afunda e família de turistas nada 1,5 km até ilha na Represa de Três Marias – g1",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem alertas de crime contra turistas nos guias; há registros no g1 de afogamentos e naufrágio de barco por ventos fortes na represa, além de alerta de jet skis.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "momondo lista 22 hotéis e 42 imóveis de temporada, de pousadas econômicas (R$ 140) a hotéis intermediários (Tia Dora R$ 358, Grande Lago R$ 504); sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7440994-o-que-fazer-em-tres-marias-um-roteiro-pela-doce-praia-de-minas.html",
+          "titulo": "O que fazer em Três Marias – Estado de Minas (jun/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acesso rodoviário direto pela BR-040 (~270 km de Belo Horizonte); aeroporto regular mais próximo é Patos de Minas (141,6 km linha reta, poucos voos).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Guia cita trilhas e cachoeiras no cerrado e no bairro vizinho Beira Rio (São Gonçalo do Abaeté, fora do município); atividade secundária frente à represa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Banho na represa é comum, mas nenhuma fonte lida cita operadoras de mergulho recreativo ou roteiros de flutuação estruturados (ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Atividade central: charters de pesca esportiva na represa (PescaConnect lista saídas guiadas em 2026), passeios de barco no São Francisco e lanchas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Esportes náuticos motorizados (jet ski) circulam na represa, mas sem oferta estruturada de esportes radicais (rapel, rafting, voo livre) nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Quiosques na Prainha e bares/restaurantes simples na cidade; nenhuma fonte lida destaca vida noturna turística expressiva (ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Prainha e pousadas acessíveis atendem quem viaja só, mas barcos fechados de pesca (R$ 950–1.150) encarecem o passeio individual.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.360meridianos.com/tres-marias-mg-roteiro/",
+          "titulo": "O que fazer em Três Marias, MG – 360meridianos",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona bem para fim de semana tranquilo em chalés à beira-rio (Chalés do Velho Chico), passeio ao pôr do sol e gastronomia mineira.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Prainha de águas calmas com quiosques, chuveiros e camping, além de hotéis tradicionais e 42 imóveis de temporada na cidade.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Muito procurado por grupos de pesca esportiva (barcos para 2–3 pessoas) e aluguel de ranchos e casas de temporada às margens da represa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mar de Minas (2026) indica dezembro a março como alta temporada na Prainha e no lago; momondo aponta agosto como mês mais barato (R$ 194).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada econômica R$ 158/2 = R$ 79 (momondo nov/2026: Sítio do Terrão R$ 140, Popular R$ 157, Hotel Náutico R$ 179) + comida R$ 67 (proxy QCV BH econômico) + Prainha gratuita R$ 0.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 204,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 150 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 273,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel moderado R$ 350/2 = R$ 175 (momondo nov/2026: Hotel Minas R$ 347, Tia Dora R$ 358) + comida R$ 94 (proxy QCV BH conforto) + pesca/barco compartilhado R$ 317/pessoa (PescaConnect, 2026). Sem o passeio (issue #67): 590 − 317 = 273.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 371,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 273 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 273,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (273).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 371,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (371).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 317,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-marias-minas-gerais",
+          "titulo": "Hotéis em Três Marias – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pescaconnect.com/cidade/tres-marias",
+          "titulo": "Pescaria em Três Marias (MG) — Preços 2026 – PescaConnect",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesca em barco compartilhado, R$ 317 por pessoa (PescaConnect, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://mardeminas.com.br/tresmarias/detalhes.php?id_busca=3",
+          "titulo": "Prainha de Três Marias – Mar de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.em.com.br/trends/2026/06/7440994-o-que-fazer-em-tres-marias-um-roteiro-pela-doce-praia-de-minas.html",
+          "titulo": "O que fazer em Três Marias: um roteiro pela 'doce praia de Minas' – Estado de Minas (jun/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Prainha de Três Marias (Praia Mar de Minas) com faixa de areia, águas calmas e quiosques no Lago de Três Marias; praia lacustre, não oceânica.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1815539 (P625)."
+}

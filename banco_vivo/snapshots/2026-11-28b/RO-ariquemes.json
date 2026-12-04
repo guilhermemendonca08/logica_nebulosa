@@ -1,0 +1,648 @@
+{
+  "id": "RO-ariquemes",
+  "nome": "Ariquemes",
+  "uf": "RO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1100023",
+  "municipios_ibge": [
+    "1100023"
+  ],
+  "coordenadas": {
+    "lat": -9.91611,
+    "lon": -63.04083
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 109731,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1100023.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        306.6,
+        313.8,
+        321.2,
+        199.0,
+        103.2,
+        23.6,
+        4.5,
+        36.0,
+        64.3,
+        142.9,
+        216.9,
+        302.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.91611&longitude=-63.04083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.91611, -63.04083 (célula com elevação 144.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.5,
+        25.4,
+        25.3,
+        25.5,
+        25.4,
+        25.6,
+        26.7,
+        27.4,
+        27.9,
+        27.2,
+        26.4,
+        25.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.91611&longitude=-63.04083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.91611, -63.04083 (célula com elevação 144.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 163.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Governador Jorge Teixeira de Oliveira (SBPV, Porto Velho-Rondônia), 2111 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -9.91611, -63.04083.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 29.95,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 29 homicídios registrados (SIM) / 96833 hab. (IBGE) = 29.95 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 18.58,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 59 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só prainhas fluviais sazonais (Descovado, nos rios, na seca); sem praia propriamente dita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma serra como atrativo; só o Monte Ariquemes, ao sul da cidade, citado como ponto de lazer.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeira Descovado (~300 m de corredeiras), Rio Quatro Cachoeiras, Batistão (250 ha de mata com trilhas e cachoeira), parque botânico municipal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Expoari, maior rodeio de Rondônia (fim de julho), feira municipal e praças; sem patrimônio histórico citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras e corredeiras em rios da região, de interesse local; sem destaque nacional nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de alertas a turistas nas fontes lidas (máx. 7); taxa oficial de homicídios (~30/100 mil) puxa para 6.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis 3 estrelas e chácara (R$390-567 por quarto); nenhum hotel de luxo nas fontes; oferta limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-364 liga a cidade; aeroporto local só tem voos privados, o comercial mais próximo é Porto Velho (~164 km, medido); terminal rodoviário com Eucatur.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Batistão (trilhas até cachoeira a ~500 m, visita agendada) e Parque Botânico Municipal com trilhas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rios com corredeiras rasas e banho; flutuação/snorkel não citados; Monte Cristo tem correnteza forte, sem banho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Acesso à Descovado de lancha (~20 min da ponte do Canaã) e pesca esportiva no Jamari; sem passeio náutico estruturado citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vida noturna só em eventos como a Expoari; sem bares ou casas noturnas citados (ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos atrativos estruturados; passeios dependem de permissão e agendamento (Batistão, Monte Cristo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras e prainhas de rio, mas sem estrutura romântica citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Balneários e clubes (AABB, Balneário Lessa) e Rio Quatro Cachoeiras com bar, camping e águas rasas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pesca, camping nas prainhas da seca e Expoari; opções limitadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Seca (menor chuva jun-ago) forma as prainhas dos rios desde maio, e a Expoari ocorre no fim de julho; única fonte lida.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel American 3 estrelas, menor tarifa R$390/quarto (momondo, nov/2026) ÷ 2 = R$195 + alimentação 3 refeições baratas a R$35 (média nacional Numbeo, sem preço local) = R$105; passeio médio não incluído (sem tarifa publicada).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 407,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 300 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 403,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Valérius Palace Hotel R$425/quarto (momondo, nov/2026) ÷ 2 = R$212,5 + alimentação R$190/dia (almoço e jantar a R$85, metade de R$170 por 2 em restaurante médio, mais café R$20; média nacional Numbeo, sem preço local); passeio médio não incluído (sem tarifa publicada).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 547,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 403 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 403,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (403).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 547,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (547).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1100023. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1100023. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ariquemes",
+          "titulo": "Hotéis em Ariquemes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ariquemes",
+          "titulo": "Ariquemes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio médio não incluído na conta, sem tarifa publicada; não há preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1646975 (P625)."
+}

@@ -1,0 +1,813 @@
+{
+  "id": "ES-anchieta",
+  "nome": "Anchieta",
+  "uf": "ES",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3200409",
+  "municipios_ibge": [
+    "3200409"
+  ],
+  "coordenadas": {
+    "lat": -20.80556,
+    "lon": -40.64444
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-14",
+  "atributos": {
+    "populacao": {
+      "valor": 33397,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3200409.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 3200409 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa e Imigração.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        129.1,
+        116.7,
+        102.0,
+        82.3,
+        66.2,
+        48.6,
+        36.7,
+        69.0,
+        65.8,
+        110.3,
+        180.8,
+        169.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.80556&longitude=-40.64444&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.80556, -40.64444 (célula com elevação 4.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.9,
+        26.7,
+        26.4,
+        24.6,
+        22.7,
+        21.7,
+        21.1,
+        21.5,
+        23.2,
+        24.2,
+        24.4,
+        25.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.80556&longitude=-40.64444&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.80556, -40.64444 (célula com elevação 4.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 71.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Eurico de Aguiar Salles (SBVT, Vitória-Espírito Santo), 13118 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.80556, -40.64444.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 23.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 7 homicídios registrados (SIM) / 29984 hab. (IBGE) = 23.35 por 100 mil. A taxa publicada no Ipeadata (117.79) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 31.09,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 28 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Anchieta_(Espírito_Santo)",
+          "titulo": "Anchieta (Espírito Santo) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/anchieta-e-itaunas-no-espirito-santo-entram-na-rota-do-turismo-nacional-1121",
+          "titulo": "Anchieta e Itaúnas entram na rota do turismo nacional – A Gazeta (30/11/2021)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "23 praias em ~30 km de costa; Iriri (Costa Azul, Areia Preta, Namorados), Castelhanos e Ubu são o principal motivo da visita.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Anchieta_(Espírito_Santo)",
+          "titulo": "Anchieta (Espírito Santo) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Litoral baixo; só o Monte Urubu (332 m) é citado, sem uso turístico de serra nas fontes.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Anchieta_(Espírito_Santo)",
+          "titulo": "Anchieta (Espírito Santo) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Manguezais do rio Benevente, cachoeiras no interior (Cafundó, Cabeça Quebrada) e desova de tartarugas na Guanabara; atrativos secundários.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/anchieta-e-itaunas-no-espirito-santo-entram-na-rota-do-turismo-nacional-1121",
+          "titulo": "Anchieta e Itaúnas entram na rota do turismo nacional – A Gazeta (30/11/2021)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=750888",
+          "titulo": "Caminhada Os Passos de Anchieta completa 26 anos e começa dia 19 de junho – ES Hoje",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Santuário Nacional de São José de Anchieta (igreja de 1579, jesuítas) e romaria Passos de Anchieta (~3 mil peregrinos); turismo religioso.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/site-escolhe-3-praias-imperdiveis-do-es-nenhuma-na-grande-vitoria-0325",
+          "titulo": "Site escolhe 3 praias imperdíveis do ES – A Gazeta (04/03/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Castelhanos: 2º lugar em votação de leitores de praia mais bonita do ES (2025) e entre 3 imperdíveis do ES na Catraca Livre; destaque regional.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.folhavitoria.com.br/policia/video-encapuzados-matam-dois-jovens-a-tiros-dentro-de-carro-em-iriri/",
+          "titulo": "Encapuzados matam dois jovens a tiros dentro de carro em Iriri – Folha Vitória",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/es/policia/homem-tem-carro-roubado-apos-parar-em-falsa-blitz-em-anchieta-0622",
+          "titulo": "Homem tem carro roubado após parar em falsa blitz em Anchieta – A Gazeta (jun/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Guias não alertam turistas; reportagens de homicídio em Iriri (data incerta) e roubo em falsa blitz na ES-060 (2022). Praias de Iriri sem ondas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousadas, apartamentos de temporada e hotéis médios (Pontal das Rochas, Portal da Lua); momondo 4* ~R$ 786; nenhum hotel de luxo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anchieta_(Espírito_Santo)",
+          "titulo": "Anchieta (Espírito Santo) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "~77–85 km de Vitória (1h40 do aeroporto pela ES-060/BR-101); ônibus Aeroporto Express R$ 39,55, 4 saídas/dia; carro recomendado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só trilhas costeiras curtas (Areia Preta–Costa Azul ~15 min, Marvila/Balanço, Quitiba); nenhum roteiro de trilha longa.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.mergulho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Snorkel/flutuação em águas calmas e piscinas naturais de Castelhanos e pesca de mergulho; sem operadoras de mergulho autônomo citadas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Passeio de ~2h30 pelos manguezais do rio Benevente, combinado com pescadores na Praça das Garças; oferta informal.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Stand-up paddle e caiaque nas enseadas, windsurf em Parati e surfe na praia do Além (sem estrutura).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Anchieta_(Espírito_Santo)",
+          "titulo": "Anchieta (Espírito Santo) – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://tribunaonline.com.br/cotidiano/iriri-vai-ter-desfiles-das-escolas-de-samba-campeas-do-carnaval-de-vitoria-289462",
+          "titulo": "Iriri vai ter desfiles das escolas de samba campeãs do Carnaval de Vitória – A Tribuna (24/01/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Bares e restaurantes na rua principal de Iriri; Carnaval entre os maiores do estado (palcos em Iriri, Castelhanos, Ubu, Centro); sazonal.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum hostel encontrado; transporte público limitado e balneário voltado a famílias.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praias tranquilas, pôr do sol na Costa Azul e pousadas bem avaliadas em Iriri; sem hotéis de charme de alto padrão.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praias de Iriri sem ondas, indicadas para crianças; Ubu descrita como praia familiar; muitas casas e apartamentos de temporada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://tribunaonline.com.br/cotidiano/iriri-vai-ter-desfiles-das-escolas-de-samba-campeas-do-carnaval-de-vitoria-289462",
+          "titulo": "Iriri vai ter desfiles das escolas de samba campeãs do Carnaval de Vitória – A Tribuna (24/01/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://maladeaventuras.com/conheca-um-balneario-chamado-iriri-no-sul-do-espirito-santo/",
+          "titulo": "Tudo sobre Iriri – Mala de Aventuras (atual. 24/05/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Carnaval animado em Iriri e Castelhanos e casas de temporada; fora do verão o balneário é calmo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://tribunaonline.com.br/cotidiano/iriri-vai-ter-desfiles-das-escolas-de-samba-campeas-do-carnaval-de-vitoria-289462",
+          "titulo": "Iriri vai ter desfiles das escolas de samba campeãs do Carnaval de Vitória – A Tribuna (24/01/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/anchieta-es/",
+          "titulo": "O que fazer em Anchieta – ES – Viagens e Caminhos (09/12/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "momondo Iriri: dezembro é o mês mais caro (~R$ 976) e novembro o mais barato; verão e Carnaval concentram o movimento.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Dicas de passeios em Guarapari – A Gazeta (03/01/2025) (proxy de preço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Iriri (balneário principal). apto/pousada simples R$ 200/2 (R$ 100; momondo R$ 193–204) + comida R$ 60 (QCV Guarapari, proxy) + passeio R$ 80 (escuna Guarapari, proxy); 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Dicas de passeios em Guarapari – A Gazeta (03/01/2025) (proxy de preço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Iriri (balneário principal). apto/pousada simples ~R$ 350/2 (R$ 175; dezembro média R$ 976) + comida R$ 65 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 395,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Dicas de passeios em Guarapari – A Gazeta (03/01/2025) (proxy de preço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Iriri (balneário principal). pousada R$ 450/2 (R$ 225; momondo R$ 430–501, novembro R$ 245) + comida R$ 90 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 580,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Dicas de passeios em Guarapari – A Gazeta (03/01/2025) (proxy de preço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Iriri (balneário principal). pousada ~R$ 800/2 (R$ 400; dezembro média R$ 976) + comida R$ 100 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 590,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Dicas de passeios em Guarapari – A Gazeta (03/01/2025) (proxy de preço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo (Iriri/Castelhanos): hotel 4* ~R$ 750/2 (R$ 375; momondo 4* R$ 786) + comida R$ 135 (proxy) + passeio R$ 80; 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 880,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anchieta",
+          "titulo": "Hotéis em Anchieta (ES) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/iriri",
+          "titulo": "Hotéis em Iriri – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Dicas de passeios em Guarapari – A Gazeta (03/01/2025) (proxy de preço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: hotel/casa ~R$ 1.300/2 (R$ 650; alta estimada) + comida R$ 150 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 26,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3200409. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 19,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3200409. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2019024 (P625)."
+}

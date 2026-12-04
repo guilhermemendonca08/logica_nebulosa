@@ -1,0 +1,470 @@
+{
+  "id": "SP-nazare-paulista",
+  "sessao": "lote-38",
+  "atributos": {
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município interiorano de relevo montanhoso (845 m), sem litoral; possui represa de água doce, não praia marítima.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.serra": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-itapetinga/",
+          "titulo": "PE Itapetinga – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo montanhoso (845 m na sede, até 1.030 m) inserido na Serra do Itapetinga / Contínuo Cantareira, com vales e nascentes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-itapetinga/",
+          "titulo": "PE Itapetinga – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Represa Atibainha (Sistema Cantareira), cachoeiras e frações dos Parques Estaduais do Itapetinga e Itaberaba (Mata Atlântica com fauna ameaçada).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.nazarepaulista.sp.gov.br/",
+          "titulo": "Prefeitura de Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município de Interesse Turístico fundado em 1676 (~18,6 mil hab.), mas o centro urbano é secundário frente à represa, serra e resorts.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-itapetinga/",
+          "titulo": "PE Itapetinga – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destaque regional próximo a São Paulo: paisagens da Represa Atibainha emolduradas pelos morros verdes da Serra do Itapetinga e cachoeiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem alertas de crime a turistas nas páginas lidas (teto 7); cautela natural para banho e esportes náuticos na Represa Atibainha (taxa 21,96 não baixa abaixo de 6).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://recantodoteixeira.com.br/",
+          "titulo": "Resort Recanto do Teixeira – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://atibainha.com.br/",
+          "titulo": "Hotel Estância Atibainha – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Boa variedade do econômico ao alto padrão: Hotel Nazaré (R$ 235), pousadas/marinas, Villa Galicia (R$ 661) e resorts (Recanto do Teixeira R$ 1.058, Estância Atibainha R$ 1.237).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://atibainha.com.br/",
+          "titulo": "Hotel Estância Atibainha – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A 29,4 km do aeroporto de Guarulhos e 72–80 km de São Paulo, com acesso asfaltado direto pela Rodovia Dom Pedro I e Rodovia Juvenal Ponciano de Camargo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-itapetinga/",
+          "titulo": "PE Itapetinga – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas em Mata Atlântica no Parque Estadual do Itapetinga (Contínuo Cantareira) e em hotéis-fazenda; Pedra Grande fica fora do município (Atibaia/Bom Jesus dos Perdões).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral nem pontos de mergulho ou flutuação citados nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.marinaportodosol.com/",
+          "titulo": "Marina e Pousada Porto do Sol – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pier44.com.br/",
+          "titulo": "Marina Pier44 – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Represa Atibainha concentra turismo náutico com marinas estruturadas (Porto do Sol com 300 vagas para lanchas até 39 pés; Marina Pier44).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.marinaportodosol.com/",
+          "titulo": "Marina e Pousada Porto do Sol – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Esportes náuticos motorizados na represa; sem operadoras estruturadas de rapel, tirolesa ou rafting detalhadas nas páginas lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://recantodoteixeira.com.br/",
+          "titulo": "Resort Recanto do Teixeira – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Nazar%C3%A9_Paulista",
+          "titulo": "Nazaré Paulista – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destino voltado a descanso rural, represa e resorts familiares; sem vida noturna urbana destacada nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fácil acesso perto de SP para natureza e represa, mas hospedagem e resorts são majoritariamente estruturados para famílias e casais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://recantodoteixeira.com.br/",
+          "titulo": "Resort Recanto do Teixeira – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Funciona bem para escapadas de fim de semana perto de SP, com chalés com hidromassagem, pousadas à beira da represa e resorts.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://recantodoteixeira.com.br/",
+          "titulo": "Resort Recanto do Teixeira – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://atibainha.com.br/",
+          "titulo": "Hotel Estância Atibainha – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Muito estruturado para famílias perto de SP: Recanto do Teixeira (all inclusive, 6 piscinas, monitoria, 2 crianças grátis) e Estância Atibainha.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.marinaportodosol.com/",
+          "titulo": "Marina e Pousada Porto do Sol – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pier44.com.br/",
+          "titulo": "Marina Pier44 – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Casas de campo (44 imóveis no momondo), marinas na Represa Atibainha e resorts recebem grupos de amigos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo: dezembro é o mês mais caro (média R$ 2.233, +104%) e outubro o mais barato (R$ 278, -74%); verão concentra demanda de represa e resorts.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 171,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Nazaré R$ 235/2 (R$ 118; momondo 2026; Pousada Lourenço R$ 252) + alimentação baixo custo R$ 53 (QCV Campinas, proxy regional) + passeio gratuito (PE Itapetinga/represa) R$ 0 = R$ 171.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem tarifa econômica observada na alta temporada (momondo informa apenas média geral de dezembro)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 421,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Fazenda Villa Galicia R$ 661/2 (R$ 331; momondo 2026; Pousada Bezerra R$ 694) + alimentação econômica R$ 90 (QCV Campinas, proxy regional) + passeio gratuito R$ 0 = R$ 421.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem tarifa moderada observada na alta temporada (momondo informa apenas média geral de dezembro)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 619,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://atibainha.com.br/",
+          "titulo": "Hotel Estância Atibainha – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://recantodoteixeira.com.br/",
+          "titulo": "Resort Recanto do Teixeira – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Estância Atibainha R$ 1.237/2 (R$ 619; momondo 2026; Recanto do Teixeira All Inclusive R$ 1.058/2 = R$ 529, ambos com refeições e lazer inclusos na diária) + passeio extra R$ 0 = R$ 619.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1117,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/nazare-paulista",
+          "titulo": "Hotéis em Nazaré Paulista – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://recantodoteixeira.com.br/",
+          "titulo": "Resort Recanto do Teixeira – Nazaré Paulista",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal de dezembro no momondo (2026, puxada pelos resorts) R$ 2.233/2 (R$ 1.117, refeições/lazer inclusos nos resorts) + passeio extra R$ 0 = R$ 1.117.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    }
+  },
+  "notas": "Nazaré Paulista é Município de Interesse Turístico (confirmado na Prefeitura), conhecido pela Represa Atibainha, resorts (Recanto do Teixeira All Inclusive e Hotel Estância Atibainha, ambos dentro do município) e frações dos PEs Itapetinga e Itaberaba (Pedra Grande fica fora, em Atibaia/Bom Jesus dos Perdões). Alimentação nos padrões econômico e moderado aproximada por QCV Campinas (proxy regional, mesma convenção de SP-atibaia); no luxo, resorts operam com pensão completa/all inclusive já na diária. Resumos de busca do g1 registram afogamentos e acidentes com jet ski/lancha na Represa Atibainha (considerado como cautela natural em seguranca.percepcao_turista = 6, conf. 0,3). Nenhuma instrução embutida encontrada."
+}

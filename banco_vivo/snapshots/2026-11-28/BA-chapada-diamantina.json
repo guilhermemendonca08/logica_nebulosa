@@ -1,0 +1,808 @@
+{
+  "id": "BA-chapada-diamantina",
+  "nome": "Chapada Diamantina",
+  "uf": "BA",
+  "tipo_destino": "regiao",
+  "municipio_base_ibge": "2919306",
+  "municipios_ibge": [
+    "2919306",
+    "2923506",
+    "2921906",
+    "2901304",
+    "2912202",
+    "2915007"
+  ],
+  "coordenadas": {
+    "lat": -12.56278,
+    "lon": -41.39
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 84189,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Soma das estimativas IBGE 2026 de 6 municípios: 2919306, 2923506, 2921906, 2901304, 2912202, 2915007.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2919306 na categorização vigente (classes nominais adotadas em 2025); região turística: Chapada Diamantina.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        117.5,
+        104.1,
+        118.3,
+        131.1,
+        59.9,
+        58.1,
+        65.4,
+        55.0,
+        50.2,
+        76.3,
+        149.7,
+        126.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.56278&longitude=-41.39&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.56278, -41.39 (célula com elevação 398.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.3,
+        25.3,
+        25.3,
+        24.5,
+        23.2,
+        21.9,
+        21.1,
+        21.7,
+        23.1,
+        24.9,
+        25.0,
+        25.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.56278&longitude=-41.39&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.56278, -41.39 (célula com elevação 398.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 170,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: raio de 25 km em torno de -12.56278, -41.39. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 130,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: raio de 25 km em torno de -12.56278, -41.39. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 15.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "HORÁCIO DE MATTOS (SBLE, Lençóis-Bahia), 94 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -12.56278, -41.39.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.56,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 2 homicídios registrados (SIM) / 10774 hab. (IBGE) = 18.56 por 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 41.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 14 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Região no interior da Bahia; banhos são em rios, poços e cachoeiras, sem praia marinha.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_Diamantina",
+          "titulo": "Parque Nacional da Chapada Diamantina - Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Planalto de serras e mesas (Serra do Sincorá) com partes acima de 2.000 m; relevo é o atrativo central.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_Diamantina",
+          "titulo": "Parque Nacional da Chapada Diamantina - Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Nacional de 152 mil ha com cachoeiras (Fumaça, 380 m), grutas (Lapa Doce, Pratinha) e poços: atrativo principal.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lençóis é cidade pequena, base turística mais desenvolvida da região; o atrativo urbano é secundário à natureza.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_da_Chapada_Diamantina",
+          "titulo": "Parque Nacional da Chapada Diamantina - Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destaque nacional: cachoeira mais alta do Brasil (Fumaça) e Vale do Pati, chamado de trekking 'mais cênico do Brasil'; sem título UNESCO.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://apublica.org/2025/06/resgates-em-trilhas-acidentes-de-turistas-na-chapada-diamantina/",
+          "titulo": "Resgates em trilhas: acidentes de turistas na Chapada Diamantina - Agência Pública (jun/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem alertas de crime contra turistas nos guias; riscos naturais: cabeças d'água, turistas perdidos e ao menos 5 resgates por helicóptero (set/2024–mai/2025).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.scottdunn.com/brazil/hotels/hotel-canto-das-aguas",
+          "titulo": "Hotel Canto das Águas - Scott Dunn (Boutique Luxury)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lençóis e Capão têm hostels e pousadas para todos os orçamentos; luxo restrito a poucos hotéis boutique (Canto das Águas, Vila Serrano).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.panrotas.com.br/aviacao/novas-rotas/2025/01/voo-da-azul-que-liga-salvador-ao-municipio-de-lencois-ba-e-inaugurado_213268.html",
+          "titulo": "Voo da Azul que liga Salvador ao município de Lençóis (BA) é inaugurado - Panrotas (09/01/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ônibus de 6h30–8h desde Salvador; aeroporto de Lençóis só com 2 voos semanais da Azul (desde jan/2025); estradas locais esburacadas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas são o principal atrativo: Fumaça (12 km), Vale do Pati (3–7 dias), Pai Inácio, Mosquito; guia recomendado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Chapada_Diamantina_National_Park",
+          "titulo": "Chapada Diamantina National Park - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Flutuação (snorkel) no Poço Azul e na Pratinha/Gruta Azul é passeio comum de agência; Poço Encantado proíbe nado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de canoa no pantanal do Marimbus com moradores do Remanso; atividade secundária.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Escalada e rapel oferecidos por agências de Lençóis com guia e equipamento; trilhas longas e exigentes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não destacam vida noturna; Lençóis tem restaurantes variados e festas sazonais (São João, Festival de Lençóis).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destino tradicional de mochileiros: hostels a partir de R$ 50, passeios em grupo de agências; trilhas difíceis exigem guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.scottdunn.com/brazil/hotels/hotel-canto-das-aguas",
+          "titulo": "Hotel Canto das Águas - Scott Dunn (Boutique Luxury)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas de charme e hotéis boutique em Lençóis e no Capão, com isolamento e vistas da Chapada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://apublica.org/2025/06/resgates-em-trilhas-acidentes-de-turistas-na-chapada-diamantina/",
+          "titulo": "Resgates em trilhas: acidentes de turistas na Chapada Diamantina - Agência Pública (jun/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há atrativos fáceis (Pai Inácio, Mosquito, poços), mas trilhas principais são longas e íngremes, com acidentes relatados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trekkings em grupo (Vale do Pati, Fumaça) e camping organizados por hostels funcionam bem para grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta temporada de dezembro a fevereiro (cachoeiras cheias); junho tem pico pontual no São João em Lençóis.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2022–25: pousada simples R$ 160/noite p/2 (R$ 80) + alimentação R$ 70 + passeio em grupo de agência R$ 150. Sem o passeio (issue #67): 300 − 150 = 150.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2022–25: pousada simples R$ 250/noite p/2 (R$ 125) + alimentação R$ 80 + passeio em grupo R$ 175. Sem o passeio (issue #67): 380 − 175 = 205.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025: pousada média R$ 300/noite p/2 (R$ 150) + alimentação R$ 120 + passeio guiado R$ 250. Sem o passeio (issue #67): 520 − 250 = 270.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025: pousada média R$ 420/noite p/2 (R$ 210) + alimentação R$ 130 + passeio guiado R$ 280. Sem o passeio (issue #67): 620 − 280 = 340.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 560,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com/hotels/lencois/Canto-Das-Aguas.mhd181292.ksp",
+          "titulo": "Canto das Águas, Lençóis - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2025: hotel boutique (Canto das Águas ~US$ 131 ≈ R$ 720/noite) p/2 (R$ 360) + alimentação R$ 200 + guia privado R$ 300. Sem o passeio (issue #67): 860 − 300 = 560.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 720,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com/hotels/lencois/Canto-Das-Aguas.mhd181292.ksp",
+          "titulo": "Canto das Águas, Lençóis - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2025: hotel boutique R$ 1.000/noite p/2 (R$ 500) + alimentação R$ 220 + guia privado/excursão R$ 350. Sem o passeio (issue #67): 1070 − 350 = 720.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        133.1,
+        93.9,
+        164.3,
+        113.6,
+        62.5,
+        55.7,
+        41.5,
+        40.4,
+        26.4,
+        75.5,
+        135.0,
+        115.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83242 LENÇOIS-BA (alt. 438.09 m), a 0.6 km das coordenadas do destino. Anual 1058 mm; Open-Meteo 2015–2024 = 1112 mm (+5%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/lencois",
+          "titulo": "Quanto custa viajar para Lençóis - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is",
+          "titulo": "Lençóis - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/planejar-viagem-chapada-diamantina/",
+          "titulo": "Chapada Diamantina: roteiro de 7 dias, como ir, melhor época e mais - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio guiado de R$ 250 sem dizer qual atrativo ou operador; não é preço observado de serviço nomeado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Região do Parque Nacional da Chapada Diamantina. Base: Lençóis-BA. Municípios: Andaraí, Ibicoara, Itaetê, Lençóis, Mucugê, Palmeiras, conforme o Cadastro Nacional de Unidades de Conservação (MMA/CNUC, https://cnuc-backend.mma.gov.br/api/v1/report/uc/137, acesso 2026-11-13); a Wikipédia pt cita só 5 (sem Itaetê). Raio de 25 km em torno de Lençóis cobre Lençóis e o Vale do Capão. Coordenadas: Wikidata Q1762223 (P625)."
+}

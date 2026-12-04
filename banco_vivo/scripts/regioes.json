@@ -1,0 +1,73 @@
+{
+  "_sobre": "Configuração (não é dado) dos destinos que não coincidem com um município inteiro. Lida por montar_fila.py, criar_destinos.py, ibge.py e osm.py. 'coord_wikidata' = item do Wikidata cujas coordenadas (P625) representam o destino; se ausente, usa-se a sede do município base. 'osm' = como contar no OpenStreetMap: {'modo': 'municipio'} (área IBGE:GEOCODIGO do município base), {'modo': 'raio', 'km': N} (em torno das coordenadas) ou {'modo': 'relacao', 'id': N} (área de uma relação OSM, ex.: o polígono de uma ilha; id obtido do Wikidata P402). 'engloba' = municípios da lista do MTur que ficam cobertos por este destino e saem da fila como 'descartado'.",
+  "CE-jericoacoara": {
+    "nome": "Jericoacoara", "uf": "CE", "tipo_destino": "regiao",
+    "municipio_base_ibge": "2307254", "municipios_ibge": ["2307254"],
+    "coord_wikidata": "Q10352810",
+    "osm": {"modo": "municipio"},
+    "engloba": ["2307254"],
+    "observacao": "Vila de Jericoacoara, no município de Jijoca de Jericoacoara (IBGE 2307254). O Parque Nacional de Jericoacoara também ocupa partes de Cruz e Camocim. Coordenadas: item Wikidata Q10352810 (praia/vila)."
+  },
+  "PE-fernando-de-noronha": {
+    "nome": "Fernando de Noronha", "uf": "PE", "tipo_destino": "municipio",
+    "municipio_base_ibge": "2605459", "municipios_ibge": ["2605459"],
+    "osm": {"modo": "municipio"},
+    "engloba": ["2605459"],
+    "observacao": "Distrito estadual de Pernambuco com código IBGE próprio (2605459), confirmado na API de localidades do IBGE e no Mapa do Turismo."
+  },
+  "DF-brasilia": {
+    "nome": "Brasília", "uf": "DF", "tipo_destino": "municipio",
+    "municipio_base_ibge": "5300108", "municipios_ibge": ["5300108"],
+    "osm": {"modo": "relacao", "id": 421151, "descricao": "Distrito Federal, admin_level 4, IBGE:GEOCODIGO=53"},
+    "engloba": ["5300108"],
+    "observacao": "O DF não se divide em municípios: o IBGE trata Brasília (5300108) como o DF inteiro. No OSM não há relação com IBGE:GEOCODIGO=5300108 (coleta-02 deu 0 e 0); a contagem usa a relação do DF (421151). Dados oficiais são do DF inteiro (inclui as regiões administrativas fora do Plano Piloto)."
+  },
+  "PE-porto-de-galinhas": {
+    "nome": "Porto de Galinhas", "uf": "PE", "tipo_destino": "regiao",
+    "municipio_base_ibge": "2607208", "municipios_ibge": ["2607208"],
+    "coord_wikidata": "Q10351915",
+    "osm": {"modo": "municipio"},
+    "engloba": ["2607208"],
+    "observacao": "Distrito/praia do município de Ipojuca (IBGE 2607208). Dados oficiais e contagens do OSM referem-se ao município inteiro (que inclui Muro Alto, Cupe, Maracaípe e o Complexo de Suape)."
+  },
+  "BA-chapada-diamantina": {
+    "nome": "Chapada Diamantina", "uf": "BA", "tipo_destino": "regiao",
+    "municipio_base_ibge": "2919306",
+    "municipios_ibge": ["2919306", "2923506", "2921906", "2901304", "2912202", "2915007"],
+    "osm": {"modo": "raio", "km": 25},
+    "engloba": ["2919306", "2923506", "2921906", "2901304", "2912202", "2915007"],
+    "observacao": "Região do Parque Nacional da Chapada Diamantina. Base: Lençóis-BA. Municípios: Andaraí, Ibicoara, Itaetê, Lençóis, Mucugê, Palmeiras, conforme o Cadastro Nacional de Unidades de Conservação (MMA/CNUC, https://cnuc-backend.mma.gov.br/api/v1/report/uc/137, acesso 2026-11-13); a Wikipédia pt cita só 5 (sem Itaetê). Raio de 25 km em torno de Lençóis cobre Lençóis e o Vale do Capão."
+  },
+  "GO-chapada-dos-veadeiros": {
+    "nome": "Chapada dos Veadeiros", "uf": "GO", "tipo_destino": "regiao",
+    "municipio_base_ibge": "5200605",
+    "municipios_ibge": ["5200605", "5205307", "5214903", "5220009", "5221080"],
+    "osm": {"modo": "raio", "km": 40},
+    "engloba": ["5200605", "5205307", "5214903", "5220009", "5221080"],
+    "observacao": "Região do Parque Nacional da Chapada dos Veadeiros. Base: Alto Paraíso de Goiás. Municípios do parque segundo o Decreto de 5/6/2017, art. 1º: Alto Paraíso de Goiás, Cavalcante, Nova Roma, Teresina de Goiás e São João d'Aliança (Colinas do Sul só aparece na descrição do limite; a Wikipédia o lista com 0,02% da área). Raio de 40 km em torno de Alto Paraíso inclui a vila de São Jorge."
+  },
+  "MA-lencois-maranhenses": {
+    "nome": "Lençóis Maranhenses", "uf": "MA", "tipo_destino": "regiao",
+    "municipio_base_ibge": "2101707",
+    "municipios_ibge": ["2101707", "2109403", "2110278"],
+    "osm": {"modo": "raio", "km": 35},
+    "engloba": ["2101707", "2109403", "2110278"],
+    "observacao": "Região do Parque Nacional dos Lençóis Maranhenses. Base: Barreirinhas-MA. Municípios: Barreirinhas, Primeira Cruz, Santo Amaro do Maranhão. Raio de 35 km em torno de Barreirinhas inclui Atins e Caburé; não inclui a sede de Santo Amaro."
+  },
+  "RJ-ilha-grande": {
+    "nome": "Ilha Grande", "uf": "RJ", "tipo_destino": "regiao",
+    "municipio_base_ibge": "3300100", "municipios_ibge": ["3300100"],
+    "coord_wikidata": "Q2524661",
+    "osm": {"modo": "relacao", "id": 3766465, "descricao": "ilha Ilha Grande, place=island, wikidata Q1369095"},
+    "engloba": [],
+    "observacao": "Ilha do município de Angra dos Reis (IBGE 3300100), distrito de Abraão. Coordenadas: Vila do Abraão (Wikidata Q2524661). Dados oficiais (população, homicídios) são do município de Angra dos Reis inteiro. Angra dos Reis continua na fila como destino separado (continente e baía)."
+  },
+  "MG-monte-verde": {
+    "nome": "Monte Verde", "uf": "MG", "tipo_destino": "regiao",
+    "municipio_base_ibge": "3110509", "municipios_ibge": ["3110509"],
+    "coord_wikidata": "Q10332047",
+    "osm": {"modo": "raio", "km": 6},
+    "engloba": ["3110509"],
+    "observacao": "Distrito de Camanducaia-MG (IBGE distrito 311050910, confirmado na API de localidades). Dados oficiais são do município de Camanducaia inteiro. Contagem do OSM num raio de 6 km da vila (a sede de Camanducaia fica fora)."
+  }
+}

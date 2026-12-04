@@ -1,0 +1,700 @@
+{
+  "id": "RJ-itaguai",
+  "nome": "Itaguaí",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3302007",
+  "municipios_ibge": [
+    "3302007"
+  ],
+  "coordenadas": {
+    "lat": -22.85194,
+    "lon": -43.775
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 124040,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3302007.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        206.2,
+        243.2,
+        208.7,
+        97.2,
+        61.6,
+        39.5,
+        30.2,
+        55.3,
+        68.2,
+        110.7,
+        178.0,
+        161.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.85194&longitude=-43.775&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.85194, -43.775 (célula com elevação 21.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        26.2,
+        25.6,
+        23.7,
+        21.6,
+        20.6,
+        20.3,
+        20.8,
+        23.0,
+        23.7,
+        23.8,
+        25.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.85194&longitude=-43.775&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.85194, -43.775 (célula com elevação 21.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 44.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Jacarepaguá - Roberto Marinho (SBJR, Rio De Janeiro-Rio de Janeiro), 636 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.85194, -43.775.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 35.95,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 42 homicídios registrados (SIM) / 116841 hab. (IBGE) = 35.95 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 36.58,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 142 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias da Ilha da Madeira, Coroa Grande e Ilha dos Martins, na Baía de Sepetiba, visitadas no verão; Wikipédia diz que o potencial é menor que o da Costa Verde.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serra da Calçada e Mirante do Imperador, com trilhas, e parte do Parque Estadual Cunhambebe; secundário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras dos rios Mazomba, Itinguçu e Itimirim, Parque Estadual Cunhambebe e parte da Restinga da Marambaia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Construções do séc. XVIII, antiga estação ferroviária (hoje biblioteca) e Expo Itaguaí em julho; o Porto de Itaguaí é industrial.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Baía de Sepetiba, ilhas e cachoeiras de interesse local; Wikipédia ressalta menor potencial turístico que o do litoral vizinho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikipédia diz que a criminalidade ainda é um problema (22 homicídios em 2025, ISP-RJ); Wikivoyage sem alerta. Taxa de 2022 (35,95/100 mil) é à parte.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis de negócios (Tulip Inn, It Grande, Promenade Fusion R$ 369) e pousadas simples a partir de R$ 63; sem luxo; média 4 estrelas R$ 426.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-101 (Rio-Santos) e Arco Metropolitano ligam ao Rio; ônibus da Central do Brasil; voos pelo Galeão ou Santos Dumont (Rio, fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas na Serra da Calçada e ao Mirante do Imperador e caminhadas até cachoeiras; Wikipédia recomenda guias experientes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Apenas banho em cachoeiras e praias da baía; nenhum snorkel ou mergulho citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Táxis-barco para a Ilha dos Martins (no município) e Itacuruçá (só a parte leste é de Itaguaí).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade de rapel, tirolesa ou rafting citada; só trilhas e cachoeiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Blocos de rua no Carnaval, shows diários na Expo Itaguaí e sítios de lazer; sem bares ou casas noturnas citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativos dispersos, voltados a moradores e fim de semana; hospedagem de negócios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia e cachoeiras possíveis, mas poucas pousadas de charme (Pousada Pedra de Guaratiba, R$ 277, fica fora do município).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sítios de lazer (Jonosake, Bumerangue) recebem mais de 10 mil pessoas por dia de out a dez; praias e Expo Itaguaí.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sítios de lazer, Expo Itaguaí com shows e blocos de Carnaval atraem grupos, sobretudo de moradores do Grande Rio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itaguaí",
+          "titulo": "Itaguaí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias visitadas sobretudo no verão e sítios de lazer lotados de out a dez (Wikipédia); momondo aponta dezembro como o mês mais caro (R$ 389).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 161,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada e Alojamento do Engenho de Itaguaí R$ 127/2 pessoas + comida QCV Rio R$ 97 (proxy) + passeio R$ 0 (praia/cachoeira sem ingresso); preço de lista; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 184,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada e Alojamento do Engenho de Itaguaí R$ 127 × 1,37 (dezembro, +37% segundo momondo)/2 pessoas + comida QCV Rio R$ 97 (proxy) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 269,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "It Grande Hotel R$ 260/Tulip Inn R$ 266 (média R$ 263)/2 pessoas + comida QCV Rio R$ 137 (proxy) + passeio R$ 0 (praia/cachoeira sem ingresso); preço de lista; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 317,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "It Grande Hotel R$ 260/Tulip Inn R$ 266 (média R$ 263) × 1,37 (dezembro, +37% segundo momondo)/2 pessoas + comida QCV Rio R$ 137 (proxy) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 358,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local: Promenade Fusion R$ 369 (não é luxo)/2 pessoas + comida QCV Rio R$ 174 (proxy) + passeio R$ 0 (praia/cachoeira sem ingresso); preço de lista; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 427,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local: Promenade Fusion R$ 369 (não é luxo) × 1,37 (dezembro, +37% segundo momondo)/2 pessoas + comida QCV Rio R$ 174 (proxy) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3302007. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3302007. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itaguai",
+          "titulo": "Hotéis em Itaguaí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro/alimentacao",
+          "titulo": "Alimentação no Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia e cachoeira sem ingresso; passeio R$ 0 (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q730437 (P625)."
+}

@@ -1,0 +1,864 @@
+{
+  "id": "RJ-cabo-frio",
+  "nome": "Cabo Frio",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3300704",
+  "municipios_ibge": [
+    "3300704"
+  ],
+  "coordenadas": {
+    "lat": -22.87889,
+    "lon": -42.01889
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 236772,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3300704.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 3300704 na categorização vigente (classes nominais adotadas em 2025); região turística: COSTA DO SOL.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        101.2,
+        109.5,
+        107.7,
+        58.0,
+        81.9,
+        34.0,
+        24.0,
+        47.1,
+        53.7,
+        76.5,
+        133.6,
+        113.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.87889&longitude=-42.01889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.87889, -42.01889 (célula com elevação 2.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.3,
+        26.3,
+        26.1,
+        24.7,
+        22.9,
+        22.0,
+        21.5,
+        21.5,
+        22.7,
+        23.5,
+        23.9,
+        25.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.87889&longitude=-42.01889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.87889, -42.01889 (célula com elevação 2.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 7.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cabo Frio (SBCB, Cabo Frio-Rio de Janeiro), 77 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.87889, -42.01889.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 31.96,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 71 homicídios registrados (SIM) / 222161 hab. (IBGE) = 31.96 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 34.66,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 238 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 59,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3300704. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 82,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3300704. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cabo_Frio",
+          "titulo": "Cabo Frio – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cerca de 14 praias são o atrativo principal: Praia do Forte (7 km, central), Peró (Bandeira Azul), Conchas, Dunas, Foguete.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Litoral baixo da Região dos Lagos com dunas e morros costeiros (Morro do Vigia); sem serra.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Dunas (Duna Mãe, Lençóis do Peró), Canal do Itajuru, Ilha do Japonês e Ilha dos Papagaios; paisagem natural relevante, mas cidade grande e urbanizada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cabo_Frio",
+          "titulo": "Cabo Frio – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade de ~200 mil hab. com Forte São Mateus (séc. XVII), bairro histórico da Passagem, igrejas coloniais e Rua dos Biquínis (150+ lojas).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Entre destaque regional e nacional: praias de areia branca e água clara (Conchas, Peró com Bandeira Azul) muito conhecidas no Sudeste; sem reconhecimento internacional amplo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.em.com.br/turismo/2026/04/7401967-perigos-no-mar-de-cabo-frio-por-que-a-regiao-exige-atencao-extra.html",
+          "titulo": "Perigos no mar de Cabo Frio – Estado de Minas (abr/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.band.com.br/bandnews-fm/rio-de-janeiro/noticias/aumento-da-violencia-causa-medo-em-turistas-e-moradores-de-cabo-frio-e-buzios-16656160",
+          "titulo": "Aumento da violência causa medo em turistas e moradores de Cabo Frio e Búzios – BandNews FM",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Reportagem (abr/2026) alerta para correntes de retorno e afogamentos na Praia do Forte; outra relata medo de violência (furtos a casas); praias superlotadas em feriados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio – Viciada em Viajar (preços de baixa temporada 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boa oferta de hotéis e pousadas na Praia do Forte, Passagem e Peró (R$ 260–670 por casal); sem 5 estrelas nem resorts; topo são pousadas boutique.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "156 km do Rio (2h30 pela Via Lagos, pedágio), ônibus 1001; aeroporto próprio com poucos voos (Azul via Confins); feriados com engarrafamentos longos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas curtas: Morro do Vigia, Farol da Lajinha (~2,6 km), Praia Brava, Duna Mãe e Lençóis do Peró (guia recomendado).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cabo_Frio",
+          "titulo": "Cabo Frio – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Snorkel na Ilha dos Papagaios (catamarã) e mergulho no Peró; passeio com mergulho a partir de R$ 280; o polo de mergulho (Arraial) fica fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.decolar.com/atracoes-turisticas/cfb/atracoes-cabo+frio",
+          "titulo": "Passeios em Cabo Frio – Decolar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios pelo Canal do Itajuru (escuna, traineira), catamarã à Ilha dos Papagaios e travessia à Ilha do Japonês; barco ~R$ 125 (2026).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Kitesurf e windsurf na Praia do Foguete, surfe na Praia das Dunas, sandboard nas dunas do Peró (~R$ 150) e paramotor sobre o mar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio – Viciada em Viajar (preços de baixa temporada 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bairro da Passagem com bares e música ao vivo, orla da Praia do Forte com bares e jovens, feira noturna; mais animada que Arraial, menos que Búzios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guia cita hostel na Praia do Forte para mochileiros; poucas indicações específicas para viajante solo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio – Viciada em Viajar (preços de baixa temporada 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas charmosas na Passagem à beira do canal, pôr do sol na Duna Mãe; guias indicam praias mais vazias para casais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trecho sem ondas da Praia do Forte (Lido) e Praia das Conchas indicados para crianças; Peró citado como tranquilo para famílias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Dunas, sandboard, kite, passeios de barco com bar e vida noturna na orla e na Passagem; guias citam aventureiros e jovens.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta no verão (dez–mar) com preços maiores no Réveillon, Carnaval e feriados; Carnaval com até 7 h de estrada a partir do Rio.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio – Viciada em Viajar (preços de baixa temporada 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel Marlen (Praia do Forte) ~R$ 260/noite p/ 2 (R$ 130) + alimentação R$ 75 (café ~R$ 12, almoço ~R$ 30, jantar ~R$ 33) + passeio de barco R$ 125; preços 2021–2026 Sem o passeio (issue #67): 330 − 125 = 205.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada simples (On Shore, Dunas, a partir de R$ 380) R$ 380/noite p/ 2 (R$ 190) + alimentação R$ 85 + passeio de barco R$ 125; preços 2025–2026; alta aproximada Sem o passeio (issue #67): 400 − 125 = 275.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 330,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada Cambucá (Praia do Forte, a partir de R$ 420) R$ 420/noite p/ 2 (R$ 210) + alimentação R$ 120 (refeições à la carte) + passeio de barco R$ 125; preços 2025–2026 Sem o passeio (issue #67): 455 − 125 = 330.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio – Viciada em Viajar (preços de baixa temporada 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Paradiso Peró Praia Hotel (Peró, R$ 520–671 conforme a fonte) R$ 600/noite p/ 2 (R$ 300) + alimentação R$ 140 + passeio de barco R$ 125; preços 2021–2026 Sem o passeio (issue #67): 565 − 125 = 440.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 526,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viciadaemviajar.com/o-que-fazer-em-cabo-frio-25-pontos-turisticos-para-seu-roteiro",
+          "titulo": "O que fazer em Cabo Frio: 25 pontos turísticos – Viciada em Viajar (atualizado set/2026; preços de 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.decolar.com/atracoes-turisticas/cfb/atracoes-cabo+frio",
+          "titulo": "Passeios em Cabo Frio – Decolar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Recanto da Passagem Boutique Hotel (Passagem, a partir de R$ 650) R$ 650/noite p/ 2 (R$ 325) + alimentação R$ 200 (prato de camarão ~R$ 85 em 2021, atualizado) + catamarã R$ 169; preços 2021–2026 Sem o passeio (issue #67): 695 − 169 = 526.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 536,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio – Viciada em Viajar (preços de baixa temporada 2021)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.decolar.com/atracoes-turisticas/cfb/atracoes-cabo+frio",
+          "titulo": "Passeios em Cabo Frio – Decolar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Paradiso Peró (topo citado R$ 671) R$ 671/noite p/ 2 (R$ 336) + alimentação R$ 200 + catamarã R$ 169; preços 2021–2026; sem fonte de luxo em alta temporada Sem o passeio (issue #67): 705 − 169 = 536.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        103.6,
+        61.0,
+        109.4,
+        65.3,
+        74.8,
+        40.6,
+        52.8,
+        35.5,
+        62.0,
+        64.6,
+        112.1,
+        111.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83114 IGUABA GRANDE-RJ (alt. 5.6 m), a 17.4 km das coordenadas do destino. Anual 893 mm; Open-Meteo 2015–2024 = 941 mm (+5%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 125,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-cabo-frio/",
+          "titulo": "Onde ficar em Cabo Frio em 2026 – Quero Viajar Mais (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cabo-frio",
+          "titulo": "Cabo Frio – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-cabo-frio/",
+          "titulo": "O que fazer em Cabo Frio – Viaja que Passa (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de barco, R$ 125 por pessoa (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q735025 (P625)."
+}

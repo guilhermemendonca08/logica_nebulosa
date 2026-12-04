@@ -1,0 +1,637 @@
+{
+ "id": "CE-aquiraz",
+ "sessao": "coleta-03",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://beachpark.com.br/en/blog/veja-o-que-fazer-em-aquiraz-alem-do-aqua-park/",
+     "titulo": "Veja o que fazer em Aquiraz além do parque aquático – blog Beach Park",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas (localidade representada) e ~36 km de litoral com Prainha, Iguape, Presídio e Japão; praia é o motivo central da visita, junto ao Beach Park.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Município litorâneo plano; nenhuma fonte cita serra ou montanha como atrativo.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://beachpark.com.br/en/blog/veja-o-que-fazer-em-aquiraz-alem-do-aqua-park/",
+     "titulo": "Veja o que fazer em Aquiraz além do parque aquático – blog Beach Park",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Dunas móveis da Prainha e Iguape, Lagoa do Catu, falésias e a Reserva Extrativista do Batoque com lagoas e trilhas; secundários frente ao parque e às praias.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikivoyage (en)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Primeira capital do Ceará (até 1726): Igreja Matriz do séc. XVIII, Museu Sacro com 600+ peças e Casa do Capitão-mor; visita curta, secundária.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://beachpark.com.br/en/blog/veja-o-que-fazer-em-aquiraz-alem-do-aqua-park/",
+     "titulo": "Veja o que fazer em Aquiraz além do parque aquático – blog Beach Park",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Destaque regional: falésias coloridas da Prainha, dunas e coqueirais; nenhuma fonte cita reconhecimento nacional ou internacional das paisagens.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/seguranca/casal-e-assaltado-durante-ensaio-de-casamento-no-porto-das-dunas-prejuizo-chega-a-r-30-mil-1.3037088",
+     "titulo": "Casal é assaltado durante ensaio de casamento no Porto das Dunas – Diário do Nordeste",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/seguranca/policia-civil-investiga-sequestro-relampago-no-porto-das-dunas-durante-o-carnaval-1.3338867",
+     "titulo": "Polícia Civil investiga sequestro-relâmpago no Porto das Dunas durante o Carnaval – Diário do Nordeste",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/seguranca/proprietarios-de-casas-na-praia-do-presidio-denunciam-furtos-e-assaltos-armados-1.3158150",
+     "titulo": "Proprietários de casas na Praia do Presídio denunciam furtos e assaltos armados – Diário do Nordeste (10/11/2021)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Assaltos a visitantes no Porto das Dunas (ensaio fotográfico; sequestro-relâmpago no Carnaval 2023) e invasões de casas no Presídio (2021); área dos resorts descrita como vigiada.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/melhores-resorts-ceara.html",
+     "titulo": "Melhores resorts do Ceará – Melhores Destinos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Segundo maior parque hoteleiro do Ceará (Setur): resorts Beach Park (4), Carmel Charme e Aquaville, além de pousadas e flats a partir de ~R$ 120.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/beach-park-aquiraz-ce/",
+     "titulo": "Beach Park in Aquiraz – bahia.ws (2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas a ~25–30 km do aeroporto internacional de Fortaleza (outro município) pela CE-025; apps, táxi, transfer e ônibus intermunicipal.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://beachpark.com.br/en/blog/veja-o-que-fazer-em-aquiraz-alem-do-aqua-park/",
+     "titulo": "Veja o que fazer em Aquiraz além do parque aquático – blog Beach Park",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Só a Resex do Batoque é citada com trilhas, em descrição genérica; nenhuma trilha estruturada ou operadora encontrada.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Só flutuação: Praia do Japão forma piscinas naturais na maré baixa; nenhum mergulho com cilindro encontrado.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aquiraz",
+     "titulo": "Aquiraz – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Passeios de jangada/balsa nos rios e lagoas do Iguape (bahia.ws) e regata Navegarte (evento); sem preço nem operadora regular.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.radical": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/beach-park-aquiraz-ce/",
+     "titulo": "Beach Park in Aquiraz – bahia.ws (2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://se.kiteforum.com/kitesurf/spot/barra_do_iguape",
+     "titulo": "Barra do Iguape – kiteforum (spot de kitesurf)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://beachpark.com.br/en/blog/veja-o-que-fazer-em-aquiraz-alem-do-aqua-park/",
+     "titulo": "Veja o que fazer em Aquiraz além do parque aquático – blog Beach Park",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Toboáguas do Beach Park (Insano), buggy nas dunas do Iguape/Prainha, surfe no Porto das Dunas e spot de kite na Barra do Iguape; kite forte fica em Cumbuco/Cauípe.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas é movimentado de dia e residencial à noite; vida noturna está em Fortaleza (fora do município, ~30 km).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Perfil de resorts e casas de temporada; carro alugado é o meio mais prático; pousadas baratas existem, mas pouca oferta voltada a viajante solo.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/carmel-charme-resort",
+     "titulo": "Carmel Charme Resort – Melhores Destinos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Carmel Charme Resort (charme, beira-mar) e Carnaúba Hotel Boutique na Prainha; funciona bem, embora o perfil dominante seja família.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.familia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/beach-park-aquiraz-ce/",
+     "titulo": "Beach Park in Aquiraz – bahia.ws (2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/melhores-resorts-ceara.html",
+     "titulo": "Melhores resorts do Ceará – Melhores Destinos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Beach Park, maior parque aquático do Nordeste, com áreas infantis e resorts integrados; hotéis voltados a família (Atlantic Palace Family Inn).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/beach-park-aquiraz-ce/",
+     "titulo": "Beach Park in Aquiraz – bahia.ws (2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Beach Park e casas de temporada para grupos; pouca vida noturna local, mas Fortaleza fica a ~30 km.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/beach-park-aquiraz-ce/",
+     "titulo": "Beach Park in Aquiraz – bahia.ws (2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://blogdoevandomoreira.com/ceara-registra-media-de-84-na-ocupacao-hoteleira/",
+     "titulo": "Ceará registra média de 84% na ocupação hoteleira – Blog do Evando Moreira (16/07/2024, dados da Setur)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "momondo: fevereiro é o mês mais caro (R$ 1.178/noite) e agosto o mais barato; Setur: 84% de ocupação em julho/2024 (alta estação), com procura no Porto das Dunas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 410,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/beach-park.html",
+     "titulo": "Beach Park: guia e ingressos – Melhores Destinos (mar/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/cupom-beach-park.html",
+     "titulo": "Cupom Beach Park – Melhores Destinos (jul/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas, 2026: flat/pousada R$ 180/2 (R$ 90; momondo R$ 176–182) + comida R$ 90 (QCV Fortaleza, proxy) + ingresso Beach Park online R$ 230.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 575,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/beach-park.html",
+     "titulo": "Beach Park: guia e ingressos – Melhores Destinos (mar/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/cupom-beach-park.html",
+     "titulo": "Cupom Beach Park – Melhores Destinos (jul/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas, 2026: pousada ~R$ 300/2 (R$ 150; alta estimada) + comida R$ 100 (proxy Fortaleza) + Beach Park na bilheteria R$ 325 (jul/2026).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 695,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/beach-park.html",
+     "titulo": "Beach Park: guia e ingressos – Melhores Destinos (mar/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/cupom-beach-park.html",
+     "titulo": "Cupom Beach Park – Melhores Destinos (jul/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-aquiraz/",
+     "titulo": "Onde ficar em Aquiraz 2026: melhores praias e hotéis – Quero Viajar Mais",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas, 2026: Beach Park Resort Oceani R$ 650/2 (R$ 325; momondo R$ 634, QVM R$ 690) + comida R$ 140 (proxy) + Beach Park R$ 230.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 1025,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/beach-park.html",
+     "titulo": "Beach Park: guia e ingressos – Melhores Destinos (mar/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/cupom-beach-park.html",
+     "titulo": "Cupom Beach Park – Melhores Destinos (jul/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/melhores-resorts-ceara.html",
+     "titulo": "Melhores resorts do Ceará – Melhores Destinos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas, 2026: Oceani ~R$ 1.100/2 (R$ 550; a partir de R$ 895 no MD, alta estimada) + comida R$ 150 + Beach Park R$ 325.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1130,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/melhores-resorts-ceara.html",
+     "titulo": "Melhores resorts do Ceará – Melhores Destinos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/carmel-charme-resort",
+     "titulo": "Carmel Charme Resort – Melhores Destinos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/beach-park.html",
+     "titulo": "Beach Park: guia e ingressos – Melhores Destinos (mar/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Porto das Dunas/Presídio, 2026: Wellness Beach Park ou Carmel Charme ~R$ 1.300/2 (R$ 650; MD a partir de R$ 1.200–1.300) + comida R$ 250 + Beach Park R$ 230.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1705,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/melhores-resorts-ceara.html",
+     "titulo": "Melhores resorts do Ceará – Melhores Destinos",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aquiraz",
+     "titulo": "Hotéis em Aquiraz – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/cupom-beach-park.html",
+     "titulo": "Cupom Beach Park – Melhores Destinos (jul/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Carmel Charme ~R$ 2.200/2 (R$ 1.100; QCV nov/2025, MD R$ 2.100; momondo 5* média R$ 2.557) + comida R$ 280 + Beach Park R$ 325; preços 2025–2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa municipal de visitação por pessoa encontrada para Aquiraz; acesso à praia do Porto das Dunas é gratuito (bahia.ws).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  }
+ },
+ "notas": "Localidade representada: Porto das Dunas (Beach Park e resorts), que concentra a hotelaria e a demanda; Prainha, Iguape, Presídio e Japão entram nas notas de natureza e atividades. Custos econômicos e moderados = Porto das Dunas; luxo = Beach Park Wellness/Carmel Charme (Presídio/Porto das Dunas). O passeio médio é o ingresso do Beach Park (R$ 230 online, mar/2026; R$ 325 na bilheteria, jul/2026), principal atrativo pago; sem preço público para buggy ou jangada. Alimentação sem fonte local: proxy QCV Fortaleza (R$ 92–163/dia somando faixas), provavelmente subestima a área dos resorts. momondo: médias por estrela incoerentes (2* e 3* = R$ 380; 5* = R$ 2.557) e razão fev/ago de ~9x; uso só como apoio. Melhores Destinos lista o Dom Pedro Laguna como 'Cumbuco', mas ele fica na Aquiraz Riviera (não usado em nenhum dos dois). Segurança: sequestro-relâmpago no Porto das Dunas no Carnaval de 2023; assalto no ensaio fotográfico sem data no trecho lido. Relato de fórum de 2013 orientando não se afastar dos hotéis (antigo, não usado). Fortaleza é outro destino do banco: vida noturna e aeroporto contam como fora do município. revistaoeste.com e monitordomercado.com.br apareceram nas buscas e não foram acessados (bloqueio conhecido). Nenhuma instrução embutida encontrada. coleta-03: fontes do O Povo retiradas (aviso de vedação de uso por IA); registros refeitos: temporada.meses_alta. Substituto: Blog do Evando Moreira (16/07/2024), com o mesmo levantamento da Setur."
+}

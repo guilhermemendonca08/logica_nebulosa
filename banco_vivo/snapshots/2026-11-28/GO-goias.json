@@ -1,0 +1,994 @@
+{
+  "id": "GO-goias",
+  "nome": "Goiás",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5208905",
+  "municipios_ibge": [
+    "5208905"
+  ],
+  "coordenadas": {
+    "lat": -15.93389,
+    "lon": -50.14
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 24113,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5208905.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5208905 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística do Ouro.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 125.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Santa Genoveva (SBGO, Goiânia-Goiás), 13036 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.93389, -50.14.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 12.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 24071 hab. (IBGE) = 12.46 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 18.96,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 13 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        215.9,
+        188.5,
+        137.4,
+        59.2,
+        8.5,
+        0.2,
+        0.3,
+        2.3,
+        9.4,
+        85.9,
+        153.0,
+        187.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.93389&longitude=-50.14&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.93389, -50.14 (célula com elevação 490.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.3,
+        25.3,
+        25.3,
+        25.6,
+        24.7,
+        24.0,
+        24.1,
+        26.5,
+        29.0,
+        28.2,
+        26.0,
+        25.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.93389&longitude=-50.14&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.93389, -50.14 (célula com elevação 490.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        329.7,
+        262.4,
+        239.2,
+        100.8,
+        21.3,
+        11.6,
+        2.8,
+        8.1,
+        40.4,
+        127.5,
+        242.1,
+        322.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83374 GOIAS-GO (alt. 508.68 m), a 0.7 km das coordenadas do destino. Anual 1709 mm; Open-Meteo 2015–2024 = 1048 mm (-39%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 19,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5208905. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 41,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5208905. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goiás_(município)",
+          "titulo": "Goiás (município) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município do interior, no cerrado; só banhos de rio e cachoeira (Rio Vermelho, Andorinhas), sem praia.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.serra": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goiás_(município)",
+          "titulo": "Goiás (município) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/parque-estadual-serra-dourada-goias-2/",
+          "titulo": "Serra Dourada: o paraíso escondido a 40 km da Cidade de Goiás – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/parquesdegoias/parque-apa-e-unidade/serra-dourada-pesd/",
+          "titulo": "Parque Estadual da Serra Dourada (PESD) – Governo de Goiás",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cidade ao pé da Serra Dourada (APA no município); o parque estadual abrange Goiás, mas o acesso usual é por Mossâmedes, a ~40 km.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/parquesdegoias/parque-apa-e-unidade/serra-dourada-pesd/",
+          "titulo": "Parque Estadual da Serra Dourada (PESD) – Governo de Goiás",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cachoeira das Andorinhas (~6 km, trilha ~1,5 km), Rio Vermelho, cerrado e Serra Dourada; natureza é complemento ao centro histórico.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.cidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goiás_(município)",
+          "titulo": "Goiás (município) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Principal atrativo: centro histórico Patrimônio Mundial (2001), Casa de Cora Coralina, Museu das Bandeiras, igrejas barrocas e Procissão do Fogaréu.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goiás_(município)",
+          "titulo": "Goiás (município) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://tribunadoplanalto.com.br/governo-de-goias-critica-abandono-de-igreja-historica-iphan-e-ibram-rebatem-e-esclarecem-responsabilidades/",
+          "titulo": "Governo de Goiás critica abandono de igreja histórica; Iphan e Ibram rebatem – Tribuna do Planalto (2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Patrimônio Mundial cultural (âncora 8): ~90% da arquitetura original preservada; degradação pontual citada (Igreja da Boa Morte, cupins e rachaduras, 2025).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Wikivoyage chama a cidade de bastante segura, pedindo só cautelas comuns (bancos, estacionar, objetos de valor); nenhuma reportagem de crime contra turistas encontrada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousadas e chalés pequenos (R$ 150–400 em 2024); topo é o Sítio Vovó Chiquinha (~R$ 700) e a Casa da Ponte; sem hotel de luxo de rede.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/inovacao/jose-eliton-inaugura-duplicacao-da-go-070-de-goiania-a-cidade-de-goias/",
+          "titulo": "José Eliton inaugura duplicação da GO-070, de Goiânia à Cidade de Goiás – Governo de Goiás (2018)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.goinfra.go.gov.br/noticias/duplicacao-da-go-070-na-cidade-de-goias-deve-ser-entregue-em-setembro/213658",
+          "titulo": "Duplicação da GO-070, na cidade de Goiás, deve ser entregue em setembro – Goinfra",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "~140 km de Goiânia (≈2 h) pela GO-070 duplicada; ônibus de hora em hora (6h–20h); aeroporto Santa Genoveva é a porta aérea.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/parquesdegoias/parque-apa-e-unidade/serra-dourada-pesd/",
+          "titulo": "Parque Estadual da Serra Dourada (PESD) – Governo de Goiás",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Trilha curta à Cachoeira das Andorinhas e trilhas da Serra Dourada (parque com visitação restrita pelo órgão estadual; acesso por Mossâmedes).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só banho de cachoeira e rio (Andorinhas, Balneário Santo Antônio); nenhuma fonte cita flutuação ou snorkel (ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goiás_(município)",
+          "titulo": "Goiás (município) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeio de barco; Rio Vermelho é estreito e urbano (ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Fontes não citam rapel, tirolesa ou parapente na cidade nem na Serra Dourada (ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Noite tranquila: jantar com música ao vivo, Praça do Coreto e bares do centro; movimento maior só em festas (Fogaréu, FICA, Carnaval).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Centro compacto a pé, ônibus horários de Goiânia, albergue (Maeve) e roteiro cultural de 24 h; sem fonte específica sobre viajante solo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cidade colonial tranquila com pousadas em casarões, chalés e culinária goiana; perfil de escapada de fim de semana a partir de Goiânia.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Goiás_(cidade)",
+          "titulo": "Goiás (cidade) – Wikivoyage (pt)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Museus, cachoeira de trilha curta e hotel-fazenda com lago e cavalgada; atrativos sobretudo culturais, poucos voltados a crianças.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/festival-cinema-fica-2026-goias/",
+          "titulo": "Festival Internacional de Cinema realizado em Goiás já tem datas para 2026 – Curta Mais",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Grupos vêm em festas (Carnaval, FICA com shows gratuitos, Fogaréu); fora delas a vida noturna é pequena.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        4,
+        6,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://ohoje.com/2026/03/24/turismo-religioso-goias/",
+          "titulo": "Turismo religioso em Goiás – O Hoje (24/03/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/festival-cinema-fica-2026-goias/",
+          "titulo": "Festival Internacional de Cinema realizado em Goiás já tem datas para 2026 – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Semana Santa/Fogaréu (~90% de ocupação; abr em 2026, pode cair em março), FICA em junho (16–21/06/2026) e dezembro, mês mais caro no momondo (+35%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Chalé/pousada simples R$ 200/2 (R$ 100; Santo Verde, Cores do Cerrado) + comida R$ 70 (proxy QCV Goiânia) + Andorinhas R$ 20 e Cora Coralina R$ 10; preços 2023–2026. Sem o passeio (issue #67): 200 − 30 = 170.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousada simples em dez/Semana Santa R$ 270/2 (R$ 135; +35% no momondo) + comida R$ 75 (proxy Goiânia) + Andorinhas e museu R$ 30; preços 2023–2026. Sem o passeio (issue #67): 240 − 30 = 210.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousada $$ (Ipê ~R$ 310, Portalcion ~R$ 320–329, Casa da Ponte ~R$ 370) R$ 330/2 (R$ 165) + comida R$ 110 + passeio R$ 35; preços 2024–2025. Sem o passeio (issue #67): 310 − 35 = 275.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousada $$ na alta R$ 450/2 (R$ 225; +35% momondo) + comida R$ 120 + passeio R$ 35; preços 2024–2026. Sem o passeio (issue #67): 380 − 35 = 345.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 475,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sem luxo: topo local Sítio Vovó Chiquinha (~R$ 700, abr/2024) / Pousada Vila Boa (~R$ 600) R$ 650/2 (R$ 325) + comida R$ 150 (QCV conforto) + passeio R$ 40. Sem o passeio (issue #67): 515 − 40 = 475.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 600,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/goias-velho-a-cidade-historica-que-preserva-a-cultura-colonial/",
+          "titulo": "Goiás Velho: a cidade histórica que preserva a cultura colonial – Curta Mais (23/05/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local na alta R$ 880/2 (R$ 440; +35% momondo) + comida R$ 160 + passeio R$ 40; preços 2024–2026. Sem o passeio (issue #67): 640 − 40 = 600.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.patrimonio_unesco": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Goiás_(município)",
+          "titulo": "Goiás (município) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/a-antiga-capital-de-goias-mistura-patrimonio-colonial-casaroes-historicos-e-uma-preservacao-rara-de-90-da-arquitetura-original/",
+          "titulo": "A antiga capital de Goiás mistura patrimônio colonial... preservação de 90% – Correio Braziliense (10/05/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://ohoje.com/2024/06/24/24-horas-em-goias-saiba-como-curtir-a-cidade-em-pouco-tempo/",
+          "titulo": "24 horas em Goiás: saiba como curtir a cidade em pouco tempo – O Hoje (24/06/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Centro histórico inscrito como Patrimônio Mundial (cultural) pela UNESCO em dezembro de 2001; tombado pelo Iphan em 1978.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/goias",
+          "titulo": "Hotéis em Goiás Velho – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-goias-velho/",
+          "titulo": "Hotéis em Goiás Velho – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=72351",
+          "titulo": "Descubra as melhores pousadas na Cidade de Goiás – Quanto Custa Viajar (07/02/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de ~R$ 35 sem atrativo nomeado; não é preço observado (2024-2025).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q427697 (P625)."
+}

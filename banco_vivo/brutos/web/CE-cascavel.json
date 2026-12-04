@@ -1,0 +1,581 @@
+{
+ "id": "CE-cascavel",
+ "sessao": "coleta-03",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caponga (localidade representada) e Águas Belas, mais Barra Nova, Balbino e Barra Velha: praias calmas com recifes e coqueiros são o atrativo central.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cascavel_(Ceará)",
+     "titulo": "Cascavel (Ceará) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Wikipédia: terras costeiras com muitas dunas e poucas elevações; nenhuma fonte cita serra como atrativo.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Manguezal preservado do Balbino (~250 ha de APA), foz do Rio Choró com ilhas de dunas, Rio Malcozinhado e dunas de Águas Belas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "tipo.cidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cascavel_(Ceará)",
+     "titulo": "Cascavel (Ceará) – Wikipédia",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Sede com Igreja Matriz, Feira de São Bento (citada como 2ª maior feira livre do país) e centro de artesanato na CE-040; atrativos secundários.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Destaque regional: águas verde-esmeralda de Águas Belas, dunas e coqueirais, Barra Nova deserta; sem reconhecimento nacional nas fontes.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/seguranca/recepcionista-e-morta-a-tiros-dentro-de-posto-de-saude-na-praia-da-caponga-em-cascavel-1.3647057",
+     "titulo": "Recepcionista é morta a tiros em posto de saúde na praia da Caponga – Diário do Nordeste",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Nenhum alerta para turistas nos guias (nota por ausência); há notícia de execução a tiros num posto de saúde da Caponga, sem envolver turistas.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/melhores-resorts-ceara.html",
+     "titulo": "Melhores resorts do Ceará – Melhores Destinos",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Pousadas e casas de temporada (R$ 140–270) e poucos hotéis (Jangadas, 48 aptos; Varandas Beach); nenhum resort do município na lista do MD.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cascavel_(Ceará)",
+     "titulo": "Cascavel (Ceará) – Wikipédia",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caponga a ~60–64 km de Fortaleza pela CE-040, cerca de 1h–1h30; ônibus até Cascavel; aeroporto internacional em Fortaleza (outro município).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caminhadas a praias vizinhas, dunas e rochedos (Routard) e trilha dos cajueiros no roteiro de buggy; sem trilha estruturada.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.mergulho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Só flutuação/banho: recifes formam piscinas naturais na maré baixa na Caponga e em Barra Nova; sem mergulho com cilindro citado.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.barco": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://bahia.ws/en/guia-turismo-litoral-leste-ceara/",
+     "titulo": "The East Coast of Ceará: A Complete Guide – bahia.ws (atual. 25/09/2026)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Um dos maiores portos de jangadas do litoral, regatas de jangada, saída com pescadores e passeio de barco pelo Rio Choró (até 35 pessoas, ~1h40).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Kitesurfe em algumas datas na Caponga e em Barra Velha (ventos fortes, escolas), buggy por dunas com balsa; secundário frente a Cumbuco.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "atividade.noturna": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Antiga vila de pescadores, longe da agitação; à noite só quiosques e bares de frutos do mar na orla.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Vila tranquila com pousadas baratas, mas pouca estrutura e vida noturna; ônibus até Cascavel e depois local.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Ambiente calmo de vila de pescadores e pousadas simples; sem pousadas de charme ou hotéis de alto padrão citados.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Águas tranquilas e piscinas naturais na maré baixa; guia cita público de famílias e idosos; casas de temporada.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.tribunapr.com.br/variedades/5-praias-para-conhecer-em-cascavel/",
+     "titulo": "5 praias para conhecer em Cascavel – Tribuna do Paraná/Qual Viagem (16/05/2024)",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Quiosques de Águas Belas atraem jovens e há casas de temporada; pouca vida noturna.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.bombeiros.ce.gov.br/2025/12/05/cbmce-lanca-operacao-alta-estacao-com-reforco-de-efetivo-e-acoes-preventivas-nas-principais-praias-do-ceara/",
+     "titulo": "CBMCE lança Operação Alta Estação nas principais praias do Ceará – Corpo de Bombeiros Militar do Ceará (05/12/2025)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://blogdoevandomoreira.com/ceara-registra-media-de-84-na-ocupacao-hoteleira/",
+     "titulo": "Ceará registra média de 84% na ocupação hoteleira – Blog do Evando Moreira (16/07/2024, dados da Setur)",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.routard.com/fr/guide/ameriques/bresil/ceara-piaui-et-rio-grande-do-norte/caponga",
+     "titulo": "Caponga – Guide du Routard",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Sem fonte local: Bombeiros-CE tratam dez–jan como período de maior fluxo turístico; Setur: julho é alta estação (84% em 2024); Routard: fev–mai mais chuvoso.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.civitatis.com/br/fortaleza/excursao-aguas-belas-barra-nova/",
+     "titulo": "Excursão a Águas Belas e Barra Nova – Civitatis",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caponga, 2026: pousada R$ 180/2 (R$ 90; momondo R$ 139–211) + comida R$ 80 (QCV Fortaleza, proxy) + buggy ~R$ 120 (diferença entre excursões Civitatis).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 330,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.civitatis.com/br/fortaleza/excursao-aguas-belas-barra-nova/",
+     "titulo": "Excursão a Águas Belas e Barra Nova – Civitatis",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caponga, 2026: pousada ~R$ 250/2 (R$ 125; alta estimada) + comida R$ 85 (proxy Fortaleza) + buggy ~R$ 120.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 440,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.civitatis.com/br/fortaleza/excursao-aguas-belas-barra-nova/",
+     "titulo": "Excursão a Águas Belas e Barra Nova – Civitatis",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caponga/Águas Belas, 2026: pousada/hotel R$ 400/2 (R$ 200; Lua Vermelha R$ 272, Jangadas R$ 460) + comida R$ 120 (proxy) + buggy R$ 120.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 525,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.civitatis.com/br/fortaleza/excursao-aguas-belas-barra-nova/",
+     "titulo": "Excursão a Águas Belas e Barra Nova – Civitatis",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Caponga/Águas Belas, 2026: hotel ~R$ 550/2 (R$ 275; alta estimada) + comida R$ 130 (proxy) + buggy R$ 120.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 640,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.civitatis.com/br/fortaleza/excursao-aguas-belas-barra-nova/",
+     "titulo": "Excursão a Águas Belas e Barra Nova – Civitatis",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: Hotel Varandas Beach/Casa Praia da Caponga R$ 700/2 (R$ 350; momondo R$ 682–721) + comida R$ 170 + buggy R$ 120; 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 775,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cascavel-ceara",
+     "titulo": "Hotéis em Cascavel (CE) – momondo",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.quantocustaviajar.com/brasil/fortaleza",
+     "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-14"
+    },
+    {
+     "url": "https://www.civitatis.com/br/fortaleza/excursao-aguas-belas-barra-nova/",
+     "titulo": "Excursão a Águas Belas e Barra Nova – Civitatis",
+     "acesso": "2026-11-14"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: ~R$ 950/2 (R$ 475; alta estimada) + comida R$ 180 (proxy) + buggy R$ 120; 2026.",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Não há taxa por pessoa; Cascavel cobra taxa por veículo de turismo (ônibus R$ 93, van R$ 96) nas praias de Águas Belas e Caponga aos fins de semana (dec. 2022).",
+   "coletado_em": "2026-11-14",
+   "sessao": "coleta-03"
+  }
+ },
+ "notas": "Localidade representada: Caponga e Águas Belas (praias vizinhas, ~60–70 km de Fortaleza), onde estão as pousadas; sede de Cascavel entra só em tipo.cidade. Morro Branco e Praia das Fontes, às vezes listados junto, ficam em Beberibe (outro município), não usados. Hospedagem: só momondo (cascavel-ceara), que confirma Cascavel-CE; os meses mais barato/caro do momondo (fevereiro R$ 153 e março R$ 886) são incoerentes com o calendário turístico e foram descartados; altas estimadas (+40% sem fonte). Kayak e momondo /caponga deram 404. Não há hotel de luxo: faixa 'luxo' = topo local (Hotel Varandas Beach, Casa Praia da Caponga). Passeio médio = buggy Águas Belas–Barra Nova com balsa no Rio Malcozinhado; preço aproximado pela diferença entre excursões saindo de Fortaleza (Civitatis: R$ 75 sem buggy e a partir de R$ 213 com buggy); a busca também mostrou tabela ANFIP/Fortline 2024 (R$ 100 sem buggy, R$ 205 com buggy), PDF grande demais para abrir, então não citei nos registros. Passeio de barco no Rio Choró sem preço. Alimentação sem fonte local: proxy QCV Fortaleza (provavelmente superestima uma vila de pescadores). Taxa por veículo de turismo (R$ 93 ônibus / R$ 96 van, fins de semana, cadastro prévio; Diário do Nordeste 20/12/2022) não é por pessoa. Segurança: nenhuma reportagem de crime contra turistas na Caponga encontrada; execução de recepcionista num posto de saúde da Caponga (Diário do Nordeste, data não lida no trecho) e taxa oficial de homicídios de 39,88 (2022) sugerem cautela; nota 6 por ausência de alertas, confiança 0,3. Temporada sem fonte específica do município (smargiassi.com.br cita pico no 2º semestre, fonte de confiabilidade baixa, não usada). nsctotal.com.br (bloqueio conhecido) não foi acessado; usei a reprodução do mesmo texto na Tribuna do Paraná. Nenhuma instrução embutida encontrada. coleta-03: fontes do O Povo retiradas (aviso de vedação de uso por IA); registros refeitos: temporada.meses_alta. Substitutos: Corpo de Bombeiros do Ceará (Operação Alta Estação, 05/12/2025) e Blog do Evando Moreira (16/07/2024, dados da Setur)."
+}

@@ -1,0 +1,715 @@
+{
+  "id": "AC-cruzeiro-do-sul",
+  "nome": "Cruzeiro do Sul",
+  "uf": "AC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1200203",
+  "municipios_ibge": [
+    "1200203"
+  ],
+  "coordenadas": {
+    "lat": -7.63083,
+    "lon": -72.67
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 99404,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1200203.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 1200203 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos das Aldeias e da Biodiversidade.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        264.5,
+        274.3,
+        264.3,
+        209.9,
+        141.2,
+        71.1,
+        42.8,
+        63.8,
+        77.7,
+        126.0,
+        200.2,
+        232.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.63083&longitude=-72.67&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.63083, -72.67 (célula com elevação 199.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.3,
+        25.4,
+        25.4,
+        25.2,
+        24.8,
+        24.4,
+        25.0,
+        25.9,
+        26.6,
+        26.5,
+        26.0,
+        25.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.63083&longitude=-72.67&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.63083, -72.67 (célula com elevação 199.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 11.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cruzeiro do Sul (SBCZ, Cruzeiro Do Sul-Acre), 226 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -7.63083, -72.67.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 14.15,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 13 homicídios registrados (SIM) / 91888 hab. (IBGE) = 14.15 por 100 mil. A taxa publicada no Ipeadata (289.27) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 17.36,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 47 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Igarapé Preto, balneário de água escura à beira da estrada com areia clara, e balneário João Machado; sem praias de porte, só banho de igarapé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/confira-um-guia-com-as-principais-dicas-para-curtir-a-serra-do-divisor/",
+          "titulo": "Guia com dicas para curtir a Serra do Divisor - Portal Amazônia (16/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serra do Divisor fica fora do município (Mâncio Lima, 8 h de barco a partir do porto); na cidade há só morros.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rio Croa a 21 km (tapete verde), igarapés e lagos piscosos no município; o parque nacional, principal atrativo natural, é fora e distante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Catedral germânica, Centro Cultural (1904-1911), Estação do Porto (1912), arquitetura alemã e título de Capital Nacional da Farinha de Mandioca (lei 2024).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Igarapés, Rio Croa e lagos de interesse local a regional; a paisagem de destaque (Serra do Divisor) está fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida cita alertas a turistas (nota só por ausência de menção, teto 7); taxa oficial 14,15/100 mil não rebaixa a nota.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis simples (R$ 129-170) e Swamy Hotel (R$ 364-382); Sesc com 63 acomodações em 3 categorias, incluindo suíte luxo e premium.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/confira-um-guia-com-as-principais-dicas-para-curtir-a-serra-do-divisor/",
+          "titulo": "Guia com dicas para curtir a Serra do Divisor - Portal Amazônia (16/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto a 15 km com voos regulares para Rio Branco; BR-364 trafegável o ano todo desde 2011, mas ônibus de Rio Branco leva mais de 17 h.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/confira-um-guia-com-as-principais-dicas-para-curtir-a-serra-do-divisor/",
+          "titulo": "Guia com dicas para curtir a Serra do Divisor - Portal Amazônia (16/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas e cachoeiras da Serra do Divisor, fora do município e a 8 h de barco; no município só a trilha do Sesc.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só banho em igarapés e balneários (Igarapé Preto, João Machado); nenhum snorkel ou mergulho citado (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/confira-um-guia-com-as-principais-dicas-para-curtir-a-serra-do-divisor/",
+          "titulo": "Guia com dicas para curtir a Serra do Divisor - Portal Amazônia (16/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barco pelo Rio Croa (R$ 20/pessoa) e saída de barcos para o parque em Mâncio Lima; o Juruá baixa tanto na seca que barcos grandes não chegam (jun-nov).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes lidas (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares e restaurante no Igarapé Preto e Sesc; nenhuma fonte descreve vida noturna (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/confira-um-guia-com-as-principais-dicas-para-curtir-a-serra-do-divisor/",
+          "titulo": "Guia com dicas para curtir a Serra do Divisor - Portal Amazônia (16/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Possível, com restrições: cidade distante, parque exige barco e guia; Centro Cultural e balneários dão opção urbana.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas Águas Claras (diária de casal R$ 300) e Sesc; estrutura turística limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sesc com lago, pedalinho e sala de jogos, balneários com quadra e restaurante; poucas opções estruturadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/confira-um-guia-com-as-principais-dicas-para-curtir-a-serra-do-divisor/",
+          "titulo": "Guia com dicas para curtir a Serra do Divisor - Portal Amazônia (16/05/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Balneários para churrasco (João Machado), Águas Claras para grupos; pacotes do parque ficam mais baratos em grupo (R$ 650 p/ 8 pessoas).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cruzeiro_do_Sul_(Acre)",
+          "titulo": "Cruzeiro do Sul (Acre) - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Fontes lidas não definem temporada de lazer; jun-jan só aparece num resumo de busca (relato de 2014) e o 'mês mais caro' do momondo (agosto, média R$ 1.462, outlier) não basta como fonte única.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026 (momondo, sem data fixa): M&A Hospedagem R$ 129 p/2 (R$ 65) + comida R$ 105 + balneário João Machado R$ 5 (2023). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150. Sem o passeio (issue #67): 175 − 5 = 170.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 170 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 337,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026 (momondo): Swamy Hotel R$ 364-382 p/2 (R$ 187) + comida R$ 150 + barco Rio Croa R$ 20 (2023). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150. Sem o passeio (issue #67): 357 − 20 = 337.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 337,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 337 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado (Sesc Cruzeiro do Sul oferece suíte luxo e premium, sem valores)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1200203. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1200203. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 20,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/cruzeiro-do-sul",
+          "titulo": "Hotéis em Cruzeiro do Sul - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/9-locais-imperdiveis-para-conhecer-em-cruzeiro-do-sul/",
+          "titulo": "9 locais imperdíveis para conhecer em Cruzeiro do Sul - Portal Amazônia (08/05/2023)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de barco no Rio Croa, R$ 20 por pessoa (2023). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q941136 (P625)."
+}

@@ -1,0 +1,605 @@
+{
+ "id": "SC-bombinhas",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-5-praias-de-bandeira-azul-e-uma-reserva-marinha-de-1990-essa-e-a-capital-catarinense-do-mergulho-por-lei/",
+     "titulo": "Capital catarinense do mergulho por lei – Correio Braziliense (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Península com 30+ praias (39 segundo guias): Bombinhas, Bombas, Mariscal, Quatro Ilhas, Sepultura; cinco com Bandeira Azul 2026/27.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Só morros costeiros (Morro do Macaco, mirante a 218 m); nenhuma fonte trata o destino como serra.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-5-praias-de-bandeira-azul-e-uma-reserva-marinha-de-1990-essa-e-a-capital-catarinense-do-mergulho-por-lei/",
+     "titulo": "Capital catarinense do mergulho por lei – Correio Braziliense (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Mata Atlântica nos morros, trilhas, Parque da Galheta, vizinhança da REBIO Marinha do Arvoredo, leões-marinhos na Ilha do Macuco.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Menor município de SC (34,5 km²), urbanização de veraneio; atrativos urbanos limitados ao Museu Aquário Marinho e feirinhas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-5-praias-de-bandeira-azul-e-uma-reserva-marinha-de-1990-essa-e-a-capital-catarinense-do-mergulho-por-lei/",
+     "titulo": "Capital catarinense do mergulho por lei – Correio Braziliense (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destaque nacional pelo mar transparente ('caribe' catarinense) e 5 praias Bandeira Azul; sem reconhecimento UNESCO.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não trazem alertas de crime; citam cobras-corais na trilha do Morro do Macaco, salva-vidas só em algumas praias e trânsito caótico no verão.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Muitas pousadas de R$ 90–180 a R$ 1.000–1.300 (Refúgio das Galés, Vila do Farol); poucas opções de alto padrão e nenhum grande resort citado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroportos de Navegantes (47–68 km) e Florianópolis (70–86 km); sem rodoviária (terminal em Itapema, 20 km); engarrafamentos de horas em Porto Belo no verão.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas do Morro do Macaco (1,8 km, mirante), Mirante Eco 360º, Praia da Tainha e Parque da Galheta; cerca de dez trilhas no município.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-5-praias-de-bandeira-azul-e-uma-reserva-marinha-de-1990-essa-e-a-capital-catarinense-do-mergulho-por-lei/",
+     "titulo": "Capital catarinense do mergulho por lei – Correio Braziliense (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Bombinhas",
+     "titulo": "Bombinhas – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "'Capital catarinense do mergulho ecológico' (Lei 17.128/2017); escolas (Patadacobra etc.), batismo e saídas ao Arvoredo; snorkel em Sepultura e Prainha.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Passeio à Ilha do Macuco com leões-marinhos (R$ 130, 2022), barcos pirata, saídas de mergulho e barquinho ao bar flutuante Porto do Sol.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Surf em Mariscal e Quatro Ilhas (escolas de surf) e tirolesa no Mirante Eco 360º (R$ 55, 2022); sem voo livre ou rafting citados.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia: vida noturna não é o forte; poucos bares (Bora Bora, Mentawai, Green House aos sábados); para agito sugere Porto Belo e Itapema.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Autor do guia viajou sozinho em hostel; mas sem ônibus direto de Florianópolis nem rodoviária, e noite fraca.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pousadas pé na areia (Vila do Coral, Vila do Farol), pôr do sol no Porto do Sol e no Tatuíra; mergulho a dois.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia considera mais agradável para crianças que Balneário Camboriú; praias de águas calmas (Bombinhas, Lagoinha, Canto Grande) e restaurantes com brinquedos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Surf em Mariscal, trilhas e mergulho em grupo; noite limitada (algumas festas aos sábados).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.buenasdicas.com/bombinhas-5521/",
+     "titulo": "Dicas de Bombinhas: praias, quando ir, onde ficar – Buenas Dicas (fev/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/bombinhas-sc-passa-a-cobrar-taxa-de-ate-r-191-de-turistas/",
+     "titulo": "Bombinhas passa a cobrar taxa de até R$ 191 de turistas – Catraca Livre (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Alta de dezembro ao Carnaval, pico no início de janeiro (pop. de ~18 mil para ~200 mil); março ainda cheio; TPA cobrada de 15/nov a 15/abr.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 305,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+     "titulo": "Hotéis em Bombinhas – Mundi",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bombas/Bombinhas: pousada simples R$ 170/noite p/ 2 (R$ 85; Bella Catarina R$ 159, Bomar R$ 173 em 2026) + comida R$ 90 (buffet ~R$ 49 + lanche ~R$ 35, preços 2022) + Ilha do Macuco R$ 130 (2022)",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 380,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+     "titulo": "Hotéis em Bombinhas – Mundi",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bombas/Bombinhas, verão: R$ 300/noite p/ 2 (R$ 150; média de fim de semana Mundi chega a R$ 560) + comida R$ 100 + passeio de barco R$ 130; ajuste de alta estimado; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 450,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+     "titulo": "Hotéis em Bombinhas – Mundi",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bombinhas/Mariscal: pousada média R$ 340/noite p/ 2 (R$ 170; Oásis de Mariscal R$ 330, Narinari R$ 310 em 2026) + comida R$ 150 (prato p/ 2 ~R$ 190 rateado + almoço) + barco R$ 130",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 580,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+     "titulo": "Hotéis em Bombinhas – Mundi",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bombinhas/Mariscal, verão: R$ 560/noite p/ 2 (R$ 280; média de domingo Mundi 2026) + comida R$ 170 + barco R$ 130; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1030,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+     "titulo": "Hotéis em Bombinhas – Mundi",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praia de Bombinhas: pousada pé na areia R$ 720/noite p/ 2 (R$ 360; Vila do Coral 2026) + comida R$ 250 (estimada) + batismo de mergulho R$ 420 (faixa R$ 370–480, data incerta)",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1350,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/pousadas-bombinhas.html",
+     "titulo": "Pousadas em Bombinhas – Melhores Destinos (nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-bombinhas/",
+     "titulo": "Pousadas em Bombinhas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+     "titulo": "Bombinhas, SC: o que fazer, praias e guia completo – Esse Mundo É Nosso (set/2024; preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mundi.com.br/hoteis/bombinhas-64475.ksp",
+     "titulo": "Hotéis em Bombinhas – Mundi",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Mariscal/Bombinhas, verão: R$ 1.300/noite p/ 2 (R$ 650; Vila do Farol R$ 1.300, Refúgio das Galés R$ 1.000 'a partir de', 2026) + comida R$ 280 (estimada) + batismo R$ 420",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Custos referem-se às praias de Bombas, Bombinhas e Mariscal (onde se concentra a hospedagem); Zimbros e Quatro Ilhas têm preços semelhantes ou menores. TPA (Taxa de Preservação Ambiental): cobrada POR VEÍCULO de fora (não por pessoa), de 15/nov a 15/abr, leitura de placas, válida 24 h (fontes divergem se nova entrada paga de novo); valores 2025/26: moto R$ 4,50, carro R$ 38, utilitário R$ 57, ônibus R$ 191,50→R$ 200 (2026); moradores de Bombinhas e Porto Belo isentos; STF manteve a cobrança em mar/2026. Por ser por veículo, NÃO criei extra.taxas_obrigatorias (convenção do lote 1); quem chega de ônibus não paga diretamente — dúvida para o grupo se vale um atributo próprio de taxa veicular. Divergência: a REBIO Marinha do Arvoredo é de proteção integral e, segundo o Correio Braziliense (out/2026), não permite visitação turística, mas operadoras anunciam batismo 'Arvoredo ou Estaleiro'; a nota de mergulho se apoia no título legal de capital do mergulho, nas escolas e no snorkel das praias. Preço de batismo (R$ 370–480) vem de blog de qualidade duvidosa (labra.com.br, sem data; não listado como fonte), por isso confiança 0,3 no luxo. Preços de refeição e de passeios são de mai/2022 (Esse Mundo É Nosso), provavelmente defasados; diárias de pousada de 2026 (Melhores Destinos, 'a partir de'); médias do Mundi (R$ 245 quinta x R$ 560 domingo, ago/2026) vieram do resumo da busca, página não aberta. cvc.com.br deu 403; nsctotal.com.br e revistaoeste.com evitados (lista de bloqueio). Nenhuma instrução embutida encontrada."
+}

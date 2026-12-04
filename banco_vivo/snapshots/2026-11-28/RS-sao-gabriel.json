@@ -1,0 +1,709 @@
+{
+  "id": "RS-sao-gabriel",
+  "nome": "São Gabriel",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4318309",
+  "municipios_ibge": [
+    "4318309"
+  ],
+  "coordenadas": {
+    "lat": -30.33583,
+    "lon": -54.32
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 60090,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4318309.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        148.3,
+        81.3,
+        136.7,
+        123.7,
+        166.9,
+        110.2,
+        120.3,
+        109.9,
+        182.8,
+        169.7,
+        130.9,
+        113.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-30.33583&longitude=-54.32&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -30.33583, -54.32 (célula com elevação 114.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.2,
+        24.6,
+        22.9,
+        20.1,
+        15.8,
+        14.0,
+        13.4,
+        15.0,
+        16.8,
+        18.8,
+        21.5,
+        24.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-30.33583&longitude=-54.32&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -30.33583, -54.32 (célula com elevação 114.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 92.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Santa Maria (SBSM, Santa Maria-Rio Grande do Sul), 137 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -30.33583, -54.32.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.84,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 4 homicídios registrados (SIM) / 58487 hab. (IBGE) = 6.84 por 100 mil. A taxa publicada no Ipeadata (21.51) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 9.3,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 17 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 17,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4318309. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 52,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4318309. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gabriel_(Rio_Grande_do_Sul)",
+          "titulo": "São Gabriel (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município interiorano da Campanha Gaúcha / Fronteira Oeste, sem litoral nem praias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gabriel_(Rio_Grande_do_Sul)",
+          "titulo": "São Gabriel (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagem aberta de pampas e coxilhas com cerros isolados (Cerro do Batovi), sem turismo de serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagens do Pampa, coxilhas, Cerro do Batovi, turismo rural em fazendas e trilha ecológica da Sanga da Bica (Caminhos de Sepé).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://institucional.planalto.com.br/blog/viaje-para-sao-gabriel-pagando-menos-de-planalto/",
+          "titulo": "Viaje para São Gabriel – Viação Planalto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Forte apelo histórico-militar e tradicionalista: Museu Gaúcho da FEB, casarões centenários, Palácio Plácido de Castro, Igreja do Galo e Caminho Farroupilha.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://institucional.planalto.com.br/blog/viaje-para-sao-gabriel-pagando-menos-de-planalto/",
+          "titulo": "Viaje para São Gabriel – Viação Planalto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local a regional: sobrados centenários, Praça Dr. Fernando Abbott e horizontes abertos das coxilhas com o Cerro do Batovi.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/rs/rio-grande-do-sul/videos-jornal-do-almoco-rs-santa-maria-e-uruguaiana/video/indices-de-criminalidade-diminuem-com-o-programa-sao-gabriel-segura-11788618.ghtml",
+          "titulo": "Índices de criminalidade diminuem com o programa São Gabriel +Segura – g1 RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ausência de alertas turísticos; cidade tranquila do interior com programa de videomonitoramento (São Gabriel +Segura) associado à queda de índices.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/sao-gabriel.pt-br.html",
+          "titulo": "Hotéis em São Gabriel – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-gabriel",
+          "titulo": "Hotéis em São Gabriel – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Oferta modesta de pousadas e hotéis tradicionais (Marechal Plaza, Chácara das Flores, San Isidro, Hotel São Luiz); sem hotéis de luxo 5*.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.rome2rio.com/pt/s/S%C3%A3o-Gabriel-Brasil/Aeroporto-Santa-Maria-RIA",
+          "titulo": "Como ir do Aeroporto de Santa Maria a São Gabriel – Rome2Rio",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gabriel_(Rio_Grande_do_Sul)",
+          "titulo": "São Gabriel (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto comercial mais próximo em Santa Maria (~160 km por rodovia, ~2h15 de carro ou ~2h30–3h de ônibus); acesso pelas BR-290 e BR-158.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha ecológica dos Caminhos de Sepé / Sanga da Bica e caminhadas/cavalgadas rurais pelas coxilhas do Pampa.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gabriel_(Rio_Grande_do_Sul)",
+          "titulo": "São Gabriel (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem mar nem pontos de mergulho ou flutuação no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: fontes turísticas não citam passeios de barco no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: sem operadoras de rapel, tirolesa ou rafting no município (polos de aventura ficam no centro do estado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://institucional.planalto.com.br/blog/viaje-para-sao-gabriel-pagando-menos-de-planalto/",
+          "titulo": "Viaje para São Gabriel – Viação Planalto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vida noturna calma típica de interior, restrita a bares tradicionais, pizzarias, restaurantes e eventos tradicionalistas no centro.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://institucional.planalto.com.br/blog/viaje-para-sao-gabriel-pagando-menos-de-planalto/",
+          "titulo": "Viaje para São Gabriel – Viação Planalto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro histórico plano e caminhável, museus acessíveis e hospedagem econômica; deslocamento desde aeroporto exige mais tempo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/sao-gabriel.pt-br.html",
+          "titulo": "Hotéis em São Gabriel – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Roteiro histórico-cultural e gastronomia campeira em ritmo tranquilo; sem pousadas de charme ou luxo nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://institucional.planalto.com.br/blog/viaje-para-sao-gabriel-pagando-menos-de-planalto/",
+          "titulo": "Viaje para São Gabriel – Viação Planalto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Museu Gaúcho da FEB, Praça Dr. Fernando Abbott (chimarródromo), Parque Rincão das Carretas e turismo rural nas coxilhas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Opções restritas a churrascarias, bares tranquilos e festivais nativistas (Estância da Canção Gaúcha); sem vida noturna agitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visualizar/346",
+          "titulo": "São Gabriel – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://institucional.planalto.com.br/blog/viaje-para-sao-gabriel-pagando-menos-de-planalto/",
+          "titulo": "Viaje para São Gabriel – Viação Planalto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Destino interiorano de turismo histórico e rural; fontes citam apenas clima ameno (outono/primavera) e eventos pontuais (Estância da Canção Gaúcha), sem alta temporada de lazer definida.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada/hotel econômico R$ 160/2 (R$ 80; KAYAK R$ 130–220) + comida R$ 65 (proxy Numbeo RS) + museus gratuitos e transporte R$ 15; 2026. Sem o passeio (issue #67): 160 − 15 = 145.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (160). Valor anterior 190 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (145).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/sao-gabriel.pt-br.html",
+          "titulo": "Hotéis em São Gabriel – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3* R$ 290/2 (R$ 145; Marechal Plaza/Chácara das Flores) + comida R$ 115 (proxy Numbeo RS) + passeio cultural/rural R$ 20; 2026. Sem o passeio (issue #67): 280 − 20 = 260.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/sao-gabriel.pt-br.html",
+          "titulo": "Hotéis em São Gabriel – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (280). Valor anterior 330 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (260).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-gabriel",
+          "titulo": "Hotéis em São Gabriel – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local (sem 5*): hotel com piscina/lazer R$ 500/2 (R$ 250; Hotel São Luiz) + comida R$ 150 (proxy Numbeo RS) + passeio R$ 25; 2026. Sem o passeio (issue #67): 425 − 25 = 400.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-gabriel",
+          "titulo": "Hotéis em São Gabriel – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (425). Valor anterior 465 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (400).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/sao-gabriel.pt-br.html",
+          "titulo": "Hotéis em São Gabriel – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Sao-Gabriel-Hoteis.54398.hotel.ksp",
+          "titulo": "Hotéis em São Gabriel – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio cultural/rural de R$ 20 sem serviço nomeado; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q929890 (P625)."
+}

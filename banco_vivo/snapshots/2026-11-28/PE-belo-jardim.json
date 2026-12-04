@@ -1,0 +1,713 @@
+{
+  "id": "PE-belo-jardim",
+  "nome": "Belo Jardim",
+  "uf": "PE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2601706",
+  "municipios_ibge": [
+    "2601706"
+  ],
+  "coordenadas": {
+    "lat": -8.33583,
+    "lon": -36.42389
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 84389,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2601706.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 2601706 na categorização vigente (classes nominais adotadas em 2025); região turística: FÉ E ARTE.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        56.8,
+        57.7,
+        108.4,
+        79.0,
+        94.8,
+        87.3,
+        81.8,
+        51.6,
+        31.5,
+        17.7,
+        27.1,
+        31.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.33583&longitude=-36.42389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.33583, -36.42389 (célula com elevação 614.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.0,
+        24.3,
+        24.0,
+        23.6,
+        22.7,
+        21.3,
+        20.4,
+        20.6,
+        21.5,
+        23.1,
+        24.1,
+        24.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.33583&longitude=-36.42389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.33583, -36.42389 (célula com elevação 614.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 55.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Garanhuns (SNGN, Garanhuns-Pernambuco), 105 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -8.33583, -36.42389.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 33.96,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 27 homicídios registrados (SIM) / 79507 hab. (IBGE) = 33.96 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 32.6,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 76 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2601706. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2601706. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do Agreste a ~183 km do litoral (Recife), sem praia; só barragens.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sede a 608 m no Planalto da Borborema, com clima ameno e distrito Serra dos Ventos, mas nenhuma fonte lida a promove como destino de serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras do Bitury, da Boa Sorte e da Palmeira, Pedra do Caboclo, Mata da Rita, Parque Janelas Para o Rio e barragens; atrativos locais listados sem descrição ou estrutura.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.folhape.com.br/noticias/agreste-prefeitura-de-belo-jardim-divulga-programacao-da-56a-festa/417042/",
+          "titulo": "Prefeitura de Belo Jardim divulga programação da 56ª Festa das Marocas – Folha de Pernambuco",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Memorial, antiga estação, Museu Memórias Vivas (fábrica têxtil Mariola), Santuário de N. Sra. das Cabeças e Festa das Marocas; economia de baterias, atrativo urbano secundário.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/pe/belo-jardim",
+          "titulo": "Pontos turísticos de Belo Jardim – Buser",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Atrativos de interesse local (cachoeiras, barragens, praças); nenhuma fonte lida aponta destaque regional ou nacional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes lidas (ausência de menção); a taxa oficial de homicídios entra à parte e não rebaixa abaixo de 6 sozinha.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sete hospedagens no momondo, com apartamentos mobiliados, Lacazzona Hotel e Hotel Asa Branca (notas 7,9 a 9,2); oferta limitada e simples, sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "BR-232 até Recife (~183 km, aeroporto internacional); Caruaru a 54 km; aeroporto local e Garanhuns a 56 km têm poucos voos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras e pedras listadas na Wikipédia, mas sem trilhas guiadas ou estrutura descritas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras (Bitury, Boa Sorte) permitem banho, mas nenhuma fonte cita flutuação ou mergulho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Barragens (Pedro Moura Júnior, Tabocas) são só vistas; nenhum passeio de barco citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/pe/belo-jardim",
+          "titulo": "Pontos turísticos de Belo Jardim – Buser",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.folhape.com.br/noticias/agreste-prefeitura-de-belo-jardim-divulga-programacao-da-56a-festa/417042/",
+          "titulo": "Prefeitura de Belo Jardim divulga programação da 56ª Festa das Marocas – Folha de Pernambuco",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/pe/belo-jardim",
+          "titulo": "Pontos turísticos de Belo Jardim – Buser",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Shows em polos durante a Festa das Marocas (julho) e praças de eventos; fora disso, vida noturna de cidade média, sem polo citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/pe/belo-jardim",
+          "titulo": "Pontos turísticos de Belo Jardim – Buser",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Poucos atrativos estruturados; possível com restrições.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Clima ameno e cachoeiras, mas sem hotelaria ou roteiro para casais citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/pe/belo-jardim",
+          "titulo": "Pontos turísticos de Belo Jardim – Buser",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque do Bambu, Parque Janelas Para o Rio e praças; sem atrações estruturadas para crianças citadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.folhape.com.br/noticias/agreste-prefeitura-de-belo-jardim-divulga-programacao-da-56a-festa/417042/",
+          "titulo": "Prefeitura de Belo Jardim divulga programação da 56ª Festa das Marocas – Folha de Pernambuco",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa das Marocas com shows de forró e artistas nacionais atrai grupos; fora da festa, pouca oferta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Belo_Jardim",
+          "titulo": "Belo Jardim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.folhape.com.br/noticias/agreste-prefeitura-de-belo-jardim-divulga-programacao-da-56a-festa/417042/",
+          "titulo": "Prefeitura de Belo Jardim divulga programação da 56ª Festa das Marocas – Folha de Pernambuco",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa das Marocas, 'em junho ou julho' (Wikipédia), fecha o ciclo junino em 4-8 de julho (Folha de PE, 2025); reconhecida como patrimônio imaterial de PE, atrai milhares.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 179,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Apartamentos Mobiliados UFRPE-UABJ R$ 148 (momondo, 2026) ÷ 2 = R$ 74 + alimentação 3 refeições baratas × R$ 35 = R$ 105 (Numbeo, média nacional, 27/11/2026) + passeio R$ 0 (atrativos livres, nenhum ingresso lido) = R$ 179. Preço sem mês definido, tratado como baixa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Lacazzona Hotel R$ 219 (momondo, 2026, nota 8,6) ÷ 2 = R$ 109,50 + alimentação (almoço R$ 35 + jantar médio R$ 170 ÷ 2 = R$ 85, Numbeo média nacional) = R$ 120 + passeio R$ 0 = R$ 230.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (230).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 179 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 312,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 230 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 312,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (312).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/belo-jardim",
+          "titulo": "Hotéis em Belo Jardim – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Atrativos livres; nenhum ingresso lido (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q949079 (P625)."
+}

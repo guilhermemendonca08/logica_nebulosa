@@ -1,0 +1,694 @@
+{
+  "id": "PR-arapongas",
+  "nome": "Arapongas",
+  "uf": "PR",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4101507",
+  "municipios_ibge": [
+    "4101507"
+  ],
+  "coordenadas": {
+    "lat": -23.41889,
+    "lon": -51.42389
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 125767,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4101507.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        208.8,
+        189.6,
+        157.0,
+        78.4,
+        89.3,
+        84.5,
+        45.5,
+        84.5,
+        99.6,
+        178.2,
+        138.7,
+        205.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.41889&longitude=-51.42389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.41889, -51.42389 (célula com elevação 799.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.0,
+        22.7,
+        22.5,
+        20.9,
+        18.2,
+        16.9,
+        16.9,
+        18.2,
+        21.2,
+        21.7,
+        22.2,
+        22.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.41889&longitude=-51.42389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.41889, -51.42389 (célula com elevação 799.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 30.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Governador José Richa (SBLO, Londrina-Paraná), 3160 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.41889, -51.42389.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 15.11,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 18 homicídios registrados (SIM) / 119138 hab. (IBGE) = 15.11 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 12.69,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 47 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior (816 m de altitude), só ribeirões; nenhuma fonte cita praia ou balneário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo descrito como plano com leves elevações a 816 m; nenhuma fonte cita serra como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só áreas verdes urbanas (Parque dos Pássaros, praças com pista de caminhada); nenhum atrativo natural de visitação além do parque. Nota por ausência de menção (confiança 0,3).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Museu MAHRA, Cine Teatro Mauá, Teatro Vianinha e Feira da Lua; 'cidade dos pássaros' (ruas com nomes de aves); atrativos modestos, foco em indústria moveleira.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem paisagem de destaque citada: parques urbanos e curiosidade das ruas com nomes de pássaros; entre interesse local (4) e pouco atrativo (2).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção (confiança 0,3). Guias e páginas oficiais não trazem alertas a turistas; nota limitada pela ausência de fontes de segurança (taxa de homicídios entra à parte).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.apontador.com.br/em/arapongas-pr/hospedagem-e-turismo",
+          "titulo": "Hospedagem e turismo em Arapongas – Apontador",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 14 hotéis (Executive com centro de convenções, Parati, Castelo Branco, Lodi); momondo R$ 182–452/noite; sem luxo; oferta voltada a negócios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-369 liga a Londrina e Apucarana; aeroporto de Londrina a ~31 km (medido), com voos regulares; o aeródromo local não tem voos comerciais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Governador-destaca-importancia-do-setor-moveleiro-na-economia-do-Parana-em-visita-Movelpar",
+          "titulo": "Governador na Movelpar – Agência Estadual de Notícias PR",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Caminhadas no Parque dos Pássaros (lagos e trilhas urbanas, segundo resultados de busca de portais turísticos); sem trilhas de natureza. Nota por ausência de menção (confiança 0,3).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem rios ou lagos de visitação citados; Nota por ausência de menção (confiança 0,3).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem atividade náutica citada; só lagos do parque urbano. Nota por ausência de menção (confiança 0,3).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes lidas. Nota por ausência de menção (confiança 0,3).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Teatros, Feira da Lua e comércio; nenhuma fonte descreve vida noturna turística. Nota por ausência de menção (confiança 0,3).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.apontador.com.br/em/arapongas-pr/hospedagem-e-turismo",
+          "titulo": "Hospedagem e turismo em Arapongas – Apontador",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hospedagem voltada a viajantes a trabalho, museu e parques; poucas atrações de lazer para quem viaja só.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.apontador.com.br/em/arapongas-pr/hospedagem-e-turismo",
+          "titulo": "Hospedagem e turismo em Arapongas – Apontador",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem hospedagem de charme nem atrativo romântico citado; só museu, teatros e parques urbanos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque dos Pássaros com lagos e gramados para piquenique e Feira da Lua; estrutura de lazer simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Feira da Lua e bares comuns de cidade média; nenhum roteiro de lazer para grupos citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/print/pdf/node/5263",
+          "titulo": "Arapongas – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade de negócios: as fontes só mostram feiras (Movelpar, março/anos recentes) e o pico de preço de março no momondo, sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 196,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Parati R$ 235/2 = R$ 118 (momondo, 2026) + alimentação perfil econômico R$ 78 (QCV Londrina, proxy vizinha); sem passeio pago; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 196,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 196 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Castelo Branco R$ 323/2 = R$ 162 (momondo, 2026) + alimentação perfil conforto R$ 113 (QCV Londrina, proxy); sem passeio pago; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (275).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (275).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4101507. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 29,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4101507. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapongas",
+          "titulo": "Hotéis em Arapongas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/londrina/alimentacao",
+          "titulo": "Alimentação em Londrina – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapongas",
+          "titulo": "Arapongas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Texto diz sem passeio pago; nenhum passeio na conta, sem preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1650073 (P625)."
+}

@@ -1,0 +1,829 @@
+{
+  "id": "RJ-angra-dos-reis",
+  "nome": "Angra dos Reis",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3300100",
+  "municipios_ibge": [
+    "3300100"
+  ],
+  "coordenadas": {
+    "lat": -23.00694,
+    "lon": -44.31778
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 179152,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3300100.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 3300100 na categorização vigente (classes nominais adotadas em 2025); região turística: COSTA VERDE.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        328.8,
+        322.2,
+        309.7,
+        222.6,
+        111.4,
+        94.2,
+        75.9,
+        125.2,
+        121.7,
+        192.7,
+        275.1,
+        253.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.00694&longitude=-44.31778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.00694, -44.31778 (célula com elevação 9.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.4,
+        26.2,
+        25.6,
+        23.9,
+        21.9,
+        20.9,
+        20.3,
+        20.8,
+        22.4,
+        23.3,
+        23.6,
+        25.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.00694&longitude=-44.31778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.00694, -44.31778 (célula com elevação 9.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 97.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Jacarepaguá - Roberto Marinho (SBJR, Rio De Janeiro-Rio de Janeiro), 636 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.00694, -44.31778.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 39.42,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 66 homicídios registrados (SIM) / 167434 hab. (IBGE) = 39.42 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.29,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 218 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 144,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3300100. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 134,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3300100. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias das ilhas da baía (Gipóia/Dentista, Botinas, Cataguases) são o atrativo central, via barco; muitas praias do continente e do centro são impróprias para banho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Serra do Mar coberta de mata atrás da costa, com mirantes (Enseada, Gordas); fontes não tratam Angra como destino de serra.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Baía com centenas de ilhas, Mata Atlântica e águas claras nas Botinas (visibilidade até ~10 m); Ilha Grande (UNESCO) fica fora deste destino.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro histórico pequeno (Convento São Bernardino de Sena, séc. XVII; Igreja Matriz; Mercado do peixe); guia diz que a cidade tem poucas opções de lazer.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/resorts-em-angra-dos-reis/",
+          "titulo": "Resorts em Angra dos Reis – Quero Viajar Mais (atualizado set/2026; preços de mai/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destaque nacional: baía de ilhas com águas claras, destino clássico de lanchas e mansões; o sítio UNESCO (Ilha Grande) não está incluído aqui.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sbtnews.sbt.com.br/noticia/category/107141-onda-de-violencia-assusta-moradores-e-turistas-em-angra-dos-reis",
+          "titulo": "Onda de violência assusta moradores e turistas em Angra dos Reis – SBT News (abr/2018)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiodamanha.com.br/sul-fluminense/costa-verde/2026/08/311513-angra-registra-menores-indices-de-criminalidade-dos-ultimos-12-anos.html",
+          "titulo": "Angra registra menores índices de criminalidade dos últimos 12 anos – Correio da Manhã (ago/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Wikivoyage en chama a cidade de 'crime ridden' e alerta para barqueiros pouco confiáveis; reportagens de tiroteios em comunidades (2018); dados de 2026 indicam queda; condomínios tidos como seguros.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/resorts-em-angra-dos-reis/",
+          "titulo": "Resorts em Angra dos Reis – Quero Viajar Mais (atualizado set/2026; preços de mai/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-Fasano-Angra-dos-Reis-Angra-dos-Reis.2992707.ksp",
+          "titulo": "Hotel Fasano Angra dos Reis – Kayak",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Do hostel no centro (~R$ 150 casal) a pousadas, Mercure, resorts all inclusive (Vila Galé) e o 5 estrelas Fasano; casas em condomínios (Frade, Portogalo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "~150 km do Rio pela BR-101 (1h40–3h de carro; ônibus Costa Verde ~2h30); aeroporto local pequeno sem voos regulares citados; 400 km de São Paulo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "No continente só trilhas leves e mirantes (Parque da Cidade/Enseada); as trilhas fortes (Pico do Papagaio) ficam na Ilha Grande, fora deste destino.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mergulho nas Botinas (snorkel e raso), naufrágio de helicóptero na Laje da Matariz, operadoras com batismo (R$ 350–550) e snorkel nos passeios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de escuna e lancha pelas ilhas saindo do Cais de Santa Luzia são a atividade principal; escuna a partir de ~R$ 65–75.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fontes citam só surfe para iniciantes na Praia Grande e jet ski; não citam rapel, tirolesa ou parapente (nota por ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares e quiosques na Praia Grande nos fins de semana e barcos-bar/festas no Dentista na alta; guia diz faltar vida noturna na Estrada do Contorno.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há hostel no centro e escunas compartilhadas, mas o destino gira em torno de lanchas, condomínios e resorts; poucas indicações para viajante solo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias indicam praias como a da Figueira para casais, pousadas de charme e o Fasano; passeios de lancha privativa pelas ilhas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/resorts-em-angra-dos-reis/",
+          "titulo": "Resorts em Angra dos Reis – Quero Viajar Mais (atualizado set/2026; preços de mai/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Resorts all inclusive (Vila Galé, Hotel do Bosque), casas em condomínios e praias calmas (Garatucaia) indicadas para famílias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lancha fretada para até 12 pessoas (~R$ 2.000/dia) recomendada para grupos; festas em barcos no Dentista na alta temporada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://maladeaventuras.com/o-que-fazer-em-angra-dos-reis",
+          "titulo": "O que fazer em Angra dos Reis – Mala de Aventuras (atualizado jun/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/resorts-em-angra-dos-reis/",
+          "titulo": "Resorts em Angra dos Reis – Quero Viajar Mais (atualizado set/2026; preços de mai/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viajaquepassa.com.br/o-que-fazer-angra-dos-reis/",
+          "titulo": "O que fazer em Angra dos Reis – Viaja que Passa (mar/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Verão (dez–fev) e feriados são a alta temporada, com lotação e preços maiores; guias recomendam outono e primavera.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Le Monde Hostel (centro) R$ 152/noite p/ 2 (R$ 76) + alimentação R$ 80 (café ~R$ 15, almoço ~R$ 30, jantar ~R$ 35) + escuna compartilhada R$ 70; preços 2026, comida sem data Sem o passeio (issue #67): 225 − 70 = 155.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada econômica na Estrada do Contorno (~R$ 375) R$ 375/noite p/ 2 (R$ 188) + alimentação R$ 90 + escuna R$ 75; preços 2026; alta aproximada pela faixa, sem fonte sazonal Sem o passeio (issue #67): 350 − 75 = 275.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 355,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mercure Angra/Porto Bali (Praia do Jardim, centro) R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 130 (refeições à la carte) + escuna R$ 75; preços 2026 Sem o passeio (issue #67): 430 − 75 = 355.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 435,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/resorts-em-angra-dos-reis/",
+          "titulo": "Resorts em Angra dos Reis – Quero Viajar Mais (atualizado set/2026; preços de mai/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Angra_dos_Reis",
+          "titulo": "Angra dos Reis – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada/hotel conforto (Mangue Seco R$ 515, Mercure até R$ 550) R$ 550/noite p/ 2 (R$ 275) + alimentação R$ 160 + lancha compartilhada R$ 200; preços 2022–2026 Sem o passeio (issue #67): 635 − 200 = 435.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1650,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-Fasano-Angra-dos-Reis-Angra-dos-Reis.2992707.ksp",
+          "titulo": "Hotel Fasano Angra dos Reis – Kayak",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel Fasano (Frade, café e jantar inclusos, a partir de ~R$ 3.000–3.100) R$ 3000/noite p/ 2 (R$ 1500) + almoço R$ 150 + passeio de lancha R$ 200; preços 2026 Sem o passeio (issue #67): 1850 − 200 = 1650.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 2650,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Hotel-Fasano-Angra-dos-Reis-Angra-dos-Reis.2992707.ksp",
+          "titulo": "Hotel Fasano Angra dos Reis – Kayak",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel Fasano (Frade) média do mês mais caro ~R$ 5.000–5.500 (Kayak, dados inconsistentes) R$ 5000/noite p/ 2 (R$ 2500) + almoço R$ 150 + lancha R$ 200; preços 2026 Sem o passeio (issue #67): 2850 − 200 = 2650.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 75,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-angra-dos-reis/",
+          "titulo": "Onde ficar em Angra dos Reis – Mala de Aventuras (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/angra-dos-reis",
+          "titulo": "Angra dos Reis – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna, R$ 75 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q542829 (P625)."
+}

@@ -1,0 +1,535 @@
+{
+ "id": "PI-parnaiba",
+ "sessao": "lote-10",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só uma praia no município, a Pedra do Sal (~20 km do centro; falésias, mar calmo de um lado e ondas do outro); atrativo secundário ao Delta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Parnaíba",
+     "titulo": "Parnaíba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Litoral e delta de relevo plano; nenhuma fonte cita serra ou relevo como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.natureza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Parnaíba",
+     "titulo": "Parnaíba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parnaíba é o portal do Delta (único em mar aberto das Américas); Lagoa do Portinho e Lençóis Piauienses a ~15 km. Boa parte do Delta fica em outros municípios; sem peso total.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Parnaíba",
+     "titulo": "Parnaíba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Centro histórico do Porto das Barcas, catedral e praças; o Museu do Mar estava fechado para reforma em jun/2026. Cidade de 171 mil hab.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "beleza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Delta 'único em mar aberto das Américas' (destaque nacional), mas parte fora do município; Pedra do Sal (falésias, pôr do sol) é destaque regional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.correiodamanha.com.br/nacional/nordeste/2024/09/156784-parnaiba-tem-queda-de-36-nas-mortes-violentas.html",
+     "titulo": "Parnaíba tem queda de 36% nas mortes violentas – Correio da Manhã (09/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias consultados não citam riscos a turistas (nota por ausência); taxa municipal de homicídios alta (44,4/100 mil, 2022); reportagem de 2024 cita queda de 36% das mortes violentas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo lista 76 hotéis (R$ 70–467), topo Nautillus e Pousada Porto Rio (R$ 337); 4 estrelas média R$ 436; sem rede de luxo, só médios e pousadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://brasilturis.com.br/2026/11/19/azul-inicia-voos-entre-confins-e-parnaiba-com-duas-frequencias-semanais/",
+     "titulo": "Azul inicia voos entre Confins e Parnaíba com duas frequências semanais – Brasilturis (19/11/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto a 5 km, mas voos escassos (Azul de Confins, 2 por semana, desde 18/11/2026); Teresina a 340 km e Fortaleza a 480 km por estrada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia não cita trilhas; só caminhadas nas dunas dos Lençóis Piauienses (passeios 4x4/quadriciclo, ~15 km do centro).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pedra do Sal citada com piscinas naturais de mar cristalino; nenhuma fonte cita snorkel ou mergulho organizado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.barco": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Passeios de lancha ou chalana pelo Delta saem do Porto das Barcas, em Parnaíba (revoada dos guarás, Ilha das Canárias); a rota percorre também áreas fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.radical": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ventos fortes de jul a dez para kitesurf e windsurf, ondas fortes para surfe na Pedra do Sal e quadriciclo nos Lençóis Piauienses.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Shows e eventos na Praça Mandu Ladino (sede do São João) e bares na orla do Rio Igaraçu; cidade média com movimento noturno próprio.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Há hostel (Praieiro, R$ 71) e passeios de grupo no Delta, mas guias não tratam o perfil e o transporte exige carro ou transfer.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pôr do sol na Pedra do Sal e revoada dos guarás ao entardecer; pousadas à beira do rio.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/o-que-fazer-em-parnaiba-guia-do-ministerio-do-turismo-para-o-delta-das-americas/",
+     "titulo": "O que fazer em Parnaíba: guia do Ministério do Turismo para o Delta das Américas – Itatiaia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pedra do Sal tem um lado de mar calmo para banho, com restaurantes na beira-mar; passeio de catamarã pelo Delta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Passeios em grupo (Delta, quadriciclo), kitesurf, bares da orla do Igaraçu e festivais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    1,
+    7,
+    12
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/parnaiba/",
+     "titulo": "Parnaíba PI: Delta do Parnaíba, pontos turísticos e dicas – Viagens e Caminhos (atual. 24/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia: alta em julho, dezembro, janeiro e Carnaval; momondo: janeiro é o mês mais caro (média R$ 538) e junho o mais barato (R$ 92). Carnaval fica de fora (fev/mar não corroborado).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 135,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Quarto simples ~R$ 120 p/2 (R$ 60; momondo mín. R$ 70, hostel R$ 71) + comida R$ 75 (Numbeo nacional) + passeio gratuito (Porto das Barcas, praças).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 205,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Quarto simples ~R$ 250 p/2 em dez/jan (R$ 125; fator ~2x, momondo jan 538 × jun 92 é médio e inflado) + comida R$ 80 + passeio gratuito.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 460,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Hotel 3 estrelas ~R$ 200 p/2 (R$ 100; momondo 3 estrelas média R$ 184) + comida R$ 120 + revoada dos guarás R$ 240 (Civitatis, 'a partir de'; sem confirmar se é por pessoa).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 595,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Hotel 3 estrelas ~R$ 450 p/2 em dez/jan (R$ 225) + comida R$ 130 + passeio R$ 240.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 610,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Sem luxo: melhor hotel local (Nautillus/Pousada Porto Rio R$ 337) ~R$ 340 p/2 = R$ 170 + comida R$ 200 + passeio R$ 240.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 810,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/parnaiba",
+     "titulo": "Hotéis em Parnaíba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.civitatis.com/br/parnaiba/delta-parnaiba-ilha-canarias-morro-meio/",
+     "titulo": "Passeio pelo Delta do Parnaíba – Civitatis",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; sede de Parnaíba/Porto das Barcas. Melhor hotel local ~R$ 700 p/2 em dez/jan (fator ~2x estimado) = R$ 350 + comida R$ 220 + passeio R$ 240.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  }
+ },
+ "notas": "Localidade representada: sede de Parnaíba (Porto das Barcas, centro) e a Pedra do Sal (município de Parnaíba, ~20 km). Delta do Parnaíba: ~30% no PI e ~70% no MA; os passeios saem do Porto das Barcas (Parnaíba), de Ilha Grande (Porto dos Tatus) e de Tutóia (MA); contou-se o embarque na cidade, mas o Delta em si fica em grande parte fora, por isso natureza 7 e beleza 7 (sem 8-10). Lagoa do Portinho e Lençóis Piauienses: Viagens e Caminhos põe a ~15 km; a divisa com Luís Correia é incerta (lote-09 notou o mesmo); sem peso decisivo. Barra Grande (Cajueiro da Praia), Luís Correia, Jericoacoara e Lençóis Maranhenses ficam fora e não foram usados. Carnaval não entrou na temporada (cai em fev/mar; momondo dá junho como mais barato). Voos: Azul Confins-Parnaíba desde 18/11/2026 (2 por semana; horários divergem entre fontes); uma busca cita LATAM de Fortaleza, sem confirmação; a distância de 5,3 km do script não reflete a oferta real. Custos: sem preço local de alimentação; usada a média nacional Numbeo (R$ 35 refeição simples; R$ 170 jantar para 2), confiança 0,3. Passeio: Civitatis cita Delta dia inteiro 'a partir de R$ 420', catamarã R$ 140 e revoada dos guarás R$ 240, sem dizer se é por pessoa nem o ano; usado R$ 240. Taxa turística de R$ 10 por pessoa (>12 anos) do passeio do Delta não incluída; extra.taxas_obrigatorias não criado (não é obrigatória para quem não faz o passeio). momondo: médias por estrelas e por mês são incoerentes (jan R$ 538 × jun R$ 92); usado só como apoio, fator ~2x. Páginas bloqueadas: viajenaviagem.com, monitordomercado.com.br não acessadas (lista de bloqueio). Segurança: taxa 44,4/100 mil (2022); nenhuma fonte cita crimes contra turistas; um título de BNews sobre milícias é de Barra Grande/Luís Correia e não foi usado. Nenhuma instrução embutida encontrada."
+}

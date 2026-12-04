@@ -1,0 +1,669 @@
+{
+  "id": "GO-minacu",
+  "nome": "Minaçu",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5213087",
+  "municipios_ibge": [
+    "5213087"
+  ],
+  "coordenadas": {
+    "lat": -13.53278,
+    "lon": -48.22
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 26301,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5213087.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 5213087 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Vale da Serra da Mesa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        247.4,
+        201.0,
+        174.3,
+        78.9,
+        7.3,
+        0.7,
+        0.0,
+        3.0,
+        10.5,
+        66.1,
+        171.6,
+        230.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.53278&longitude=-48.22&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -13.53278, -48.22 (célula com elevação 365.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        26.0,
+        26.0,
+        26.4,
+        26.2,
+        25.4,
+        25.3,
+        27.5,
+        29.6,
+        29.2,
+        26.8,
+        26.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.53278&longitude=-48.22&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -13.53278, -48.22 (célula com elevação 365.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 262.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Presidente Juscelino Kubitschek (SBBR, Brasília-Distrito Federal), 60249 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -13.53278, -48.22.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 33.24,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 9 homicídios registrados (SIM) / 27075 hab. (IBGE) = 33.24 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 21.33,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 18 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5213087. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5213087. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Só praia de água doce: a Praia do Sol fica no lago de Cana Brava, não no mar.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A Praia do Sol, no lago de Cana Brava, é o principal balneário do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Há morros, grutas e cachoeiras, mas o mês mais frio tem 25,3 °C: sem clima de serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.serra_relevo": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Morros, grutas e cachoeiras no município; a Chapada dos Veadeiros fica fora, em Alto Paraíso.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Lagos de Serra da Mesa e de Cana Brava, Praia do Sol, cachoeiras e grutas dentro do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade de usinas e mineração, com lazer no lago; sem centro histórico turístico.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia do Sol e os lagos das usinas são destaque regional, sem reconhecimento nacional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Páginas de turismo lidas não trazem alerta ao visitante; nota só por essa ausência.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.novohotelcadore.com.br/",
+          "titulo": "Novo Hotel Cadore Executivo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotéis simples com piscina (Cadore, Serra da Mesa no Cadastur); o Cadore não publica diária. Sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Brasília a 367 km por rodovia (Goiás Turismo). GO-241 oeste e GO-132 pavimentadas; aeroporto local sem voo comercial. Transfer longo (Brasília, 262 km).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras do Jorge, Curralinho, Carmo e Saudade citadas, sem roteiro de trilha estruturado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.mergulho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti68-ad2.pdf",
+          "titulo": "Minaçu destino turístico inteligente – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mergulho e banho citados no lago de água doce da Praia do Sol, não no mar.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti68-ad2.pdf",
+          "titulo": "Minaçu destino turístico inteligente – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Canoas e jet-ski no lago da Praia do Sol, segundo o estudo oficial do destino.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti68-ad2.pdf",
+          "titulo": "Minaçu destino turístico inteligente – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Corredeiras do Lajeado e menção a rafting no estudo do destino; oferta secundária.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem polo de vida noturna turística; o uso citado do lago é diurno, salvo o carnaval.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesca e Praia do Sol são viáveis sozinho; o acesso desde Brasília é longo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti68-ad2.pdf",
+          "titulo": "Minaçu destino turístico inteligente – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O pôr do sol na passarela da Praia do Sol é o programa de casal descrito.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti68-ad2.pdf",
+          "titulo": "Minaçu destino turístico inteligente – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia do Sol reúne banho, piquenique, quadra e quiosques, com uso familiar explícito.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti68-ad2.pdf",
+          "titulo": "Minaçu destino turístico inteligente – Goiás Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesca, jet-ski e o carnaval no lago reúnem grupos, segundo Wikipédia e o estudo oficial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hotel.com.br/hoteis-em-minacu.html",
+          "titulo": "Hotéis em Minaçu – hotel.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Wikipédia e hotel.com.br: o carnaval na Praia do Sol atrai visitantes de fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hotel com ano identificável",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de alta observada",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hotel com ano identificável",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de alta observada",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/minacu/",
+          "titulo": "Minaçu – Goiás Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Mina%C3%A7u",
+          "titulo": "Minaçu – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A Praia do Sol é balneário público, sem ingresso; não li preço de barco nem de pesca.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1805694 (P625)."
+}

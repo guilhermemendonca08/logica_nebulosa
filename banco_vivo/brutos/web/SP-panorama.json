@@ -1,0 +1,415 @@
+{
+ "id": "SP-panorama",
+ "sessao": "lote-38",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Balneário Municipal às margens do Rio Paraná com ampla faixa de areia, área delimitada para natação, tobogã, quiosques e camping; água doce.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Panorama_(S%C3%A3o_Paulo)",
+     "titulo": "Panorama (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município ribeirinho no extremo oeste paulista a 276 m de altitude; sem relevo serrano.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "tipo.natureza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://manualdoturista.com.br/pescaria-em-panorama/",
+     "titulo": "Pescaria em Panorama – Manual do Turista",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.tucunaturismo.com.br/pt/panorama-sp.html",
+     "titulo": "Pousada de Pesca em Panorama (SP) – Tucuna Turismo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rio Paraná (lago da UHE Sérgio Motta) com paisagem fluvial preservada e rica fauna pesqueira (tucunaré, dourado, pintado).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Panorama_(S%C3%A3o_Paulo)",
+     "titulo": "Panorama (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pequena cidade ribeirinha (15,2 mil hab.) sem circuito histórico ou urbano de destaque; foco no balneário e na pesca.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://manualdoturista.com.br/pescaria-em-panorama/",
+     "titulo": "Pescaria em Panorama – Manual do Turista",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Destaque regional no oeste paulista pelo espelho d'água do Rio Paraná, Balneário Municipal e paisagens preservadas citadas em guias de pesca.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/sp/presidente-prudente-regiao/noticia/2019/10/12/adolescente-morre-vitima-de-afogamento-em-balneario-de-panorama-no-rio-parana.ghtml",
+     "titulo": "Afogamento no Balneário de Panorama – g1 (12/10/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem alertas de criminalidade contra turistas (Balneário tem guarda-vidas e área delimitada), mas há registro de afogamento fatal no Rio Paraná (g1, out/2019).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.booking.com/city/br/panorama.pt-br.html",
+     "titulo": "Hotéis em Panorama – Booking.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://paranoa.allsaopaulohotels.com/pt/",
+     "titulo": "Paranoá Hotel Panorama – Allsaopaulohotels",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousadas voltadas à pesca e lazer com piscina (Texas Club, Paranoá Hotel 3 estrelas), além de pousada municipal e camping; sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Panorama_(S%C3%A3o_Paulo)",
+     "titulo": "Panorama (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://manualdoturista.com.br/pescaria-em-panorama/",
+     "titulo": "Pescaria em Panorama – Manual do Turista",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A 101,5 km do aeroporto de Presidente Prudente (SBDN); acesso rodoviário direto pela SP-294 (Rodovia Comandante João Ribeiro de Barros).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Apenas caminhada listada como comodidade em pousada; sem roteiros de trilhas estruturadas nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Área delimitada para natação no Balneário Municipal; ausência de menção a mergulho ou flutuação estruturada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.barco": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://manualdoturista.com.br/pescaria-em-panorama/",
+     "titulo": "Pescaria em Panorama – Manual do Turista",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.tucunaturismo.com.br/pt/panorama-sp.html",
+     "titulo": "Pousada de Pesca em Panorama (SP) – Tucuna Turismo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Forte pesca esportiva embarcada no Rio Paraná (expedições organizadas com barco e guia para tucunaré, dourado e pintado) e Porto de Panorama.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Esportes aquáticos citados na Pousada Texas Club; sem operadoras de esportes radicais convencionais nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "atividade.noturna": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade pequena e tranquila (Balneário funciona das 6h às 21h); ausência de menção a vida noturna turística.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Destino voltado a duplas/grupos de pesca (expedições em dupla por barco) e famílias no balneário; poucas atividades urbanas individuais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousadas tranquilas com piscina à beira do rio (33% dos hóspedes da Texas Club são casais), mas foco principal é pesca e lazer familiar.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Balneário Municipal completo com entrada gratuita, prainha com guarda-vidas, tobogã, quiosques com churrasqueira, camping e pousadas familiares.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "passeio.amigos": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.tucunaturismo.com.br/pt/panorama-sp.html",
+     "titulo": "Pousada de Pesca em Panorama (SP) – Tucuna Turismo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Muito procurada por grupos de pesca esportiva (67% dos hóspedes da Texas Club são grupos; pacotes para grupos de 8+ pessoas na Tucuna Turismo).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1165&idmenu=307",
+     "titulo": "Cuidados durante as Férias – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Prefeitura destaca pico de movimento no Balneário Municipal durante as férias de verão; pesca esportiva ocorre ao longo do ano.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 140,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.panorama.sp.gov.br/?pag=T1RVPU9EZz1PV0k9T1RrPU9UUT1OMlE9T0dNPU9XST1PR1U9T0dNPU9HWT1PV009T1dZPQ==&id=1150&idmenu=327",
+     "titulo": "Balneário Municipal – Prefeitura de Panorama (SP)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.booking.com/city/br/panorama.pt-br.html",
+     "titulo": "Hotéis em Panorama – Booking.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (nov/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada Municipal do Balneário R$ 70/pessoa (Decreto 116/24; Booking a partir de R$ 73) + comida econômica R$ 70 (2× R$ 35, proxy Numbeo nov/2026) + Balneário grátis; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta temporada publicada nas fontes consultadas",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.booking.com/city/br/panorama.pt-br.html",
+     "titulo": "Hotéis em Panorama – Booking.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pousada-texas-club-panorama-br.ohotel.com.br/",
+     "titulo": "Pousada Texas Club (Panorama) – Ohotel.com.br",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (nov/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada Texas Club R$ 700/2 (R$ 350; Booking R$ 700 / Ohotel R$ 699) + alimentação moderada R$ 120 (R$ 35 + R$ 85, proxy Numbeo nov/2026) + Balneário grátis; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta temporada publicada nas fontes consultadas",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-38"
+  }
+ },
+ "notas": "Município de Interesse Turístico (MIT) no extremo oeste paulista, às margens do Rio Paraná. Descartado o homônimo 'Panorama Hotel & Spa' (Águas de Lindóia) devolvido pelo Kayak. Turismo.sp.gov.br bloqueou acesso via script (desafio anti-bot JS). Balneário Municipal tem entrada de pedestres gratuita e estacionamento por veículo (carro R$ 20, moto R$ 10 — taxa por veículo não entra em extra.taxas_obrigatorias); camping R$ 20/pessoa e pousada municipal R$ 70/pernoite (Decreto Municipal 116/24). Pacotes fechados de pesca esportiva (Tucuna Turismo, 2026/2027) custam R$ 2.400 por 2 dias/pescador (pensão completa + barco/guia). Alimentação aproximada pelo Numbeo Brasil (nov/2026). Sem tarifas de alta temporada publicadas. Nenhuma instrução embutida encontrada."
+}

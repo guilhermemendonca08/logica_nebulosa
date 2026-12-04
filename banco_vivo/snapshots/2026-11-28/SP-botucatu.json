@@ -1,0 +1,740 @@
+{
+  "id": "SP-botucatu",
+  "nome": "Botucatu",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3507506",
+  "municipios_ibge": [
+    "3507506"
+  ],
+  "coordenadas": {
+    "lat": -22.88583,
+    "lon": -48.445
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 151600,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3507506.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3507506 na categorização vigente (classes nominais adotadas em 2025); região turística: Cuesta Paulista.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        203.2,
+        154.3,
+        132.6,
+        51.1,
+        50.9,
+        43.9,
+        24.4,
+        47.1,
+        54.6,
+        109.0,
+        152.3,
+        159.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.88583&longitude=-48.445&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.88583, -48.445 (célula com elevação 829.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.1,
+        22.8,
+        22.5,
+        21.0,
+        18.7,
+        17.5,
+        17.4,
+        18.4,
+        21.3,
+        21.7,
+        21.7,
+        22.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.88583&longitude=-48.445&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.88583, -48.445 (célula com elevação 829.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 103.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bauru/Arealva (SBAE, Bauru-São Paulo), 475 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.88583, -48.445.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 2.76,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 4 homicídios registrados (SIM) / 145155 hab. (IBGE) = 2.76 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 4.51,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 20 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3507506. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 24,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3507506. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do interior no alto da cuesta, sem litoral nem represa de banho citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.serra": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade no topo da cuesta ('cidade dos bons ares'), mirantes e relevo singular; escarpa, não serra de grande porte.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mais de 70 cachoeiras segundo a Wikipédia, Parque Natural Cachoeira da Marta e Ecoparque Pedra do Índio; presente e relevante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pinacoteca Fórum das Artes, estação ferroviária restaurada e museu MAGMA; secundários frente à natureza.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cuesta, mirantes (pôr do sol na Pedra do Índio) e cachoeiras; destaque regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta nas fontes lidas; taxa oficial baixa (2,76/100 mil). Risco natural: Cachoeira da Marta fecha na chuva. Nota pela ausência de alertas, teto 7.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Listagem com quartos e pousadas simples (R$ 65-159), ibis (R$ 311) e Pousada Verde Perto (R$ 382); sem hotel de luxo citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 225-235 km de São Paulo por Castelo Branco e SP-300 (pedágio até R$ 52 ida e volta); ônibus da capital desde R$ 99; aeroporto de Bauru a 103 km.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha do Peabiru (13 km, moderada a difícil), trilhas do Ecoparque Pedra do Índio e acesso por trilha à Cachoeira da Marta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras permitem banho, mas nenhuma fonte lida cita flutuação ou mergulho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma menção a passeio de barco.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ecoparque Pedra do Índio com rapel, tirolesa e grutas; cidade sedia competições de parapente a rali.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade universitária (Unesp), mas nenhuma vida noturna turística citada; nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas e cachoeiras com reserva de horário, mirantes e museus; sem estrutura específica.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pôr do sol na Pedra do Índio e pousadas de campo (Verde Perto); funciona.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeira da Marta gratuita, Ecoparque a partir de R$ 10 e atrativos de fácil acesso; bem estruturado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas, rapel e tirolesa, cachoeiras e competições de aventura; atividades em grupo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 108,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hospedagem R$ 85 casal (Pousada 4 Estações R$ 71, Nostra Cuesta R$ 88; momondo 2026) = R$ 42 pp + refeições baratas R$ 65 + passeio: Pedra do Índio day use a partir de R$ 10 (jan/2025). Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142). Sem o passeio (issue #67): 118 − 10 = 108.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 315,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hospedagem R$ 346 casal (média de ibis R$ 311 e Pousada Verde Perto R$ 382; momondo 2026) = R$ 173 pp + refeições médias R$ 142 + passeio R$ 10. Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142). Sem o passeio (issue #67): 325 − 10 = 315.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 315,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (315).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 108,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 108 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 315,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 315 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 315,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (315).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Botucatu",
+          "titulo": "Botucatu - Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida: guias discordam (maio a setembro, época seca, contra verão chuvoso) e os preços do momondo não marcam pico de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 10,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/botucatu",
+          "titulo": "Hoteis em Botucatu - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+          "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+          "titulo": "Cost of Living in Sorocaba - Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Day use da Pedra do Índio a partir de R$ 10 por pessoa (jan/2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1625598 (P625)."
+}

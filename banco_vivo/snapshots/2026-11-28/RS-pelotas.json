@@ -1,0 +1,805 @@
+{
+  "id": "RS-pelotas",
+  "nome": "Pelotas",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4314407",
+  "municipios_ibge": [
+    "4314407"
+  ],
+  "coordenadas": {
+    "lat": -31.77194,
+    "lon": -52.34278
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 336150,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4314407.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4314407 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa Doce Gaúcha.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        128.9,
+        97.7,
+        113.2,
+        118.9,
+        130.9,
+        102.1,
+        132.4,
+        119.2,
+        193.9,
+        157.6,
+        102.6,
+        101.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.77194&longitude=-52.34278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -31.77194, -52.34278 (célula com elevação 12.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.4,
+        23.9,
+        22.4,
+        19.9,
+        16.0,
+        13.9,
+        13.2,
+        14.4,
+        16.0,
+        17.9,
+        20.2,
+        22.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.77194&longitude=-52.34278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -31.77194, -52.34278 (célula com elevação 12.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 6.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto Internacional de Pelotas/RS - João Simões Lopes Neto (SBPK, Pelotas-Rio Grande do Sul), 451 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -31.77194, -52.34278.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.75,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 22 homicídios registrados (SIM) / 325685 hab. (IBGE) = 6.75 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.49,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 86 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        115.9,
+        141.8,
+        107.2,
+        111.1,
+        117.1,
+        107.7,
+        112.7,
+        117.4,
+        128.7,
+        120.2,
+        99.4,
+        103.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83985 PELOTAS-RS (alt. 13 m), a 7.1 km das coordenadas do destino. Anual 1382 mm; Open-Meteo 2015–2024 = 1499 mm (+8%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 48,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4314407. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 354,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4314407. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia do Laranjal na Lagoa dos Patos (água doce, orla urbanizada e trapiche); secundária frente ao turismo histórico; praias oceânicas ficam em Rio Grande.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município de planície costeira às margens da Lagoa dos Patos; guias turísticos não destacam serra como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.pelotasturismo.com.br/estudante/895",
+          "titulo": "Rota das Charqueadas – Pelotas Turismo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativo secundário: orla da Lagoa dos Patos (Laranjal), margens do Arroio Pelotas e áreas verdes como o Parque da Baronesa.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.cidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.pelotasturismo.com.br/estudante/895",
+          "titulo": "Rota das Charqueadas – Pelotas Turismo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Principal atrativo: Centro Histórico do Ciclo do Charque (Praça Pedro Osório, Mercado Central), Rota das Charqueadas e tradição doceira (Fenadoce).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destaque regional: casarões ecléticos e neoclássicos do séc. XIX, Charqueada São João (tombada pelo IPHAN) e pôr do sol no Laranjal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tempopelotas.com.br/enchente-2024-pelotas-laranjal",
+          "titulo": "Enchente 2024 em Pelotas e Laranjal – Tempo Pelotas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de alertas específicos contra turistas nos guias; cuidados comuns de cidade média; cheia de maio/2024 atingiu áreas ribeirinhas (Laranjal).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pelotas",
+          "titulo": "Hotéis em Pelotas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Boa oferta urbana (Ibis, Curi Executive, M Tower, Jacques Georges Tower) e pousadas no Laranjal/Charqueada Santa Rita; poucas opções de luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://ahoradosul.com.br/conteudos/2026/01/28/aeroporto-de-pelotas-projeta-recorde-de-passageiros-em-2026-1/",
+          "titulo": "Aeroporto de Pelotas projeta recorde de passageiros em 2026 – A Hora do Sul",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://aeroportos.motiva.com.br/pelotas-rs/",
+          "titulo": "Aeroporto Internacional de Pelotas – Motiva Aeroportos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto de Pelotas (SBPK) a ~6–8 km do centro, com voos regulares diretos a Congonhas (GOL), Guarulhos (LATAM) e Campinas (Azul), além da BR-116.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: guias não citam trilhas estruturadas, apenas caminhadas urbanas na orla do Laranjal e parques.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem mar; Lagoa dos Patos sem oferta de mergulho ou flutuação citada nos guias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.charqueadasaojoao.com.br/passeio-de-barco",
+          "titulo": "Passeio de Barco – Charqueada São João",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.pelotasturismo.com.br/estudante/895",
+          "titulo": "Rota das Charqueadas – Pelotas Turismo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de barco de ~40 min pelo Arroio Pelotas a partir da Charqueada São João, mediante agendamento ou grupo mínimo; atividade secundária.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: guias não citam rapel, tirolesa, parapente, rafting ou esportes radicais no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://aeroportos.motiva.com.br/pelotas-rs/",
+          "titulo": "Aeroporto Internacional de Pelotas – Motiva Aeroportos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vida noturna ativa impulsionada por universidades (UFPel/UCPel), com bares, pubs e cervejarias no Largo do Mercado, Rua General Neto e Av. República do Líbano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro Histórico caminhável, museus, confeitarias tradicionais, aeroporto próximo e opções econômicas de hospedagem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.pelotasturismo.com.br/estudante/895",
+          "titulo": "Rota das Charqueadas – Pelotas Turismo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Funciona bem para casais: roteiro de casarões históricos, Charqueadas (pousada Santa Rita), doces finos e pôr do sol na Praia do Laranjal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gauchazh.clicrbs.com.br/comportamento/viagem/noticia/2016/11/um-roteiro-para-conhecer-a-doce-e-historica-pelotas-no-sul-do-estado-8289034.html",
+          "titulo": "Roteiro para conhecer Pelotas – GZH",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fenadoce, Parque da Baronesa, visita à Charqueada São João e orla calma do Laranjal são adequados para famílias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Pelotas",
+          "titulo": "Pelotas – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gauchazh.clicrbs.com.br/comportamento/viagem/noticia/2016/11/um-roteiro-para-conhecer-a-doce-e-historica-pelotas-no-sul-do-estado-8289034.html",
+          "titulo": "Roteiro para conhecer Pelotas – GZH",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares universitários, cervejarias no centro, Fenadoce e gastronomia regional funcionam bem para grupos de amigos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8,
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://gauchazh.clicrbs.com.br/comportamento/viagem/noticia/2016/11/um-roteiro-para-conhecer-a-doce-e-historica-pelotas-no-sul-do-estado-8289034.html",
+          "titulo": "Roteiro para conhecer Pelotas – GZH",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/pelotas-rs/",
+          "titulo": "Pelotas (RS) – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fenadoce (principal evento turístico) ocorre em julho–agosto; verão (dezembro–fevereiro) movimenta a Praia do Laranjal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 135,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pelotas",
+          "titulo": "Hotéis em Pelotas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro, 2026: hotel econômico R$ 130/2 (R$ 65; momondo R$ 110–150) + alimentação R$ 70 + visita Charqueada São João R$ 50. Sem o passeio (issue #67): 185 − 50 = 135.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pelotas",
+          "titulo": "Hotéis em Pelotas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro (Fenadoce/verão), 2026: hotel simples R$ 170/2 (R$ 85) + alimentação R$ 75 + visita Charqueada São João R$ 50. Sem o passeio (issue #67): 210 − 50 = 160.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.charqueadasaojoao.com.br/passeio-de-barco",
+          "titulo": "Passeio de Barco – Charqueada São João",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro, 2026: hotel 3* (Ibis/Curi) R$ 260/2 (R$ 130; faixa R$ 200–320) + comida R$ 120 + Charqueada e barco R$ 105. Sem o passeio (issue #67): 355 − 105 = 250.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.charqueadasaojoao.com.br/passeio-de-barco",
+          "titulo": "Passeio de Barco – Charqueada São João",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro (Fenadoce/verão), 2026: hotel 3* R$ 340/2 (R$ 170) + alimentação R$ 130 + Charqueada e barco R$ 105. Sem o passeio (issue #67): 405 − 105 = 300.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pelotas",
+          "titulo": "Hotéis em Pelotas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local (não é luxo 5*), 2026: M Tower/Jacques Georges R$ 440/2 (R$ 220; faixa R$ 350–500+) + comida R$ 180 + Charqueada e barco R$ 105. Sem o passeio (issue #67): 505 − 105 = 400.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 480,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pelotas",
+          "titulo": "Hotéis em Pelotas – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local (não é luxo 5*) em Fenadoce/verão, 2026: hotel 4* R$ 560/2 (R$ 280) + comida R$ 200 + Charqueada e barco R$ 105. Sem o passeio (issue #67): 585 − 105 = 480.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.passeio": {
+      "valor": 105,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/pelotas-br.pt-br.html",
+          "titulo": "Hotéis em Pelotas – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivaors.com.br/lugares/charqueada-sao-joao",
+          "titulo": "Charqueada São João – Viva o RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.charqueadasaojoao.com.br/passeio-de-barco",
+          "titulo": "Passeio de Barco – Charqueada São João",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Visita à Charqueada São João e passeio de barco, R$ 105 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q109188 (P625)."
+}

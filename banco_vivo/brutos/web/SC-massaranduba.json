@@ -1,0 +1,392 @@
+{
+ "id": "SC-massaranduba",
+ "sessao": "lote-27",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Massaranduba_(Santa_Catarina)",
+     "titulo": "Massaranduba (Santa Catarina) – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Sede a 38 m no Vale do Itajaí, sem litoral; nenhuma fonte cita praia de mar nem de rio.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Massaranduba_(Santa_Catarina)",
+     "titulo": "Massaranduba (Santa Catarina) – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Vale urbano a 38 m, capital do arroz; morro do Santo Anjo e cachoeiras não formam turismo de clima de montanha. Pomerode e Blumenau ficam fora.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Cachoeiras, morro do Santo Anjo e trilhas do hotel fazenda existem, mas o produto local é lavoura, indústria e festas coloniais.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://www.circuito.cigamvali.com.br/pontos-turisticos/pontos-de-turisticos-massaranduba/museu-historico-municipal/",
+     "titulo": "Museu Histórico Municipal – Circuito Vale dos Encantos",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Colonização alemã, italiana e polonesa no próprio município: museu histórico, festas (Fecarroz, polenta, Stammtisch) e gastronomia colonial. Pomerode fica fora.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Massaranduba_(Santa_Catarina)",
+     "titulo": "Massaranduba (Santa Catarina) – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Paisagem de vale arrozeiro e bairros coloniais, com interesse local; sem destaque nacional nem lista internacional.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Massaranduba_(Santa_Catarina)",
+     "titulo": "Massaranduba (Santa Catarina) – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Ausência de alerta a turistas nas fontes lidas; nota limitada a 7 por isso. A taxa de homicídios não entrou na nota.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Oferta limitada: o portal cita hotel fazenda e o Casarão do Vale publica suíte com pensão completa; sem rede hoteleira ampla nem luxo.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://www.circuito.cigamvali.com.br/pontos-turisticos/pontos-de-turisticos-massaranduba/museu-historico-municipal/",
+     "titulo": "Museu Histórico Municipal – Circuito Vale dos Encantos",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Acesso pela SC-474 (BR-101) e SC-413 (BR-470), no corredor da SC-108; Navegantes, com voos regulares, fica a cerca de 46 km.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Trilhas ecológicas com cachoeira no hotel fazenda e encontros de clubes de trilheiros; nada de parque de trilha estruturado.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Sem litoral e sem menção a mergulho ou flutuação; pesque-pague não é mergulho.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Ausência de menção a passeio de barco nas fontes lidas.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Tirolesa aparece como item da tarifa do hotel fazenda, não como esporte de aventura espalhado pelo município.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "atividade.noturna": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Festas típicas e bailes locais; nenhuma fonte descreve vida noturna turística.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Possível de carro pelo vale, com museu e festas, mas sem roteiro pensado para quem viaja só.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hotel fazenda com pensão completa serve a um fim de semana a dois; não há circuito romântico além disso.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hotel fazenda com piscinas, espaço kids, charrete e trilha, mais a Fecarroz familiar; a oferta fora do hotel é pequena.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://turismo.massaranduba.sc.gov.br/pagina-185/",
+     "titulo": "Portal municipal de turismo – Massaranduba",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Festas coloniais e pesque-pague cabem num grupo, sem vida noturna nem esporte de aventura estruturado.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "temporada.meses_alta": {
+   "valor": [1, 7, 12],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "A tarifa do Casarão do Vale, principal hospedagem lida, chama de alta temporada dezembro, janeiro e julho, à parte de Carnaval e feriados.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": null,
+   "motivo": "sem diária econômica publicada; a única tarifa lida é a suíte conforto do hotel fazenda",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta observada para o padrão econômico",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 474,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://book.omnibees.com/hotelresults?c=6338&currencyId=16&lang=pt-BR&q=10833",
+     "titulo": "Hotel Fazenda Casarão do Vale – Omnibees",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Suíte conforto tripla R$ 948 para 2 hóspedes em 29/11/2026 (R$ 474); pensão completa já inclui as quatro refeições, sem somar comida à parte. Impostos à parte.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de dezembro, janeiro ou julho observada; a diária lida é de 29/11",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  },
+  "custo.passeio": {
+   "valor": null,
+   "motivo": "sem preço de passeio lido",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-27"
+  }
+ },
+ "notas": "Localidade: a sede e o interior do município (Vale do Itajaí), não Blumenau nem Pomerode. O portal cita a Festa das Flores e o Festival de Dança de Joinville na região Caminho dos Príncipes: ficam fora e não entraram nas notas. Mês mais frio 17,2 °C permitiria tipo.serra alto se houvesse turismo de montanha; a sede está a 38 m e o produto é colonial/agrícola, por isso a nota ficou baixa. Museu histórico sem custo de visitação; tirolesa e charrete aparecem inclusas na tarifa do Casarão do Vale, sem preço avulso: passeio null. Omnibees: impostos e taxas não inclusos na diária de R$ 948. A página do circuito traz um aviso de PHP (índice indefinido), não uma instrução a IA. Nenhuma instrução embutida."
+}

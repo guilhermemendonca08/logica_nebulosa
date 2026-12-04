@@ -1,0 +1,729 @@
+{
+  "id": "SP-ilha-comprida",
+  "nome": "Ilha Comprida",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3520426",
+  "municipios_ibge": [
+    "3520426"
+  ],
+  "coordenadas": {
+    "lat": -24.74083,
+    "lon": -47.54
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 14237,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3520426.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3520426 na categorização vigente (classes nominais adotadas em 2025); região turística: Lagamar.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        229.3,
+        194.6,
+        208.8,
+        117.7,
+        119.6,
+        99.4,
+        63.1,
+        87.4,
+        87.3,
+        137.6,
+        146.2,
+        138.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.74083&longitude=-47.54&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.74083, -47.54 (célula com elevação 4.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.7,
+        25.4,
+        24.9,
+        23.1,
+        20.8,
+        19.2,
+        18.3,
+        18.8,
+        20.4,
+        21.7,
+        22.6,
+        24.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.74083&longitude=-47.54&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.74083, -47.54 (célula com elevação 4.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 140.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sorocaba (SDCO, Sorocaba-São Paulo), 56 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -24.74083, -47.54.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 13419 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 13.76,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 5 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 11,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3520426. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3520426. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "74 km de praias em 22 trechos, com norte calmo e sul rústico: é o principal atrativo e abundante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ilha de restinga plana, com dunas de até ~10 m; nenhuma serra no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Todo o território é APA/ARIE e Reserva da Biosfera (UNESCO): dunas, manguezais, Complexo Estuarino-Lagunar e golfinhos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Balneários residenciais e a Vila de Pedrinhas, vila caiçara de pescadores; sem patrimônio urbano citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "74 km de praias, últimas dunas do estado e Reserva da Biosfera; destaque regional a nacional, sem lista internacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia lido não menciona segurança nem alertas; taxa de homicídios 0. Nota só por ausência de menção (máximo 7); risco de correnteza em Ponta da Praia vem de busca.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas e suítes simples, concentradas no Boqueirão; o guia avisa que não há resorts; diárias de R$ 153 a R$ 635 no momondo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "210 km de São Paulo (~2 h pela BR-116, depois ponte de Iguape); ônibus pouco detalhado; aeroporto com voo regular a ~140 km (Sorocaba).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas da Trincheira, Juruvaúva e Vila Nova citadas sem extensão nem dificuldade; sem relevo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mergulho não é mencionado nos guias lidos; águas de estuário e mar aberto de praia. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mar Pequeno com vilas caiçaras e golfinhos no complexo lagunar; passeios de barco não detalhados nas fontes lidas; Iguape e Cananeia ficam fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Safári off-road nas dunas e surf nas praias do sul; kitesurf não confirmado em fonte lida.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barzinhos na Orla Requalificada do Boqueirão Norte e Ilha Beach Bar com música ao vivo; eventos musicais no verão.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas simples e praias desertas, mas pouca estrutura e vida social fora do Boqueirão Norte.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias tranquilas e dunas ao pôr do sol; hospedagem simples, sem resorts nem pousadas de charme citadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias do norte com quiosques, cadeiras e mar mais calmo; praias do sul rústicas, sem estrutura.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Surf no sul, safári em UTV, bares na orla e eventos de verão; oferta de grupos limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/guia-ilha-comprida-sp",
+          "titulo": "Guia Ilha Comprida SP – Quanto Custa Viajar (18/12/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia: verão, Carnaval e feriados lotam a cidade, com eventos de dez a fev; momondo: dezembro mais caro (R$ 660), junho mais barato (R$ 143).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 142,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel simples: média de junho R$ 143/2 = R$ 72 (momondo) + comida: PF R$ 40 + lanche R$ 30 (faixas do Litoral Norte, Jovem Pan 2026, proxy) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026. Sem o passeio (issue #67): 242 − 100 = 142.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 142 × fator 1.90 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 231,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média de 2 estrelas R$ 241/2 = R$ 120 (momondo, Villagio Vistamar R$ 153 o mais barato) + comida R$ 110 (quilo R$ 30 + à la carte R$ 80, Jovem Pan 2026, proxy do Litoral Norte) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026. Sem o passeio (issue #67): 331 − 100 = 231.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média de dezembro no momondo R$ 660 (todas as categorias)/2 = R$ 330 + comida R$ 110 (quilo R$ 30 + à la carte R$ 80, Jovem Pan 2026, proxy do Litoral Norte) + passeio R$ 100 (piso da escuna em Ubatuba, proxy; sem preço local); 2026. Sem o passeio (issue #67): 540 − 100 = 440.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 231,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (231).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (440).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/ilha-comprida-sao-paulo",
+          "titulo": "Hotéis em Ilha Comprida – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+          "titulo": "Quanto custa um fim de semana em Ubatuba – Jovem Pan (06/03/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ilha_Comprida",
+          "titulo": "Ilha Comprida – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Escuna, piso do preço em Ubatuba, R$ 100 por pessoa (2026); proxy, sem preço local; preço de outro município, não observado no destino.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1645056 (P625)."
+}

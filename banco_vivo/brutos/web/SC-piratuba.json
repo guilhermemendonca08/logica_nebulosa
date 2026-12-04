@@ -1,0 +1,530 @@
+{
+ "id": "SC-piratuba",
+ "sessao": "lote-13",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município do interior (430 m de altitude, 428 km de Florianópolis); fontes não citam praia fluvial ou lago balneável.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude média de 430 m no vale do Rio do Peixe; nenhuma fonte cita serra ou mirante.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.natureza": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://oantagonista.com.br/ladooa/turismo/municipio-do-sul-vira-destino-de-bem-estar-ao-reunir-piscinas-termais-lazer-o-ano-inteiro-e-estrutura-para-toda-a-familia/",
+     "titulo": "Município do Sul vira destino de bem-estar… – O Antagonista (jul/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Caminhadas leves e áreas verdes; Parque da Cascata (queda e trilhas) fica em Ipira, fora; Três Pinheiros é um mini zoo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Estação Ferroviária com locomotivas a vapor, Casa Colonial em estilo alemão, praças e festa Kerb; cidade pequena (6 mil hab.).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "extra.tipo_termal": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://oantagonista.com.br/ladooa/turismo/municipio-do-sul-vira-destino-de-bem-estar-ao-reunir-piscinas-termais-lazer-o-ano-inteiro-e-estrutura-para-toda-a-familia/",
+     "titulo": "Município do Sul vira destino de bem-estar… – O Antagonista (jul/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Poço de 674 m, água sulfurosa a ~38 °C; Parque Termal recebe ~450 mil turistas por ano numa cidade de ~4 mil: principal atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://oantagonista.com.br/ladooa/turismo/municipio-do-sul-vira-destino-de-bem-estar-ao-reunir-piscinas-termais-lazer-o-ano-inteiro-e-estrutura-para-toda-a-familia/",
+     "titulo": "Município do Sul vira destino de bem-estar… – O Antagonista (jul/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local: parque termal, praças e passeio de trem sobre o Rio Uruguai; sem paisagem de destaque nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias lidos sem alertas a turistas e taxa oficial de homicídios 0; nota só por ausência de menção (limite 7).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/piratuba",
+     "titulo": "Hotéis em Piratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.kayak.com.br/Piratuba-Hoteis.67212.hotel.ksp",
+     "titulo": "Hotéis em Piratuba – Kayak",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "16 hotéis e mais de 2 mil leitos, de pousadas a R$ 131 a hotéis 4* (Kirst, Vila Germânica, Estação Termas) de R$ 721 a R$ 1.618.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "transporte.acesso": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto de Chapecó a 130 km por estrada, 428 km de Florianópolis; guia recomenda carro; a Wikipédia cita trecho da SC-390 sem pavimento (2016).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://oantagonista.com.br/ladooa/turismo/municipio-do-sul-vira-destino-de-bem-estar-ao-reunir-piscinas-termais-lazer-o-ano-inteiro-e-estrutura-para-toda-a-familia/",
+     "titulo": "Município do Sul vira destino de bem-estar… – O Antagonista (jul/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só caminhadas leves e trilhas do Hotel Fazenda do Engenho (Rota do Engenho); nenhum roteiro de trilha estruturado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Piscinas termais são de banho, sem flutuação ou snorkel; nenhum rio com esse uso nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem passeio de barco citado; passeios são de trem a vapor e jardineira.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Tirolesa no Hotel Fazenda do Engenho (Rota do Engenho); nada além disso nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Réveillon com queima de fogos, Kerb em janeiro e abertura de verão (~10 mil pessoas); sem casas noturnas citadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.kayak.com.br/Piratuba-Hoteis.67212.hotel.ksp",
+     "titulo": "Hotéis em Piratuba – Kayak",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Atrativos centrados em banho termal e passeios em grupo; hotéis cobrados por casal, e lazer concentrado em dois dias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://oantagonista.com.br/ladooa/turismo/municipio-do-sul-vira-destino-de-bem-estar-ao-reunir-piscinas-termais-lazer-o-ano-inteiro-e-estrutura-para-toda-a-familia/",
+     "titulo": "Município do Sul vira destino de bem-estar… – O Antagonista (jul/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Termas, jantar e passeio de trem a vapor, mas guias descrevem ritmo tranquilo e conforto acessível, sem foco romântico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://oantagonista.com.br/ladooa/turismo/municipio-do-sul-vira-destino-de-bem-estar-ao-reunir-piscinas-termais-lazer-o-ano-inteiro-e-estrutura-para-toda-a-familia/",
+     "titulo": "Município do Sul vira destino de bem-estar… – O Antagonista (jul/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque termal descrito pela prefeitura como adequado a crianças e idosos; trenzinho, mini zoo de 120 animais e entrada grátis infantil até 4 anos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Termas e Réveillon funcionam para grupos, mas a oferta noturna e de aventura é pequena.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piratuba",
+     "titulo": "Piratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/piratuba",
+     "titulo": "Hotéis em Piratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.kayak.com.br/Piratuba-Hoteis.67212.hotel.ksp",
+     "titulo": "Hotéis em Piratuba – Kayak",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikipédia: hotéis lotam sobretudo no verão (abertura da temporada em dezembro, Réveillon, Kerb em janeiro); momondo e Kayak: janeiro é o mês mais caro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 185,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piratuba",
+     "titulo": "Hotéis em Piratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada das Águas R$ 131/2 (R$ 66) + comida R$ 85 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + passaporte do parque termal R$ 35 (set/2024); momondo 2026, fora do verão.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta observada para o padrão econômico (issue #22); só há média geral de janeiro, usada no moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 330,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Piratuba-Hoteis.67212.hotel.ksp",
+     "titulo": "Hotéis em Piratuba – Kayak",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 3* a partir de R$ 321/2 (R$ 160; Kayak 2026) + comida R$ 135 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + passaporte termal R$ 35 (set/2024).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 965,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piratuba",
+     "titulo": "Hotéis em Piratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.kayak.com.br/Piratuba-Hoteis.67212.hotel.ksp",
+     "titulo": "Hotéis em Piratuba – Kayak",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Média mensal de janeiro/2026 no momondo/Kayak R$ 1.594–1.596 por quarto /2 (R$ 797; inclui hotéis caros) + comida R$ 135 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + passaporte R$ 35.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 590,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Piratuba-Hoteis.67212.hotel.ksp",
+     "titulo": "Hotéis em Piratuba – Kayak",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/piratuba-sc/",
+     "titulo": "O que fazer em Piratuba: 10 atrações além das águas termais – Viagens e Caminhos (preços set/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 4* a partir de R$ 721/2 (R$ 360; Kayak 2026; topo local, não é luxo de rede) + comida R$ 195 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + passaporte R$ 35.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta observada para o padrão luxo (issue #22); só há média geral de janeiro, usada no moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  }
+ },
+ "notas": "Piratuba = estância termal do oeste catarinense (Parque Termal, sede). Fora do município: Parque da Cascata (Ipira), Marcelino Ramos (RS) e a Usina de Machadinho (18 km). Temporada [12,1]: Wikipédia diz que os hotéis lotam sobretudo no verão e lista eventos em dezembro/janeiro; Viagens e Caminhos diz que se visita o ano todo, e o autor prefere primavera e outono (não altera a temporada de lazer). Um resumo de busca atribuiu ao Kayak fevereiro como mais barato; a página lida do Kayak e a do momondo dão agosto (R$ 342–343), então fevereiro não foi excluído com firmeza, apenas deixado de fora por falta de apoio. Custo moderado.alta: borderline para a regra 2 (issue #22): média mensal de janeiro de agregador (todos os hotéis, inclui caros, possivelmente inflada por pouca oferta no mês); econômico e luxo de alta ficam null por não haver tarifa por padrão. Preços do Kayak 'a partir de' para 28–29/11/2026 (fim de semana); R$ 721 4* e R$ 321 3*. Passaporte do parque: R$ 35 em set/2024, sem valor atual. Fatos só vistos no resumo da busca (não usados como fonte de nota): possível alta nos preços em dezembro (Kayak R$ 2.564), capacidade de ~2 mil leitos citada em texto de 2011. Aeroporto: guia diz 130 km (Chapecó) e script mede 93,3 km em linha reta. Alimentação: proxy Numbeo Brasil 2026. mercadoeeventos.com.br e nsctotal.com.br deram 403 (conhecido). Nenhuma instrução embutida encontrada."
+}

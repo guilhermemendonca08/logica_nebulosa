@@ -1,0 +1,723 @@
+{
+  "id": "SP-rosana",
+  "nome": "Rosana",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3544251",
+  "municipios_ibge": [
+    "3544251"
+  ],
+  "coordenadas": {
+    "lat": -22.58,
+    "lon": -53.05889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 17366,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3544251.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        185.1,
+        156.7,
+        121.1,
+        83.7,
+        99.3,
+        57.8,
+        30.0,
+        71.9,
+        76.8,
+        148.5,
+        124.5,
+        168.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.58&longitude=-53.05889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.58, -53.05889 (célula com elevação 282.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.0,
+        26.7,
+        26.3,
+        24.5,
+        21.4,
+        19.9,
+        19.9,
+        21.4,
+        24.2,
+        25.6,
+        26.1,
+        26.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.58&longitude=-53.05889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.58, -53.05889 (célula com elevação 282.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 138.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Orlando de Carvalho (SSUM, Umuarama-Paraná), 117 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.58, -53.05889.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 17.2,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 17440 hab. (IBGE) = 17.20 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 18.13,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 9 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3544251. Dados OSM de 2026-07-24. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3544251. Dados OSM de 2026-07-24. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Municipal no Rio Paraná com píer e passarela, além de bancos de areia e ilhas de águas cristalinas ('Jurerê Nacional'); praia fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rosana",
+          "titulo": "Rosana – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Planície fluvial no Pontal do Paranapanema (altitude 236 m na sede), na confluência dos rios Paraná e Paranapanema, sem serras.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rosana",
+          "titulo": "Rosana – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-morro-do-diabo/",
+          "titulo": "PE Morro do Diabo – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Encontro dos rios Paraná e Paranapanema, ilhas de águas cristalinas e pesca esportiva; PE Morro do Diabo fica fora do município (Teodoro Sampaio).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rosana",
+          "titulo": "Rosana – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município jovem (emancipado em 1990) com distrito planejado de Primavera (UHE Sérgio Motta), Pátio FEPASA tombado (Decreto 1561/2010) e campus da UNESP.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destaque regional ('Paraíso das Águas Cristalinas'): encontro dos rios Paraná e Paranapanema na tríplice divisa SP/MS/PR, mirante e bancos de areia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/noticia/2023/01/02/rapaz-de-21-anos-morre-afogado-no-rio-parana-em-rosana.ghtml",
+          "titulo": "Rapaz de 21 anos morre afogado no Rio Paraná, em Rosana – g1 (jan/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem alertas de crime contra turistas nas fontes lidas; risco aquático registrado no g1 (jan/2023: afogamento fatal a 8 m em trecho de correnteza próximo ao Balneário).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://hotelleao.com.br/",
+          "titulo": "Hotel Leão – Primavera/Rosana-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://qualitypousada.com.br/",
+          "titulo": "Quality Pousada – Primavera/Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Oferta limitada e simples dividida entre sede (Pousada Dois Rios) e distrito de Primavera (Hotel Leão, Quality Pousada, Bela Manhã), sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rosana",
+          "titulo": "Rosana – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Extremo ocidental de SP (acesso pela SP-613); aeroporto comercial mais próximo é Umuarama-PR (138 km linha reta, poucos voos regulares), distante de grandes centros.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/parque-estadual-morro-do-diabo/",
+          "titulo": "PE Morro do Diabo – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem trilhas estruturadas citadas dentro de Rosana; as trilhas de Mata Atlântica do PE Morro do Diabo ficam fora do município (em Teodoro Sampaio).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Águas cristalinas no Rio Paraná favorecem banho nas ilhas, mas nenhuma fonte lida cita operadoras de mergulho ou snorkel (ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Atividade central: passeios de barco e lancha pelo Rio Paraná até ilhas (Jurerê Nacional) e Encontro dos Rios, além de pesca esportiva guiada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/especial-publicitario/prefeitura-municipal-de-rosana/noticia/2022/11/01/cercada-de-belezas-naturais-rosana-completa-32-anos-de-historia-e-locais-turisticos-marcantes-do-oeste-paulista.ghtml",
+          "titulo": "Cercada de belezas naturais, Rosana completa 32 anos – g1 / Prefeitura de Rosana",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical (rapel, rafting, voo livre etc.) mencionada nas fontes lidas (nota por ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rosana",
+          "titulo": "Rosana – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município pequeno e tranquilo dividido entre sede e distrito de Primavera; nenhuma fonte lida cita vida noturna turística (ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://hotelleao.com.br/",
+          "titulo": "Hotel Leão – Primavera/Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotéis em Primavera atendem viajantes avulsos (quartos solteiro), mas o acesso distante e passeios de barco/pesca favorecem grupos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://qualitypousada.com.br/",
+          "titulo": "Quality Pousada – Primavera/Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona para casais que buscam sossego, banho de rio e pôr do sol no Encontro dos Rios, mas com hospedagem simples e pouca gastronomia sofisticada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://hotelleao.com.br/",
+          "titulo": "Hotel Leão – Primavera/Rosana-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Municipal e ilhas de águas cristalinas; Hotel Leão (quartos familiares até 6 pessoas, piscina) e Pousada Dois Rios atendem bem famílias.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://hotelleao.com.br/",
+          "titulo": "Hotel Leão – Primavera/Rosana-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadadoisrios.com.br/",
+          "titulo": "Hotel Pousada Dois Rios – Rosana-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Procurado por grupos de pesca esportiva, passeios de barco nas ilhas e excursões (Hotel Leão dispõe de quartos para até 12 pessoas).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-regiao/noticia/2023/01/02/rapaz-de-21-anos-morre-afogado-no-rio-parana-em-rosana.ghtml",
+          "titulo": "Rapaz de 21 anos morre afogado no Rio Paraná, em Rosana – g1 (jan/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Maior fluxo turístico no verão e virada de ano no Balneário Municipal (g1); KAYAK aponta novembro como mês mais barato (R$ 205).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel econômico em Rosana/Primavera R$ 205/2 = R$ 103 (KAYAK nov/2026: a partir de R$ 178, média nov R$ 205) + comida R$ 90 (proxy QCV Campinas econômico) + Balneário gratuito R$ 0.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 258,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 190 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia (proxy regional barco+guia)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média semanal KAYAK Rosana R$ 275/2 = R$ 138 (nov/2026) + comida R$ 154 (proxy QCV Campinas conforto) + barco+guia R$ 200/pessoa (proxy regional Rio Paraná: R$ 400/2 em Paulicéia, 2026). Sem o passeio (issue #67): 490 − 200 = 290.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 394,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia (proxy regional barco+guia)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 290 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia (proxy regional barco+guia)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (290).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 394,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia (proxy regional barco+guia)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (394).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Rosana-Hoteis.119621.hotel.ksp",
+          "titulo": "Hotéis em Rosana – KAYAK",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia (proxy regional barco+guia)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Barco com guia no Rio Paraná, R$ 200 por pessoa (proxy regional: R$ 400 para 2 em Paulicéia, 2026); preço de outro município, não observado",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1795604 (P625)."
+}

@@ -1,0 +1,853 @@
+{
+  "id": "BA-santa-cruz-cabralia",
+  "nome": "Santa Cruz Cabrália",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2927705",
+  "municipios_ibge": [
+    "2927705"
+  ],
+  "coordenadas": {
+    "lat": -16.27778,
+    "lon": -39.025
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 31148,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2927705.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 18.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Porto Seguro (SBPS, Porto Seguro-Bahia), 9392 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -16.27778, -39.025.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 61.68,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 18 homicídios registrados (SIM) / 29185 hab. (IBGE) = 61.68 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 79.85,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 68 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        94.5,
+        74.5,
+        91.1,
+        146.3,
+        117.2,
+        106.0,
+        83.0,
+        84.3,
+        70.1,
+        98.5,
+        219.3,
+        160.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.27778&longitude=-39.025&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.27778, -39.025 (célula com elevação 25.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        26.2,
+        26.1,
+        25.2,
+        23.9,
+        22.8,
+        22.2,
+        22.4,
+        23.4,
+        24.6,
+        24.8,
+        25.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.27778&longitude=-39.025&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.27778, -39.025 (célula com elevação 25.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 18,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2927705. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 30,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2927705. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/coroa-vermelha-52-237-l.html",
+          "titulo": "Praia de Coroa Vermelha – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias são o atrativo central: Coroa Vermelha e Mutá (mar calmo, piscinas naturais), Mutary, Arakakaí, e Santo André/Santo Antônio/Guaiú, quase desertas, após a balsa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_Cruz_Cabr%C3%A1lia",
+          "titulo": "Santa Cruz Cabrália – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Litoral de tabuleiros, rio e manguezais; nenhum guia cita serras.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/santa-cruz-cabralia-esbanja-historia-praias-desertas-e-boa-comida/",
+          "titulo": "Cabrália esbanja história, praias desertas e boa gastronomia – Catraca Livre (15/08/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Marinho de Coroa Alta (recifes na maré baixa), manguezais do Rio João de Tiba, Parque Ecológico do Santuário com cachoeiras; Apuã com tartarugas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Santa_Cruz_Cabr%C3%A1lia",
+          "titulo": "Santa Cruz Cabrália – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Núcleo histórico tombado (1981): igreja do séc. XVII, Casa de Câmara e Cadeia, ruínas jesuíticas; cruz da primeira missa e aldeia Pataxó em Coroa Vermelha. Cidade pequena.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/coroa-vermelha-52-237-l.html",
+          "titulo": "Praia de Coroa Vermelha – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Entre regional e nacional: Coroa Vermelha conhecida pela primeira missa, praias preservadas de Santo André e recifes de Coroa Alta; sem título internacional próprio.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/43553-foragidos-por-homicidio-morrem-durante-perseguicao-policial-no-extremo-sul-baiano",
+          "titulo": "Foragidos por homicídio morrem durante perseguição policial no extremo sul baiano – Bahia Notícias (23/01/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não trazem alertas a turistas; notícias de facções e confronto policial em Coroa Vermelha (jan/2025); correntes fortes em Lençóis e Arakakaí.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.mundi.com.br/hoteis/santa-cruz-cabr%C3%A1lia-76398.ksp",
+          "titulo": "Hotéis em Santa Cruz Cabrália – Mundi (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/coroa-vermelha-52-237-l.html",
+          "titulo": "Praia de Coroa Vermelha – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cerca de 330 hotéis listados; all inclusive no Mutá (La Torre, Coroa Vermelha Beach), pousadas em Santo André e luxo 5* (Campo Bahia, Vila Angatu).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/santa-cruz-cabralia",
+          "titulo": "Santa Cruz Cabrália: o guia definitivo – Quanto Custa Viajar (06/04/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto de Porto Seguro a ~24 km (20–30 min), ônibus Porto Seguro–Cabrália (~R$ 5); Santo André exige balsa de ~20 min.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/santa-cruz-cabralia",
+          "titulo": "Santa Cruz Cabrália: o guia definitivo – Quanto Custa Viajar (06/04/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=31590",
+          "titulo": "O que fazer em Santo André, Bahia – Fui Ser Viajante (atualizado 03/08/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas no Parque Ecológico do Santuário e na Fazenda Mãe Tereza, trilha guiada na aldeia Pataxó, caminhadas longas de praia em Santo André; secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/santa-cruz-cabralia-esbanja-historia-praias-desertas-e-boa-comida/",
+          "titulo": "Cabrália esbanja história, praias desertas e boa gastronomia – Catraca Livre (15/08/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nota vem de snorkel/flutuação: recifes e piscinas naturais do Parque Marinho de Coroa Alta e de Coroa Vermelha na maré baixa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/santa-cruz-cabralia-esbanja-historia-praias-desertas-e-boa-comida/",
+          "titulo": "Cabrália esbanja história, praias desertas e boa gastronomia – Catraca Livre (15/08/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Escunas do cais do Rio João de Tiba a Coroa Alta, Santo André e Ilha do Sol/Paraíso (~6–8 h); balsa a Santo André; barcos na Ponta do Mutá.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/santa-cruz-cabralia",
+          "titulo": "Santa Cruz Cabrália: o guia definitivo – Quanto Custa Viajar (06/04/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Tirolesa e caiaque na Fazenda Mãe Tereza; surf e windsurf em Arakakaí; sem polo de kitesurf ou rapel citado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=31590",
+          "titulo": "O que fazer em Santo André, Bahia – Fui Ser Viajante (atualizado 03/08/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Algumas barracas de Coroa Vermelha 'fervem ao som do axé' à noite; Santo André é tranquilo; a noite agitada fica em Porto Seguro (fora do município).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=31590",
+          "titulo": "O que fazer em Santo André, Bahia – Fui Ser Viajante (atualizado 03/08/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ônibus barato até Porto Seguro e passeios em grupo; guias não citam hostels, e Santo André é isolado (sem caixa eletrônico).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Santo André descrito como refúgio para descansar, com pousadas de charme e resorts (Vila Angatu, Campo Bahia 5*).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/coroa-vermelha-52-237-l.html",
+          "titulo": "Praia de Coroa Vermelha – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Coroa Vermelha indicada para famílias com crianças: mar calmo, piscinas naturais, resorts all inclusive no Mutá; Vila Angatu com atividades infantis.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/santa-cruz-cabralia/",
+          "titulo": "Santa Cruz Cabrália: Praias, dicas e atrações – Viagens e Caminhos (atualizado 17/11/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barracas de praia, surf em Arakakaí e escunas; noite agitada depende de ir a Porto Seguro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-santa-cruz-de-cabralia/",
+          "titulo": "Santa Cruz Cabrália in Bahia — beaches, history and things to do – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/santa-cruz-cabralia",
+          "titulo": "Santa Cruz Cabrália: o guia definitivo – Quanto Custa Viajar (06/04/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pico em dezembro e janeiro e nas férias escolares; Quanto Custa Viajar cita lotação em feriados e férias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 167,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/santa-cruz-cabralia",
+          "titulo": "Santa Cruz Cabrália: o guia definitivo – Quanto Custa Viajar (06/04/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/santa-cruz-cabr%C3%A1lia-76398.ksp",
+          "titulo": "Hotéis em Santa Cruz Cabrália – Mundi (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Coroa Vermelha/Mutary: hotel simples R$ 180/2 (R$ 90; Porto Bali/Sued's ~R$ 175 em 2022) + comida R$ 80 + Coroa Alta R$ 193; preços 2022–2026. Sem o passeio (issue #67): 360 − 193 = 167.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 237,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.mundi.com.br/hoteis/santa-cruz-cabr%C3%A1lia-76398.ksp",
+          "titulo": "Hotéis em Santa Cruz Cabrália – Mundi (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Coroa Vermelha: hotel simples R$ 300/2 (R$ 150; Mundi: 3* fim de semana R$ 529) + comida R$ 90 + Coroa Alta R$ 193; preços 2026. Sem o passeio (issue #67): 430 − 193 = 237.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 377,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Santo André: pousada R$ 450/2 (R$ 225; Vila Araticum/Casa Oribá, baixa, 2026) + comida R$ 150 (R$ 100+/casal por refeição) + Coroa Alta R$ 193. Sem o passeio (issue #67): 570 − 193 = 377.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 497,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/turismo-santa-cruz-cabralia-na-bahia-tem-belas-praias-e-boa-gastronomia-1123",
+          "titulo": "Santa Cruz Cabrália tem belas praias e boa gastronomia – A Gazeta (17/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Santo André/Mutá: pousada R$ 650/2 (R$ 325; Sítio das Jaqueiras 2026; Príncipe do Mutá R$ 520 em 2023) + comida R$ 170 + Coroa Alta R$ 193. Sem o passeio (issue #67): 690 − 193 = 497.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 997,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Santo André: Vila Angatu R$ 1.789/2 (R$ 895, meia pensão) + almoço R$ 100 + Coroa Alta R$ 193; preços 2026, temporada não informada. Sem o passeio (issue #67): 1190 − 193 = 997.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1497,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Santo André: Campo Bahia 5* 'a partir de' R$ 2.400/2 (R$ 1.200, com café) + comida R$ 300 + Coroa Alta R$ 193; 2026; alta real deve ser maior. Sem o passeio (issue #67): 1690 − 193 = 1497.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 193,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-santo-andre-na-bahia/",
+          "titulo": "Onde ficar em Santo André na Bahia – Esse Mundo é Nosso (atualizado 08/07/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.buenasdicas.com/dicas-viagem-santo-andre-bahia-14218/",
+          "titulo": "Viagem a Santo André, Bahia – Buenas Dicas (atualizado 09/07/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/pt/porto-seguro/excursao-parque-marinho-coroa-alta/",
+          "titulo": "Excursão ao Parque Marinho de Coroa Alta – Civitatis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio à Coroa Alta, R$ 193 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q993466 (P625)."
+}

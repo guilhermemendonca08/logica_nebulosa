@@ -1,0 +1,480 @@
+{
+ "id": "PR-guaratuba",
+ "sessao": "lote-10",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cerca de 22 km de praias (Central, Caieiras, Brava, Brejatuba) que lotam no verão; principal atrativo do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só o Morro do Cabaraquara (455 m, subida de ~2 h, reserva de Mata Atlântica); serra não é atrativo divulgado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Baía de Guaratuba (2ª do PR) com ilhas, manguezais e ostras; Salto do Parati com trilha e piscina natural; Cabaraquara.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.cidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Matriz do Bom Sucesso (1771) e Casa da Cultura; Carnaval de grande público, mas o núcleo urbano é secundário diante das praias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Orla da Praia Central com Morro do Cristo e baía com ilhas e manguezais, de destaque regional; guias não citam reconhecimento nacional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.parana.pr.gov.br/Audio/Com-policiamento-reforcado-Carnaval-do-Litoral-teve-reducao-de-44-nos-roubos",
+     "titulo": "Carnaval do Litoral teve redução de 44% nos roubos – AEN Paraná",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum guia consultado alerta turistas; governo reforça policiamento de verão (770 PMs) e Caieiras aparece imprópria para banho. Nota por ausência de alertas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-no-litoral-do-parana/",
+     "titulo": "Hotéis no litoral do Paraná – Quero Viajar Mais (atual. 07/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "28 hotéis no momondo, de pousadas a R$ 177 a hotéis de R$ 496–539 (Kaakupe, Villareal); sem hotel de luxo claro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "122 km de Curitiba (aeroporto a 118 km; Joinville a 75 km), por BR-376/PR-412; ponte inaugurada em 1/5/2026 substituiu o ferry. Aluguel de carro recomendado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Morro do Cabaraquara (~2 h) e trilha do Salto do Parati (ponte pênsil); poucas trilhas citadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.mergulho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só caça submarina e pesca na Ilha do Itacolomi; nenhuma fonte cita mergulho de turismo ou snorkel.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.barco": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Passeios na baía por ilhas, manguezais, cultivo de ostras e até o Salto do Parati; esportes náuticos citados pela Wikipédia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ondas fortes em Brava/Brejatuba com campeonatos de surfe; esportes náuticos citados. Kitesurf e outras modalidades não confirmados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Orla da Praia Central com bares e restaurantes e Carnaval com multidão; vida noturna fora do verão não documentada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praia e passeios funcionam para quem viaja só, mas é destino de veraneio de famílias e grupos; hospedagem simples a partir de R$ 177.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-no-litoral-do-parana/",
+     "titulo": "Hotéis no litoral do Paraná – Quero Viajar Mais (atual. 07/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Orla, baía e Morro do Cristo; hotéis de praia como Villareal (piscina aquecida, sauna), sem oferta romântica de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praia Central de mar calmo, boa para banhistas de todas as idades; ampla oferta de pousadas e hotéis de praia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Surfe em Brava/Brejatuba, bares na orla e Carnaval de grande público.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/guaratuba-pr/",
+     "titulo": "Praias de Guaratuba – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Guaratuba",
+     "titulo": "Guaratuba – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia: verão é a época ideal e as praias lotam; momondo: fevereiro é o mês mais caro (média R$ 1.172) e agosto o mais barato (R$ 207); Carnaval.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada simples R$ 177/2 (R$ 89; momondo, 2026) + comida R$ 90 (QCV Curitiba, proxy, nível econômico). Passeio não precificado (praia gratuita).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem preço de pousada simples em dez–fev; o único dado de verão (fev., média R$ 1.172) mistura todos os padrões e inflaria o econômico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis de R$ 290–366 (Cabana Suíça, Rota do Sol; momondo, 2026), usado R$ 330/2 = R$ 165 + comida R$ 125 (QCV Curitiba, proxy). Passeio não precificado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 710,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Fev. média momondo R$ 1.172 (todos os padrões, usada como proxy do moderado) /2 = R$ 586 + comida R$ 125 (QCV Curitiba, proxy); 2026. Passeio não precificado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 445,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/guaratuba",
+     "titulo": "Hotéis em Guaratuba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-no-litoral-do-parana/",
+     "titulo": "Hotéis no litoral do Paraná – Quero Viajar Mais (atual. 07/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: Kaakupe R$ 496 (momondo, 2026) e Villareal R$ 539 (2024), usado ~R$ 520/2 = R$ 260 + comida R$ 183 (QCV Curitiba, proxy confortável).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Sem diária do topo local em dez–fev; a média de fevereiro mistura padrões e não permite estimar o topo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  }
+ },
+ "notas": "Guaratuba representa a sede e a Praia Central (orla urbana), com Caieiras, Brava e Brejatuba como balneários do mesmo município. Todos os atrativos citados (baía, ilhas, Cabaraquara, Salto do Parati) ficam no município; Joinville (SC) e Curitiba ficam fora. Não há hotel de luxo: faixa luxo = topo local. Passeio não entra nos custos por falta de preço de passeio de barco; alimentação é proxy de Curitiba (QCV, sem ano declarado), provavelmente próxima do litoral. Momondo: R$ 177 é o menor preço recente; página tem inconsistências (1.954 hotéis perto do aeroporto) e a média de fevereiro (R$ 1.172) parece inflada por poucos hotéis. Quero Viajar Mais (preços de abril/2024) usado só como apoio. Segurança: o Verão Maior Paraná traz reforço policial, mas não achei reportagem específica de Guaratuba; nota só por ausência de alertas. Ponte inaugurada em 1/5/2026 conforme a Wikipédia (fonte única, não confirmada em segunda fonte). Nenhuma instrução embutida encontrada."
+}

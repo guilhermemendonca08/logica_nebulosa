@@ -1,0 +1,830 @@
+{
+  "id": "GO-uruacu",
+  "nome": "Uruaçu",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5221601",
+  "municipios_ibge": [
+    "5221601"
+  ],
+  "coordenadas": {
+    "lat": -14.525,
+    "lon": -49.14083
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 44907,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5221601.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5221601 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Vale da Serra da Mesa.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 199.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Presidente Juscelino Kubitschek (SBBR, Brasília-Distrito Federal), 60055 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -14.525, -49.14083.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.8,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 8 homicídios registrados (SIM) / 42546 hab. (IBGE) = 18.80 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 23.29,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 29 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        215.4,
+        183.4,
+        132.8,
+        68.4,
+        5.5,
+        1.9,
+        0.1,
+        1.4,
+        10.0,
+        71.0,
+        170.7,
+        195.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.525&longitude=-49.14083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.525, -49.14083 (célula com elevação 524.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.1,
+        25.1,
+        25.2,
+        25.5,
+        25.0,
+        24.2,
+        24.0,
+        26.3,
+        28.5,
+        27.8,
+        25.6,
+        25.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.525&longitude=-49.14083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.525, -49.14083 (célula com elevação 524.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5221601. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5221601. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral: praia de lago (Generosa, ~7–8 km do centro, às margens da Serra da Mesa), cheia no carnaval, feriados e férias de julho. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-27",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha ecológica de 22 km até a Serra Dourada e cachoeiras com nascentes; serra é atrativo secundário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lago Serra da Mesa (1.784 km², maior volume do país) banha o perímetro urbano, com ilhas, cachoeiras (Zé Mineiro), grutas e sítios arqueológicos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Memorial Serra da Mesa (vila cenográfica e aldeia), Centro Cultural Quilombola, Museu Prada Carrera e Cavalgada de Sant'Ana (patrimônio imaterial goiano).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagens extensas do lago com ilhas e pôr do sol na praia Generosa, de destaque regional (Goiânia e Brasília); sem reconhecimento nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas encontrado (nota por ausência de menção); seção de segurança do Wikivoyage vazia. Riscos náuticos e de praia lotada no lago não detalhados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/uruacu.pt-br.html",
+          "titulo": "Hotéis em Uruaçu – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~14 hotéis, pousadas e camping na cidade (Wikivoyage), Booking lista só 4; ranchos e hotéis-fazenda no lago; simples, sem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Brasília (aeroporto com muitos voos) a ~230–270 km pela BR-080; Goiânia a ~280 km pela BR-153; nenhum aeroporto local com voos citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha ecológica de 22 km do centro à Serra Dourada, trilhas para ciclismo e a cachoeiras; sem detalhes de estrutura.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikivoyage cita mergulho no lago; o torneio de apneia citado é no Lago Azul, em Niquelândia (fora do município).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://uruacu.go.gov.br/uruacu-entra-oficialmente-no-circuito-goiano-de-pesca-esportiva-2026/",
+          "titulo": "Uruaçu entra oficialmente no Circuito Goiano de Pesca Esportiva 2026 – Prefeitura de Uruaçu",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de lancha e moto aquática, pesca embarcada de tucunaré-azul (Circuito Goiano de Pesca 2026) e ranchos com lanchas e guias no lago.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.radical": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bungee jump da ponte sobre o lago (30 m), rapel na cachoeira do Zé Mineiro, windsurf e moto aquática.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares e restaurantes no centro; carnaval e festas na praia Generosa na temporada; fora disso, pouca vida noturna descrita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://uruacu.go.gov.br/uruacu-entra-oficialmente-no-circuito-goiano-de-pesca-esportiva-2026/",
+          "titulo": "Uruaçu entra oficialmente no Circuito Goiano de Pesca Esportiva 2026 – Prefeitura de Uruaçu",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pesca esportiva e ecoturismo para viajante independente; hospedagem simples e lazer concentrado em temporada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pôr do sol na Generosa e ranchos e hotéis-fazenda com chalés à beira do lago; nenhuma pousada de charme citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Famílias acampam na Generosa nas férias; águas do lago com poucos mosquitos facilitam o lazer aquático (Curta Mais).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://uruacu.go.gov.br/uruacu-entra-oficialmente-no-circuito-goiano-de-pesca-esportiva-2026/",
+          "titulo": "Uruaçu entra oficialmente no Circuito Goiano de Pesca Esportiva 2026 – Prefeitura de Uruaçu",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Grupos de Goiânia e Brasília em feriados: pesca de tucunaré, lancha, moto aquática, bungee jump e festas de carnaval e temporada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Julho é a alta temporada do lago, com pousadas esgotadas (Curta Mais); Kayak dá agosto como mês mais caro. Carnaval e feriados também lotam.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/uruacu.pt-br.html",
+          "titulo": "Hotéis em Uruaçu – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, Centro: Hotel Ouro Fino R$ 158/2 (R$ 80) + comida R$ 70 (Numbeo Goiânia, proxy) + passeio R$ 10 (praia Generosa grátis). Sem o passeio (issue #67): 160 − 10 = 150.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, julho/agosto: hotel simples R$ 230/2 (R$ 115; Kayak fim de semana R$ 231) + comida R$ 75 (Numbeo Goiânia, proxy) + passeio R$ 10. Sem o passeio (issue #67): 200 − 10 = 190.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 225,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026: melhor hotel/hotel-fazenda R$ 250/2 (R$ 125, estimado; Kayak mín. R$ 170) + comida R$ 100 (Numbeo Goiânia) + passeio de lancha R$ 50 (estimado). Sem o passeio (issue #67): 275 − 50 = 225.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, agosto (Kayak média R$ 369): R$ 370/2 (R$ 185) + comida R$ 100 (Numbeo Goiânia, proxy) + passeio de lancha R$ 50 (estimado). Sem o passeio (issue #67): 335 − 50 = 285.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 225,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (225).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (285).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa de visitação por pessoa encontrada; não há fonte que afirme a ausência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uruacu-Hoteis.108201.hotel.ksp",
+          "titulo": "Hotéis em Uruaçu – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de lancha ~R$ 50 marcado como estimado no texto; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2021/05/dti56-948.pdf",
+          "titulo": "Município de Uruaçu – estudo Destino Turístico Inteligente, Observatório do Turismo Goiás Turismo/Sebrae-GO (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/lago-gigante-no-estado-de-goias-e-uma-otima-opcao-para-quem-busca-sossego-e-contato-com-a-natureza/",
+          "titulo": "Lago gigante no estado de Goiás é uma ótima opção para quem busca sossego – Curta Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Uruaçu",
+          "titulo": "Uruaçu – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral: praia de lago (Generosa, ~7–8 km do centro, às margens da Serra da Mesa), cheia no carnaval, feriados e férias de julho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q22067078 (P625)."
+}

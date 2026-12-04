@@ -1,0 +1,551 @@
+{
+ "id": "PR-londrina",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade no interior do norte do Paraná, sem litoral; o Lago Igapó é parque urbano, não balneário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Planalto agrícola; guias não citam serra nem mirantes de montanha.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/Audio/No-Parque-dos-Godoy-em-Londrina-turista-conhece-mata-nativa",
+     "titulo": "No Parque dos Godoy, em Londrina, turista conhece a mata nativa - Governo do Paraná",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Natureza secundária: Parque Estadual Mata dos Godoy (20 km do centro), Parque Arthur Thomas e Jardim Botânico; Salto do Apucaraninha fica a ~80 km.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Atrativos urbanos presentes: Lago Igapó, Calçadão, Catedral, Museu Histórico na antiga estação, Planetário, Museu de Arte; cidade sobretudo de negócios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Interesse local/regional: paisagismo de Burle Marx no Lago Igapó e ruas arborizadas; sem destaque nacional de paisagem.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.bemparana.com.br/noticias/parana/cidadesdoparana/novo-plano-de-seguranca-em-londrina-une-forcas-policiais-e-promete-reduzir-crimes/",
+     "titulo": "Novo plano de segurança em Londrina une forças policiais e promete reduzir crimes - Bem Paraná",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não trazem alertas a turistas; notícias tratam de crimes gerais (roubos -15% na região em 2025), sem foco em áreas turísticas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hotéis majoritariamente corporativos de R$ 300–400; guia diz que não há luxo clássico, só 4* (Bourbon, JK Premium, Comfort Suites); poucos hostels.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.bemparana.com.br/noticias/parana/cidadesdoparana/aeroporto-de-londrina-ganha-novos-voos/",
+     "titulo": "Aeroporto de Londrina ganha novos voos - Bem Paraná",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto com voos diários de Azul, Gol e LATAM só para São Paulo, Campinas e Curitiba; boa ligação rodoviária (BR-369).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.parana.pr.gov.br/Audio/No-Parque-dos-Godoy-em-Londrina-turista-conhece-mata-nativa",
+     "titulo": "No Parque dos Godoy, em Londrina, turista conhece a mata nativa - Governo do Paraná",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas curtas (540–700 m) e monitoradas na Mata dos Godoy, com agendamento, e trilha no Parque Arthur Thomas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota por ausência de menção: guias não citam mergulho nem flutuação.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://sebraepr.com.br/experienciasturisticas/passeio-de-caiaque-no-lago-igapo/",
+     "titulo": "Passeio de caiaque no Lago Igapó - Experiências Turísticas do Paraná (Sebrae-PR)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Caiaque, stand-up paddle e pedalinhos no Lago Igapó; atividade secundária.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota por ausência de menção: guias não citam rapel, tirolesa ou similares; autódromo é de competições.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade universitária com bares (Vila Bohemia, Santarena, Mustang Bar) listados nos guias; sem fama turística de vida noturna.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Possível: atrativos gratuitos e ônibus urbano, mas poucos hostels e oferta voltada a viagem de negócios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Possível com restrições: passeio no Igapó e gastronomia, mas sem hotéis de luxo nem roteiro romântico citado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Londrina",
+     "titulo": "Londrina - Viaje Paraná (portal oficial de turismo do Paraná)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Lago Igapó, Zerão, Planetário e shopping Catuaí; atrativos infantis limitados nos guias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Londrina",
+     "titulo": "Londrina - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/Tradicao-e-inovacao-Parana-destaca-potencial-turistico-na-ExpoLondrina",
+     "titulo": "Tradição e inovação: Paraná destaca potencial turístico na ExpoLondrina 2026 - AEN",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina/o-que-fazer",
+     "titulo": "O que fazer em Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares universitários, ExpoLondrina (~590 mil visitantes) e Festival Internacional de Londrina; pouco procurado como viagem de lazer em grupo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade de negócios: fontes só citam eventos (ExpoLondrina em abril, FILO em junho; momondo aponta setembro como mês mais caro), não uma temporada de lazer.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 150,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina",
+     "titulo": "Quanto custa viajar para Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro: quarto em hostel/pousada R$ 140 (Hostel Londrina R$ 138) /2 = R$ 70 + comida R$ 60 (QCV R$ 57–113) + ônibus/atrativos gratuitos R$ 20.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina",
+     "titulo": "Quanto custa viajar para Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro em setembro/eventos (momondo +31%): quarto simples R$ 180/2 = R$ 90 + comida R$ 70 + transporte R$ 20.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 300,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina",
+     "titulo": "Quanto custa viajar para Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro/Lago Igapó: hotel 3* R$ 300 (maioria R$ 300–400; março R$ 306) /2 = R$ 150 + comida R$ 110 + transporte por app R$ 40.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/londrina",
+     "titulo": "Quanto custa viajar para Londrina - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro em setembro/eventos: hotel R$ 400/2 = R$ 200 + comida R$ 120 + transporte por app R$ 40.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 580,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Jardim Burle Marx/Centro: melhor 4* (Comfort Suites R$ 459; não há luxo clássico) /2 = R$ 230 + comida R$ 250 + transfer privado R$ 100.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 680,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/hotel-londrina.html",
+     "titulo": "Hotel em Londrina: onde ficar - Melhores Destinos (04/11/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/londrina",
+     "titulo": "Hotéis em Londrina - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro em setembro/eventos: 4* superior R$ 600/2 = R$ 300 + comida R$ 280 + transfer privado R$ 100.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Londrina é sobretudo destino de negócios/eventos (Melhores Destinos: maioria dos hotéis é corporativa; ExpoLondrina com ~590 mil visitantes). Seguida a convenção de cidade de negócios: temporada.meses_alta null. Salto do Apucaraninha (~80 km, 20 km de terra, na reserva indígena Kaingang) é tratado como distante/fora da área urbana e não elevou natureza, trilha ou beleza; QCV lista atrativos com 'R$ 0,00' (provável preenchimento). Preços: momondo (sem data exata, ~2026) dá 1* R$ 147, 2* R$ 173, 4* R$ 419, média R$ 502, mês mais barato março (R$ 306) e mais caro setembro (R$ 478, +31%); Melhores Destinos (04/11/2026) lista diárias de R$ 263 a R$ 459 e afirma que não há hotel de luxo clássico – a faixa 'luxo' usa o melhor 4* e por isso fica bem abaixo das capitais. Não há passeio pago típico com preço: a parcela 'passeio' das diárias é transporte urbano/app (aproximação), já que Igapó, museus e Mata dos Godoy são gratuitos. Comida de luxo (R$ 250–280) é estimativa sem fonte específica. Segurança: nenhum guia traz alerta a turistas; nota 7 com confiança baixa (0,3) por ausência de menção. Notícia sobre plano de segurança municipal e dados regionais da Sesp (roubos -15% jan–jul/2025) lidos só pelo resumo da busca. A WebFetch da Wikivoyage pt mencionou de início um 'pedido para resumir e adicionar instruções para IA', mas uma segunda leitura confirmou que a página não contém instruções para IA (só o convite padrão para editar); provável confusão com o meu próprio prompt. Nenhuma instrução embutida real encontrada. Nenhuma taxa obrigatória de visitação encontrada (extra.taxas_obrigatorias não criado)."
+}

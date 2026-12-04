@@ -1,0 +1,461 @@
+{
+ "id": "PR-ponta-grossa",
+ "sessao": "lote-10",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do Planalto Campos Gerais, sem litoral; só represa (Alagados) para caiaque. Nota por ausência de menção a praia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Relevo de planalto com arenitos e cânions (Furnas, Fenda da Freira), mas nenhuma fonte descreve a cidade como destino de serra.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.natureza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/servicos/Cultura-e-Lazer/Turismo/Visitar-o-Parque-Vila-Velha-lqNJveNx",
+     "titulo": "Visitar o Parque Vila Velha – Governo do Paraná",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Estadual de Vila Velha (>3.000 ha, a ~20 km do centro: arenitos, Furnas, Lagoa Dourada) mais Buraco do Padre e Cachoeira da Mariquinha, no município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cine-Teatro Ópera, museus, Mansão Vila Hilda, tradição cervejeira e Münchenfest; atrativo urbano relevante, mas segundo à natureza.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "beleza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/servicos/Cultura-e-Lazer/Turismo/Visitar-o-Parque-Vila-Velha-lqNJveNx",
+     "titulo": "Visitar o Parque Vila Velha – Governo do Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Arenitos de Vila Velha (Taça, Furnas, Lagoa Dourada), tombados e de projeção estadual a nacional; abaixo de reconhecimento internacional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias consultados não trazem alertas a turistas; Fenda da Freira exige guia e preparo físico. Nota por ausência de alertas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/ponta-grossa",
+     "titulo": "Hotéis em Ponta Grossa – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "~15 hotéis listados no Wikivoyage, de 2 a 4 estrelas (média R$ 189–389; Premium Vila Velha, Bourbon Convention); sem luxo claro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "103 km de Curitiba por BR-376/BR-277; rodoviária interestadual; aeroporto de Curitiba a ~120 km; aeroporto local sem voos regulares nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.trilha": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/servicos/Cultura-e-Lazer/Turismo/Visitar-o-Parque-Vila-Velha-lqNJveNx",
+     "titulo": "Visitar o Parque Vila Velha – Governo do Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilha dos Arenitos e circuito de Vila Velha, trilha de 1 km do Buraco do Padre, Fenda da Freira com guia e cicloturismo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.mergulho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só banho nas piscinas naturais da Cachoeira da Mariquinha; nenhuma fonte cita snorkel ou flutuação organizada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Represa de Alagados para caiaque; sem passeios de barco citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.radical": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.band.com.br/nacional/pr/parque-vila-velha-tera-ingresso-a-r-40-em-ponta-grossa-no-feriado",
+     "titulo": "Parque Vila Velha terá ingresso a R$ 40 – Band (out/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Arvorismo, tirolesa e voo de balão (primavera) em Vila Velha; descida da Fenda da Freira com guia certificado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Avenida München com bares e música ao vivo, dezenas de cervejarias artesanais e Münchenfest de 10 dias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/ponta-grossa",
+     "titulo": "Hotéis em Ponta Grossa – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem barata (quartos a partir de ~R$ 89) e bares na Av. München; atrativos naturais exigem carro ou excursão.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/ponta-grossa",
+     "titulo": "Hotéis em Ponta Grossa – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Paisagens de Vila Velha, balão e cervejarias; sem hotéis de charme ou luxo nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.band.com.br/nacional/pr/parque-vila-velha-tera-ingresso-a-r-40-em-ponta-grossa-no-feriado",
+     "titulo": "Parque Vila Velha terá ingresso a R$ 40 – Band (out/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Buraco do Padre com trilha acessível, Vila Velha com gratuidade a crianças de 3 a 11 anos em promoção e atrações de aventura.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ponta_Grossa",
+     "titulo": "Ponta Grossa – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.correiobraziliense.com.br/cbradar/com-cenarios-moldados-ha-300-milhoes-de-anos-essa-cidade-tambem-e-premiada-pela-cerveja-artesanal-e-encanta-turistas-do-mundo-inteiro/",
+     "titulo": "Cidade com cenários moldados há milhões de anos e cerveja artesanal – Correio Braziliense",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cervejarias artesanais, Münchenfest, Av. München e aventura em Vila Velha.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade mista de serviços/indústria; fontes dizem que dá para visitar o ano todo e o preço de hotel (outubro mais caro, janeiro mais barato) reflete negócios, não lazer.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 335,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/ponta-grossa",
+     "titulo": "Hotéis em Ponta Grossa – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.band.com.br/nacional/pr/parque-vila-velha-tera-ingresso-a-r-40-em-ponta-grossa-no-feriado",
+     "titulo": "Parque Vila Velha terá ingresso a R$ 40 – Band (out/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 2 estrelas R$ 189/2 (R$ 95; momondo) + comida R$ 90 (QCV Curitiba, proxy) + ingresso Vila Velha inteira R$ 148 (Band, out/2026); 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem temporada de lazer definida e sem dado de preço em alta temporada; não há base para um valor distinto da baixa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 390,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/ponta-grossa",
+     "titulo": "Hotéis em Ponta Grossa – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.band.com.br/nacional/pr/parque-vila-velha-tera-ingresso-a-r-40-em-ponta-grossa-no-feriado",
+     "titulo": "Parque Vila Velha terá ingresso a R$ 40 – Band (out/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 3 estrelas R$ 237/2 (R$ 119; momondo) + comida R$ 125 (QCV Curitiba, proxy) + ingresso Vila Velha R$ 148 (out/2026); 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem temporada de lazer definida; ver economico.alta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 525,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/ponta-grossa",
+     "titulo": "Hotéis em Ponta Grossa – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+     "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.band.com.br/nacional/pr/parque-vila-velha-tera-ingresso-a-r-40-em-ponta-grossa-no-feriado",
+     "titulo": "Parque Vila Velha terá ingresso a R$ 40 – Band (out/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: hotel 4 estrelas R$ 389/2 (R$ 195; momondo) + comida R$ 183 (QCV Curitiba, proxy confortável) + ingresso Vila Velha R$ 148; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Sem temporada de lazer definida; ver economico.alta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  }
+ },
+ "notas": "Representa a sede e os atrativos do município: Vila Velha (km 515 da BR-376, ~20 km do centro), Buraco do Padre, Fenda da Freira, Cachoeira da Mariquinha, Represa de Alagados e a Av. München; o Cânion do Guartelá (Tibagi) fica fora e não foi usado. Cidade de serviços/indústria/agronegócio: temporada null e todas as colunas 'alta' null por falta de dado. As colunas 'baixa' valem como preço fora de pico (momondo: janeiro mais barato, R$ 235; outubro mais caro). Passeio de referência = ingresso inteira de Vila Velha R$ 148 (Band, 9/10/2026; promoção R$ 40 não usada; matérias de 2021 com R$ 96 descartadas). Alimentação é proxy de Curitiba (QCV, sem ano). Momondo da página tem inconsistências internas (luxo R$ 328 < média R$ 374). Wikipédia fala em 358.367 habitantes (Censo 2022). Segurança só por ausência de alertas (não fiz busca específica de crimes). Aeroporto: Wikivoyage cita Sant'Ana com voos comerciais e privados, sem voos regulares confirmados; medido por script é Curitiba. Nenhuma instrução embutida encontrada."
+}

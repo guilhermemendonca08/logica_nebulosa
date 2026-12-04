@@ -1,0 +1,544 @@
+{
+ "id": "SP-sao-paulo",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem litoral; só 'praias' de represa na Guarapiranga citadas pelo guia pt. Litoral paulista fica fora do município (~70 km).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Serra da Cantareira (Pedra Grande) e Pico do Jaraguá no município, com mirantes; serra não é o atrativo; Serra do Mar fica ao sul, fora.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.panrotas.com.br/noticia-turismo/politica/2015/03/parelheiros-e-aposta-de-ecoturismo-em-sao-paulo_111190.html",
+     "titulo": "Parelheiros é aposta de ecoturismo em São Paulo - PANROTAS (2015)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cantareira (grande floresta urbana), Jaraguá, Ibirapuera e Polo de Ecoturismo Parelheiros/Marsilac (cachoeiras); presente, mas secundário à cidade.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Maior metrópole do país: Paulista, MASP, Pinacoteca, Centro Histórico, Liberdade, museus e gastronomia são o atrativo principal.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Paisagem urbana (skyline, Ibirapuera de Niemeyer, Paulista) e mirantes; sem patrimônio UNESCO nem paisagem natural de destaque nacional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias alertam para crime violento acima da média no Centro Histórico, furto de celular por ciclistas e enchentes dez–mar; Jardins/Paulista/Pinheiros tidos como seguros.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-sao-paulo/",
+     "titulo": "Hotéis 5 estrelas em São Paulo - Quero Viajar Mais (preços de mar/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hostel-em-sao-paulo/",
+     "titulo": "Hostel em São Paulo - Quero Viajar Mais (preços pesquisados em jul/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "~410 hotéis (~42 mil quartos), de hostels a luxo: Fasano, Rosewood, Emiliano, Unique, Palácio Tangará.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guarulhos (maior aeroporto internacional do país, trem Linha 13), Congonhas a ~8–15 km do centro, Viracopos e rodoviária Tietê.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/guia-da-trilha-interparques-re%C3%BAne-informa%C3%A7%C3%B5es-para-percorrer-182-quil%C3%B4metros-de-s%C3%A3o-paulo-a-p%C3%A9-ou-de-bicicleta",
+     "titulo": "Guia da Trilha Interparques (182 km) - Prefeitura de São Paulo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas na Cantareira (9,6 km até Pedra Grande), Jaraguá e Trilha Interparques de 182 km na zona sul; secundárias para o turista.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem mar; nenhum guia consultado cita mergulho, snorkel ou flutuação no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Esportes náuticos na Represa de Guarapiranga citados no guia; passeios de barco não são atrativo relevante da cidade.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/parque-de-aventura-em-sp",
+     "titulo": "Parque de aventura em SP oferece rafting, trilhas e rapel sem sair da capital - Quanto Custa Viajar (22/01/2020)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Parque Selva SP em Marsilac (extremo sul, no município) oferece rafting, rapel, tirolesa e arvorismo; distante do centro e secundário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.8,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Noite descrita como uma das mais agitadas do mundo: Vila Madalena, Pinheiros, Baixa Augusta, Vila Olímpia, cena LGBT na Paulista/Consolação.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hostel-em-sao-paulo/",
+     "titulo": "Hostel em São Paulo - Quero Viajar Mais (preços pesquisados em jul/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Muitos hostels (Centro, Paulista, Vila Madalena), metrô e museus; guias recomendam cuidado à noite e em áreas degradadas do Centro.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+     "titulo": "Alimentação em São Paulo - Quanto Custa Viajar (valores de maio/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-sao-paulo/",
+     "titulo": "Hotéis 5 estrelas em São Paulo - Quero Viajar Mais (preços de mar/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Alta gastronomia (D.O.M., Maní), mirantes e hotéis de luxo (Fasano, Rosewood); funciona bem, embora não seja destino romântico típico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Zoológico, Aquário, Catavento, Museu do Futebol e Parque Ibirapuera; trânsito e distâncias limitam.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares e baladas (Vila Madalena, Augusta, Vila Olímpia), shows, futebol e eventos como Virada Cultural e Parada LGBT.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    7,
+    12
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/S%C3%A3o_Paulo",
+     "titulo": "São Paulo - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/programas/jornal-da-manha/sao-paulo-deve-receber-16-milhoes-de-visitantes-na-alta-temporada-de-verao.html",
+     "titulo": "São Paulo deve receber 16 milhões de visitantes na alta temporada de verão - Jovem Pan (dados CIET/Setur-SP, estado)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.panrotas.com.br/destinos/eventos/2025/12/formula-1-leva-desempenho-hoteleiro-de-sao-paulo-a-recordes-historicos_224323.html",
+     "titulo": "Fórmula 1 leva desempenho hoteleiro de São Paulo a recordes históricos - PANROTAS (16/12/2025, dados CoStar)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Lazer: férias de julho (época seca, recomendada) e dezembro (Natal/Réveillon na Paulista); dado de temporada é estadual. Picos hoteleiros vêm de eventos (F1 em nov).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 240,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hostel-em-sao-paulo/",
+     "titulo": "Hostel em São Paulo - Quero Viajar Mais (preços pesquisados em jul/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.kayak.com.br/Sao-Paulo-Hoteis_Hostel.Thostel.10988.hotel.ksp",
+     "titulo": "Hostels em São Paulo - KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/hostels-in-sao-paulo-10988.ksp",
+     "titulo": "Hostels em São Paulo - momondo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+     "titulo": "Alimentação em São Paulo - Quanto Custa Viajar (valores de maio/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025, Centro/República e Vila Mariana: quarto duplo em hostel R$ 180/2 (R$ 90) + comida R$ 110 (QCV baixo custo) + passeio R$ 40 (museus, metrô R$ 5,40).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Sao-Paulo-Hoteis_Hostel.Thostel.10988.hotel.ksp",
+     "titulo": "Hostels em São Paulo - KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/hostels-in-sao-paulo-10988.ksp",
+     "titulo": "Hostels em São Paulo - momondo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+     "titulo": "Alimentação em São Paulo - Quanto Custa Viajar (valores de maio/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025, Centro/Paulista em mês caro (KAYAK: hostel em maio +75% sobre janeiro): quarto duplo R$ 260/2 (R$ 130) + comida R$ 120 + passeio R$ 40.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 450,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-paulo/ibis-Sao-Paulo-Paulista.mhd47473.ksp",
+     "titulo": "ibis São Paulo Paulista - momondo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+     "titulo": "Alimentação em São Paulo - Quanto Custa Viajar (valores de maio/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025, Paulista/Jardins: hotel 3* (ibis Paulista R$ 369–615) R$ 400/2 (R$ 200) + comida R$ 170 (QCV conforto + restaurante médio) + passeio R$ 80 (museus pagos/tour).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 570,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-paulo/ibis-Sao-Paulo-Paulista.mhd47473.ksp",
+     "titulo": "ibis São Paulo Paulista - momondo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.panrotas.com.br/destinos/eventos/2025/12/formula-1-leva-desempenho-hoteleiro-de-sao-paulo-a-recordes-historicos_224323.html",
+     "titulo": "Fórmula 1 leva desempenho hoteleiro de São Paulo a recordes históricos - PANROTAS (16/12/2025, dados CoStar)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+     "titulo": "Alimentação em São Paulo - Quanto Custa Viajar (valores de maio/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025, Paulista/Jardins em eventos (diária média da capital subiu 26,5% em nov/2025): hotel R$ 600/2 (R$ 300) + comida R$ 180 + passeio R$ 90.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1800,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-sao-paulo/",
+     "titulo": "Hotéis 5 estrelas em São Paulo - Quero Viajar Mais (preços de mar/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+     "titulo": "Alimentação em São Paulo - Quanto Custa Viajar (valores de maio/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024–25, Jardins/Cerqueira César: 5* (Fasano R$ 2.300, Unique R$ 2.100) R$ 2.200/2 (R$ 1.100) + alta gastronomia R$ 450 (Maní R$ 400–600) + passeio privado R$ 250.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 2550,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-sao-paulo/",
+     "titulo": "Hotéis 5 estrelas em São Paulo - Quero Viajar Mais (preços de mar/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.panrotas.com.br/destinos/eventos/2025/12/formula-1-leva-desempenho-hoteleiro-de-sao-paulo-a-recordes-historicos_224323.html",
+     "titulo": "Fórmula 1 leva desempenho hoteleiro de São Paulo a recordes históricos - PANROTAS (16/12/2025, dados CoStar)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024–25, Paulista/Jardins em eventos (Rosewood a partir de R$ 3.400): R$ 3.500/2 (R$ 1.750) + gastronomia R$ 500 + passeio privado R$ 300.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "São Paulo (capital): turismo cultural, gastronômico, de negócios e de eventos; as notas refletem o município todo. Natureza: Cantareira, Jaraguá e o Polo de Ecoturismo de Parelheiros/Marsilac ficam no município, mas longe do centro e secundários para o turista; Serra do Mar e litoral ficam fora e não entraram nas notas. Custos por região: econômico = Centro/República e Vila Mariana; moderado = Paulista/Jardins; luxo = Jardins/Cerqueira César (Fasano, Unique, Rosewood perto da Paulista). Itaim/Vila Olímpia têm preços semelhantes aos de Jardins (Grand Mercure Itaim R$ 761–846 em 2024). Preços: hostels do Quero Viajar Mais são de jul/2022 (só usados como piso); KAYAK/momondo sem data exata (2025-26); 5* do Quero Viajar Mais são de mar/2024 e o próprio artigo traz valores divergentes para o mesmo hotel (Tivoli R$ 1.700 e R$ 2.100); refeições do QCV são de maio/2025. A alta foi aproximada por eventos: diária média da capital R$ 1.025,95 em nov/2025 (+26,5%) e pico R$ 1.699,90 no GP de F1 (CoStar via PANROTAS); não há fonte que separe baixa/alta por categoria. Temporada: cidade de negócios; a demanda corporativa cai nas férias e o lazer sobe (ABIH-SP, citada em busca), mas os números de julho e verão encontrados são do ESTADO (CIET/Setur-SP), não da capital; por isso confiança 0,3. Wikivoyage en recomenda maio–agosto pelo clima seco. Não encontrei taxa obrigatória de visitação; atributo extra.taxas_obrigatorias não criado. Bloqueios: gazetasp.com.br e mercadoeeventos.com.br apareceram nas buscas e não foram acessados (lista de bloqueio). Nenhuma instrução embutida encontrada; a Wikivoyage pt tem um link promocional fora de contexto ('Ibogaína SP', clínica) na seção de Wi-Fi, ignorado."
+}

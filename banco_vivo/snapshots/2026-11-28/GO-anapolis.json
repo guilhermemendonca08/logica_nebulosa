@@ -1,0 +1,750 @@
+{
+  "id": "GO-anapolis",
+  "nome": "Anápolis",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5201108",
+  "municipios_ibge": [
+    "5201108"
+  ],
+  "coordenadas": {
+    "lat": -16.32694,
+    "lon": -48.95278
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 424647,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5201108.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5201108 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística dos Negócios e Tradições.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 44.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Santa Genoveva (SBGO, Goiânia-Goiás), 13036 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -16.32694, -48.95278.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.8,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 75 homicídios registrados (SIM) / 398869 hab. (IBGE) = 18.80 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 20.81,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 247 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        187.5,
+        213.9,
+        170.0,
+        87.5,
+        16.0,
+        1.1,
+        0.6,
+        1.9,
+        19.4,
+        116.9,
+        185.7,
+        196.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.32694&longitude=-48.95278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.32694, -48.95278 (célula com elevação 1008.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.3,
+        22.1,
+        22.1,
+        21.9,
+        20.8,
+        20.3,
+        20.2,
+        22.4,
+        24.9,
+        24.4,
+        22.5,
+        22.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.32694&longitude=-48.95278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.32694, -48.95278 (célula com elevação 1008.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5201108. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 35,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5201108. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município do interior de Goiás, no Planalto Central, sem litoral nem praia fluvial citada como atrativo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/pirenopolis/2025/06/06/cidade-em-goias-anapolis/",
+          "titulo": "Morro da Capuava, Anápolis – Curta Mais (06/06/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Planalto a ~1.000–1.200 m com clima mais ameno que Goiânia; Morro da Capuava é só mirante urbano; nenhuma serra como atrativo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://us.trip.com/travel-guide/destination/anapolis-14142",
+          "titulo": "Anápolis travel guide – Trip.com",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parques urbanos (Ipiranga, JK, Jaiara, Liberdade) com remanescentes de cerrado, lagos e trilhas curtas; sem unidade de conservação turística.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/pouca-gente-sabe-mas-entre-goiania-e-brasilia-fica-a-2a-cidade-mais-segura-do-brasil-e-o-maior-polo-farmaceutico-da-america-latina/",
+          "titulo": "Entre Goiânia e Brasília fica ... o maior polo farmacêutico da América Latina – Correio Braziliense (04/06/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cidade de 425 mil hab., polo industrial e farmacêutico (DAIA); museu histórico, catedral, mercado municipal, festival de inverno e balonismo. Viagem é mais de negócios.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/pirenopolis/2025/06/06/cidade-em-goias-anapolis/",
+          "titulo": "Morro da Capuava, Anápolis – Curta Mais (06/06/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parques e mirante do Morro da Capuava (pôr do sol) de interesse local; nenhuma fonte cita paisagem de destaque regional.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/pouca-gente-sabe-mas-entre-goiania-e-brasilia-fica-a-2a-cidade-mais-segura-do-brasil-e-o-maior-polo-farmaceutico-da-america-latina/",
+          "titulo": "Entre Goiânia e Brasília fica ... o maior polo farmacêutico da América Latina – Correio Braziliense (04/06/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://us.trip.com/travel-guide/destination/anapolis-14142",
+          "titulo": "Anápolis travel guide – Trip.com",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Correio Braziliense: 2ª cidade mais segura de Goiás (11,59 mortes violentas/100 mil, Anuário 2025); guias não trazem alertas a visitantes.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotéis de rede para negócios (Radisson, Intercity, Nobile, Denali, Ibiza) e muitos flats simples; o mais caro listado é o Radisson (R$ 430); sem resort ou luxo pleno.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/pouca-gente-sabe-mas-entre-goiania-e-brasilia-fica-a-2a-cidade-mais-segura-do-brasil-e-o-maior-polo-farmaceutico-da-america-latina/",
+          "titulo": "Entre Goiânia e Brasília fica ... o maior polo farmacêutico da América Latina – Correio Braziliense (04/06/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "~55 km (50 min) do aeroporto de Goiânia pela BR-060 duplicada; ~140 km de Brasília; cruzada por BR-060, BR-153 e BR-414.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só trilhas ecológicas curtas e pistas de caminhada em parques urbanos (Ipiranga, JK); nenhuma trilha de natureza no município.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sem litoral, rios ou grutas de flutuação citados nas fontes (nota por ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum lago ou rio navegável turístico citado nas fontes (nota por ausência de menção).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só o festival de balonismo no City Park (voos livres de balão) e eventos na Base Aérea; nenhuma operadora de rapel, tirolesa ou parapente citada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://us.trip.com/travel-guide/destination/anapolis-14142",
+          "titulo": "Anápolis travel guide – Trip.com",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Av. São Francisco, no Jundiaí, reúne bares, restaurantes e boates; vida noturna de cidade média, voltada a moradores.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/pouca-gente-sabe-mas-entre-goiania-e-brasilia-fica-a-2a-cidade-mais-segura-do-brasil-e-o-maior-polo-farmaceutico-da-america-latina/",
+          "titulo": "Entre Goiânia e Brasília fica ... o maior polo farmacêutico da América Latina – Correio Braziliense (04/06/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotéis de negócios baratos e cidade considerada segura, mas poucos atrativos turísticos próprios.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/pirenopolis/2025/06/06/cidade-em-goias-anapolis/",
+          "titulo": "Morro da Capuava, Anápolis – Curta Mais (06/06/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pôr do sol no Morro da Capuava e restaurantes; sem pousadas de charme ou hotéis de lazer nas fontes.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://us.trip.com/travel-guide/destination/anapolis-14142",
+          "titulo": "Anápolis travel guide – Trip.com",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parques com lagos e playgrounds e festival de balonismo; poucas atrações dedicadas a crianças para uma viagem.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Polo de bares e boates na Av. São Francisco e Casa do Chopp; destino pouco procurado por grupos em lazer.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Anápolis",
+          "titulo": "Anápolis – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/pouca-gente-sabe-mas-entre-goiania-e-brasilia-fica-a-2a-cidade-mais-segura-do-brasil-e-o-maior-polo-farmaceutico-da-america-latina/",
+          "titulo": "Entre Goiânia e Brasília fica ... o maior polo farmacêutico da América Latina – Correio Braziliense (04/06/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/10-motivos-para-voce-se-apaixonar-por-anapolis/",
+          "titulo": "10 motivos para você se apaixonar por Anápolis – Curta Mais",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de negócios e indústria; fontes não indicam temporada de lazer. momondo aponta março como mês mais caro com média incoerente (R$ 1.181, +174%), sem atribuição a lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Flat/pousada R$ 120/2 (R$ 60; momondo R$ 106–128) + comida R$ 52 (QCV Goiânia baixo custo, proxy) + passeio R$ 0 (parques gratuitos); 2026.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 110,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (110). Valor anterior 135 (pesquisa_web, sessão coleta-04).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Intercity/Nobile/Ibiza ~R$ 250/2 (R$ 125; momondo R$ 234–295) + comida R$ 90 (QCV Goiânia econômico) + passeio R$ 0; 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (215). Valor anterior 240 (pesquisa_web, sessão coleta-04).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 365,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Melhor hotel local, não é luxo pleno: Radisson Anápolis R$ 430/2 (R$ 215; abr/2024) + comida R$ 150 (QCV Goiânia conforto) + passeio R$ 0.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 365,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-anapolis-em-goias/",
+          "titulo": "Hotéis em Anápolis – Quero Viajar Mais (atual. 30/09/2026; preços de abr/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (365). Valor anterior 390 (pesquisa_web, sessão coleta-04).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/anapolis",
+          "titulo": "Hotéis em Anápolis (GO) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+          "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parques gratuitos (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q223422 (P625)."
+}

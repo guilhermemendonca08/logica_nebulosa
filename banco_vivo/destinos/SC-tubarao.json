@@ -1,0 +1,632 @@
+{
+  "id": "SC-tubarao",
+  "nome": "Tubarão",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4218707",
+  "municipios_ibge": [
+    "4218707"
+  ],
+  "coordenadas": {
+    "lat": -28.46694,
+    "lon": -49.00694
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 117924,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4218707.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 4218707 na categorização vigente (classes nominais adotadas em 2025); região turística: Encantos do Sul.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        149.2,
+        121.4,
+        102.0,
+        91.6,
+        149.1,
+        104.0,
+        92.5,
+        65.1,
+        104.2,
+        139.2,
+        125.9,
+        116.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-28.46694&longitude=-49.00694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -28.46694, -49.00694 (célula com elevação 8.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.7,
+        24.3,
+        23.4,
+        21.3,
+        18.2,
+        16.2,
+        15.8,
+        16.8,
+        18.5,
+        19.8,
+        21.2,
+        23.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-28.46694&longitude=-49.00694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -28.46694, -49.00694 (célula com elevação 8.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 23.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Regional Sul (SBJA, Jaguaruna-Santa Catarina), 406 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -28.46694, -49.00694.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 3.63,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 4 homicídios registrados (SIM) / 110088 hab. (IBGE) = 3.63 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 3.71,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 12 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4218707. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 21,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4218707. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tubar%C3%A3o_(Santa_Catarina)",
+          "titulo": "Tubarão (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município sem litoral marítimo; praias próximas ficam fora do município, em Jaguaruna (21 km) e Laguna (31–36 km).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tubar%C3%A3o_(Santa_Catarina)",
+          "titulo": "Tubarão (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sede em planície baixa (9 m de altitude); a Serra do Rio do Rastro fica fora do município (78 km), havendo apenas encostas rurais na região das termas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tubar%C3%A3o_(Santa_Catarina)",
+          "titulo": "Tubarão (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estâncias de águas termais naturais (36 °C) em ambiente rural nas Termas da Guarda e Rio do Pouso e margens do Rio Tubarão; mirantes famosos ficam em municípios vizinhos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tubar%C3%A3o_(Santa_Catarina)",
+          "titulo": "Tubarão (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Segundo maior polo comercial do sul de SC, com Museu Ferroviário, casario histórico colorido, Ponte Pênsil (1934), Casa da Cidade (1897), Museu Willy Zumblick e Farol Shopping.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Interesse local/regional: casario colorido e pontes sobre o Rio Tubarão, acervo ferroviário e entorno verde das termas; mais procurada como polo e base regional.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nota por ausência de alertas de segurança para turistas nas fontes lidas; cuidados comuns de cidade regional de porte médio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tubarao",
+          "titulo": "Hotéis em Tubarão – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa oferta urbana (ibis Tubarão, San Silvestre, Oscar Palace, Ok Inn, Acomodare) somada a dois hotéis de águas termais com estrutura de lazer (Termas da Guarda e Rio do Pouso).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tubar%C3%A3o_(Santa_Catarina)",
+          "titulo": "Tubarão (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso muito fácil às margens da BR-101, a 30 km rodoviários do Aeroporto Regional Sul de Jaguaruna (voos regulares) e 155 km do Aeroporto Internacional de Florianópolis.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a trilhas relevantes dentro do município; mirantes e trilhas citados no guia ficam em municípios vizinhos (ex.: Pescaria Brava).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a mergulho ou flutuação; município sem litoral marítimo nem pontos de snorkel.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a passeios turísticos de barco no Rio Tubarão nas fontes lidas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a esportes radicais no município nas fontes lidas; foco em termas, história ferroviária e comércio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Polo urbano de ~118 mil habitantes com restaurantes, cinema e lazer no Farol Shopping e centro, sem fama de vida noturna turística intensa.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona bem para viajantes solos: boa rede de hotéis urbanos, museus centrais acessíveis a pé e fácil acesso pela BR-101.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotéis de águas termais (Termas da Guarda e Rio do Pouso) oferecem descanso, além de servir de base para Laguna e Serra do Rio do Rastro.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tubar%C3%A3o_(Santa_Catarina)",
+          "titulo": "Tubarão (Santa Catarina) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa opção para famílias com hotéis termais, Museu Ferroviário e passeios eventuais de Maria Fumaça, Praça do Avião e Farol Shopping.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Conta com restaurantes e shopping urbano, mas o perfil turístico é mais voltado a descanso termal, cultura ferroviária e base regional.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tubarao",
+          "titulo": "Hotéis em Tubarão – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Pico de preço do momondo em janeiro (média R$ 503/noite, +74% frente à média), coincidindo com férias de verão; guia indica visitação o ano todo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 156,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tubarao",
+          "titulo": "Hotéis em Tubarão – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nov/2026: média Ok Inn Hotel Express (R$ 133) e Ok Inn Hotel (R$ 150) = R$ 142/2 (R$ 71; faixa econômica momondo R$ 111–156) + alimentação econômica R$ 85 (Numbeo Brasil 2026, proxy nacional).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 212,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tubarao",
+          "titulo": "Hotéis em Tubarão – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 156 × fator 1.36 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tubarao",
+          "titulo": "Hotéis em Tubarão – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nov/2026: ibis Tubarão R$ 300/2 (R$ 150; momondo; San Silvestre R$ 322, Oscar Palace R$ 194) + alimentação moderada R$ 135 (Numbeo Brasil 2026, proxy nacional).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 387,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tubarao",
+          "titulo": "Hotéis em Tubarão – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Jan/2026: média mensal momondo em janeiro R$ 503/2 (R$ 252; dentro da faixa individual lida R$ 111–1.150) + alimentação moderada R$ 135 (Numbeo Brasil 2026, proxy nacional).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/tubarao-sc/",
+          "titulo": "Tubarão SC: 10 pontos turísticos e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativos principais gratuitos (Museu Willy Zumblick com entrada gratuita, Museu Ferroviário, Ponte Pênsil, casario histórico e praças); passeios de Maria Fumaça são eventuais sem tarifa publicada lida.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1815730 (P625)."
+}

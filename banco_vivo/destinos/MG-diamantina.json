@@ -1,0 +1,789 @@
+{
+  "id": "MG-diamantina",
+  "nome": "Diamantina",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3121605",
+  "municipios_ibge": [
+    "3121605"
+  ],
+  "coordenadas": {
+    "lat": -18.24889,
+    "lon": -43.6
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 49625,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3121605.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 3121605 na categorização vigente (classes nominais adotadas em 2025); região turística: Diamantes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        180.6,
+        173.5,
+        79.8,
+        64.4,
+        21.6,
+        9.7,
+        4.7,
+        17.4,
+        30.0,
+        113.9,
+        177.6,
+        200.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.24889&longitude=-43.6&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.24889, -43.6 (célula com elevação 1275.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        20.5,
+        20.2,
+        20.1,
+        19.0,
+        17.3,
+        16.2,
+        15.7,
+        16.7,
+        19.3,
+        20.3,
+        19.7,
+        20.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.24889&longitude=-43.6&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.24889, -43.6 (célula com elevação 1275.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 157.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Tancredo Neves (SBCF, Confins-Minas Gerais), 55815 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -18.24889, -43.6.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 20.96,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 10 homicídios registrados (SIM) / 47702 hab. (IBGE) = 20.96 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 10.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 15 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        240.9,
+        158.8,
+        179.4,
+        73.3,
+        25.3,
+        6.6,
+        4.9,
+        11.8,
+        31.4,
+        115.1,
+        236.7,
+        284.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83538 DIAMANTINA-MG (alt. 1318.05 m), a 2.1 km das coordenadas do destino. Anual 1368 mm; Open-Meteo 2015–2024 = 1074 mm (-21%).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikipédia",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Município no interior de Minas Gerais, na Serra do Espinhaço, sem litoral; banhos apenas em cachoeiras.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.serra": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.pisa.tur.br/blog/2024/02/29/diamantina-mg-serra-do-espinhaco/",
+          "titulo": "Diamantina MG e Serra do Espinhaço – Pisa Trekking",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Situada na Serra do Espinhaço, com paisagem montanhosa, ladeiras íngremes e Parque Estadual do Biribiri; serra presente e relevante.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.diamantina.mg.gov.br/portal/turismo/0/9/736/vila-de-biribiri",
+          "titulo": "Vila de Biribiri – Prefeitura de Diamantina",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque Estadual do Biribiri com cachoeiras da Sentinela e dos Cristais, pinturas rupestres e Caminho dos Escravos; atrativo muito relevante.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.cidade": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro Histórico Patrimônio Mundial da UNESCO, casarões barrocos, igrejas, Museu do Diamante, Casa de JK e Vesperata: atrativo principal.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikipédia",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro Histórico Patrimônio Mundial Cultural da UNESCO (convenção: 8) emoldurado pela Serra do Espinhaço e Vila do Biribiri; destaque nacional.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://g1.globo.com/natureza/noticia/2018/12/27/os-cuidados-para-nao-ser-arrastado-por-uma-tromba-dagua-o-tsunami-dos-rios.ghtml",
+          "titulo": "Os cuidados para não ser arrastado por uma tromba d'água – G1",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ausência de alertas de crime contra turistas nos guias; cuidados comuns de cidade turística e risco natural de tromba d'água em cachoeiras.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-diamantina-mg/",
+          "titulo": "Onde ficar em Diamantina (MG) – 360meridianos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa oferta de pousadas charmosas em casarões no centro e na Vila do Biribiri, mas rede pequena e sem hotéis de luxo 5 estrelas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "A ~290 km de BH (~4–5 h pela BR-259) e ~158 km em linha reta de Confins; ônibus diários da Pássaro Verde, sem voos comerciais locais.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.pisa.tur.br/blog/2024/02/29/diamantina-mg-serra-do-espinhaco/",
+          "titulo": "Diamantina MG e Serra do Espinhaço – Pisa Trekking",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trilhas no Parque Estadual do Biribiri, Caminho dos Escravos e Trilha Verde da Maria Fumaça; presente e relevante junto ao centro histórico.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Destino interiorano sem litoral nem roteiros de mergulho ou flutuação; banhos ocorrem em poços de cachoeiras.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem mar, lagos ou rios navegáveis turísticos citados nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pisa.tur.br/blog/2024/02/29/diamantina-mg-serra-do-espinhaco/",
+          "titulo": "Diamantina MG e Serra do Espinhaço – Pisa Trekking",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Agências oferecem rapel em paredões/cachoeiras e trekking na Serra do Espinhaço; atividade existente, mas secundária ao turismo cultural.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Bares e pubs boêmios na Rua da Quitanda e Beco do Mota, serestas, Vesperata, Carnaval famoso (Bartucada) e vida universitária (UFVJM).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro histórico compacto e caminhável, bares acolhedores e ônibus diários de BH; funciona bem para viajantes solos.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-diamantina-mg/",
+          "titulo": "Onde ficar em Diamantina (MG) – 360meridianos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Pousadas charmosas em casarões coloniais, clima romântico das Vesperatas e serestas, gastronomia mineira e Vila do Biribiri.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.diamantina.mg.gov.br/portal/turismo/0/9/736/vila-de-biribiri",
+          "titulo": "Vila de Biribiri – Prefeitura de Diamantina",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Museus, igrejas, Vesperata e cachoeiras de fácil acesso no Biribiri funcionam bem, com ressalva para ladeiras de pedra de pé de moleque.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Carnaval tradicional de rua, botecos animados na Rua da Quitanda, repúblicas universitárias e trilhas com cachoeiras atraem grupos.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/o-que-fazer-em-diamantina-204-2608-p.html",
+          "titulo": "O que fazer em Diamantina – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Diamantina-Hoteis.305893.hotel.ksp",
+          "titulo": "Hotéis em Diamantina – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-diamantina-mg/",
+          "titulo": "Onde ficar em Diamantina (MG) – 360meridianos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Temporada de Vesperatas e seca (abril a outubro), além de férias de janeiro e Carnaval (fev); preços sobem muito nesses períodos.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Diamantina-Hoteis.305893.hotel.ksp",
+          "titulo": "Hotéis em Diamantina – KAYAK",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro Histórico (2025–2026): pousada simples R$ 180/2 (R$ 90) + alimentação R$ 70 + passeio/museus R$ 20. Sem o passeio (issue #67): 180 − 20 = 160.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Diamantina-Hoteis.305893.hotel.ksp",
+          "titulo": "Hotéis em Diamantina – KAYAK",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro Histórico em alta/Vesperata (2025–2026): pousada simples R$ 260/2 (R$ 130) + alimentação R$ 80 + passeio R$ 30. Sem o passeio (issue #67): 240 − 30 = 210.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 265,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-diamantina-mg/",
+          "titulo": "Onde ficar em Diamantina (MG) – 360meridianos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro Histórico (2025–2026): pousada charmosa R$ 320/2 (R$ 160; faixa R$ 250–400) + alimentação R$ 105 + passeio/Biribiri R$ 60. Sem o passeio (issue #67): 325 − 60 = 265.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 360,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-diamantina-mg/",
+          "titulo": "Onde ficar em Diamantina (MG) – 360meridianos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro Histórico em Vesperata/feriados (2025–2026): pousada charmosa R$ 480/2 (R$ 240; faixa R$ 350–600) + alimentação R$ 120 + passeio R$ 100. Sem o passeio (issue #67): 460 − 100 = 360.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 425,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Diamantina-Hoteis.305893.hotel.ksp",
+          "titulo": "Hotéis em Diamantina – KAYAK",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo 5* (2025–2026): melhor pousada (Relíquias do Tempo/Pouso da Chica) R$ 550/2 (R$ 275) + comida R$ 150 + passeio guiado R$ 125. Sem o passeio (issue #67): 550 − 125 = 425.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 560,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Diamantina-Hoteis.305893.hotel.ksp",
+          "titulo": "Hotéis em Diamantina – KAYAK",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo local em Vesperata/feriados, não é luxo 5* (2025–2026): melhor pousada R$ 800/2 (R$ 400) + comida R$ 160 + passeio/Vesperata R$ 150. Sem o passeio (issue #67): 710 − 150 = 560.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 26,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.kumi.systems/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3121605. Dados OSM de 2026-07-24. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 44,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.kumi.systems/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3121605. Dados OSM de 2026-07-24. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/onde-ficar-em-diamantina-pousadas.html",
+          "titulo": "Onde ficar em Diamantina: pousadas – Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-diamantina-mg/",
+          "titulo": "Onde ficar em Diamantina (MG) – 360meridianos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Diamantina",
+          "titulo": "Diamantina – Wikivoyage (pt)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/Biribiri R$ 60 agrupado, sem serviço separado; não é preço observado (2025–2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q34028 (P625)."
+}

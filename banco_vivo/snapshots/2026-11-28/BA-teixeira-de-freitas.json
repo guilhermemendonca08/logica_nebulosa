@@ -1,0 +1,734 @@
+{
+  "id": "BA-teixeira-de-freitas",
+  "nome": "Teixeira de Freitas",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2931350",
+  "municipios_ibge": [
+    "2931350"
+  ],
+  "coordenadas": {
+    "lat": -17.535,
+    "lon": -39.74194
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 154114,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2931350.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        110.9,
+        78.8,
+        85.0,
+        78.5,
+        48.8,
+        39.3,
+        36.9,
+        43.1,
+        34.8,
+        88.8,
+        152.5,
+        165.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-17.535&longitude=-39.74194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -17.535, -39.74194 (célula com elevação 119.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        26.5,
+        26.2,
+        24.9,
+        23.3,
+        22.1,
+        21.3,
+        21.7,
+        23.3,
+        24.6,
+        24.7,
+        25.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-17.535&longitude=-39.74194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -17.535, -39.74194 (célula com elevação 119.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 140.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Porto Seguro (SBPS, Porto Seguro-Bahia), 9392 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -17.535, -39.74194.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 56.47,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 82 homicídios registrados (SIM) / 145216 hab. (IBGE) = 56.47 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 57.85,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 273 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 21,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2931350. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 39,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2931350. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+          "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Município sem litoral; praias de Alcobaça, Prado e Caravelas a ~64 km ou mais. Atrativo fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Planície de tabuleiros às margens da BR-101; nenhuma serra citada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/caravelas-tourism-guide/",
+          "titulo": "Caravelas (BA) — Complete Guide: Beaches, History and Abrolhos – Bahia.ws",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "No município só o Rio Itanhém e a represa Recreio dos Bandeirantes; Abrolhos (baleias, recifes) sai de Caravelas, fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Polo comercial regional de ~145 mil hab. com shopping; Wikivoyage lista só uma igreja e praças, sem patrimônio ou museus.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade comercial sem paisagem de destaque citada; interesse local no máximo (rio Itanhém, praças).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://atarde.com.br/policia/jovem-e-morto-a-tiros-minutos-apos-pagar-fianca-e-sair-da-delegacia-1349636",
+          "titulo": "Jovem é morto a tiros minutos após pagar fiança e sair da delegacia – A Tarde (04/09/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Reportagens de execuções em via pública ligadas a facções (ex.: em frente ao Hospital Regional, set/2025); nenhuma cita turistas; guias não tratam do tema.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/teixeira-de-freitas-54745.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – Mundi",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis de negócios variados (R$ 95–430; Lord Plaza, Qualitysul, Pioneiro, 4* a partir de R$ 201) e pousadas; sem resorts ou hotéis de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://aeroin.net/prefeitura-de-teixeira-de-freitas-realiza-visita-tecnica-ao-aeroporto-de-guanambi-para-tentar-retomar-voos-comerciais/",
+          "titulo": "Prefeitura de Teixeira de Freitas realiza visita técnica ao Aeroporto de Guanambi para tentar retomar voos comerciais – Aeroin (mar/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+          "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cortada pela BR-101 e BA-290 com várias linhas de ônibus; Aeroporto 9 de Maio sem voos regulares em 2026 (prefeitura tenta retomar).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte consultada cita trilhas no município. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/caravelas-tourism-guide/",
+          "titulo": "Caravelas (BA) — Complete Guide: Beaches, History and Abrolhos – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mergulho em Abrolhos, a ~70 km mar adentro, com barcos saindo de Caravelas; fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/caravelas-tourism-guide/",
+          "titulo": "Caravelas (BA) — Complete Guide: Beaches, History and Abrolhos – Bahia.ws",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de barco a Abrolhos e observação de baleias jul–nov saem de Caravelas e Alcobaça; fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita esportes radicais no município. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": null,
+      "motivo": "Nenhuma fonte descreve vida noturna (Wikivoyage tem seção 'Drink' vazia). Cidade de ~145 mil hab. deve ter bares, mas não há base para nota.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/caravelas-tourism-guide/",
+          "titulo": "Caravelas (BA) — Complete Guide: Beaches, History and Abrolhos – Bahia.ws",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis baratos e boa rede de ônibus servem de base para Abrolhos e Prado; no próprio município quase não há atrativos de lazer.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem pousadas de charme ou atrativos românticos citados; hotéis de negócios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Shopping e praças; praias e baleias exigem deslocamento a outros municípios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita vida noturna, festas ou atividades para grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Sem temporada de lazer documentada: cidade de comércio e negócios; KAYAK aponta maio como mês mais caro e outubro o mais barato, padrão que não indica turismo de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/teixeira-de-freitas",
+          "titulo": "Hotéis em Teixeira de Freitas – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel simples R$ 110/2 (R$ 55; mínimos de R$ 96–109, nov/2026) + comida R$ 75 (self-service média nacional R$ 48 em 2024) + sem passeio pago.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/teixeira-de-freitas",
+          "titulo": "Hotéis em Teixeira de Freitas – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (130). Valor anterior 160 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: Pioneiro/Qualitysul R$ 285/2 (R$ 143; nov/2026) + comida R$ 110 (executivo média nacional R$ 56 em 2024 + jantar) + sem passeio pago.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (255). Valor anterior 295 (pesquisa_web, sessão coleta-02).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (255).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (255).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Teixeira-de-Freitas-Hoteis.54745.hotel.ksp",
+          "titulo": "Hotéis em Teixeira de Freitas – KAYAK (dados de nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mercadoeconsumo.com.br/30/08/2024/foodservice/refeicao-a-la-carte-e-158-mais-cara-do-que-prato-comercial-no-brasil/",
+          "titulo": "Refeição à la carte é 158% mais cara do que prato comercial no Brasil – Mercado & Consumo (30/08/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Teixeira_de_Freitas",
+          "titulo": "Teixeira de Freitas – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta (nov/2026); nenhum preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q282335 (P625)."
+}

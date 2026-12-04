@@ -1,0 +1,730 @@
+{
+  "id": "RS-erechim",
+  "nome": "Erechim",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4307005",
+  "municipios_ibge": [
+    "4307005"
+  ],
+  "coordenadas": {
+    "lat": -27.63389,
+    "lon": -52.27389
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 109610,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4307005.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4307005 na categorização vigente (classes nominais adotadas em 2025); região turística: Rota Termas e Lagos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        182.4,
+        129.9,
+        138.0,
+        131.6,
+        220.7,
+        153.6,
+        137.0,
+        100.3,
+        142.2,
+        218.5,
+        174.5,
+        142.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.63389&longitude=-52.27389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.63389, -52.27389 (célula com elevação 796.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.5,
+        21.7,
+        20.7,
+        18.3,
+        15.0,
+        13.4,
+        13.4,
+        14.7,
+        17.1,
+        18.4,
+        19.9,
+        21.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.63389&longitude=-52.27389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.63389, -52.27389 (célula com elevação 796.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 67.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serafin Enoss Bertaso (SBCH, Chapecó-Santa Catarina), 2717 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -27.63389, -52.27389.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 13.24,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 14 homicídios registrados (SIM) / 105705 hab. (IBGE) = 13.24 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 21.9,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 70 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4307005. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 20,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4307005. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Erechim",
+          "titulo": "Erechim – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município interiorano do Alto Uruguai gaúcho, sem litoral nem praias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Erechim",
+          "titulo": "Erechim – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo elevado do Alto Uruguai com remanescentes de araucárias, mas sem roteiros de turismo serrano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Municipal Longines Malinowski (24 ha de mata com araucárias no centro), Vale Dourado e cantinas de turismo rural.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.pmerechim.rs.gov.br/noticia/12875/16-11-2018/arquivo-historico-leva-a-trajetoria-de-erechim-na-frinape-2018",
+          "titulo": "Frinape – Prefeitura de Erechim",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Uma das primeiras cidades planejadas do Brasil: Castelinho (1916), Praça da Bandeira, Centro Cultural 25 de Julho, MURAU e Frinape.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local a regional: Castelinho histórico em madeira, avenidas geométricas arborizadas e parque de araucárias; sem fama nacional de paisagem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://jornalboavista.com.br/erechim-uma-das-cidades-mais-seguras-do-brasil-e-o-giro-pelo-rio-grande-no-destaque-do-cultura-news/",
+          "titulo": "Erechim e videomonitoramento urbano – Jornal Boa Vista",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gauchazh.clicrbs.com.br/passo-fundo/seguranca/noticia/2024/01/indice-de-homicidios-mais-que-dobrou-em-erechim-em-2023-clqznq2vn004c016k40t671rc.html",
+          "titulo": "Índice de homicídios em Erechim – GZH (jan/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ausência de alertas turísticos; forte videomonitoramento urbano, embora reportagem de 2024 registre alta pontual de homicídios em 2023.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/erechim",
+          "titulo": "Hotéis em Erechim – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Boa oferta econômica e 3 estrelas voltada a negócios (ibis, Hayer, Vivendas, Hotel DDC); sem hotéis de luxo 5 estrelas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.rome2rio.com/pt/s/Erechim/Aeroporto-De-Chapec%C3%B3-XAP",
+          "titulo": "Como ir do Aeroporto de Chapecó a Erechim – Rome2Rio",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Erechim",
+          "titulo": "Erechim – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Acesso rodoviário a partir do Aeroporto de Chapecó-SC (~100 km por estrada, ~1h35 de carro ou ~2h30 de ônibus); sem voos regulares locais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivendashotel.com.br/centro/blog/5/conheca-14-lugares-de-turismo-da-regiao-norte-do-rio-grande-do-sul",
+          "titulo": "Turismo na região norte do RS – Vivendas Hotel",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas ecológicas leves no Parque Longines Malinowski (no município) e caminhadas no Parque Natural Teixeira Soares (região).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Erechim",
+          "titulo": "Erechim – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem mar nem pontos de mergulho ou flutuação no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://vivendashotel.com.br/centro/blog/5/conheca-14-lugares-de-turismo-da-regiao-norte-do-rio-grande-do-sul",
+          "titulo": "Turismo na região norte do RS – Vivendas Hotel",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem passeios de barco no município; navegação no lago do Rio Uruguai fica fora (Marcelino Ramos e Itá-SC).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Erechim",
+          "titulo": "Erechim – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://vivendashotel.com.br/centro/blog/5/conheca-14-lugares-de-turismo-da-regiao-norte-do-rio-grande-do-sul",
+          "titulo": "Turismo na região norte do RS – Vivendas Hotel",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sedia o Rally Internacional de Erechim (espectadores), mas tirolesa, arvorismo e rapel ficam fora do município (Itá-SC e Machadinho).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade universitária e polo regional com pubs, cervejarias artesanais, bares com música ao vivo e restaurantes na região central.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Centro planejado fácil de percorrer a pé e hotéis corporativos acessíveis; atrativos de lazer são enxutos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Turismo rural com cantinas italianas, vinícolas locais e programação do Centro Cultural 25 de Julho; funciona para escapada curta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Longines Malinowski, Vale Dourado, Castelinho, Museu Regional (MURAU) e Linha Turismo sazonal atendem bem famílias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pmerechim.rs.gov.br/noticia/12875/16-11-2018/arquivo-historico-leva-a-trajetoria-de-erechim-na-frinape-2018",
+          "titulo": "Frinape – Prefeitura de Erechim",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Erechim",
+          "titulo": "Erechim – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares e cervejarias no centro e eventos de porte (Frinape, Rally Internacional); fora de eventos a oferta é moderada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Erechim",
+          "titulo": "Erechim – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismo.rs.gov.br/turismo/municipio/visitar/115",
+          "titulo": "Erechim – Turismo RS",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.pmerechim.rs.gov.br/noticia/12875/16-11-2018/arquivo-historico-leva-a-trajetoria-de-erechim-na-frinape-2018",
+          "titulo": "Frinape – Prefeitura de Erechim",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de perfil corporativo e de eventos periódicos (Frinape, Rally); fontes citam apenas clima ameno e Linha Turismo sazonal, sem alta temporada de lazer consolidada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel econômico R$ 220/2 (R$ 110; Vivendas/DDC) + comida R$ 70 (proxy Numbeo RS) + atrações gratuitas e transporte R$ 15; 2026. Sem o passeio (issue #67): 195 − 15 = 180.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (195). Valor anterior 225 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (180).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3* R$ 330/2 (R$ 165; ibis/Hayer) + comida R$ 120 (proxy Numbeo RS) + passeio cultural/cantina R$ 30; 2026. Sem o passeio (issue #67): 315 − 30 = 285.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (315). Valor anterior 345 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (285).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (285).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (285).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Erechim-Hoteis.52506.hotel.ksp",
+          "titulo": "Hotéis em Erechim – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/admin1Unit?country=Brazil&unit=Rio+Grande+do+Sul",
+          "titulo": "Cost of Living in Rio Grande do Sul – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio cultural/cantina, R$ 30 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q642088 (P625)."
+}

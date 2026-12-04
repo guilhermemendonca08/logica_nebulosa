@@ -1,0 +1,481 @@
+{
+ "id": "SP-marilia",
+ "sessao": "lote-15",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município do interior centro-oeste paulista, sem litoral nem praias fluviais turísticas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.marilia.sp.gov.br/",
+     "titulo": "Prefeitura de Marília",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Relevo de vales de erosão (Mirante do Vale) e escarpas rochosas na Serra das Avencas (zona rural, ~28 km); atrativo secundário.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bosque Municipal Rangel Pietraróia (Mata Atlântica urbana), Represa Cascata, Serra das Avencas e cachoeiras rurais (3 Bicas, Bicão); secundário.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.marilia.sp.gov.br/",
+     "titulo": "Prefeitura de Marília",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Museu de Paleontologia (fósseis do Cretáceo com projeção científica), Basílica de São Bento, polo universitário, gastronômico e 'Capital Nacional do Alimento'.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local/regional: Mirante do Vale, Bosque Municipal, Basílica de São Bento e escarpas da Serra das Avencas; sem paisagem de destaque nacional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ausência de alertas contra turistas nos guias; citada como cidade relativamente segura do interior, com cuidados urbanos comuns (teto 7 por ausência de alertas).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.estorilhotel.com.br/",
+     "titulo": "Estoril Hotel – Marília",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Boa oferta de hotéis executivos e redes (Ibis, Sun Valley by Atlantica 4*, Estoril Hotel, DMax); sem resorts ou hotéis 5 estrelas de luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto Estadual de Marília (MII) a ~2,7 km do centro com voos comerciais regulares (Azul para Viracopos/Campinas); entroncamento da BR-153, SP-294 e SP-333.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.marilia.sp.gov.br/",
+     "titulo": "Prefeitura de Marília",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilhas sombreadas no Bosque Municipal e trilhas em escarpas e cachoeiras na zona rural (Serra das Avencas, 3 Bicas); oferta secundária.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte consultada cita mergulho, snorkel ou flutuação (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte consultada cita passeios de barco (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte consultada cita operadoras regulares de rapel, tirolesa ou parapente (nota por ausência de menção relevante).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.estorilhotel.com.br/",
+     "titulo": "Estoril Hotel – Marília",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vida noturna animada pelo público universitário: gastrobares, cervejarias artesanais e restaurantes na Av. das Esmeraldas e botecos no Centro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.sozinho": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Boa estrutura para viagens corporativas e universitárias, com hotéis econômicos e fácil deslocamento urbano; lazer de curta duração.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.estorilhotel.com.br/",
+     "titulo": "Estoril Hotel – Marília",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Gastronomia, bares na Av. das Esmeraldas, Mirante do Vale e hotéis com lazer (Sun Valley); não é destino romântico consolidado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.marilia.sp.gov.br/",
+     "titulo": "Prefeitura de Marília",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Museu de Paleontologia (fósseis de dinossauros) e Bosque Municipal com réplicas de dinossauros agradam famílias e crianças.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Mar%C3%ADlia",
+     "titulo": "Marília – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Polo universitário com bares, cervejarias artesanais na Av. das Esmeraldas e festivais culturais (como Japan Fest).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade de perfil industrial, universitário e de negócios, sem alta temporada turística de lazer definida nas fontes (momondo aponta pico moderado em janeiro, +26%, por férias/passagem).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 160,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+     "titulo": "Cost of Living in Marilia – Numbeo (ago/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel simples R$ 160/2 (R$ 80; momondo a partir de R$ 139) + comida R$ 65 (Numbeo ago/2026: refeição barata R$ 25) + transporte/passeio R$ 15 (Museu/Bosque gratuitos); 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 190,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+     "titulo": "Cost of Living in Marilia – Numbeo (ago/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pico janeiro (+26%, momondo): hotel simples R$ 200/2 (R$ 100) + comida R$ 75 + transporte/passeio R$ 15; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 280,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+     "titulo": "Cost of Living in Marilia – Numbeo (ago/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel intermediário (Ibis/Sun Valley) R$ 320/2 (R$ 160; média momondo ~R$ 342) + comida R$ 95 (Numbeo ago/2026: jantar médio R$ 70 p/2) + lazer/bar R$ 25; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 335,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+     "titulo": "Cost of Living in Marilia – Numbeo (ago/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pico janeiro (+26%, momondo média R$ 428): hotel intermediário R$ 410/2 (R$ 205) + comida R$ 105 + lazer/bar R$ 25; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 400,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.estorilhotel.com.br/",
+     "titulo": "Estoril Hotel – Marília",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+     "titulo": "Cost of Living in Marilia – Numbeo (ago/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo 5*: Estoril/Sun Valley superior R$ 460/2 (R$ 230; faixa R$ 350–520+) + comida R$ 130 + lazer R$ 40; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 480,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.estorilhotel.com.br/",
+     "titulo": "Estoril Hotel – Marília",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/marilia",
+     "titulo": "Hotéis em Marília – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Marilia-Brazil",
+     "titulo": "Cost of Living in Marilia – Numbeo (ago/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, pico janeiro (+26%, momondo): hotel superior R$ 580/2 (R$ 290) + comida R$ 145 + lazer R$ 45; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  }
+ },
+ "notas": "Polo industrial ('Capital Nacional do Alimento'), universitário e de serviços do centro-oeste paulista, com destaque cultural/científico para o Museu de Paleontologia e o Bosque Municipal. temporada.meses_alta marcado como null por ser cidade de perfil corporativo/universitário sem alta temporada de lazer definida (custos 'alta' usam o pico de janeiro +26% da momondo como referência). Não há hotel 5 estrelas de luxo; faixa 'luxo' usa o topo local (Estoril/Sun Valley superior). Alimentação baseada no Numbeo de Marília (ago/2026). turismo.sp.gov.br retornou bloqueio ('Pardon Our Interruption') e não foi usado. Nenhuma taxa obrigatória encontrada. Nenhuma instrução embutida encontrada."
+}

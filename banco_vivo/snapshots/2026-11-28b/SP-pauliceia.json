@@ -1,0 +1,711 @@
+{
+  "id": "SP-pauliceia",
+  "nome": "Paulicéia",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3536406",
+  "municipios_ibge": [
+    "3536406"
+  ],
+  "coordenadas": {
+    "lat": -21.31667,
+    "lon": -51.83333
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 8303,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3536406.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3536406 na categorização vigente (classes nominais adotadas em 2025); região turística: Sol do Oeste.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        188.2,
+        156.7,
+        128.3,
+        68.9,
+        58.6,
+        35.7,
+        12.2,
+        37.3,
+        51.2,
+        116.4,
+        125.0,
+        155.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.31667&longitude=-51.83333&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.31667, -51.83333 (célula com elevação 339.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.9,
+        26.6,
+        26.5,
+        25.2,
+        22.5,
+        21.3,
+        21.6,
+        23.1,
+        26.4,
+        26.9,
+        27.0,
+        27.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.31667&longitude=-51.83333&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.31667, -51.83333 (célula com elevação 339.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 104.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Presidente Prudente (SBDN, Presidente Prudente-São Paulo), 1238 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -21.31667, -51.83333.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 12.57,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 1 homicídios registrados (SIM) / 7955 hab. (IBGE) = 12.57 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.71,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 2 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3536406. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3536406. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadaaram.com.br/",
+          "titulo": "Pousada Aram – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Municipal às margens do Rio Paraná (3 km do centro) usado para recreação e eventos, com praia fluvial; não há litoral oceânico. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulic%C3%A9ia",
+          "titulo": "Paulicéia – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município ribeirinho no extremo oeste paulista (altitude 328 m) às margens do Rio Paraná, sem serras.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/",
+          "titulo": "Pousada do Sol – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadaimperiodapesca.com.br/",
+          "titulo": "Pousada Império da Pesca – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Paraná é o atrativo central, com pesca esportiva de tucunaré, dourado, piauçu e piapara e lazer náutico em ambiente ribeirinho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulic%C3%A9ia",
+          "titulo": "Paulicéia – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município pequeno (8,3 mil hab., MIT de SP) sem centro histórico de destaque; atrativos urbanos limitam-se à Ponte Estaiada, Paço Municipal e Feira Livre de sábado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/",
+          "titulo": "Pousada do Sol – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Paisagem do Rio Paraná e da ponte estaiada na divisa SP/MS, de alcance local a regional, sem grandes mirantes ou formações icônicas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/03/02/homem-morre-afogado-apos-barco-virar-em-trecho-do-rio-parana-em-pauliceia.ghtml",
+          "titulo": "Homem morre afogado após barco virar em trecho do Rio Paraná em Paulicéia – g1 (mar/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem alertas de crime contra turistas nas fontes lidas; risco aquático registrado no g1 (mar/2026: afogamento fatal após barco virar em trecho de 8 m no Rio Paraná).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/hospedagem.html",
+          "titulo": "Guia de Hospedagem – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Guia municipal lista 14 pousadas simples/de pesca e 1 hotel (Pousada do Sol, Império da Pesca, Aram, Renato, Hotel Avenida); oferta modesta e sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulic%C3%A9ia",
+          "titulo": "Paulicéia – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acesso por rodovia asfaltada na divisa SP/MS (695 km da capital SP); aeroporto regular mais próximo é Presidente Prudente (104,4 km linha reta).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma trilha turística mencionada no portal oficial ou nos sites de pousadas lidos (nota por ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma oferta de mergulho ou flutuação mencionada nas fontes oficiais ou de pousadas lidas (nota por ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadaimperiodapesca.com.br/",
+          "titulo": "Pousada Império da Pesca – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Principal atividade do destino ('A cidade que nasceu para a pesca'): pousadas oferecem barcos com motor de popa/elétrico e piloteiros no Rio Paraná.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical (rapel, rafting, voo livre etc.) mencionada nas fontes lidas (nota por ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade pequena e pacata; destaque noturno restringe-se à Feira Livre aos sábados (a partir das 16h) e eventos pontuais como o Carnacross.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Há pacote individual de pesca (R$ 850/dia na Pousada do Sol), mas o custo de barco+guia e o perfil das pousadas favorecem duplas e grupos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/",
+          "titulo": "Pousada do Sol – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadaaram.com.br/",
+          "titulo": "Pousada Aram – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas à beira do rio recebem casais para descanso e pesca, mas há pouca variedade gastronômica ou atrativos românticos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pousadaaram.com.br/",
+          "titulo": "Pousada Aram – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadaimperiodapesca.com.br/",
+          "titulo": "Pousada Império da Pesca – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ambiente tranquilo e familiar com pousadas dotadas de piscina e churrasqueira e acesso ao Balneário Municipal, porém estrutura turística simples.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/",
+          "titulo": "Pousada do Sol – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.pousadaimperiodapesca.com.br/",
+          "titulo": "Pousada Império da Pesca – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Perfil principal do destino: grupos de amigos e excursões de pesca esportiva com pacotes completos de barco, piloteiro e pensão completa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulic%C3%A9ia",
+          "titulo": "Paulicéia – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadadosolpauliceia.com.br/",
+          "titulo": "Pousada do Sol – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer diferenciada em tarifas; Pousada do Sol cita melhor época de pesca de set a mai com tabela única para 2026",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada do Sol (2026): diária casal só café R$ 350/2 = R$ 175 + almoço/jantar R$ 72 (proxy QCV Campinas econômico: R$ 30 + R$ 42) + Balneário gratuito R$ 0.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 245 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 375,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada do Sol (2026): hospedagem + 3 refeições casal R$ 750/2 = R$ 375 + barco/motor/guia R$ 400/2 = R$ 200 (sem gasolina/iscas; pacote tudo incluso R$ 800/pessoa). Sem o passeio (issue #67): 575 − 200 = 375.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 375,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 375 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 375,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (375).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 375,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (375).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pousadadosolpauliceia.com.br/reservas/",
+          "titulo": "Reservas e Pacotes 2026 – Pousada do Sol Paulicéia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesca com barco, motor e guia na Pousada do Sol, R$ 200 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.pauliceia.sp.gov.br/site/turismo/",
+          "titulo": "Portal do Turismo – Prefeitura Municipal de Paulicéia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pousadaaram.com.br/",
+          "titulo": "Pousada Aram – Paulicéia-SP",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Balneário Municipal às margens do Rio Paraná (3 km do centro) usado para recreação e eventos, com praia fluvial; não há litoral oceânico.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1649677 (P625)."
+}

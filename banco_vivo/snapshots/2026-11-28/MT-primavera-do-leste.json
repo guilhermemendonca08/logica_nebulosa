@@ -1,0 +1,766 @@
+{
+  "id": "MT-primavera-do-leste",
+  "nome": "Primavera do Leste",
+  "uf": "MT",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5107040",
+  "municipios_ibge": [
+    "5107040"
+  ],
+  "coordenadas": {
+    "lat": -15.52778,
+    "lon": -54.34583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 99053,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5107040.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 5107040 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Rota dos Ipês e das Águas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        192.0,
+        186.3,
+        168.0,
+        67.9,
+        19.6,
+        3.1,
+        1.3,
+        4.0,
+        24.1,
+        106.6,
+        158.5,
+        211.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.52778&longitude=-54.34583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.52778, -54.34583 (célula com elevação 610.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.5,
+        24.4,
+        24.4,
+        24.3,
+        23.1,
+        22.5,
+        22.9,
+        25.0,
+        27.1,
+        26.2,
+        25.0,
+        24.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.52778&longitude=-54.34583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.52778, -54.34583 (célula com elevação 610.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 124.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Rondonópolis - Maestro Marinho Franco (SBRD, Rondonópolis-Mato Grosso), 286 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.52778, -54.34583.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 24.66,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 21 homicídios registrados (SIM) / 85146 hab. (IBGE) = 24.66 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 24.99,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 53 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5107040. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5107040. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lagoa-azul-em-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Quanto Custa Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Município do interior de Mato Grosso sem praias; os banhos locais ocorrem em lagoas de água cristalina na zona rural.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Relevo de planalto agrícola no Cerrado; nenhuma fonte consultada cita serra como atrativo turístico no município.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mt/mato-grosso/noticia/2024/03/16/cavernas-cachoeiras-e-lagoa-azul-conheca-5-destinos-liberados-para-turismo-em-mt.ghtml",
+          "titulo": "Cavernas, cachoeiras e Lagoa Azul: 5 destinos liberados em MT – g1",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.primaveradoleste.mt.gov.br/Imprensa/Noticias/Parque-raizes-das-aguas-e-o-nome-escolhido-para-novo-parque-municipal-de-primavera-do-leste-11646/",
+          "titulo": "Parque Raízes das Águas – Prefeitura de Primavera do Leste",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Lagoa Azul (Lagoa da Lua) e Lagoa Encantada, de águas cristalinas junto ao Rio das Mortes, mais Lago Municipal e Parque Raízes das Águas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.primaveradoleste.mt.gov.br/Imprensa/Noticias/Primavera-do-leste-avanca-na-construcao-do-plano-municipal-de-turismo-com-participacao-do-setor-12177/",
+          "titulo": "Plano Municipal de Turismo – Prefeitura de Primavera do Leste",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Polo do agronegócio bem urbanizado, com Lago Municipal Vô Pedro Viana, Cine Teatro Vila Rica, Feira Livre e cena gastronômica local.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mt/mato-grosso/noticia/2024/03/16/cavernas-cachoeiras-e-lagoa-azul-conheca-5-destinos-liberados-para-turismo-em-mt.ghtml",
+          "titulo": "Cavernas, cachoeiras e Lagoa Azul: 5 destinos liberados em MT – g1",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lagoa-azul-em-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Quanto Custa Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Destaque regional em Mato Grosso pela Lagoa Azul (Lagoa da Lua), de águas cristalinas azul-esverdeadas; área urbana tem interesse local.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mt/mato-grosso/noticia/2025/08/29/operacao-cumpre-20-mandados-de-prisao-contra-grupo-investigado-por-trafico-de-drogas-e-monitoramento-de-acoes-da-policia-em-mt.ghtml",
+          "titulo": "Operação cumpre 20 mandados contra grupo por tráfico em MT – g1 (29/08/2025)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/prefeitura-de-primavera-do-leste/primavera-do-leste-potencial-economico/noticia/2023/12/22/centro-de-monitoramento-transforma-seguranca-de-primavera-do-leste-em-um-ano.ghtml",
+          "titulo": "Centro de monitoramento em Primavera do Leste – g1 (22/12/2023)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem alertas específicos a turistas em guias; reportagens registram operações contra tráfico (2025) e monitoramento urbano por câmeras. Cuidados comuns de cidade média.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Primavera-do-Leste-Hoteis.74141.hotel.ksp",
+          "titulo": "Hotéis em Primavera do Leste – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa oferta executiva 3–4 estrelas (Tezla Hotel com spa, Hotel Barril, Greenville by Slim) e pousada boutique; sem hotéis de luxo 5 estrelas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lagoa-azul-em-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Quanto Custa Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Acesso asfaltado pela BR-070 a ~230–240 km do aeroporto de Cuiabá (e 124,5 km de Rondonópolis); sem voos comerciais regulares locais.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.primaveradoleste.mt.gov.br/Imprensa/Noticias/Parque-raizes-das-aguas-e-o-nome-escolhido-para-novo-parque-municipal-de-primavera-do-leste-11646/",
+          "titulo": "Parque Raízes das Águas – Prefeitura de Primavera do Leste",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Pistas de caminhada no Lago Municipal e acessos curtos às lagoas rurais; nenhum roteiro de trilhas longas citado nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.mergulho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lagoa-azul-em-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Quanto Custa Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Flutuação com snorkel e mergulho com cilindro na Lagoa Azul (Lagoa da Lua) e Lagoa Encantada via operadoras locais credenciadas, com agendamento.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: fontes turísticas do município não citam passeios de barco estruturados.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: operadoras locais focam em flutuação e mergulho, sem oferta destacada de esportes radicais.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Bares, choperias, bistrôs e espetinhos movimentados nos fins de semana e eventos no Lago Municipal; cena local voltada a moradores e negócios.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Primavera-do-Leste-Hoteis.74141.hotel.ksp",
+          "titulo": "Hotéis em Primavera do Leste – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Cidade organizada com hostel/hotéis econômicos e passeios guiados às lagoas; foco urbano é negócios e há poucos atrativos para vários dias.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lagoa-azul-em-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Quanto Custa Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Flutuação na Lagoa Azul, pousada boutique, hotel 4 estrelas com spa e bons restaurantes locais; roteiro curto para fim de semana.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.primaveradoleste.mt.gov.br/Imprensa/Noticias/Parque-raizes-das-aguas-e-o-nome-escolhido-para-novo-parque-municipal-de-primavera-do-leste-11646/",
+          "titulo": "Parque Raízes das Águas – Prefeitura de Primavera do Leste",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Lago Municipal Vô Pedro Viana para lazer ao ar livre e flutuação supervisionada nas lagoas; calor intenso exige cuidados com crianças.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.descubramatogrosso.mt.gov.br/pt/destinos/primavera-do-leste-0",
+          "titulo": "Primavera do Leste – Descubra Mato Grosso",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Flutuação e mergulho nas lagoas e bares à noite; variedade de passeios de lazer é restrita a 1 ou 2 dias.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Primavera-do-Leste-Hoteis.74141.hotel.ksp",
+          "titulo": "Hotéis em Primavera do Leste – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lagoa-azul-em-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Quanto Custa Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estação seca em Mato Grosso (mai–set) favorece estradas rurais e visitação às lagoas; hotelaria urbana também oscila por demanda corporativa.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Primavera-do-Leste-Hoteis.74141.hotel.ksp",
+          "titulo": "Hotéis em Primavera do Leste – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "2026: hostel/pousada R$ 170/2 (R$ 85; Kayak R$ 150–200) + comida R$ 75 (proxy Numbeo Cuiabá) + passeio Lagoa Azul estimado R$ 80 (sob consulta). Sem o passeio (issue #67): 240 − 80 = 160.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 185,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Primavera-do-Leste-Hoteis.74141.hotel.ksp",
+          "titulo": "Hotéis em Primavera do Leste – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "2026: hotel econômico R$ 210/2 (R$ 105) + comida R$ 80 (proxy Numbeo Cuiabá) + passeio Lagoa Azul estimado R$ 90 (sob consulta). Sem o passeio (issue #67): 275 − 90 = 185.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "2026: Hotel Barril/Greenville R$ 260/2 (R$ 130; Booking R$ 240–310) + comida R$ 125 (proxy Numbeo Cuiabá) + flutuação Lagoa Azul estimada R$ 120. Sem o passeio (issue #67): 375 − 120 = 255.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "2026: hotel 3 estrelas R$ 310/2 (R$ 155) + comida R$ 135 (proxy Numbeo Cuiabá) + flutuação Lagoa Azul estimada R$ 130. Sem o passeio (issue #67): 420 − 130 = 290.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 355,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/primavera-do-leste",
+          "titulo": "Hotéis em Primavera do Leste – momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "2026, topo local (não é luxo): Tezla Hotel 4 estrelas R$ 350/2 (R$ 175) + comida R$ 180 (proxy Numbeo Cuiabá) + passeio/mergulho estimado R$ 160. Sem o passeio (issue #67): 515 − 160 = 355.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 405,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/primavera-do-leste",
+          "titulo": "Hotéis em Primavera do Leste – momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "2026, topo local (não é luxo): Tezla Hotel R$ 420/2 (R$ 210) + comida R$ 195 (proxy Numbeo Cuiabá) + passeio/mergulho estimado R$ 175. Sem o passeio (issue #67): 580 − 175 = 405.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/primavera.pt-br.html",
+          "titulo": "Hotéis em Primavera do Leste – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Cuiaba-Brasil",
+          "titulo": "Custo de vida em Cuiabá – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.adrenalinamt.com.br/lagoa-azul-primavera-do-leste/",
+          "titulo": "Lagoa Azul em Primavera do Leste – Adrenalina MT",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Flutuação na Lagoa Azul estimada em ~R$ 120 (sob consulta); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2012361 (P625)."
+}

@@ -1,0 +1,676 @@
+{
+  "id": "GO-neropolis",
+  "nome": "Nerópolis",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5214507",
+  "municipios_ibge": [
+    "5214507"
+  ],
+  "coordenadas": {
+    "lat": -16.40583,
+    "lon": -49.21889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 34826,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5214507.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        173.0,
+        189.8,
+        147.5,
+        80.8,
+        11.9,
+        0.7,
+        0.6,
+        0.9,
+        20.6,
+        102.9,
+        169.7,
+        171.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.40583&longitude=-49.21889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.40583, -49.21889 (célula com elevação 815.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.4,
+        23.3,
+        23.2,
+        23.1,
+        21.9,
+        21.4,
+        21.6,
+        23.9,
+        26.5,
+        25.7,
+        23.8,
+        23.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.40583&longitude=-49.21889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.40583, -49.21889 (célula com elevação 815.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 25.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Santa Genoveva (SBGO, Goiânia-Goiás), 12982 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -16.40583, -49.21889.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 34.45,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 11 homicídios registrados (SIM) / 31932 hab. (IBGE) = 34.45 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.53,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 35 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5214507. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5214507. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem litoral. O lago municipal tem prainha de água doce; tipo.praia fica no teto de praia fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Planalto Rebaixado de Goiânia (650–850 m) e Morro da Bandeira; mês mais frio na sede a 21,4 °C, sem clima de serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://rotasdegoias.com.br/rancho-macauba-neropolis-goias/",
+          "titulo": "Rancho Macaúba, em Nerópolis – Rotas de Goiás (20/10/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Bosque da Matinha, lago municipal e ribeirões do Cerrado; lazer local, não um destino de natureza.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ner%C3%B3polis",
+          "titulo": "Nerópolis – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Região metropolitana de Goiânia, cidade do doce e da indústria de alimentos, com praça e Igreja São Benedito.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ner%C3%B3polis",
+          "titulo": "Nerópolis – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Interesse local: praça da Igreja São Benedito, lago municipal e bosque, em cidade industrial da Grande Goiânia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://rotasdegoias.com.br/rancho-macauba-neropolis-goias/",
+          "titulo": "Rancho Macaúba, em Nerópolis – Rotas de Goiás (20/10/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Fontes lidas não trazem alerta a turistas. A taxa de 2022, sozinha, não baixa a nota abaixo de 6.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Tradicional-Plaza-Hotel-Neropolis.5961823.ksp",
+          "titulo": "Tradicional Plaza Hotel, Nerópolis – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Oferta curta: Plaza 3 estrelas (oferta Kayak R$ 295) e pousadas citadas (Monjolo, Cerrado), sem tarifa de luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ner%C3%B3polis",
+          "titulo": "Nerópolis – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Tradicional-Plaza-Hotel-Neropolis.5961823.ksp",
+          "titulo": "Tradicional Plaza Hotel, Nerópolis – Kayak",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A 24 km de Goiânia pela GO-080. Aeroporto Santa Genoveva (SBGO) a 25,2 km em linha reta; o Kayak marca 22,5 km até o Plaza.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pista de caminhada de 5 km no lago municipal; nenhuma trilha de mata estruturada nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://rotasdegoias.com.br/rancho-macauba-neropolis-goias/",
+          "titulo": "Rancho Macaúba, em Nerópolis – Rotas de Goiás (20/10/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Banho em piscina e num trecho de rio no rancho; as fontes não citam flutuação nem mergulho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesque-pagues e lago municipal citados, sem passeio de barco.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pista de skate no lago; as fontes não citam rapel, tirolesa, rafting ou atividade radical.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O lago tem iluminação na pista; as fontes não descrevem vida noturna turística. Nota pela ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ner%C3%B3polis",
+          "titulo": "Nerópolis – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praça, bosque e pista do lago dão para um bate-volta a partir de Goiânia, sem estrutura de destino solo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas com lazer (Monjolo citada no estudo) e lago municipal, a cerca de 24 km de Goiânia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://rotasdegoias.com.br/rancho-macauba-neropolis-goias/",
+          "titulo": "Rancho Macaúba, em Nerópolis – Rotas de Goiás (20/10/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rancho com piscinas, rio e day use, mais prainha e pista do lago municipal, em bate-volta da capital.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://rotasdegoias.com.br/rancho-macauba-neropolis-goias/",
+          "titulo": "Rancho Macaúba, em Nerópolis – Rotas de Goiás (20/10/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Day use e quiosques do Rancho Macaúba, na zona rural, com movimento maior em fins de semana e feriados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ner%C3%B3polis",
+          "titulo": "Nerópolis – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: região turística de negócios e tradições, sem meses de maior procura de lazer; no Kayak, maio é o mês mais caro do Plaza, fora de férias.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hospedagem econômica lido; a única tarifa publicada foi a do Tradicional Plaza, usada na faixa moderada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 238,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Tradicional-Plaza-Hotel-Neropolis.5961823.ksp",
+          "titulo": "Tradicional Plaza Hotel, Nerópolis – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nov/2026: Plaza 3* R$ 295/2 (R$ 148) + almoço R$ 30 e jantar R$ 60 (Numbeo Goiânia, a 24 km) = R$ 238. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 238,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Tradicional-Plaza-Hotel-Neropolis.5961823.ksp",
+          "titulo": "Tradicional Plaza Hotel, Nerópolis – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 238 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 238,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Tradicional-Plaza-Hotel-Neropolis.5961823.ksp",
+          "titulo": "Tradicional Plaza Hotel, Nerópolis – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (238).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 238,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Tradicional-Plaza-Hotel-Neropolis.5961823.ksp",
+          "titulo": "Tradicional Plaza Hotel, Nerópolis – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Goiania?displayCurrency=BRL",
+          "titulo": "Cost of Living in Goiânia – Numbeo (atual. 25/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (238).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://rotasdegoias.com.br/rancho-macauba-neropolis-goias/",
+          "titulo": "Rancho Macaúba, em Nerópolis – Rotas de Goiás (20/10/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Day use do Rancho Macaúba, zona rural de Nerópolis, R$ 50 por adulto (outubro de 2026); criança de 6 a 12 anos R$ 20.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Prainha do lago municipal (Complexo Vereador Leôncio Pinto de Mendonça), lazer local de água doce.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.serra_relevo": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2023/12/18-%E2%80%93-Municipio-de-Neropolis.pdf",
+          "titulo": "Sistema territorial turístico de Nerópolis – Goiás Turismo/Sebrae (2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Planalto rebaixado e dissecado, 650 a 850 m, com o Morro da Bandeira como elevação citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q986284 (P625)."
+}

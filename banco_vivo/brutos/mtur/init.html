@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html data-ng-app="app" data-ng-controller="DashboardCtrl">
+<head>
+<!-- <meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="content-language" content="pt-br"> -->
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<title>Mapa - Ministério do Turismo</title>
+<meta name="viewport"
+	content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+<!-- <link href="assets/material/jquery.nouislider.min.css" rel="stylesheet"> -->
+
+<link href="assets/css/estilos.css" rel="stylesheet">
+<link href="assets/css/bootstrap.min.css" rel="stylesheet">
+<!-- <link href="assets/css/bootstrap-theme.min.css" rel="stylesheet"> -->
+<link href="assets/css/font-awesome.min.css" rel="stylesheet">
+<link href="assets/css/simple-sidebar.css" rel="stylesheet">
+<link href="assets/css/spinner.css" rel="stylesheet">
+<link href="assets/css/animate.css" rel="stylesheet">
+<link href="assets/css/sweet-alert.css" rel="stylesheet">
+<link href="assets/css/ladda.min.css" rel="stylesheet">
+<link href="assets/css/angular.rangeSlider.css" rel="stylesheet">
+
+<link href="assets/material/css/ripples.min.css" rel="stylesheet">
+<link href="assets/material/css/material-wfont.min.css" rel="stylesheet">
+
+</head>
+<body role="document">
+	<div id="barra-brasil"
+		style="background: #7F7F7F; height: 20px; padding: 0 0 0 10px; display: block;">
+		<ul id="menu-barra-temp" style="list-style: none;">
+			<li
+				style="display: inline; float: left; padding-right: 10px; margin-right: 10px; border-right: 1px solid #EDEDED"><a
+				href="http://brasil.gov.br"
+				style="font-family: sans, sans-serif; text-decoration: none; color: white;">Portal
+					do Governo Brasileiro</a></li>
+			<li><a
+				style="font-family: sans, sans-serif; text-decoration: none; color: white;"
+				href="http://epwg.governoeletronico.gov.br/barra/atualize.html">Atualize
+					sua Barra de Governo</a></li>
+		</ul>
+	</div>
+	<!-- Loader -->
+	<!-- <div id="loading">
+		<div class="spinner"></div>
+	</div> -->
+
+
+
+	<!-- <div id="git-map-menu-button" class="git-map-menu-button" data-ng-show="mapButton"><a href="#menu-toggle" id="menu-toggle"><i class="fa fa-bars"></i></a></div> -->
+
+	<div id="git-map-menu-button" class="git-map-menu-button"
+		data-ng-show="mapButton">
+		<a href="#menu-toggle" id="menu-toggle"
+			class="btn btn-danger btn-fab btn-raised icon-material-keyboard-arrow-left"></a>
+	</div>
+
+	<!-- Container Principal -->
+	<div data-ng-view class="main-container"></div>
+
+	<script src="assets/scripts/jquery-2.1.1.min.js"></script>
+	<script src="assets/scripts/base64.js"></script>
+	<script src="assets/scripts/transition.js"></script>
+	<script src="assets/scripts/bootstrap.min.js"></script>
+	<script src="assets/scripts/sweet-alert.min.js"></script>
+	<script src="assets/scripts/FileSaver.min.js"></script>
+	<script src="assets/scripts/highcharts.js"></script>
+	<script src="assets/scripts/ladda.jquery.js"></script>
+	<script src="assets/scripts/ladda.js"></script>
+	<script src="assets/scripts/spin.js"></script>
+
+	<script src="assets/material/js/ripples.min.js"></script>
+	<script src="assets/material/js/material.min.js"></script>
+
+
+	<!--<script src="//maps.googleapis.com/maps/api/js?sensor=false&key=AIzaSyBmVvAw8aFHEC1Qlsav1NeSQQejRIcp5MM&libraries=places"></script>-->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyASlVv7yVfD2xB6GC684-eggwUdKO1-u4U&libraries=places"></script>
+	<script src="https://www.google.com/jsapi" type="text/javascript"></script>
+	<script src="assets/scripts/angular.min.js"></script>
+	<script src="assets/scripts/angular-route.min.js"></script>
+	<script src="assets/scripts/angular-sanitize.min.js"></script>
+	<script src="assets/scripts/angular-animate.min.js"></script>
+	<script src="assets/scripts/angular.rangeSlider.js"></script>
+	<script src="assets/scripts/underscore-min.js"></script>
+	<script src="assets/scripts/lodash.min.js"></script>
+	<script src="assets/scripts/angular-google-maps.min.js"></script>
+	<script src="assets/scripts/ng-map.min.js"></script>
+	<script src="assets/scripts/ng-map-infobox.js"></script>
+	<script src="assets/scripts/markerclusterer.js"></script>
+
+	<script src="assets/angular/Core.Api.js"></script>
+	<script src="assets/angular/Core.CONSTANTS.js"></script>
+	<script src="assets/angular/Core.Sica.js"></script>
+	<script src="assets/angular/Core.Autocomplete.js"></script>
+	<script src="assets/angular/controllers/dashboard.ctrl.js"></script>
+	<script src="assets/angular/controllers/map.ctrl.js"></script>
+    <script src="assets/angular/certificados/certificado-municipio.service.js"></script>
+    <script src="assets/angular/certificados/certificado-conselho.service.js"></script>
+    <script src="assets/angular/certificados/certificado-instancia.service.js"></script>
+	<script src="assets/angular/relatorios/relatorio-atividades-turisticas.service.js"></script>
+	<script src="assets/angular/controllers/coordenadas.ctrl.js"></script>
+	<script src="assets/angular/app.js"></script>
+
+	<!--PDF MAKE-->
+	<script src='assets/scripts/pdfmake.min.js'></script>
+	<script src='assets/scripts/vfs_fonts.js'></script>
+
+	<!-- Menu Toggle Script -->
+	<script>
+	    $("#menu-toggle").click(function(e) {
+	        e.preventDefault();
+	        $("#wrapper").toggleClass("toggled");
+	        $("#git-map-menu-button").toggleClass("git-map-menu-button-toggle");
+	    });
+    </script>
+	<!-- Global Site Tag (gtag.js) - Google Analytics -->
+	<script async
+		src="https://www.googletagmanager.com/gtag/js?id=UA-3584649-34"></script>
+	<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments)};
+  gtag('js', new Date());
+
+  gtag('config', 'UA-3584649-34');
+</script>
+
+	<script defer="defer" async src="//barra.brasil.gov.br/barra.js"
+		type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,796 @@
+{
+  "id": "MG-caete",
+  "nome": "Caeté",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3110004",
+  "municipios_ibge": [
+    "3110004"
+  ],
+  "coordenadas": {
+    "lat": -19.88,
+    "lon": -43.67
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 39704,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3110004.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 3110004 na categorização vigente (classes nominais adotadas em 2025); região turística: Ouro.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        208.9,
+        174.9,
+        98.1,
+        54.1,
+        25.7,
+        9.8,
+        2.6,
+        13.9,
+        36.8,
+        115.6,
+        180.2,
+        218.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.88&longitude=-43.67&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -19.88, -43.67 (célula com elevação 899.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.5,
+        22.2,
+        22.2,
+        20.9,
+        19.0,
+        18.1,
+        17.7,
+        18.6,
+        21.1,
+        22.0,
+        21.4,
+        21.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.88&longitude=-43.67&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -19.88, -43.67 (célula com elevação 899.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 29.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Pampulha - Carlos Drummond de Andrade (SBBH, Belo Horizonte-Minas Gerais), 85 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -19.88, -43.67.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 15.47,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 38776 hab. (IBGE) = 15.47 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.51,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 11 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Município serrano no interior de Minas Gerais (RMBH), sem litoral nem praias fluviais turísticas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.serra": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Serra da Piedade (1.746 m de altitude) é o principal marco geográfico e turístico do município, com mirante 360° e clima de montanha.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodoouro.tur.br/blog/2015/08/31/4-cachoeiras-que-voce-nao-pode-perder-no-roteiro-entre-serras-da-piedade-ao-caraca/",
+          "titulo": "4 cachoeiras no roteiro entre Serras da Piedade ao Caraça - Circuito do Ouro",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://canelaema.com.br/aventura-na-serra-da-piedade/",
+          "titulo": "Aventura na Serra da Piedade - Parque Canela de Ema",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Serra da Piedade, Cachoeira de Santo Antônio (~60 m, em Morro Vermelho), Parque Canela de Ema e reservas de ecoturismo na zona rural.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro histórico do Ciclo do Ouro (Matriz N. S. do Bom Sucesso, Museu Regional, Morro Vermelho) e intenso turismo religioso no Santuário da Piedade.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo da Serra da Piedade (1.746 m) com ermida colonial, pôr do sol panorâmico e casario histórico; forte destaque regional e estadual.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://santuarionossasenhoradapiedade.arquidiocesebh.org.br/noticias/fieis-celebram-o-jubileu-de-nossa-senhora-da-piedade-padroeira-de-minas-gerais/",
+          "titulo": "Fiéis celebram o Jubileu de Nossa Senhora da Piedade - Arquidiocese de BH",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ausência de alertas de criminalidade contra turistas nas fontes; recomendações focam a estrada íngreme da serra e risco de queimadas na seca.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://tauaresorts.com.br/caete",
+          "titulo": "Tauá Resort Caeté - Site Oficial",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Tauá Resort Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Taua-Resort-Caete-Caete.395094.ksp",
+          "titulo": "Tauá Resort Caeté - KAYAK",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa variedade: pousadas simples e urbanas (R$ 200–360) até o Tauá Resort Caeté, maior resort de MG com pensão completa e parque aquático.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.saritur.com.br/rotas-onibus/belo-horizonte-ac-caete/",
+          "titulo": "Ônibus Belo Horizonte para Caeté - Saritur",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "A ~50–60 km de BH pela BR-381 e MG-435, com ônibus frequentes (Saritur e linha 4800, ~40 min); Confins a ~1h20–1h30 de carro.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://canelaema.com.br/aventura-na-serra-da-piedade/",
+          "titulo": "Aventura na Serra da Piedade - Parque Canela de Ema",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://circuitodoouro.tur.br/blog/2015/08/31/4-cachoeiras-que-voce-nao-pode-perder-no-roteiro-entre-serras-da-piedade-ao-caraca/",
+          "titulo": "4 cachoeiras no roteiro entre Serras da Piedade ao Caraça - Circuito do Ouro",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trilhas ecológicas no Parque Canela de Ema, rotas de trekking e MTB na Serra da Piedade e acesso a cachoeiras em Morro Vermelho.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem litoral nem pontos de mergulho ou flutuação citados nas fontes; banhos ocorrem apenas em poços de cachoeiras.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://canelaema.com.br/aventura-na-serra-da-piedade/",
+          "titulo": "Aventura na Serra da Piedade - Parque Canela de Ema",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem passeios turísticos de barco ou lancha; apenas canoagem recreativa em lagoa interna no Parque Canela de Ema.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://canelaema.com.br/aventura-na-serra-da-piedade/",
+          "titulo": "Aventura na Serra da Piedade - Parque Canela de Ema",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://mapadodayuse.com/mg/caete",
+          "titulo": "Day use em Caeté - Mapa do Day Use",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque Canela de Ema (divisa com Barão de Cocais) oferece grande circuito de arvorismo, tirolesas, rapel e escalada; paredões locais na zona rural.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/caete-mg/",
+          "titulo": "Caeté (MG) - Instituto Estrada Real",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Destino de perfil diurno (religioso, histórico e ecoturismo); noite tranquila com bares tradicionais, restaurantes mineiros e eventos pontuais no Cineteatro.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.saritur.com.br/rotas-onibus/belo-horizonte-ac-caete/",
+          "titulo": "Ônibus Belo Horizonte para Caeté - Saritur",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Fácil bate-volta de BH e visita tranquila ao centro histórico e Santuário; deslocamento às cachoeiras e parques exige carro ou guia.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tauaresorts.com.br/caete",
+          "titulo": "Tauá Resort Caeté - Site Oficial",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Pôr do sol na Serra da Piedade, clima frio de montanha, pousadas de campo, gastronomia mineira e estrutura do Tauá Resort.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://tauaresorts.com.br/caete",
+          "titulo": "Tauá Resort Caeté - Site Oficial",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Tauá Resort Caeté é referência familiar em MG (parque aquático e recreação), somado ao Santuário da Piedade e passeios culturais acessíveis.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://canelaema.com.br/aventura-na-serra-da-piedade/",
+          "titulo": "Aventura na Serra da Piedade - Parque Canela de Ema",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://circuitodoouro.tur.br/blog/2015/08/31/4-cachoeiras-que-voce-nao-pode-perder-no-roteiro-entre-serras-da-piedade-ao-caraca/",
+          "titulo": "4 cachoeiras no roteiro entre Serras da Piedade ao Caraça - Circuito do Ouro",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Funciona bem para grupos em trilhas, cachoeiras e aventura no Parque Canela de Ema; vida noturna discreta limita perfil festivo.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://santuarionossasenhoradapiedade.arquidiocesebh.org.br/noticias/fieis-celebram-o-jubileu-de-nossa-senhora-da-piedade-padroeira-de-minas-gerais/",
+          "titulo": "Fiéis celebram o Jubileu de Nossa Senhora da Piedade - Arquidiocese de BH",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Férias de julho e o Jubileu de Nossa Senhora da Piedade (final de julho a 15 de setembro) concentram centenas de milhares de visitantes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Hotéis em Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/visitacao/agendar?horarioId=34&data=2026-09-05",
+          "titulo": "Agendamento e taxas - Santuário Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2025-26: pousada simples R$ 200/2 (R$ 100) + comida R$ 70 (proxy RMBH/QCV) + Santuário R$ 25 (taxa R$ 17 + van/deslocamento). Sem o passeio (issue #67): 195 − 25 = 170.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Hotéis em Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/visitacao/agendar?horarioId=34&data=2026-09-05",
+          "titulo": "Agendamento e taxas - Santuário Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2025-26, julho/Jubileu: pousada simples R$ 270/2 (R$ 135) + comida R$ 80 (proxy RMBH) + Santuário R$ 25 (taxa R$ 17 + van). Sem o passeio (issue #67): 240 − 25 = 215.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Hotéis em Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/visitacao/agendar?horarioId=34&data=2026-09-05",
+          "titulo": "Agendamento e taxas - Santuário Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2025-26: hotel/pousada média R$ 320/2 (R$ 160; Cassino/Victórios R$ 250–360) + comida R$ 120 (proxy RMBH) + passeio/Santuário R$ 60. Sem o passeio (issue #67): 340 − 60 = 280.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Hotéis em Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://mapadodayuse.com/mg/caete",
+          "titulo": "Day use em Caeté - Mapa do Day Use",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2025-26, julho/Jubileu: pousada média R$ 420/2 (R$ 210) + comida R$ 130 (proxy RMBH) + passeio/ecoturismo R$ 80. Sem o passeio (issue #67): 420 − 80 = 340.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 650,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Tauá Resort Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Taua-Resort-Caete-Caete.395094.ksp",
+          "titulo": "Tauá Resort Caeté - KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tauaresorts.com.br/caete",
+          "titulo": "Tauá Resort Caeté - Site Oficial",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2025-26: Tauá Resort Caeté (pensão completa, baixa ~R$ 1.100/2 = R$ 550) + bebidas/extras e passeio local R$ 100.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1000,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Tauá Resort Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Taua-Resort-Caete-Caete.395094.ksp",
+          "titulo": "Tauá Resort Caeté - KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tauaresorts.com.br/caete",
+          "titulo": "Tauá Resort Caeté - Site Oficial",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2025-26, férias/Jubileu: Tauá Resort Caeté (pensão completa, alta ~R$ 1.800/2 = R$ 900) + extras e passeio local R$ 100.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": 17,
+      "unidade": "R$_pessoa",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://maepiedade.com.br/visitacao/agendar?horarioId=34&data=2026-09-05",
+          "titulo": "Agendamento e taxas - Santuário Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Taxa de preservação ambiental do Santuário Basílica Nossa Senhora da Piedade (12–59 anos; meia R$ 8,50 para idosos e crianças 6–11); van opcional R$ 12.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.tipo_religioso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maepiedade.com.br/",
+          "titulo": "Santuário Basílica Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://santuarionossasenhoradapiedade.arquidiocesebh.org.br/noticias/fieis-celebram-o-jubileu-de-nossa-senhora-da-piedade-padroeira-de-minas-gerais/",
+          "titulo": "Fiéis celebram o Jubileu de Nossa Senhora da Piedade - Arquidiocese de BH",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Santuário Basílica de Nossa Senhora da Piedade (Padroeira de MG) é um dos principais destinos de romaria do estado, com Jubileu anual.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3110004. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 21,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3110004. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caete/Taua-Resort-Caete.mhd395094.ksp",
+          "titulo": "Hotéis em Caeté - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://maepiedade.com.br/visitacao/agendar?horarioId=34&data=2026-09-05",
+          "titulo": "Agendamento e taxas - Santuário Nossa Senhora da Piedade",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+          "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/Santuário R$ 60 agrupado, sem serviço separado; não é preço observado (2025-26).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1755373 (P625)."
+}

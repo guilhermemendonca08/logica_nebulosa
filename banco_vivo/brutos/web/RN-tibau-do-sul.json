@@ -1,0 +1,621 @@
+{
+ "id": "RN-tibau-do-sul",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Tibau_do_Sul",
+     "titulo": "Tibau do Sul – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praia da Pipa é um dos principais balneários do RN: Centro, Amor, Madeiro, Baía dos Golfinhos, Minas, Sibaúma, Cacimbinhas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Tibau_do_Sul",
+     "titulo": "Tibau do Sul – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Litoral de falésias e dunas, sem serra; nenhuma fonte cita montanha ou clima de altitude.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Tibau_do_Sul",
+     "titulo": "Tibau do Sul – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Santuário Ecológico (Mata Atlântica, 16 trilhas), golfinhos, desova de tartarugas, falésias, Lagoa Guaraíras, APA Bonfim-Guaraíras e PE Mata da Pipa.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Atrativo urbano é a vila de Pipa com galerias, bares e lojas na Av. Baía dos Golfinhos; sem patrimônio histórico ou museus citados.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Tibau_do_Sul",
+     "titulo": "Tibau do Sul – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destaque nacional: falésias coloridas, Baía dos Golfinhos e Chapadão; descoberta por surfistas nos anos 1970; sem título UNESCO.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://agorarn.com.br/economia/hotelaria-cobra-reforco-na-seguranca-apos-serie-de-assaltos-a-turistas-em-pipa/",
+     "titulo": "Hotelaria cobra reforço na segurança após série de assaltos a turistas em Pipa – Agora RN (set/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://exame.com/brasil/falesia-desaba-e-mata-tres-pessoas-na-praia-da-pipa-no-rn/",
+     "titulo": "Falésia desaba e mata três pessoas na Praia da Pipa no RN – Exame (nov/2020)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/230015-turista-morre-apos-cair-de-falesia-na-praia-de-pipa-rn",
+     "titulo": "Turista morre após cair de falésia na Praia de Pipa (RN) – SBT News",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Assaltos armados a turistas em 2026 levaram hotelaria a cobrar reforço; desabamento de falésia matou 3 (2020), quedas de quadriciclo; maré alta bloqueia caminhos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Dezenas de pousadas de R$ 120 a R$ 1.500 (baixa, 2021–22), incluindo luxo (Toca da Coruja, Kilombo Villas, Île de Pipa MGallery); sem grandes resorts.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Tibau_do_Sul",
+     "titulo": "Tibau do Sul – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "~80–100 km do aeroporto de Natal pela BR-101 (estrada sinalizada); ônibus diretos Natal–Pipa (~R$ 17–18); João Pessoa a ~140 km.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Santuário Ecológico com 16 trilhas curtas e mirantes (entrada R$ 20); caminhadas pela praia na maré baixa; sem trilhas longas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Só piscinas naturais na maré baixa (Centro, Sibaúma) e banho em alto mar no passeio ao Madeiro; nenhuma fonte cita operadora de mergulho. Nota vem de snorkel.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Lancha para ver golfinhos (Baía dos Golfinhos/Madeiro, ~1 h, a partir de R$ 50) é passeio clássico; barco gastronômico na Lagoa Guaraíras (~R$ 300).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Surf na Praia do Amor ('excelentes ondas'), skibunda nas dunas de Cacimbinhas, parapente no mirante, buggy e quadriciclo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Av. Baía dos Golfinhos e galerias com bares e música ao vivo; festas até o amanhecer, todas as noites entre Réveillon e Carnaval.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels no centro (Sugar Cane, Zicatela), ônibus direto de Natal e vila caminhável; alerta de assaltos a quem volta de festa de madrugada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia indica a vila para casais; pousadas de charme e boutique (Toca da Coruja, Sombra e Água Fresca), pôr do sol na Lagoa Guaraíras.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Baía dos Golfinhos de mar calmo e piscinas naturais; jipe indicado para famílias; porém escadarias nas praias e vila voltada à balada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Pipa",
+     "titulo": "Pipa – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Vila citada para amigos e balada; festas até o amanhecer, surf e passeios de buggy dividindo o veículo (até 4 pessoas).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Alta entre Réveillon e Carnaval (vila lotada, preços maiores) e férias de julho; feriados prolongados também lotam. Maio–junho mais baratos e chuvosos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 245,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro de Pipa: pousada simples R$ 250/noite p/ 2 (R$ 125; R$ 185–230 em 2021–22) + comida R$ 70 (almoço ~R$ 30 + jantar ~R$ 40; café incluso) + lancha golfinhos R$ 50; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 305,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro de Pipa, Réveillon–Carnaval: R$ 350/noite p/ 2 (R$ 175) + comida R$ 80 + lancha golfinhos R$ 50; sem tabela de alta, ajuste estimado; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 460,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro/Praia do Amor: pousada média R$ 440/noite p/ 2 (R$ 220; Alto da Pipa R$ 437 em 2021–22) + comida R$ 130 + jipe pelo litoral R$ 110; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 575,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro/Chapadão, alta: R$ 650/noite p/ 2 (R$ 325; Exótica/Marlin's R$ 656–690 na baixa 2021–22) + comida R$ 140 + jipe R$ 110; ajuste de alta estimado",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1050,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro/Chapadão: pousada de luxo R$ 1.000/noite p/ 2 (R$ 500; Toca da Coruja R$ 830, Sombra e Água Fresca R$ 1.229 em 2021–22) + comida R$ 250 (estimada) + barco Guaraíras R$ 300; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1480,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/?p=56476",
+     "titulo": "Pousadas em Pipa: 45 dicas de onde ficar com preços – Esse Mundo É Nosso (preços 2021–2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pipa",
+     "titulo": "Quanto custa viajar para Pipa – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/passeios-praia-da-pipa-19-169-p.html",
+     "titulo": "Passeios em Praia da Pipa – Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.fuiserviajante.com/rio-grande-do-norte/o-que-fazer-em-pipa-2-ou-3-dias/",
+     "titulo": "O que fazer em Pipa: roteiro de 2 ou 3 dias – Fui Ser Viajante (out/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro de Pipa, alta: R$ 1.800/noite p/ 2 (R$ 900; Île de Pipa MGallery R$ 1.500 já na baixa 2021–22) + comida R$ 280 (estimada) + barco Guaraíras R$ 300; ajuste de alta estimado",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Tibau do Sul é o município da Praia da Pipa: o turismo é dominado pelo distrito de Pipa (vila, Praia do Amor, Chapadão, Madeiro, Baía dos Golfinhos) e, em menor grau, Sibaúma/Cacimbinhas; a sede Tibau do Sul (Lagoa Guaraíras) é secundária. Todas as notas e todos os custos representam Pipa (centro da vila e arredores imediatos). Preços de hospedagem: Esse Mundo É Nosso (baixa temporada, coletados out/2021–abr/2022; provavelmente defasados) e estimativa genérica do Quanto Custa Viajar (R$ 300–900/diária); nenhuma fonte dá preços de alta temporada, então os valores de alta são ajustes estimados. Refeições: faixas do Quanto Custa Viajar (provável 2025). Passeios: Melhores Destinos (sem data) e Fui Ser Viajante (out/2026). Taxa: Tibau do Sul cobra R$ 10 por pessoa em passeios de quadriciclo/jipe no trecho do Chapadão (Lei Municipal 789/2022; Agora RN jul/2023 e Correio Braziliense jan/2024, por busca) — não é cobrada de todo visitante, por isso NÃO criei extra.taxas_obrigatorias; dúvida para o grupo se taxas ligadas a um passeio devem entrar. Vigência em 2026 não confirmada. Segurança: matéria de 2026 (Agora RN) relata ao menos três assaltos a turistas; matéria repercutindo BBC sobre facção não foi usada (aviso de uso por IA em conteúdo BBC republicado). Falésias: desabamento de nov/2020 (3 mortos) e novos deslizamentos após chuvas (2026, por busca). pt.wikivoyage/Pipa deu 404. Nenhuma instrução embutida encontrada (en.wikivoyage só tem o convite padrão a editar a página)."
+}

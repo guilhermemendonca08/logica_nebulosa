@@ -1,0 +1,549 @@
+{
+ "id": "CE-amontada",
+ "sessao": "lote-18",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Amontada",
+     "titulo": "Amontada – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://bahia.ws/en/costa-dos-ventos-ceara/",
+     "titulo": "Costa dos Ventos Route, Ceará – bahia.ws",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Icaraí de Amontada: praia principal de águas calmas e coqueirais, mais Moitas e Caetanos; Wikipédia diz que as praias estão cheias de pousadas e turistas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Amontada",
+     "titulo": "Amontada – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude de 34 m, litoral e tabuleiros sem elevações; nenhuma serra.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.natureza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://bahia.ws/en/costa-dos-ventos-ceara/",
+     "titulo": "Costa dos Ventos Route, Ceará – bahia.ws",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Túnel de manguezal no rio Aracatiaçu até a Ilha das Ostras, dunas, Lençóis Cearenses nos Caetanos e lagoas (cheias de jul. a out.).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vila de pescadores pacata, sem patrimônio histórico citado; atrativos urbanos limitados a Beco das Flores e restaurantes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/costa-dos-ventos-ceara/",
+     "titulo": "Costa dos Ventos Route, Ceará – bahia.ws",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praia de coqueirais, dunas e lagoas, destaque regional na Costa dos Ventos; sem reconhecimento nacional ou internacional lido.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta de crime a turistas nos guias lidos; uma autora não se sentiu segura na praia deserta do Jiqui; sem hospital local (só posto de saúde).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-icaraizinho-de-amontada/",
+     "titulo": "Pousadas em Icaraizinho de Amontada – Quero Viajar Mais (preços de jun/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-icarai-de-amontada/amp/",
+     "titulo": "Onde ficar em Icaraí de Amontada – Viciada em Viajar (preços de mar/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://momondo.com/hotels/icaraizinho",
+     "titulo": "Hotels in Icaraí (Icaraizinho de Amontada) – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Dezenas de pousadas e chalés, de ~R$ 140 a boutique (Makena R$ 1.250, Aloha Village R$ 1.155); oferta em todos os padrões, sem resort de rede.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "197 km de Fortaleza por estrada asfaltada (~3 h), sem pedágio; ônibus até Amontada + van/táxi ou transfer; aeroporto de Cruz a 77 km em linha reta (117 km por estrada).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Caminhadas na praia até Caetanos e Lençóis Cearenses, trilhas ecológicas e cavalgadas citadas; sem roteiro de trilha detalhado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Banho nas lagoas dos Lençóis Cearenses e no rio Aracatiaçu (flutuação em água doce); nenhum ponto de snorkel ou mergulho marinho citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.barco": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.headout.com/sightseeing-cruises/icarai-de-amontada-mangrove-tunnel-and-oyster-island-boat-tour-e-55794/",
+     "titulo": "Icaraí de Amontada mangrove tunnel and Oyster Island boat tour – Headout",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Barco de ~50 min pelo manguezal do Aracatiaçu (Túnel do Amor) até a Ilha das Ostras, vendido como passeio dedicado; oferta limitada a esse roteiro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.radical": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/costa-dos-ventos-ceara/",
+     "titulo": "Costa dos Ventos Route, Ceará – bahia.ws",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Amontada",
+     "titulo": "Amontada – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Kitesurf e windsurf como motivo principal de visita, com escolas e vento forte de jul. a dez.; também SUP, sandboarding e buggy nas dunas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vida noturna quase inexistente; barracas com música ao vivo (Olá Brasil, Laje do Brilho) em poucos dias da semana.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vila pacata com escolas de kite e hostel, mas sem banco/caixa eletrônico e com serviços básicos limitados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.casal": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-icaraizinho-de-amontada/",
+     "titulo": "Pousadas em Icaraizinho de Amontada – Quero Viajar Mais (preços de jun/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousadas e bangalôs de charme (Casa Îandé, Makena), pôr do sol na duna e passeio no manguezal; destino procurado por casais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Águas calmas e lagoas, mas sem hospital, sem caixa eletrônico e com transfer longo; estrutura turística simples.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/costa-dos-ventos-ceara/",
+     "titulo": "Costa dos Ventos Route, Ceará – bahia.ws",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/icaraizinho-de-amontada-como-chegar-onde-ficar-e-o-que-fazer-1.3148023",
+     "titulo": "Icaraizinho de Amontada: como chegar, onde ficar e o que fazer – Diário do Nordeste",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Kitesurf, buggy, lagoas e barracas; grupos usam casas de temporada, embora a noite seja tranquila.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/costa-dos-ventos-ceara/",
+     "titulo": "Costa dos Ventos Route, Ceará – bahia.ws",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/3-passeios-imperdiveis-para-desbravar-icaraizinho-de-amontada-ce/",
+     "titulo": "3 passeios imperdíveis em Icaraizinho de Amontada – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://momondo.com/hotels/icaraizinho",
+     "titulo": "Hotels in Icaraí (Icaraizinho de Amontada) – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vento forte de julho a dezembro/janeiro (bahia.ws, Catraca Livre); momondo aponta agosto como mês mais caro (+100%) e outubro como o mais barato.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 317,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-icarai-de-amontada/amp/",
+     "titulo": "Onde ficar em Icaraí de Amontada – Viciada em Viajar (preços de mar/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+     "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Icaraí: Pousada Brisa del Mar R$ 280/2 = R$ 140 (mar/2022) + comida R$ 92 (QCV Fortaleza baixo custo, abr/2025, proxy) + passeio R$ 85 (buggy a Moitas R$ 200/4 + barco R$ 35, jul/2021).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 345,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-icarai-de-amontada/amp/",
+     "titulo": "Onde ficar em Icaraí de Amontada – Viciada em Viajar (preços de mar/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+     "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Icaraí: Chalés Bayern R$ 335/2 = R$ 167,50 (julho/2021, alta) + comida R$ 92 (QCV Fortaleza, 2025) + passeio R$ 85 (2021); preços de anos diferentes, sem correção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 415,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-icarai-de-amontada/amp/",
+     "titulo": "Onde ficar em Icaraí de Amontada – Viciada em Viajar (preços de mar/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+     "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Icaraí: Palm Beach Chalés R$ 415/2 = R$ 207,50 (mar/2022) + comida R$ 122 (QCV Fortaleza econômico, 2025) + passeio R$ 85 (2021).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem preço observado de alta temporada para o padrão moderado; derivar_custos.py completa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 832,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-icarai-de-amontada/amp/",
+     "titulo": "Onde ficar em Icaraí de Amontada – Viciada em Viajar (preços de mar/2022)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-icaraizinho-de-amontada/amp/",
+     "titulo": "O que fazer em Icaraizinho de Amontada – Viciada em Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+     "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Icaraí: Makena Hotel R$ 1.250/2 = R$ 625 (mar/2022; Aloha Village R$ 1.155) + comida R$ 122 (QCV Fortaleza, 2025, mesmo teto) + passeio R$ 85 (2021).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Há luxo, sem preço de alta publicado; derivar_custos.py completa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  }
+ },
+ "notas": "Notas e custos representam Icaraí de Amontada (Icaraizinho), com Moitas e Caetanos no entorno, localidade turística do município de Amontada; a sede (interior) não foi considerada. Jericoacoara, Acaraú e Sobral ficam fora. Preços de hospedagem são de 2021-2022 (Booking via blogs; o ano consta na evidência) e não foram atualizados; comida é proxy de Fortaleza (QCV, abr/2025). Passeio R$ 85 = buggy a Moitas R$ 200 dividido por 4 + barco R$ 35 (jul/2021). momondo.com (em US$, moeda não confirmada) listou Icaraizinho com 35 ofertas, média semanal 147 e agosto/outubro como mês mais caro/barato; usado só para a temporada. Headout: passeio de 10 h a R$ 418 saindo de Fortaleza, não usado nos custos. Diário do Nordeste não deu preços. Os resultados de busca traziam links do O Povo (mais.opovo.com.br); não foram acessados nem citados. Setur-CE e ce.gov.br não foram consultados (certificado). Nenhuma instrução embutida encontrada."
+}

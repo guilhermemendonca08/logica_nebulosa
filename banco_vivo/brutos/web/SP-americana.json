@@ -1,0 +1,381 @@
+{
+ "id": "SP-americana",
+ "sessao": "lote-13",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só a orla da Represa de Salto Grande (Praia dos Namorados), com quiosques e quadras; não é praia de mar. Praia vista em resumo de busca; Wikipédia cita a represa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade de planície no interior paulista; nenhuma fonte cita serra ou relevo como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.natureza": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Ecológico Cid Almeida Franco (~120 mil m², com zoo), Jardim Botânico e represa de Salto Grande; áreas verdes urbanas, sem grande área natural.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Complexo têxtil de Carioba (séc. XIX), estação ferroviária de 1912, basílica, teatros e museu de arte; patrimônio local, pouco visitado como destino.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local: parques urbanos, represa e conjunto histórico de Carioba; nenhuma fonte cita reconhecimento regional ou nacional de paisagem.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta a turistas encontrado em guias; nota só pela ausência de alertas (teto 7); taxa oficial de 5,9 homicídios/100 mil.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Oferta de hotéis de rede e de negócios (Carlton Plaza, ibis, Class, Nohotel Premium, Argentin Palace) de R$ 171 a R$ 355; sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A ~126 km de São Paulo, na Anhanguera; Viracopos, com muitos voos, a cerca de 36 km em linha reta (medido); cidade da região metropolitana de Campinas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Ecológico e Jardim Botânico com caminhos arborizados (trilhas só em resumo de busca); nenhum roteiro de trilha em fonte lida.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita mergulho ou snorkel; só a represa de Salto Grande, sem registro de atividade subaquática.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.barco": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Represa de Salto Grande e rios Atibaia e Jaguari existem, mas nenhuma fonte lida cita passeio de barco turístico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita esportes radicais no município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Avenida Brasil como eixo de bares, restaurantes e cervejarias artesanais, segundo resumo de busca; Wikipédia a cita como área nobre.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis baratos (kitnet R$ 130, hotéis a partir de R$ 171) e museus, mas poucos atrativos de lazer para quem viaja só.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem pousadas de charme nem hotel de alto padrão nas fontes; atrativos românticos limitados à orla da represa e a restaurantes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Ecológico com zoo educativo, jardim botânico, shoppings e teatro; estrutura urbana simples, sem parque temático.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Americana_(São_Paulo)",
+     "titulo": "Americana (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bares na Avenida Brasil e shoppings; sem atração de grupo de destaque além de eventos pontuais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "cidade de negócios e serviços; as fontes não indicam temporada de lazer (momondo: janeiro mais caro e julho mais barato, só apoio)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 168,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Carlton Plaza Americana: R$ 171/2 pessoas (R$ 86) + alimentação R$ 53 (QCV Campinas, proxy regional, ano não informado) + passeio R$ 30 (estimativa; sem preço local de atração, assumido o valor de uma entrada paga ou cinema); momondo, nov/2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer definida (issue #22)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 256,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Class Hotel Americana: R$ 272/2 pessoas (R$ 136) + alimentação R$ 90 (QCV Campinas, proxy regional, ano não informado) + passeio R$ 30 (estimativa; sem preço local de atração, assumido o valor de uma entrada paga ou cinema); momondo, nov/2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer definida (issue #22)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 362,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/americana",
+     "titulo": "Hotéis em Americana – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nohotel Premium Americana (topo local, não é luxo): R$ 355/2 pessoas (R$ 178) + alimentação R$ 154 (QCV Campinas, proxy regional, ano não informado) + passeio R$ 30 (estimativa; sem preço local de atração, assumido o valor de uma entrada paga ou cinema); momondo, nov/2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer definida (issue #22)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  }
+ },
+ "notas": "Localidade representada: sede de Americana. Cidade média industrial/têxtil sem temporada de lazer definida: temporada null e custos de alta null (regra provisória, issue #22). Custos de baixa: hotel = preço de listagem do momondo na captura (nov/2026), sem data de estadia; momondo cita julho como mês mais barato (R$ 243 média) e janeiro como mais caro (R$ 511), só apoio. Alimentação sem preço local: proxy QCV Campinas (cidade vizinha), ano não informado. Passeio médio R$ 30 é estimativa (parque e zoo municipais sem preço levantado). Praia dos Namorados, Festa do Peão, trilhas do parque e vida noturna da Av. Brasil só apareceram em resumo de busca (quintoandar, gazetasp): usados com confiança 0,3 e fora das fontes. Wikipédia lida só até 100 mil caracteres (seção Turismo truncada). Sem instrução embutida em páginas."
+}

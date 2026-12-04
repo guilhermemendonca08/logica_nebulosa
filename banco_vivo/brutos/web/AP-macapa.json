@@ -1,0 +1,560 @@
+{
+ "id": "AP-macapa",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pequenas praias fluviais no Rio Amazonas (Fazendinha, Araxá), cheias aos domingos; secundárias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade plana na foz do Amazonas; guias não citam serras.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "No município: APA do Curiaú (18 km, canoa e aves), Bioparque da Amazônia e Rio Amazonas. Ilha de Santana, Cataratas do Jari e Tumucumaque ficam em outros municípios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Fortaleza de São José (1782, IPHAN), Marco Zero do Equador, Museu Sacaca, orla e Trapiche Eliezer Levy; atrativos urbanos de interesse regional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Entre interesse local e regional: orla do Rio Amazonas e Fortaleza (guia diz 'pouco preservada'); Marco Zero é curiosidade nacional, não paisagem.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.uber.com/global/pt-pt/r/cities/macapa-ap-br",
+     "titulo": "Macapá - guia da cidade Uber",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.oliberal.com/sosamapa/no-escuro-e-sem-sinal-de-telefone-amapaenses-relatam-clima-de-inseguranca-1.326182",
+     "titulo": "No escuro e sem sinal de telefone, amapaenses relatam clima de insegurança - O Liberal",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias de turismo não trazem alertas; Uber recomenda não andar só à noite; reportagem cita relatos de assaltos noturnos (dado do Atlas 2019).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+     "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Oferta de hotéis simples a 4 estrelas no Centro e orla (Hotel do Forte, Ceta Ecotel, Miraflores); nenhum 5 estrelas listado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto (MCP) a menos de 10 min do centro, voos de Belém e Brasília; sem ligação rodoviária com o resto do Brasil (barco de Belém ~24 h).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas curtas no Bioparque; a Trilha das Samaúmas fica na Ilha de Santana (município de Santana, com travessia de barco).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não citam mergulho, snorkel ou flutuação.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://agazetadoamapa.com.br/macapa-verao-2022-passeio-de-barco-pelo-rio-amazonas-entra-na-programacao-neste-domingo-10",
+     "titulo": "Macapá Verão 2022: passeio de barco pelo Rio Amazonas - A Gazeta do Amapá (09/07/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Passeios pelo Rio Amazonas (gratuito no Macapá Verão, julho), travessia à Ilha de Santana, canoa no Curiaú e barco ao Afuá (PA).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bioparque tem tirolesa de 270 m, arvorismo e caiaque; a pororoca (surfe) citada pelo Wikivoyage não ocorre na orla urbana.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares e quiosques da orla nos fins de semana e o Armazém aos domingos; vida noturna modesta.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.uber.com/global/pt-pt/r/cities/macapa-ap-br",
+     "titulo": "Macapá - guia da cidade Uber",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostel e hotéis baratos no Centro, atrações caminháveis de dia; recomenda-se evitar andar só à noite; poucos passeios em grupo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+     "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Orla ao pôr do sol e Marco Zero; hotelaria de padrão superior limitada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/macapa-ap/",
+     "titulo": "Macapá AP: 18 pontos turísticos e dicas - Viagens e Caminhos (visita ago/2023)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bioparque (R$ 10), parque aquático Aqua Play, Parque do Forte e Marco Zero atendem famílias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Macap%C3%A1",
+     "titulo": "Macapá - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/o-que-fazer-em-macapa/",
+     "titulo": "O que fazer em Macapá - Quero Viajar Mais (atual. 28/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares da orla e eventos (Macapá Verão, Festival Quebramar em dezembro); vida noturna modesta.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    3,
+    7,
+    9
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://diariodocomercio.com.br/turismo/macapa-destino-repleto-de-curiosidades-e-atracoes-naturais/",
+     "titulo": "Macapá, destino repleto de curiosidades e atrações naturais - Diário do Comércio",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://agazetadoamapa.com.br/macapa-verao-2022-passeio-de-barco-pelo-rio-amazonas-entra-na-programacao-neste-domingo-10",
+     "titulo": "Macapá Verão 2022: passeio de barco pelo Rio Amazonas - A Gazeta do Amapá (09/07/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Equinócios de março e setembro atraem visitantes ao Marco Zero; julho tem o Macapá Verão (férias). Sem dado de ocupação hoteleira.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 175,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+     "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2022-26, Centro: Frota Palace/Hotel Mais ~R$ 180 p/2 (R$ 90) + comida R$ 65 + Bioparque R$ 10 e ônibus/app (R$ 20).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 210,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+     "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2022-26, Centro: hotel simples R$ 220 p/2 (R$ 110) + comida R$ 70 + atrações e transporte R$ 30; alta sazonal estimada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+     "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços nov/2026, Centro/orla: Hotel Rio Mar/Magnus ~R$ 380 p/2 (R$ 190) + comida R$ 120 + táxi e ingressos R$ 50 (sem preço publicado de passeio de agência).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 415,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-macapa/",
+     "titulo": "Hotéis em Macapá - Quero Viajar Mais (preços de ago/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços nov/2026, orla (Santa Inês): Hotel do Forte R$ 468 p/2 (R$ 235) + comida R$ 130 + táxi e ingressos R$ 50.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 575,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços nov/2026: melhor padrão (Miraflores R$ 539; 4 estrelas média R$ 610) p/2 (R$ 275) + comida R$ 200 + guia/transporte privativo R$ 100 (estimado, sem preço publicado).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 645,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/macapa",
+     "titulo": "Hotéis em Macapá - momondo (dados nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/macapa",
+     "titulo": "Quanto custa viajar para Macapá - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços nov/2026: 4 estrelas ~R$ 650 p/2 (R$ 325) + comida R$ 220 + guia/transporte privativo R$ 100 (estimado).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Macapá: atrações urbanas (Fortaleza, Marco Zero, orla) e APA do Curiaú no município; Ilha de Santana (município de Santana), Afuá (PA), Cataratas do Jari, Tumucumaque, Calçoene e Oiapoque são fora. A pororoca, citada pelo Wikivoyage como atração com campeonatos de surfe (abr-jun), ocorre em rios do interior do Amapá e não na orla de Macapá; a localização exata não foi verificada nesta sessão, por isso não entrou em nenhuma nota. Não há hotel de luxo: a faixa luxo usa o melhor padrão disponível (4 estrelas). Não achei preços publicados de passeios de agência (Civitatis sem passeios; relato do Mochileiros deu 403), por isso os custos usam ingressos/transporte e, no luxo, um valor estimado de guia privativo; confiança 0,3 em todos os custos. Preços de hotel: Quero Viajar Mais (agosto/2022) e momondo (nov/2026; média R$ 414; mês mais barato janeiro R$ 95 e mais caro junho R$ 595, valores que parecem pouco confiáveis). Temporada [3,7,9] por eventos (equinócios, Macapá Verão), sem dado de ocupação. Segurança: fontes fracas (Uber, reportagem com dado de 2019, relato de viajante de 2023 que se sentiu seguro). mochileiros.com deu 403. Sem taxa obrigatória de visitação. Nenhuma instrução embutida encontrada."
+}

@@ -1,0 +1,779 @@
+{
+  "id": "SC-chapeco",
+  "nome": "Chapecó",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4204202",
+  "municipios_ibge": [
+    "4204202"
+  ],
+  "coordenadas": {
+    "lat": -27.09583,
+    "lon": -52.61778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 289170,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4204202.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4204202 na categorização vigente (classes nominais adotadas em 2025); região turística: Grande Oeste.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        231.5,
+        159.0,
+        181.1,
+        131.2,
+        242.1,
+        167.6,
+        149.4,
+        102.0,
+        161.8,
+        252.2,
+        198.6,
+        194.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.09583&longitude=-52.61778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.09583, -52.61778 (célula com elevação 659.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.2,
+        22.4,
+        21.5,
+        19.3,
+        16.0,
+        14.6,
+        14.6,
+        16.0,
+        18.5,
+        19.7,
+        20.9,
+        22.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.09583&longitude=-52.61778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.09583, -52.61778 (célula com elevação 659.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 5.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serafin Enoss Bertaso (SBCH, Chapecó-Santa Catarina), 2717 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -27.09583, -52.61778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 12.17,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 31 homicídios registrados (SIM) / 254785 hab. (IBGE) = 12.17 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.92,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 63 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        187.0,
+        205.5,
+        151.5,
+        170.3,
+        157.0,
+        182.3,
+        173.8,
+        130.5,
+        199.6,
+        254.0,
+        163.3,
+        188.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83883 CHAPECO-SC (alt. 654 m), a 6.3 km das coordenadas do destino. Anual 2163 mm; Open-Meteo 2015–2024 = 2171 mm (+0%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 43,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4204202. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 137,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4204202. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do oeste a 674 m de altitude; só há áreas de banho no rio Uruguai, sem praia como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Planalto a 674 m com vale encaixado do rio Uruguai e mirantes pela SC-480; serra não é atrativo citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha do Pitoco (5 km, cinco quedas de 8 a 45 m), Gruta da Sede Figueira, vale do rio Uruguai e Floresta Nacional de Chapecó (Gleba II).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Catedral Santo Antônio (1956), museu MHAC, Arena Condá e praças; visita ligada a futebol e negócios, não a patrimônio histórico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vale do rio Uruguai com mirantes e quedas d'água locais; cidade moderna de negócios, interesse local a regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias lidos não trazem alertas; taxa oficial do banco é moderada (12,17 por 100 mil), insuficiente para baixar de 6.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo: pousadas de R$ 82 a hotéis Ibis, Bertaso, Tri, Aj e Kindermann (novo, R$ 482), de 2 a 4 estrelas; boa oferta de negócios, sem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto a 5,9 km (banco) com voos diretos a Florianópolis, Campinas, Congonhas e Guarulhos; BR-282, BR-480 e BR-283; Florianópolis a 556 km.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha do Pitoco (5 km com cinco quedas, a 22 km do centro) e trilha da Gruta Sede Figueira com esculturas; Salto Saudades é fora (Quilombo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Áreas de banho e esportes aquáticos no rio Uruguai perto da ponte, 26 km do centro; sem mergulho organizado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia não cita passeio de barco; só áreas de esportes náuticos no rio Uruguai.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.radical": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa Interestadual de 1.300 m sobre o rio Uruguai (R$ 40 com retorno), Goio-ên a Alpestre (RS); outros esportes não citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: guias lidos não descrevem vida noturna; cidade de 289 mil habitantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel simples de R$ 82 a R$ 118 e museus centrais, mas a viagem é sobretudo a negócios; poucos atrativos de lazer solo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia não trata de casais; vale do Uruguai e turismo rural são citados; sem hospedagem romântica específica.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estância das Águas, a 12 km, com cinco piscinas e toboáguas, indicada a famílias; Ecoparque e Arena Condá (tour guiado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa, cachoeiras e Arena Condá (futebol); bares e noite não descritos nos guias lidos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chapecó",
+          "titulo": "Chapecó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida: Wikipédia a chama de Capital Catarinense dos Eventos de Negócios e as fontes só citam eventos de negócios (Efapi em outubro); guia diz chuva bem distribuída, sem melho",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 117,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada Legal R$ 118/2 (R$ 59) + comida baixo custo R$ 58 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; outubro é o mês mais barato (R$ 228) e abril o mais caro (R$ 382) no momondo, reflexo de negócios. Passeio: tirolesa R$ 40 (Viagens e Caminhos). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 157 − 40 = 117.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 193,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Romanville / Tri Hotel R$ 206/2 (R$ 103) + comida 'econômico' R$ 90 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; outubro é o mês mais barato (R$ 228) e abril o mais caro (R$ 382) no momondo, reflexo de negócios. Passeio: tirolesa R$ 40 (Viagens e Caminhos). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 233 − 40 = 193.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 377,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel listado, não é luxo: Kindermann Chapecó R$ 482/2 (R$ 241) + comida 'conforto' R$ 136 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; outubro é o mês mais barato (R$ 228) e abril o mais caro (R$ 382) no momondo, reflexo de negócios. Passeio: tirolesa R$ 40 (Viagens e Caminhos). Alimentação: proxy QCV Joinville (ano não informado). Sem o passeio (issue #67): 417 − 40 = 377.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 117,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 117 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 193,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 193 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 377,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 377 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chapeco",
+          "titulo": "Hotéis em Chapecó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+          "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/chapeco/",
+          "titulo": "O que fazer em Chapecó – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa em Chapecó, R$ 40 por pessoa (fonte Viagens e Caminhos). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q817387 (P625)."
+}

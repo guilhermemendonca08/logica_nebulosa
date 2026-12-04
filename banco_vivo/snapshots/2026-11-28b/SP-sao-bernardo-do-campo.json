@@ -1,0 +1,750 @@
+{
+  "id": "SP-sao-bernardo-do-campo",
+  "nome": "São Bernardo do Campo",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3548708",
+  "municipios_ibge": [
+    "3548708"
+  ],
+  "coordenadas": {
+    "lat": -23.69389,
+    "lon": -46.565
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 842558,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3548708.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3548708 na categorização vigente (classes nominais adotadas em 2025); região turística: ABCTur - Roteiro da Natureza e da Indústria.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        230.7,
+        181.7,
+        186.6,
+        83.2,
+        70.5,
+        63.7,
+        40.9,
+        63.7,
+        86.5,
+        124.3,
+        150.7,
+        177.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.69389&longitude=-46.565&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.69389, -46.565 (célula com elevação 786.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.0,
+        21.5,
+        21.1,
+        19.3,
+        17.3,
+        16.2,
+        15.7,
+        16.3,
+        18.4,
+        19.1,
+        19.3,
+        21.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.69389&longitude=-46.565&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.69389, -46.565 (célula com elevação 786.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 12.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "São Paulo/Congonhas - Deputado Freitas Nobre (SBSP, São Paulo-São Paulo), 94335 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.69389, -46.565.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 7.03,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 57 homicídios registrados (SIM) / 810729 hab. (IBGE) = 7.03 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 5.39,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 135 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 42,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3548708. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 325,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3548708. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.praia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_do_Campo",
+          "titulo": "São Bernardo do Campo – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral marítimo; possui apenas a Prainha do Riacho Grande às margens da Represa Billings; praias do litoral ficam fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.serra": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Caminhos do Mar (Estrada Velha de Santos, Calçada do Lorena e mirantes para a Baixada Santista) situa-se na Serra do Mar, no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Represa Billings (Riacho Grande), Parque Natural Municipal Estoril e Parque Caminhos do Mar com Mata Atlântica preservada na Serra do Mar.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_do_Campo",
+          "titulo": "São Bernardo do Campo – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.cidadedacrianca.com.br/",
+          "titulo": "Cidade da Criança – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Grande cidade do ABC com Rota dos Restaurantes, Cidade da Criança (1º parque temático do Brasil), Parque da Juventude e gastronomia na Av. Kennedy.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destaque regional pela Represa Billings no Riacho Grande e pelos mirantes e monumentos históricos de 1922 na Serra do Mar; sede é urbano-industrial.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_do_Campo",
+          "titulo": "São Bernardo do Campo – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem alertas graves voltados a turistas (nota por ausência de alertas); cuidados urbanos comuns no centro e atenção em áreas de serra e represa.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Boa rede corporativa 3* e 4* (Mercure, Aparthotel Twin Towers, Slim Hotel Neo, ibis, Jardim Hotel) e hostels, sem hotéis 5* de luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_do_Campo",
+          "titulo": "São Bernardo do Campo – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A 12,0 km de Congonhas (SBSP), acesso direto pelas rodovias Anchieta, Imigrantes e Rodoanel e corredores metropolitanos (sem estação de trem própria).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Caminhos do Mar (roteiro histórico de 16 km i/v, Calçada do Lorena e Cachoeira da Torre) e trilhas ecológicas no Parque Estoril.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem mar nem oferta turística de mergulho ou flutuação na Represa Billings (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de barco, lancha, pedalinho, caiaque e SUP na Represa Billings (Prainha do Riacho Grande e Parque Estoril), além de restaurantes flutuantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://voodaserra.com.br/",
+          "titulo": "Voo da Serra Tirolesa – Parque Caminhos do Mar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa Voo da Serra (500 m sobre a Mata Atlântica) no Parque Caminhos do Mar e Parque da Juventude (grande complexo de skate, escalada, rapel e tirolesa).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Eixo gastronômico e de bares na Av. Kennedy e Jardim do Mar, além de shoppings; atende público regional do ABC.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hostel acessível (Wr7), hotéis corporativos e trilhas estruturadas no Caminhos do Mar, mas acesso ao Riacho Grande/serra é mais prático de carro.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Restaurantes panorâmicos na Represa Billings (Rota dos Restaurantes), mirantes do Caminhos do Mar e bares do Jardim do Mar funcionam bem para bate-volta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.cidadedacrianca.com.br/",
+          "titulo": "Cidade da Criança – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade da Criança (parque temático com mais de 30 atrações), Parque Estoril (zoológico, teleférico, pedalinho) e Rota dos Restaurantes com áreas kids.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://voodaserra.com.br/",
+          "titulo": "Voo da Serra Tirolesa – Parque Caminhos do Mar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.turismosaobernardo.com.br/",
+          "titulo": "Turismo São Bernardo do Campo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tirolesa Voo da Serra, trilhas no Caminhos do Mar, esportes radicais no Parque da Juventude, lazer náutico na Billings e bares na Av. Kennedy.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Bernardo_do_Campo",
+          "titulo": "São Bernardo do Campo – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.cidadedacrianca.com.br/",
+          "titulo": "Cidade da Criança – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Destino misto corporativo e de lazer de fim de semana da RMSP, sem alta temporada de lazer consolidada nas fontes (variação tarifária pequena no momondo: mar R$ 309 vs. jun R$ 405).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025–26: hostel/hotel simples (Wr7 R$ 92, Dueto R$ 121) R$ 120/2 (R$ 60) + comida R$ 100 (proxy QCV SP) + Parque Estoril (R$ 5) e pedalinho/teleférico R$ 30. Sem o passeio (issue #67): 190 − 30 = 160.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (190). Valor anterior 220 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (160).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025–26: hotel 3* (Slim Neo R$ 225, Lider R$ 231, ibis R$ 358) R$ 280/2 (R$ 140) + comida R$ 150 (proxy QCV SP) + Parque Caminhos do Mar R$ 55. Sem o passeio (issue #67): 345 − 55 = 290.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (345). Valor anterior 400 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (290).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 475,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://voodaserra.com.br/",
+          "titulo": "Voo da Serra Tirolesa – Parque Caminhos do Mar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local 4*, sem 5* (Twin Towers R$ 375, média 4* momondo R$ 654): R$ 550/2 (R$ 275) + comida R$ 200 (proxy QCV SP) + Caminhos do Mar e Tirolesa R$ 160; 2025–26. Sem o passeio (issue #67): 635 − 160 = 475.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 475,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://voodaserra.com.br/",
+          "titulo": "Voo da Serra Tirolesa – Parque Caminhos do Mar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (635). Valor anterior 730 (pesquisa_web, sessão lote-15). Sem o passeio (issue #67): alta = baixa (475).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 55,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-bernardo-do-campo",
+          "titulo": "Hotéis em São Bernardo do Campo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosdomar.com.br/",
+          "titulo": "Parque Caminhos do Mar – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (maio/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Parque Caminhos do Mar, R$ 55 por pessoa (2025–26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q184403 (P625)."
+}

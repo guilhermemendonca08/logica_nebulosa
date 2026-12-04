@@ -1,0 +1,677 @@
+{
+  "id": "RJ-tres-rios",
+  "nome": "Três Rios",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3306008",
+  "municipios_ibge": [
+    "3306008"
+  ],
+  "coordenadas": {
+    "lat": -22.11694,
+    "lon": -43.20889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 82329,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3306008.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        215.4,
+        234.8,
+        128.6,
+        54.6,
+        42.4,
+        14.2,
+        12.6,
+        30.3,
+        46.6,
+        114.5,
+        225.8,
+        217.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.11694&longitude=-43.20889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.11694, -43.20889 (célula com elevação 271.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.7,
+        25.2,
+        24.9,
+        23.1,
+        20.8,
+        19.6,
+        19.3,
+        20.2,
+        23.0,
+        23.8,
+        23.7,
+        24.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.11694&longitude=-43.20889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.11694, -43.20889 (célula com elevação 271.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 67.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Presidente Itamar Franco (SBZM, Goianá-Minas Gerais), 847 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -22.11694, -43.20889.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 31.91,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 25 homicídios registrados (SIM) / 78346 hab. (IBGE) = 31.91 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 30.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 74 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3306008. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 24,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3306008. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+          "titulo": "Três Rios – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município interiorano do centro-sul fluminense, a ~125 km do Rio de Janeiro, sem litoral; lazer aquático é apenas fluvial.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+          "titulo": "Três Rios – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Possui morros e serras na região intermediária de Petrópolis (menor temp mensal 19,3 °C), mas a sede está em vale fluvial e serra é atrativo secundário.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Encontro dos rios Paraíba do Sul, Paraibuna e Piabanha, corredeiras em meio à Mata Atlântica, cachoeiras e trilhas ecológicas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+          "titulo": "Três Rios – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://tresrios.rj.gov.br/2025/02/19/tres-rios-se-prepara-para-o-maior-carnaval-do-interior-do-rio/",
+          "titulo": "Três Rios se prepara para o Maior Carnaval do Interior do Rio – Prefeitura de Três Rios (fev/2025)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Polo regional de 82 mil hab. na Estrada Real com Casa da Cultura, Casa de Pedra, Teatro Celso Peçanha e tradicional Carnaval do interior fluminense.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaque regional pela paisagem do Encontro dos Três Rios, corredeiras cercadas de Mata Atlântica e construções históricas do ciclo do café.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://tresrios.rj.gov.br/2025/02/19/tres-rios-se-prepara-para-o-maior-carnaval-do-interior-do-rio/",
+          "titulo": "Três Rios se prepara para o Maior Carnaval do Interior do Rio – Prefeitura de Três Rios (fev/2025)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem alertas graves a turistas nos guias lidos; prefeitura monta esquema com 38º BPM e Guarda Municipal no Carnaval; cuidados comuns de cidade média.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta enxuta (9 hotéis e 11 imóveis na momondo), focada em hotéis executivos urbanos (Samba, Olivier, Comendador) e um hotel-fazenda superior na BR-040.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+          "titulo": "Três Rios – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Entroncamento da BR-040 (Rio–BH) e BR-393 (SP–Vitória), a ~125 km do Rio de Janeiro e 67 km do Aeroporto de Goianá/JF (SBZM).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilhas ecológicas em Mata Atlântica nas bases de aventura, morros e acesso a cachoeiras locais; atividade complementar ao rafting.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de mar e de atividades de mergulho ou flutuação turística nos rios locais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Navegação fluvial restrita a botes infláveis de rafting no Rio Paraibuna e Encontro dos Três Rios, sem passeios convencionais de barco.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://institutoestradareal.com.br/cidades/tres-rios-rj/",
+          "titulo": "Três Rios – Instituto Estrada Real",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Referência em rafting no Rio Paraibuna (~12 km, ~14 corredeiras classes II–IV, guias IRF), além de tirolesa e escalada citados pela Estrada Real.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://tresrios.rj.gov.br/2025/02/19/tres-rios-se-prepara-para-o-maior-carnaval-do-interior-do-rio/",
+          "titulo": "Três Rios se prepara para o Maior Carnaval do Interior do Rio – Prefeitura de Três Rios (fev/2025)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+          "titulo": "Três Rios – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaca-se no Carnaval (6 dias de shows nacionais, blocos e escolas de samba); no resto do ano, oferta urbana regular de bares e restaurantes.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso rodoviário muito fácil, hotéis centrais para estadias curtas e rafting coletivo com reserva individual, mas perfil pouco voltado a viajante solo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona para casais que curtem aventura (rafting) ou descanso em hotel-fazenda na BR-040, mas a cidade tem vocação mais executiva/esportiva.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://tresrios.rj.gov.br/2025/02/19/tres-rios-se-prepara-para-o-maior-carnaval-do-interior-do-rio/",
+          "titulo": "Três Rios se prepara para o Maior Carnaval do Interior do Rio – Prefeitura de Três Rios (fev/2025)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Day use na base fluvial com banho de rio e trilhas, além de matinês infantis no Carnaval; corredeiras classes II–IV limitam crianças pequenas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://tresrios.rj.gov.br/2025/02/19/tres-rios-se-prepara-para-o-maior-carnaval-do-interior-do-rio/",
+          "titulo": "Três Rios se prepara para o Maior Carnaval do Interior do Rio – Prefeitura de Três Rios (fev/2025)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Muito procurada por grupos de amigos para descidas de rafting no Rio Paraibuna e para os seis dias de festa do Carnaval local.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        2,
+        3
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://tresrios.rj.gov.br/2025/02/19/tres-rios-se-prepara-para-o-maior-carnaval-do-interior-do-rio/",
+          "titulo": "Três Rios se prepara para o Maior Carnaval do Interior do Rio – Prefeitura de Três Rios (fev/2025)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tr%C3%AAs_Rios",
+          "titulo": "Três Rios – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Carnaval (fev/mar, maior do interior do RJ) é o principal pico de turismo de lazer; fora dele a hotelaria tem perfil curto/corporativo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 151,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotel Comendador R$ 161/noite p/ 2 (R$ 81/pessoa, momondo nov/2026) + alimentação aproximada pela vizinha Juiz de Fora R$ 70/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 151 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 224,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Samba Três Rios R$ 228/noite p/ 2 (R$ 114/pessoa, momondo nov/2026) + alimentação aproximada pela vizinha Juiz de Fora R$ 110/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 304,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 224 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 622,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estâncias Duvivier Hotel (melhor padrão/hotel-fazenda local na BR-040) R$ 944/noite p/ 2 (R$ 472/pessoa, momondo nov/2026) + alimentação vizinha JF R$ 150/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 845,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tres-rios",
+          "titulo": "Hotéis em Três Rios – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 622 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://aventur.com.br/rafting-paraibuna/",
+          "titulo": "Rafting Paraibuna – Aventur",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Rafting no Rio Paraibuna / Encontro dos Três Rios (12 km, ~2h30, com equipamentos, fotos e day use): R$ 160/pessoa publicado em nov/2026.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1787655 (P625)."
+}

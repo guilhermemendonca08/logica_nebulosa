@@ -1,0 +1,778 @@
+{
+  "id": "SP-ribeirao-pires",
+  "nome": "Ribeirão Pires",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3543303",
+  "municipios_ibge": [
+    "3543303"
+  ],
+  "coordenadas": {
+    "lat": -23.71083,
+    "lon": -46.41278
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 119023,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3543303.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3543303 na categorização vigente (classes nominais adotadas em 2025); região turística: ABCTur - Roteiro da Natureza e da Indústria.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        263.4,
+        235.5,
+        237.7,
+        107.9,
+        87.5,
+        79.1,
+        55.9,
+        90.9,
+        104.0,
+        157.9,
+        186.1,
+        215.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.71083&longitude=-46.41278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.71083, -46.41278 (célula com elevação 761.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        21.9,
+        21.5,
+        21.1,
+        19.2,
+        17.3,
+        16.4,
+        15.8,
+        16.3,
+        18.3,
+        19.0,
+        19.2,
+        20.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.71083&longitude=-46.41278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.71083, -46.41278 (célula com elevação 761.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 26.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "São Paulo/Congonhas - Deputado Freitas Nobre (SBSP, São Paulo-São Paulo), 94335 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.71083, -46.41278.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 5.19,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 115559 hab. (IBGE) = 5.19 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 2.74,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 10 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3543303. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3543303. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município da Região Metropolitana de São Paulo (ABC Paulista), sem litoral nem praias marítimas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.serra": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Clima ameno de estância na borda da Serra do Mar com morros e mirantes (Santo Antônio, São José) e eventos de inverno.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Margeada pela Represa Billings e áreas de Mata Atlântica, com Parque Oriental, passeios de barco, pesca, ciclismo e trekking.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.torredemiroku.com.br/",
+          "titulo": "Torre de Miroku – site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estância Turística com patrimônio tombado pelo Condephaat, Festival do Chocolate, Festival do Cambuci e Torre de Miroku (monumento japonês).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.torredemiroku.com.br/",
+          "titulo": "Torre de Miroku – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destaque regional na Grande São Paulo: Torre de Miroku às margens da Represa Billings (acesso de barco), Parque Oriental e áreas verdes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alertas específicos contra turistas nas fontes lidas; cuidados comuns de município da Região Metropolitana de São Paulo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Oferta limitada e simples na cidade (Hotel WR, Chalé Hospedagem Ecológica, Hotel Estância Pilar); Booking inclui cidades vizinhas como Mauá; sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A 40 km de São Paulo pela Linha 10-Turquesa da CPTM, ônibus EMTU, Anchieta (SP-150) e Rodoanel Sul; a ~26,5 km de Congonhas (SBSP).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Wikivoyage lista trekking e ciclismo; caminhadas locais secundárias, enquanto as trilhas famosas de Paranapiacaba ficam fora, em Santo André.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem litoral nem áreas de mergulho ou flutuação citadas nas fontes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Travessia aquaviária regular pela Represa Billings até a Torre de Miroku (saídas do Tahiti Náutica Club e Parque Oriental, R$ 56–60).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical (rapel, tirolesa, rafting) ou operadora citada nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cafeterias e bares locais no centro (Wikivoyage) e shows noturnos durante o Festival do Chocolate; rotina noturna moderada no restante do ano.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acesso muito fácil de trem (CPTM) desde São Paulo para bate-volta à Torre de Miroku e centro; opções econômicas de pernoite são restritas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Clima de inverno, Festival do Chocolate, barco à Torre de Miroku e chalé ecológico/suíte núpcias (Estância Pilar), mas hotelaria simples.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona bem para famílias: passeio de barco à Torre de Miroku, Parque Oriental, Festival do Chocolate e Day Use no Hotel Estância Pilar.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Bom para grupos em bate-volta no Festival do Chocolate, passeio de barco na Billings e bares/cafeterias locais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Ribeir%C3%A3o_Pires",
+          "titulo": "Ribeirão Pires – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://abcemoff.com.br/festival-do-chocolate-de-ribeirao-pires-recebeu-60-mil-visitantes-no-segundo-final-de-semana/",
+          "titulo": "Festival do Chocolate de Ribeirão Pires recebeu 60 mil visitantes – ABC em OFF",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Principal pico turístico ocorre no inverno (julho e agosto) durante o tradicional Festival do Chocolate, que atrai dezenas de milhares de visitantes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 199,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Estância Pilar Standard R$ 214,90/2 (R$ 108, café incluso) + comida baixo custo R$ 91 (QCV SP almoço R$ 40 + jantar R$ 51, proxy RMSP) + barco Torre de Miroku R$ 56 (Tamatur); 2026. Sem o passeio (issue #67): 255 − 56 = 199.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 199 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 262,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Estância Pilar Executivo R$ 294,90/2 (R$ 147, café incluso; Booking lista a partir de R$ 243) + comida econômica R$ 115 (QCV SP almoço R$ 52 + jantar R$ 63, proxy) + barco Miroku R$ 56; 2026. Sem o passeio (issue #67): 318 − 56 = 262.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 356,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 262 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 262,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (262).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 356,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (356).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 56,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.hotelestanciapilar.com.br/",
+          "titulo": "Hotel Estância Pilar – site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/ribeirao-pires.pt-br.html",
+          "titulo": "Hotéis em Ribeirão Pires – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://tamatur.com.br/",
+          "titulo": "Tamatur – Transporte Turístico Aquaviário Torre de Miroku",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Barco até a Torre de Miroku, R$ 56 por pessoa (Tamatur, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q927935 (P625)."
+}

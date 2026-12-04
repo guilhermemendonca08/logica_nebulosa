@@ -1,0 +1,714 @@
+{
+  "id": "RO-guajara-mirim",
+  "nome": "Guajará-Mirim",
+  "uf": "RO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1100106",
+  "municipios_ibge": [
+    "1100106"
+  ],
+  "coordenadas": {
+    "lat": -10.78278,
+    "lon": -65.33944
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 43633,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1100106.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        246.9,
+        292.6,
+        253.6,
+        157.0,
+        91.4,
+        33.0,
+        8.6,
+        31.5,
+        59.2,
+        127.6,
+        193.1,
+        253.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.78278&longitude=-65.33944&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -10.78278, -65.33944 (célula com elevação 130.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        25.7,
+        25.7,
+        25.7,
+        25.2,
+        24.9,
+        25.4,
+        26.4,
+        27.6,
+        27.5,
+        26.6,
+        26.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.78278&longitude=-65.33944&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -10.78278, -65.33944 (célula com elevação 130.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 278.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Governador Jorge Teixeira de Oliveira (SBPV, Porto Velho-Rondônia), 2131 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -10.78278, -65.33944.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 22.85,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 9 homicídios registrados (SIM) / 39387 hab. (IBGE) = 22.85 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 14.3,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 19 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1100106. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1100106. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/guajara-mirim-resistencia-indigena-e-a-construcao-da-estrada-de-ferro-madeira-mamore/",
+          "titulo": "Guajará-Mirim: resistência indígena e a Estrada de Ferro Madeira-Mamoré – Portal Amazônia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias fluviais abertas de maio a novembro (Wikipédia); Portal Amazônia cita Praia da Pedra da Morte e das Três Bocas. Praia de rio, não de mar.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Serra dos Pacaás Novos está no município (Wikipédia), mas é área remota de terra indígena e parque, sem turismo estruturado citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/guajara-mirim-resistencia-indigena-e-a-construcao-da-estrada-de-ferro-madeira-mamore/",
+          "titulo": "Guajará-Mirim: resistência indígena e a Estrada de Ferro Madeira-Mamoré – Portal Amazônia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque Estadual de Guajará-Mirim, Parque Nacional da Serra da Cutia, Pacaás Novos e rio Mamoré; município com muitas unidades de conservação (Portal Amazônia).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Museu Histórico Municipal na antiga estação final da Madeira-Mamoré, zona de livre comércio e fronteira com a Bolívia; cidade pequena.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/guajara-mirim-resistencia-indigena-e-a-construcao-da-estrada-de-ferro-madeira-mamore/",
+          "titulo": "Guajará-Mirim: resistência indígena e a Estrada de Ferro Madeira-Mamoré – Portal Amazônia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Mamoré, praias fluviais e parques; destaque regional, sem menção em listas nacionais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas em guias lidos (Wikipédia, Wikivoyage); nota só pela ausência de alertas. Taxa oficial de homicídios entra no modelo à parte.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Oferta limitada: Wikipédia cita só o Pakaas Palafitas Lodge; Wikivoyage lista o Pakaas e um balneário; agregadores mostram 2 hotéis.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Por estrada: BR-364 e BR-425 asfaltada, ~314 km desde Porto Velho (Wikivoyage); aeroporto local sem voos regulares.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Gruta e alto da Chapada dos Pacaás Novos no município (Wikipédia), sem informação de trilhas estruturadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida cita mergulho ou flutuação; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeios de voadeira no Mamoré e roteiros de vários dias nos rios Mamoré-Guaporé, com pesca esportiva (Wikipédia, Wikivoyage).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes lidas; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festas como Duelo da Fronteira e festival de teatro (Wikipédia); nenhuma vida noturna turística citada. Guayaramerín (Bolívia) é fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade pequena e plana com pouca estrutura turística; possível com restrições para quem viaja só.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pakaas Palafitas Lodge, passeio de barco e praias fluviais, mas poucas opções de hospedagem.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/guajara-mirim-resistencia-indigena-e-a-construcao-da-estrada-de-ferro-madeira-mamore/",
+          "titulo": "Guajará-Mirim: resistência indígena e a Estrada de Ferro Madeira-Mamoré – Portal Amazônia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias fluviais e museu são adequados a crianças, mas a estrutura é limitada e o acesso é longo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias fluviais, festival de praia em setembro (Wikivoyage), pesca e barco; estrutura simples.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikivoyage (pt)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/guajara-mirim-resistencia-indigena-e-a-construcao-da-estrada-de-ferro-madeira-mamore/",
+          "titulo": "Guajará-Mirim: resistência indígena e a Estrada de Ferro Madeira-Mamoré – Portal Amazônia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Wikipédia cita só a abertura das praias fluviais de maio a novembro (clima/seca, não procura turística); não há fonte textual sobre a época de maior procura. Sem temporada de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 220,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pakaas Palafitas Lodge, quarto mais barato R$ 270 (faixa R$ 270 a R$ 420 vista no site do hotel, Portal Amazônia 2022). R$ 270 / 2 + R$ 85 = R$ 220. Quarto para 2 dividido por 2 + alimentação Numbeo (ver notas), passeio R$ 0 (sem preço lido). Preço de 2022, matéria sem dizer se é por quarto.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pakaas, quarto superior: topo da faixa, R$ 420. R$ 420 / 2 + R$ 135 = R$ 345. Só há um hotel com preço, então categorias de quarto. Quarto para 2 dividido por 2 + alimentação Numbeo (ver notas), passeio R$ 0 (sem preço lido). Preço de 2022, matéria sem dizer se é por quarto.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (345).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 220,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 220 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 345 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (345).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/pakaas-um-hotel-na-selva-rondoniense/",
+          "titulo": "Pakaas, um hotel na selva rondoniense – Portal Amazônia (1/4/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guajará-Mirim",
+          "titulo": "Guajará-Mirim – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio R$ 0 por falta de preço lido; não é preço observado (2022).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q983810 (P625)."
+}

@@ -1,0 +1,541 @@
+{
+ "id": "SP-brotas",
+ "sessao": "lote-14",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só 'praia de rio' no Poção (boia-cross e mini rafting) e banho de cachoeira; sem praia de mar ou lago.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte descreve serra ou relevo como atrativo; só restaurante 'nas montanhas' (Vila del Capo) e cachoeiras em desníveis.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.natureza": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Brotas_(São_Paulo)",
+     "titulo": "Brotas (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cachoeiras, rios e rafting no Jacaré-Pepira; Cassorova com queda de 60 m, Areia que Canta, Três Quedas; turismo de aventura e ecoturismo são a base da economia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Igreja Matriz, Centro Cultural em casarão do séc. XIX com museu do café e Parque dos Saltos gratuito; cidade pequena, visitada pela natureza.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cachoeiras e rios de destaque regional (queda de 60 m do Cassorova, Areia que Canta); fama é de aventura, não de paisagem.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Taxa de homicídios medida (12,6/100 mil) não baixa a nota abaixo de 6; guias não trazem alertas a turistas, só avisos de calçado e limites de peso nas atividades; nota por ausência (máx. 7).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo: 49 acomodações de R$ 124 a R$ 1.188 (pousadas, suítes, hotéis-fazenda); Wikivoyage lista de econômica a média e MD cita hotel-fazenda a partir de R$ 1.700 (2023).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A ~250 km de São Paulo (3 h, 5 a 6 pedágios) por rodovias boas; sem aeroporto (Viracopos a ~140 km, Bauru a ~105 km); carro é necessário, Uber escasso.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.trilha": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilhas de dificuldades variadas até cachoeiras (Três Quedas, Areia que Canta, Recanto das Cachoeiras) em propriedades privadas com ingresso; parte do atrativo principal.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só banho de cachoeira e de rio; nenhum snorkel ou flutuação citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Canoagem e stand-up paddle citados; passeio de barco turístico não descrito (rafting contado em radical).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.radical": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Brotas_(São_Paulo)",
+     "titulo": "Brotas (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rafting, boia-cross, canionismo, tirolesa, rapel, arvorismo e buggy; 'Capital Nacional da Aventura' com várias operadoras.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage deixa vida noturna vazia; só bares/restaurantes (Brotas Bar) e rafting noturno em noites de lua cheia (QCV, 2021).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Atividades guiadas aceitam quem viaja só, hospedagem a partir de R$ 124; mas distâncias exigem carro ou táxi (R$ 70 a 160 até parques).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousadas de charme e chalés, cachoeiras e Areia que Canta; QCV estima fim de semana de casal em R$ 1.000 a 1.400.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Day use com preço infantil (Saltão, Cassorova), Parque dos Saltos gratuito e rafting com altura mínima de criança; muito estruturado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.amigos": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Brotas",
+     "titulo": "Brotas – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aventura em grupo (rafting, boia-cross, tirolesa) com várias operadoras e pacotes; destino muito procurado por grupos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas/quando-ir",
+     "titulo": "Quando ir a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/melhores-epocas-para-viajar-para-brotas-e-como-preparar-a-viagem/",
+     "titulo": "Melhores épocas para viajar para Brotas – Catraca Livre",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo: dezembro o mês mais caro (R$ 816) e maio o mais barato (R$ 362); QCV e Catraca Livre: verão (dez a mar) com mais movimento, feriados e férias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 277,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.melhoresdestinos.com.br/brotas.html",
+     "titulo": "Guia de Brotas – Melhores Destinos (mai/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada/suíte R$ 154/2 = 77 (momondo, Recanto Luigi) + alimentação mínima R$ 75 (QCV Brotas, café+almoço+jantar) + rafting R$ 125 (QCV, 'a partir de') = 277; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem preço observado de alta para a faixa econômica (momondo só dá a média mensal geral de dezembro); a alta é completada pelo derivar_custos",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 414,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Média mensal momondo em maio R$ 362/2 = 181 + alimentação média R$ 108 (QCV Brotas) + rafting R$ 125 = 414; média mensal de todos os hotéis, usada como moderado; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 641,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/brotas",
+     "titulo": "Hotéis em Brotas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/brotas",
+     "titulo": "Quanto custa viajar a Brotas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Média mensal momondo em dezembro R$ 816/2 = 408 + alimentação média R$ 108 (QCV Brotas) + rafting R$ 125 = 641; média de todos os hotéis, usada como moderado; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "há luxo, sem preço publicado: hotel-fazenda Areia que Canta 'a partir de R$ 1.700' só em guia de 2023 e pousadas de R$ 774 a R$ 1.188 em listagem sem data de tarifa regular",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "há luxo, sem preço publicado para o mês de alta",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  }
+ },
+ "notas": "Brotas representada pela sede e pelos atrativos do município (Areia que Canta, a ~15 km do centro, Poção, Cassorova e outros ficam no município). Fontes lidas: Wikipédia pt, Wikivoyage pt, Melhores Destinos (mai/2024), QCV Brotas e quando-ir, Catraca Livre, momondo. Resumo de busca (não lido): rafting de R$ 75 a 650 num guia de 2024 e agosto como mês mais fraco em matéria da Secretaria de Turismo; usados só aqui. Wikivoyage cita rodeio em julho e Carnaval, sem peso para temporada. momondo mostra só dezembro (R$ 816) e maio (R$ 362) como médias mensais; são médias de todas as acomodações, usadas como moderado com confiança 0,3. Conflito entre fontes sobre rafting: Wikivoyage/MD citam R$ 150 (pacote com translado, 2024) e QCV 'a partir de R$ 125'; usei R$ 125. Alimentação: QCV Brotas (baixa R$ 75, média R$ 108). Taxas por pessoa (day use) entram só como atrativos, não em extra.taxas_obrigatorias. Segurança: existe estudo acadêmico sobre segurança turística em Brotas, cujo conteúdo não foi lido. Nenhuma instrução embutida encontrada."
+}

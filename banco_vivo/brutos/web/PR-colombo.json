@@ -1,0 +1,302 @@
+{
+  "id": "PR-colombo",
+  "sessao": "lote-25",
+  "atributos": {
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/", "titulo": "Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Primeiro planalto, sem litoral e sem praia de rio descrita. O lago Tumiri é de pesca no parque urbano.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Primeiro Planalto, relevo ondulado a quase montanhoso (893–1.201 m, Morro da Cruz). O turismo lido é rural, gruta e colônia italiana. Serra do Mar (Morretes) é fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-da-uva/", "titulo": "Parque Municipal da Uva – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Gruta do Bacaetava (caverna de 200 m), Parque da Uva com Mata Atlântica e a Cascata do Ribeirão das Onças. Parque Tanguá é em Curitiba (fora).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/memorial-do-imigrante-italiano-casa-eugenio-mottin/", "titulo": "Memorial do Imigrante Italiano – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/museu-municipal-cristoforo-colombo/", "titulo": "Museu Municipal Cristóforo Colombo – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Maior colônia italiana do Paraná: museu, memorial na Casa Eugênio Mottin, Festa da Uva e circuito de cantinas. Turismo religioso da padroeira entra nesse perfil urbano.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Destaque regional da RM: gruta calcária e paisagem do turismo rural italiano. Sem reconhecimento nacional ou lista internacional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-da-uva/", "titulo": "Parque Municipal da Uva – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Ausência de alerta ao turista nas páginas oficiais de turismo. A taxa de homicídios não foi usada para baixar a nota de 6.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://www.booking.com/city/br/colombo-br-1.pt-br.html", "titulo": "Hotéis em Colombo – Booking", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/hospedagem-em-colombo-conforto-tranquilidade-e-hospitalidade/", "titulo": "Hospedagem em Colombo – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://www.melhoresdestinos.com.br/hotel-fazenda-reveillon.html", "titulo": "Hotéis fazenda para o Réveillon – Melhores Destinos", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Hotel Bella Vista (3 estrelas) e Estância Betânia, hotel fazenda de quartos modestos. Poucas opções no município; sem luxo distinto. Quem fica na RM muitas vezes dorme em Curitiba.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "BR-116, BR-476, PR-418 e Contorno Norte, na RM de Curitiba. Aeroporto Afonso Pena (SBCT) a 27 km, com milhares de voos. Acesso fácil por estrada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-da-uva/", "titulo": "Parque Municipal da Uva – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Trilhas e pista de caminhada no Parque da Uva e 200 m de passarela na gruta. Sem travessia longa de serra no município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/", "titulo": "Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Sem menção a mergulho ou flutuação. A gruta é visitada a pé, em passarela.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-da-uva/", "titulo": "Parque Municipal da Uva – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Lago Tumiri citado para pesca, sem passeio de barco. Ausência de roteiro náutico nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "A gruta é vendida como ecoturismo, mas o percurso é passarela guiada de 200 m, não rapel nem tirolesa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/", "titulo": "Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Cantinas, vinícolas e restaurantes do circuito italiano. Sem vida noturna de destino citada além da gastronomia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-da-uva/", "titulo": "Parque Municipal da Uva – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Parque e museus no centro são gratuitos e acessíveis de Curitiba. O circuito das cantinas funciona melhor de carro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/", "titulo": "Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Cantinas, vinho e turismo rural servem a casal. A hospedagem de charme no município é escassa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-da-uva/", "titulo": "Parque Municipal da Uva – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Parque da Uva com playground, museus gratuitos e gruta com guia e passarela estruturam passeio em família.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/", "titulo": "Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Circuito de cantinas, cerveja e Festa da Uva funcionam para grupo. A noite urbana é a de Curitiba, fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "temporada.meses_alta": {
+      "valor": [2],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Colombo_(Paran%C3%A1)", "titulo": "Colombo (Paraná) – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Festa da Uva, anual no Parque Municipal da Uva, reuniu público de 80 mil. A referência da Wikipédia data a 54ª edição em 7 a 10 de fevereiro de 2019. Só fevereiro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://www.booking.com/city/br/colombo-br-1.pt-br.html", "titulo": "Hotéis em Colombo – Booking", "acesso": "2026-11-28"},
+        {"url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao", "titulo": "Alimentação em Curitiba – Quanto Custa Viajar", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Casa 'Colombo próximo a Curitiba, aconchegante', em Colombo, US$ 36,02 × 5,5430 (PTAX venda BCB, 2026-11-27) = R$ 199,66 ÷ 2 = R$ 99,83 + alimentação R$ 90 (QCV Curitiba baixo custo: 15+35+40). 2026. Sem passeio. Arredondado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de fevereiro observada por padrão",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 309,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://www.booking.com/city/br/colombo-br-1.pt-br.html", "titulo": "Hotéis em Colombo – Booking", "acesso": "2026-11-28"},
+        {"url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao", "titulo": "Alimentação em Curitiba – Quanto Custa Viajar", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Hotel Bella Vista, 3 estrelas, em Colombo, US$ 66,46 × 5,5430 (PTAX venda BCB, 2026-11-27) = R$ 368,39 ÷ 2 = R$ 184,19 + alimentação R$ 125 (QCV Curitiba econômico: 23+49+53). 2026. Sem passeio. Arredondado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de fevereiro observada por padrão",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://turismo.colombo.pr.gov.br/parque-municipal-gruta-do-bacaetava/", "titulo": "Parque Municipal Gruta do Bacaetava – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/memorial-do-imigrante-italiano-casa-eugenio-mottin/", "titulo": "Memorial do Imigrante Italiano – Turismo Colombo", "acesso": "2026-11-28"},
+        {"url": "https://turismo.colombo.pr.gov.br/museu-municipal-cristoforo-colombo/", "titulo": "Museu Municipal Cristóforo Colombo – Turismo Colombo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Gruta do Bacaetava, memorial e museu municipal informam visitação gratuita. Atrativos principais sem ingresso.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    }
+  },
+  "notas": "Notas da sede e dos parques de Colombo, não de Curitiba. Parque Tanguá, centro histórico, Hotel Sonnet, Deslize Motel e apartamentos 'perto de Colombo' foram descartados (endereço em Curitiba). Motel Colombo não entrou na diária. Estância Betânia tem diária alta e pensão completa, mas Melhores Destinos descreve quartos modestos: não é luxo distinto; o preço em dólar (US$ 225,17 o quarto) não foi somado à alimentação para não contar a refeição duas vezes. Gruta: aviso de 20/02/2026 de fechamento temporário para acessibilidade; a página segue dizendo visitação gratuita. Festa da Uva: mês de fevereiro pela edição de 2019 citada na Wikipédia; a Festa do Vinho não teve mês na página. Alimentação: QCV Curitiba, mesma região metropolitana. Nenhuma instrução embutida."
+}

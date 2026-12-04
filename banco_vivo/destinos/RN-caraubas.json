@@ -1,0 +1,589 @@
+{
+  "id": "RN-caraubas",
+  "nome": "Caraúbas",
+  "uf": "RN",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2402303",
+  "municipios_ibge": [
+    "2402303"
+  ],
+  "coordenadas": {
+    "lat": -5.79278,
+    "lon": -37.55694
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 20202,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2402303.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município de apoio ao turismo",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 2402303 na categorização vigente (classes nominais adotadas em 2025); região turística: Polo Turístico do Oeste Potiguar.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        84.3,
+        130.6,
+        228.9,
+        169.6,
+        65.0,
+        40.7,
+        24.8,
+        6.9,
+        0.5,
+        1.2,
+        11.4,
+        29.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.79278&longitude=-37.55694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -5.79278, -37.55694 (célula com elevação 149.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        28.4,
+        27.8,
+        27.1,
+        26.8,
+        27.3,
+        26.9,
+        27.0,
+        28.0,
+        28.8,
+        29.3,
+        29.5,
+        29.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.79278&longitude=-37.55694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -5.79278, -37.55694 (célula com elevação 149.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 142.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "BRIGADEIRO FIRMINO AYRES (SNTS, Patos-Paraíba), 147 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -5.79278, -37.55694.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 101.38,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 20 homicídios registrados (SIM) / 19727 hab. (IBGE) = 101.38 por 100 mil. A taxa publicada no Ipeadata (507.10) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 67.37,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 41 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2402303. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2402303. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do interior semiárido (Oeste Potiguar, a 296 km de Natal), sem litoral; a Praia de Caraúbas fica em Maxaranguape, outro município.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Relevo predominantemente plano na Chapada do Apodi e clima semiárido muito quente (26,8–29,5 °C), sem serra nem clima de montanha.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pousadasbr.com/olho-dagua-park-hotel/",
+          "titulo": "Olho D'Água Park Hotel – PousadasBR",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Caatinga e carnaubais na Chapada do Apodi, Lagoa do Apanha-Peixe (sazonal) e nascente/balneário Olho d'Água do Milho; turismo de natureza secundário.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Principal atrativo é o turismo religioso e cultural urbano: Festa de São Sebastião (10–20/jan), Arraiá das Caraubeiras e Casa de Cultura Manoel do Violão.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.tipo_religioso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Festa de São Sebastião (10–20 de janeiro) é a tradição central que originou o município e atrai fiéis de cidades vizinhas e outros estados.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Interesse essencialmente local/sub-regional, com paisagem típica da caatinga, Lagoa do Apanha-Peixe e área rural do Olho d'Água do Milho.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://mossorohoje.com.br/noticias/56025-as-sete-vitimas-de-homicidio-neste-ano-de-2026-em-caraubas-rn",
+          "titulo": "As sete vítimas de homicídio neste ano de 2026 em Caraúbas-RN – Mossoró Hoje",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Imprensa regional (Mossoró Hoje, mar/2026) noticia sequência de execuções a tiros sem esclarecimento na cidade; sem guias turísticos detalhando alertas específicos a visitantes.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ferias.tur.br/pousadas/7152/caraubas-rn.html",
+          "titulo": "Pousadas em Caraúbas - RN – Férias.tur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pousadasbr.com/olho-dagua-park-hotel/",
+          "titulo": "Olho D'Água Park Hotel – PousadasBR",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta muito restrita e simples (apenas 2 meios de hospedagem no Cadastur: Pousada Véculos e Olho D'Água Park Hotel, na zona rural).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso por rodovias estaduais (RN-117, RN-233, com histórico de danos por chuvas), distante 296 km de Natal e 142,3 km do aeroporto comercial mais próximo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a trilhas ecológicas estruturadas nas fontes consultadas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Wikipédia cita banho/mergulho recreativo eventual na Lagoa do Apanha-Peixe quando cheia; sem atividade estruturada de mergulho.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município semiárido do interior sem rios navegáveis ou passeios de barco mencionados nas fontes.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a esportes radicais nas fontes consultadas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Movimento noturno concentrado em eventos sazonais (shows da Festa de São Sebastião em janeiro e festejos juninos); cotidiano pacato de cidade pequena.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Possível em visita rápida ou durante as festas, mas oferta turística e hoteleira restrita e deslocamento rural difícil sem veículo próprio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pousadasbr.com/olho-dagua-park-hotel/",
+          "titulo": "Olho D'Água Park Hotel – PousadasBR",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Opções limitadas ao descanso no Olho D'Água Park Hotel e eventos religiosos/culturais sazonais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pousadasbr.com/olho-dagua-park-hotel/",
+          "titulo": "Olho D'Água Park Hotel – PousadasBR",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Perfil predominante de visitas familiares: romaria/Festa de São Sebastião, festejos juninos e balneário com piscinas no Olho D'Água Park Hotel.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona principalmente na época dos shows da Festa de São Sebastião (janeiro), Arraiá das Caraubeiras (junho) e Expoeste; fora disso, poucas opções.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Wikipédia destaca a Festa de São Sebastião (10 a 20 de janeiro, atraindo visitantes de outros estados) e o Arraiá das Caraubeiras/Expoeste em junho.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "nenhum preço de hospedagem em R$ lido em página pública (Cadastur lista 2 hospedagens sem tarifa; KAYAK/momondo sem página; Hoteis.com deu timeout)",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "nenhum preço de hospedagem em R$ lido em página pública",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "nenhum preço de hospedagem em R$ lido em página pública (Olho D'Água Park Hotel sem tarifa publicada em páginas acessíveis; Hoteis.com deu timeout)",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "nenhum preço de hospedagem em R$ lido em página pública",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cara%C3%BAbas_(Rio_Grande_do_Norte)",
+          "titulo": "Caraúbas (Rio Grande do Norte) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Principais atrativos do município (Festa de São Sebastião, Igreja Matriz, Casa de Cultura Popular e Lagoa do Apanha-Peixe) têm acesso gratuito.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2078721 (P625)."
+}

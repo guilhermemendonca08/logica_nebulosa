@@ -1,0 +1,789 @@
+{
+  "id": "SP-sao-caetano-do-sul",
+  "nome": "São Caetano do Sul",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3548807",
+  "municipios_ibge": [
+    "3548807"
+  ],
+  "coordenadas": {
+    "lat": -23.6132,
+    "lon": -46.57124
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 173216,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3548807.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3548807 na categorização vigente (classes nominais adotadas em 2025); região turística: ABCTur - Roteiro da Natureza e da Indústria.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        212.0,
+        176.1,
+        144.3,
+        56.7,
+        49.0,
+        45.1,
+        31.1,
+        46.0,
+        66.4,
+        114.1,
+        140.9,
+        162.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.6132&longitude=-46.57124&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.6132, -46.57124 (célula com elevação 745.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.3,
+        21.9,
+        21.4,
+        19.7,
+        17.6,
+        16.5,
+        16.1,
+        16.8,
+        19.2,
+        19.8,
+        20.0,
+        21.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.6132&longitude=-46.57124&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.6132, -46.57124 (célula com elevação 745.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 8.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "São Paulo/Congonhas - Deputado Freitas Nobre (SBSP, São Paulo-São Paulo), 94335 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.6132, -46.57124.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 1.21,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 2 homicídios registrados (SIM) / 165655 hab. (IBGE) = 1.21 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 1.02,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 5 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        292.1,
+        257.7,
+        229.1,
+        87.0,
+        66.3,
+        59.7,
+        48.4,
+        32.3,
+        83.3,
+        127.2,
+        143.9,
+        231.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83781 SÃO PAULO(MIR.DE SANTANA)-SP (alt. 785.16 m), a 13.9 km das coordenadas do destino. Anual 1658 mm; Open-Meteo 2015–2024 = 1244 mm (-25%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3548807. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 68,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3548807. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município totalmente urbanizado no ABC Paulista (RMSP), sem litoral nem praia fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município plano e totalmente conurbado na Grande São Paulo, sem serra nem turismo serrano.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Apenas parques urbanos (sete parques municipais, destaque para Espaço Verde Chico Mendes de 140 mil m² e Bosque do Povo); sem área natural silvestre.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Polo urbano de negócios e cultura (maior IDH-M do Brasil, 0,862), Fundação das Artes, teatros, ParkShopping, Espaço Verde Chico Mendes e feiras de fim de semana.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade organizada e arborizada com parques urbanos bem cuidados (Chico Mendes, Praça Armando Furlan), mas paisagem urbana de interesse local.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.infomoney.com.br/brasil/sao-caetano-lidera-ranking-das-cidades-mais-seguras-do-brasil-veja-o-top-30/",
+          "titulo": "São Caetano lidera ranking das cidades mais seguras do Brasil – InfoMoney (20/10/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "1º lugar no Anuário Cidades Mais Seguras do Brasil 2026 (MySide/InfoMoney, taxa estimada 1,9/100 mil em 2025); sem alertas de segurança a turistas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/sao-caetano-do-sul.pt-br.html",
+          "titulo": "Os 10 melhores hotéis de São Caetano do Sul – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Boa rede hoteleira corporativa de 2 a 4 estrelas (ibis budget, Mercure, Hotel Imperial Inn, estúdios; 138 opções no momondo), sem hotéis de luxo 5 estrelas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A apenas 8,8 km do Aeroporto de Congonhas (São Paulo), colada à capital paulista e atendida pelos trens da Linha 10-Turquesa da CPTM.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Apenas pistas de cooper e caminhada em parques urbanos (Chico Mendes); sem trilhas ecológicas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município urbano sem litoral nem corpos d'água naturais para mergulho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem passeios de barco nem navegação turística.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a esportes radicais nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Programação de teatros, espetáculos da Fundação das Artes, bares e restaurantes locais; grande vida noturna fica na vizinha São Paulo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.infomoney.com.br/brasil/sao-caetano-lidera-ranking-das-cidades-mais-seguras-do-brasil-veja-o-top-30/",
+          "titulo": "São Caetano lidera ranking das cidades mais seguras do Brasil – InfoMoney",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Muito segura, bem conectada por trem e próxima a Congonhas, com boa estrutura de hotéis executivos para viagens a trabalho ou culturais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parques, teatros, shopping e boa gastronomia urbana, mas perfil predominantemente corporativo e residencial, sem roteiro romântico próprio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sete parques municipais (Chico Mendes, Cidade das Crianças, Bosque do Povo), feira de fim de semana e altíssima segurança urbana.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Feiras gastronômicas, shows em parques, bares e fácil acesso à capital paulista; não é destino turístico típico para grupos de amigos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Caetano_do_Sul",
+          "titulo": "São Caetano do Sul – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade corporativa e de serviços, sem temporada de lazer (momondo: segunda mais cara que domingo)",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 168,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Imperial Inn R$ 118/2 (R$ 59, momondo; ibis budget R$ 190) + alimentação R$ 109 (QCV São Paulo baixo custo, proxy RMSP) + parques gratuitos R$ 0; 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 168,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Espa%C3%A7o_Verde_Chico_Mendes",
+          "titulo": "Espaço Verde Chico Mendes – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 168 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 341,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Tarifa média de hotel em SCS R$ 400/2 (R$ 200, momondo: 3★ R$ 277, 4★ R$ 555) + alimentação R$ 141 (QCV São Paulo econômico, proxy RMSP) + parques/cultura R$ 0; 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 341,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 341 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 341,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (341).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 341,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (341).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-caetano-do-sul",
+          "titulo": "Hotéis em São Caetano do Sul – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.fascs.com.br/",
+          "titulo": "Fundação das Artes de São Caetano do Sul",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parques e cultura sem custo, R$ 0 (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q967648 (P625)."
+}

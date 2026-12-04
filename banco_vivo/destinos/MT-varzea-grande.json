@@ -1,0 +1,779 @@
+{
+  "id": "MT-varzea-grande",
+  "nome": "Várzea Grande",
+  "uf": "MT",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5108402",
+  "municipios_ibge": [
+    "5108402"
+  ],
+  "coordenadas": {
+    "lat": -15.64694,
+    "lon": -56.13278
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 323172,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5108402.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 5108402 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Metropolitana.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        204.0,
+        208.2,
+        196.7,
+        100.3,
+        24.9,
+        9.5,
+        2.1,
+        12.0,
+        24.4,
+        90.4,
+        135.2,
+        176.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.64694&longitude=-56.13278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.64694, -56.13278 (célula com elevação 192.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.0,
+        26.8,
+        26.7,
+        26.3,
+        24.9,
+        24.2,
+        24.4,
+        27.0,
+        29.3,
+        29.1,
+        27.9,
+        27.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.64694&longitude=-56.13278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.64694, -56.13278 (célula com elevação 192.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 1.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Marechal Rondon (SBCY, Cuiabá-Mato Grosso), 9513 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.64694, -56.13278.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 17.66,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 53 homicídios registrados (SIM) / 300078 hab. (IBGE) = 17.66 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 12.76,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 112 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        238.3,
+        261.9,
+        232.9,
+        112.8,
+        53.4,
+        19.7,
+        10.2,
+        13.2,
+        50.5,
+        128.6,
+        194.6,
+        200.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83361 CUIABÁ-MT (alt. 157.7 m), a 3.9 km das coordenadas do destino. Anual 1516 mm; Open-Meteo 2015–2024 = 1184 mm (-22%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior, à margem do Rio Cuiabá; nenhuma fonte cita praia (nem de rio) como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem serra no município; a Chapada dos Guimarães (outro município, além de Cuiabá) aparece só como 'go next'.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/mt/varzea-grande/todos",
+          "titulo": "Pontos turísticos de Várzea Grande – Buser",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques urbanos: Flor do Ipê (19 ha, trilha suspensa, macacos, tamanduá-mirim), Bernardo Berneck (27 ha), Tanque do Fancho; Pantanal fica fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Igrejas N. S. da Guia (1892) e da Conceição, Engenho Dona Buguela, ateliês de arte e Festa de São Pedro; o centro histórico de Cuiabá é fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques urbanos e orla do Rio Cuiabá de interesse local; as paisagens de destaque (Chapada, Pantanal) ficam em outros municípios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: guias não trazem alertas a turistas (Wikivoyage só lista o 190); calor intenso na seca, como em Cuiabá.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.expedia.co.uk/Varzea-Grande-Hotels-Amazon-Aeroporto-Hotel.h91023356.Hotel-Reviews",
+          "titulo": "Amazon Aeroporto Hotel – Expedia UK (listagem; preço de ago/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Muitos hotéis de aeroporto e pousadas simples (R$ 118–282/noite; 3 estrelas ~R$ 266); topo: Amazon Aeroporto, Hits Pantanal, Tainá; nenhum luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto Marechal Rondon, o principal do estado, fica no município (LATAM, Gol); rodovias BR-163, BR-364 e BR-070; rodoviária no centro.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só trilhas curtas: 4 ha de trilha suspensa no Parque Flor do Ipê; trilhas de destaque são na Chapada dos Guimarães, fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Flutuação: passeio de 1 dia a Nobres (Rio Salobra) vendido na região metropolitana por R$ 420; não há flutuação no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rio Cuiabá e comunidade ribeirinha de Bonsucesso (peixarias); guias não citam passeio de barco no município; Pantanal é fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Kartódromo Adrenalina Kart e um wake park (Kyalami) aparecem nas listagens; esportes radicais de natureza ficam na Chapada, fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikivoyage lista choperias e casa de shows (Show House Galpão); a vida noturna forte da região (Praça Popular) fica em Cuiabá.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hostels (Toca do Noel e Bia, Maia Hostel) e base perto do aeroporto, mas poucos atrativos próprios; passeios regionais partem de Cuiabá.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis de aeroporto e restaurantes regionais; o programa romântico típico (Chapada, lodges do Pantanal) é fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques com animais e playground (Flor do Ipê, Tanque do Fancho), shopping com 180 lojas e cinema, kart; atrativos modestos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Choperias, peixarias de Bonsucesso e Festa de São Pedro (29/jun); baladas maiores ficam em Cuiabá, cidade conurbada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Várzea_Grande",
+          "titulo": "Várzea Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Várzea_Grande_(Mato_Grosso)",
+          "titulo": "Várzea Grande (Mato Grosso) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de negócios/aeroporto sem temporada de lazer própria nas fontes; momondo aponta fevereiro como mês mais caro e junho o mais barato, o que não bate com a seca (jul–set) do turismo regional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços nov/2026: hotel 2 estrelas ~R$ 160 p/2 (R$ 80) + comida R$ 60 (QCV Cuiabá, vizinha) + Pantanal R$ 460 rateado em 4 dias (R$ 115). Sem o passeio (issue #67): 255 − 115 = 140.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (255). Valor anterior 275 (pesquisa_web, sessão lote-09). Sem o passeio (issue #67): alta = baixa (140).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços nov/2026: Hits Pantanal/Ceolatto ~R$ 250 p/2 (R$ 125) + comida R$ 115 (QCV Cuiabá) + Pantanal R$ 460 rateado em 2 dias (R$ 230). Sem o passeio (issue #67): 470 − 230 = 240.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (470). Valor anterior 495 (pesquisa_web, sessão lote-09). Sem o passeio (issue #67): alta = baixa (240).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.expedia.co.uk/Varzea-Grande-Hotels-Amazon-Aeroporto-Hotel.h91023356.Hotel-Reviews",
+          "titulo": "Amazon Aeroporto Hotel – Expedia UK (listagem; preço de ago/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local (não há luxo): Amazon Aeroporto ~£74 p/2 (ago/2025, ~R$ 540; R$ 270) + comida R$ 170 + 1 dia no Pantanal R$ 460. Sem o passeio (issue #67): 900 − 460 = 440.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.expedia.co.uk/Varzea-Grande-Hotels-Amazon-Aeroporto-Hotel.h91023356.Hotel-Reviews",
+          "titulo": "Amazon Aeroporto Hotel – Expedia UK (listagem; preço de ago/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (900). Valor anterior 955 (pesquisa_web, sessão lote-09). Sem o passeio (issue #67): alta = baixa (440).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 12,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5108402. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 22,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5108402. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/varzea-grande",
+          "titulo": "Hotéis em Várzea Grande – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Um dia no Pantanal, R$ 460 rateado em 2 dias, R$ 230 por pessoa (nov/2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q983884 (P625)."
+}

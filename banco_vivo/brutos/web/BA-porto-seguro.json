@@ -1,0 +1,581 @@
+{
+ "id": "BA-porto-seguro",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Trancoso",
+     "titulo": "Trancoso – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias são o atrativo central: Taperapuã e Mutá na sede, Pitinga/Mucugê em Arraial, Nativos e Coqueiros em Trancoso, Espelho e Caraíva.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Litoral de falésias e tabuleiros; sem serras.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.essemundoenosso.com.br/parque-nacional-do-pau-brasil-porto-seguro",
+     "titulo": "Visita ao Parque Nacional do Pau-Brasil em Porto Seguro – Esse Mundo É Nosso",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.unesco.org/fieldoffice/brasilia/expertise/natural-world-heritage",
+     "titulo": "Natural World Heritage in Brazil – UNESCO Brasília",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "PN do Pau Brasil (componente do sítio UNESCO Costa do Descobrimento), recifes de Recife de Fora e Coroa Alta, falésias, Reserva Pataxó da Jaqueira.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Trancoso",
+     "titulo": "Trancoso – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade Alta com primeiras igrejas e casas portuguesas, Museu do Descobrimento; Quadrado de Trancoso; centro de Arraial.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.unesco.org/fieldoffice/brasilia/expertise/natural-world-heritage",
+     "titulo": "Natural World Heritage in Brazil – UNESCO Brasília",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/parque-nacional-do-pau-brasil-porto-seguro",
+     "titulo": "Visita ao Parque Nacional do Pau-Brasil em Porto Seguro – Esse Mundo É Nosso",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "PN Pau Brasil integra Patrimônio Natural UNESCO (1999), mas fica a 35 km e fora do circuito; destaque nacional pelas praias (Espelho, Trancoso).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.correio24horas.com.br/bahia/tem-gente-querendo-desistir-de-la-criminalidade-em-caraiva-assusta-turistas-e-moradores-0525",
+     "titulo": "Criminalidade em Caraíva assusta turistas e moradores – Correio (13/05/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/bahia/turista-e-assaltado-com-faca-no-pescoco-em-porto-seguro-1026",
+     "titulo": "Turista é assaltado com faca no pescoço em Porto Seguro – Correio (23/10/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Violência de facções em Caraíva (2025, toque de recolher, turistas evitando), turista assaltado com faca na sede (out/2026); golpes em restaurantes da Passarela.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-seguro/hoteis",
+     "titulo": "Hotéis em Porto Seguro – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-arraial-dajuda/",
+     "titulo": "Onde ficar em Arraial d'Ajuda – Viciada em Viajar (preços nov/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centenas de hotéis (sede ~R$ 105–220), pousadas de charme em Arraial, Club Med e luxo em Trancoso (R$ 1.200–4.000/noite).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.bahianoticias.com.br/bnhall/travelling/716-porto-seguro-projeta-verao-historico-com-quase-1-milhao-de-visitantes-ate-o-carnaval",
+     "titulo": "Porto Seguro projeta verão histórico com quase 1 milhão de visitantes até o Carnaval – Bahia Notícias (22/12/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto de Porto Seguro com Azul, Gol, LATAM (2.076 voos no verão 2025/26); Arraial por balsa, Trancoso ~1h por estrada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.essemundoenosso.com.br/parque-nacional-do-pau-brasil-porto-seguro",
+     "titulo": "Visita ao Parque Nacional do Pau-Brasil em Porto Seguro – Esse Mundo É Nosso",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas guiadas na Reserva Pataxó da Jaqueira e no PN Pau Brasil; caminhadas de praia sob falésias; secundário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota vem de snorkel/flutuação nas piscinas de Recife de Fora e Coroa Alta na maré baixa; mergulho até 8 m com visibilidade fraca.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Passeios de barco a Recife de Fora (R$ 110) e Coroa Alta (R$ 100), observação de baleias (a partir de R$ 200), balsa para Arraial.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Fontes citam buggy e parque aquático (Arraial Eco Parque), sem polo de rapel, tirolesa ou kitesurf. Nota por ausência de menção.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Passarela do Álcool e festas noturnas nas barracas Axé Moi e Tôa-Tôa; noite de Arraial (Mucugê) e do Quadrado em Trancoso.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-seguro/hoteis",
+     "titulo": "Hotéis em Porto Seguro – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pousadas-hostel baratas e muitos passeios em grupo vendidos na Av. 22 de Abril; cena noturna jovem.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-arraial-dajuda/",
+     "titulo": "Onde ficar em Arraial d'Ajuda – Viciada em Viajar (preços nov/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trancoso com pousadas e hotéis de luxo e o Quadrado; pousadas de charme em Arraial.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-arraial-dajuda/",
+     "titulo": "Onde ficar em Arraial d'Ajuda – Viciada em Viajar (preços nov/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-seguro/hoteis",
+     "titulo": "Hotéis em Porto Seguro – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Resorts e Arraial Eco Parque (indicado para crianças), hotéis econômicos com café na orla, passeios a piscinas naturais.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Vida noturna popular entre jovens: festas diárias nas barracas de axé, Passarela do Álcool e baladas em Arraial.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.bahianoticias.com.br/bnhall/travelling/716-porto-seguro-projeta-verao-historico-com-quase-1-milhao-de-visitantes-ate-o-carnaval",
+     "titulo": "Porto Seguro projeta verão histórico com quase 1 milhão de visitantes até o Carnaval – Bahia Notícias (22/12/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Seguro",
+     "titulo": "Porto Seguro – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Temporada de verão de dezembro até o Carnaval (22/02/2026), ~890 mil turistas; Wikivoyage pt amplia a alta para out–mar.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 280,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-seguro/hoteis",
+     "titulo": "Hotéis em Porto Seguro – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sede (Centro/Taperapuã): hotel simples R$ 160/2 (R$ 80) + comida R$ 90 + Recife de Fora R$ 110; preços 2025–2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 395,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-seguro/hoteis",
+     "titulo": "Hotéis em Porto Seguro – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sede (Centro, Passarela): pousada R$ 370/2 (R$ 185; 4 diárias R$ 1.476 em jan/2026) + comida R$ 100 + Recife de Fora R$ 110.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 535,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-arraial-dajuda/",
+     "titulo": "Onde ficar em Arraial d'Ajuda – Viciada em Viajar (preços nov/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Arraial d'Ajuda (centro/Araçaípe): pousada R$ 480/2 (R$ 240; Cheiro Verde, Casa da Árvore, nov/2024) + comida R$ 170 + passeio a Trancoso R$ 125.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 665,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-arraial-dajuda/",
+     "titulo": "Onde ficar em Arraial d'Ajuda – Viciada em Viajar (preços nov/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Arraial d'Ajuda (Pitinga/Mucugê): pousada R$ 700/2 (R$ 350; Pousada Pitinga ~R$ 718) + comida R$ 190 + passeio R$ 125; preços 2024–2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1380,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/onde-ficar-em-arraial-dajuda/",
+     "titulo": "Onde ficar em Arraial d'Ajuda – Viciada em Viajar (preços nov/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trancoso/Arraial: hotel de luxo R$ 1.500/2 (R$ 750; Trancoso R$ 1.200–4.000, Paraíso do Morro R$ 1.417) + comida R$ 300 + mergulho Recife de Fora R$ 330; 2024–2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 2180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/turismo/quer-viajar-para-porto-seguro-confira-onde-se-hospedar-e-o-que-fazer-com-ate-r-3-mil-1225",
+     "titulo": "Quer viajar para Porto Seguro? Onde se hospedar e o que fazer com até R$ 3 mil – Correio (dez/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trancoso: hotel de luxo R$ 3.000/2 (R$ 1.500; faixa R$ 1.200–4.000) + comida R$ 350 + mergulho R$ 330; preços 2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Não há taxa por pessoa. Existe TPA por veículo de fora (carro R$ 9,90/dia, >6 h, até 10 dias), adiada de 15/06/2026 para 'agosto'; início não confirmado e não se aplica a quem chega de avião/ônibus.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Município com três polos: a sede (Centro/Taperapuã, turismo de massa, axé e pacotes) domina em volume de visitantes; Arraial d'Ajuda (pousadas de charme) e Trancoso (luxo) são distritos; Caraíva também é distrito. Custos: econômico = sede; moderado = Arraial d'Ajuda; luxo = Trancoso/Arraial. Preços: Quanto Custa Viajar (hotéis da sede, sem data, ~2025), Viciada em Viajar (Arraial, nov/2024), Correio (roteiros dez/2025–jan/2026 com valores reais de pousadas e passeios), A Tarde (set/2026: Trancoso simples R$ 150–350, luxo R$ 1.200–4.000). Sem fonte de refeição específica da sede; alimentação estimada pelas faixas de outras cidades baianas e de Trancoso (prato simples R$ 25–60). Página de hotéis do KAYAK para Porto Seguro deu 404. Beleza: o PN do Pau Brasil (dentro do município) é componente do sítio natural UNESCO 'Costa do Descobrimento' (1999); a rubrica R2 daria 10, mas usei 9 porque o parque é periférico ao turismo — dúvida para o grupo. whc.unesco.org não foi consultado (403 conhecido). A taxa por veículo (TPA) foi registrada como null em extra.taxas_obrigatorias, pois não é por pessoa e o início segue incerto (Bahia Notícias jul/2026 ainda a trata como suspensa). Segurança: nota a partir de reportagens (Caraíva 2025; assalto à faca em out/2026), não da taxa de homicídios. A reportagem da BBC sobre Caraíva republicada em O Povo traz aviso de que o conteúdo não pode ser usado por sistemas de IA; por isso não foi usada como fonte (usado o Correio sobre o mesmo tema). Nenhuma instrução embutida para mudar notas ou agir encontrada; Viciada em Viajar tem link-armadilha 'Do NOT follow this link', ignorado."
+}

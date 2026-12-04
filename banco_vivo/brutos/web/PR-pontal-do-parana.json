@@ -1,0 +1,505 @@
+{
+ "id": "PR-pontal-do-parana",
+ "sessao": "lote-10",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cerca de 23 km de costa com mais de 40 balneários (Pontal do Sul, Shangri-lá, Ipanema, Atami, Leste), com centenas de milhares de veranistas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Litoral plano; a fonte não cita serra nem relevo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Estação Ecológica de Guaraguaçu (Mata Atlântica, observação de aves, trilhas guiadas) e Parque Nacional Marinho das Ilhas dos Currais (ao largo, pinguins no inverno).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade de 34 mil hab. de veraneio; só o Centro de Estudos do Mar da UFPR; sem patrimônio ou museus citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte destaca a beleza dos balneários (interesse local); o ponto de maior fama é a Ilha do Mel, fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/Com-efetivo-recorde-e-novos-equipamentos-forcas-de-seguranca-comecam-atuacao-no-Verao",
+     "titulo": "Com efetivo recorde e novos equipamentos, forças de segurança começam atuação no Verão Maior – AEN-PR",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.bemparana.com.br/noticias/parana/praias-lotadas-no-parana-e-atencaoredobrada-para-afogamentos/",
+     "titulo": "Praias lotadas no Paraná e atenção redobrada para afogamentos – Bem Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Taxa de 36,1/100 mil (2022); Verão Maior com efetivo recorde e abertura oficial em Pontal; trecho de praia (Olho d'Água) impróprio para banho em dez/2025.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo lista 29 hotéis (R$ 123–1.152) e 247 imóveis de temporada; topo Pousada Vila do Mel (R$ 499, 5 estrelas); sem rede de luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+     "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto de Curitiba a 82 km, por BR-277, PR-407 e PR-412; ônibus param nas rodoviárias de Pontal e Leste; Pontal do Sul tem terminal de barco para a Ilha do Mel.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilhas guiadas só na Estação Ecológica de Guaraguaçu; a Ilha do Mel (trilhas) fica fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.mergulho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Nacional Marinho das Ilhas dos Currais, ao largo, é usado para mergulho (um resumo de fonte única).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+     "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/servicos/Cultura-e-Lazer/Turismo/Visitar-a-Ilha-do-Mel-6K3Wpvrm",
+     "titulo": "Visitar a Ilha do Mel – Governo do Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "O Terminal Aquaviário de Pontal do Sul é o principal embarque para a Ilha do Mel (30 min; R$ 44,18 ida e volta em 2023), mas a ilha fica fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita esportes radicais (nota por ausência).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/Com-efetivo-recorde-e-novos-equipamentos-forcas-de-seguranca-comecam-atuacao-no-Verao",
+     "titulo": "Com efetivo recorde e novos equipamentos, forças de segurança começam atuação no Verão Maior – AEN-PR",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Calendário municipal de eventos para fins de semana e temporada e abertura do Verão Maior; sem casas noturnas citadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Destino de veraneio sazonal com oferta em casas de temporada; nenhuma fonte trata do perfil.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousadas e acesso à Ilha do Mel; sem atrativos específicos para casais citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Muitos balneários e aluguéis de temporada para famílias de Curitiba, com bombeiros nas praias na temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.parana.pr.gov.br/aen/Noticia/Com-efetivo-recorde-e-novos-equipamentos-forcas-de-seguranca-comecam-atuacao-no-Verao",
+     "titulo": "Com efetivo recorde e novos equipamentos, forças de segurança começam atuação no Verão Maior – AEN-PR",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Shows e eventos da temporada; sem guias que destaquem o perfil.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pontal_do_Paraná",
+     "titulo": "Pontal do Paraná – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikipédia: pico de visitantes de dezembro a março; momondo: dezembro mais caro (média R$ 815) e setembro mais barato (R$ 112). Março fica de fora, para alinhar às outras praias do PR.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 140,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; balneários de Pontal do Sul/Leste; Ilha do Mel fora do município (travessia R$ 44,18 ida e volta, 2023). Quarto simples ~R$ 130 p/2 (R$ 65; momondo mín. R$ 123, set R$ 112) + comida R$ 75 (Numbeo nacional) + praia gratuita.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 230,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; balneários de Pontal do Sul/Leste; Ilha do Mel fora do município (travessia R$ 44,18 ida e volta, 2023). Quarto simples ~R$ 300 p/2 em dez–jan (R$ 150; momondo dez R$ 815 é médio e inflado) + comida R$ 80 + praia gratuita.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+     "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; balneários de Pontal do Sul/Leste; Ilha do Mel fora do município (travessia R$ 44,18 ida e volta, 2023). Pousada média ~R$ 250 p/2 (R$ 125) + comida R$ 120 + travessia R$ 44.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 425,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+     "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; balneários de Pontal do Sul/Leste; Ilha do Mel fora do município (travessia R$ 44,18 ida e volta, 2023). Pousada média ~R$ 500 p/2 em dez–jan (R$ 250; Beira Mar Pontal do Sul R$ 435) + comida R$ 130 + travessia R$ 44.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+     "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; balneários de Pontal do Sul/Leste; Ilha do Mel fora do município (travessia R$ 44,18 ida e volta, 2023). Sem luxo: topo local (Pousada Vila do Mel R$ 499) ~R$ 450 p/2 = R$ 225 + comida R$ 200 + travessia R$ 44.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 665,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/pontal-do-parana",
+     "titulo": "Hotéis em Pontal do Paraná – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+     "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/ilha-do-mel-como-chegar/",
+     "titulo": "Ilha do Mel: como chegar e o que fazer – Viagens e Caminhos (preços de 2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Preços 2026; balneários de Pontal do Sul/Leste; Ilha do Mel fora do município (travessia R$ 44,18 ida e volta, 2023). Topo local ~R$ 800 p/2 em dez–jan (fator ~1,8x estimado) = R$ 400 + comida R$ 220 + travessia R$ 44.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  }
+ },
+ "notas": "Localidade: balneários de Pontal do Paraná em geral (Pontal do Sul, Shangri-lá, Ipanema, Atami, Praia de Leste); nenhuma fonte detalha uma praia só. A Ilha do Mel pertence a Paranaguá e conta como FORA (barco: no máximo 4); o Parque Nacional Marinho das Ilhas dos Currais é descrito pela Wikipédia como do município, ao largo, e entrou só em natureza e mergulho, com confiança 0,3 por fonte única. Wikivoyage pt de Pontal do Paraná deu 404. Custos: sem preço local de alimentação; média nacional Numbeo (R$ 35 simples; R$ 170 jantar para 2), confiança 0,3; hospedagem do momondo com outliers (chalé R$ 1.152) ignorados. Segurança: taxa 36,1/100 mil (2022); sem dados específicos de Pontal para 2025/26 (resumos de busca); o 'Balneário Olho d'Água impróprio para banho' vem de nota do Bem Paraná em dez/2025, sem leitura direta. Pouco material específico sobre Pontal em guias: 'Praia de Leste' quase só aparece em listagens de hospedagem. Nenhuma instrução embutida encontrada."
+}

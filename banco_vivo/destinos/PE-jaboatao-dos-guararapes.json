@@ -1,0 +1,762 @@
+{
+  "id": "PE-jaboatao-dos-guararapes",
+  "nome": "Jaboatão dos Guararapes",
+  "uf": "PE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2607901",
+  "municipios_ibge": [
+    "2607901"
+  ],
+  "coordenadas": {
+    "lat": -8.11278,
+    "lon": -35.015
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 685222,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2607901.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        74.3,
+        92.6,
+        130.4,
+        115.9,
+        177.6,
+        186.2,
+        152.6,
+        95.9,
+        68.0,
+        46.0,
+        45.7,
+        67.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.11278&longitude=-35.015&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.11278, -35.015 (célula com elevação 46.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        26.4,
+        26.2,
+        25.9,
+        25.2,
+        24.2,
+        23.5,
+        23.6,
+        24.2,
+        25.2,
+        25.9,
+        26.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-8.11278&longitude=-35.015&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -8.11278, -35.015 (célula com elevação 46.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 10.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "AEROPORTO INTERNACIONAL RECIFE/GUARARAPES - GILBERTO FREYRE (SBRF, Recife-Pernambuco), 35926 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -8.11278, -35.015.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 34.31,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 221 homicídios registrados (SIM) / 644037 hab. (IBGE) = 34.31 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 35.83,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 739 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        106.6,
+        127.0,
+        197.2,
+        268.9,
+        317.1,
+        390.5,
+        314.8,
+        186.7,
+        93.3,
+        52.8,
+        39.0,
+        61.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82900 RECIFE (CURADO)-PE (alt. 11.3 m), a 8.6 km das coordenadas do destino. Anual 2156 mm; Open-Meteo 2015–2024 = 1252 mm (-42%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.praia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/praia-de-piedade.html",
+          "titulo": "Praia de Piedade – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/06/11715473-praias-de-piedade-e-boa-viagem-concentram-mais-da-metade-dos-ataques-de-tubaroes-em-pernambuco.html",
+          "titulo": "Piedade e Boa Viagem concentram mais da metade dos ataques de tubarão em PE – Diário de Pernambuco (01/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Piedade (4,5 km), Candeias (3 km) e Barra de Jangada são o principal atrativo, mas Piedade é dos pontos mais perigosos por tubarões (24 incidentes desde 1992).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só os morros baixos dos Montes Guararapes, no parque histórico; nenhuma fonte cita serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rios Jaboatão e Mussaíba, Reserva de Manassu (decreto não validado) e Barra de Jangada protegida; a Ilha do Amor fica no Cabo (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Histórico Nacional dos Guararapes (batalhas de 1648–49, tombado) e Igreja dos Prazeres de 1660; atrativos do Recife ficam fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/praia-de-piedade.html",
+          "titulo": "Praia de Piedade – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Orla urbana cercada de prédios, água esverdeada e piscinas na maré baixa; parque histórico nos morros. Entre interesse local e destaque regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/06/11715473-praias-de-piedade-e-boa-viagem-concentram-mais-da-metade-dos-ataques-de-tubaroes-em-pernambuco.html",
+          "titulo": "Piedade e Boa Viagem concentram mais da metade dos ataques de tubarão em PE – Diário de Pernambuco (01/06/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.folhape.com.br/noticias/apos-dois-incidentes-com-tubarao-em-15-dias-trecho-de-praia-em/191615/",
+          "titulo": "Após dois incidentes com tubarão em 15 dias, trecho de praia em Piedade é interditado – Folha de Pernambuco (2021)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/praia-de-piedade.html",
+          "titulo": "Praia de Piedade – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Risco de tubarão: 28 incidentes no município desde 1992, menino mordido em Piedade em mai/2026 e trecho de 2,2 km interditado ao banho desde 2021.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis de 2–3 estrelas na orla de Piedade (Dan Inn Mar, Costa Mar, ibis budget), mais baratos que no Recife; nenhum hotel de luxo citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto internacional do Recife a ~5 km de Piedade e ~10 km de Barra de Jangada; guia aponta pouco transporte público até o centro do Recife.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias não citam trilhas; só o passeio pelo parque histórico dos Guararapes. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/praia-de-piedade.html",
+          "titulo": "Praia de Piedade – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só banho e flutuação nas piscinas naturais de Piedade e Candeias na maré baixa; nenhum guia cita mergulho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só a travessia curta de barco de Barra de Jangada à Ilha do Amor, que fica no Cabo, na divisa; atividade secundária.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11727360-justica-nega-indenizacao-a-surfista-atacado-por-tubarao-em-olinda.html",
+          "titulo": "Justiça nega indenização a surfista atacado por tubarão em Olinda – Diário de Pernambuco (out. 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Decreto estadual 21.402/1999 proíbe surfe, bodyboard e similares no trecho entre Olinda e o Cabo; guias não citam outras atividades radicais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Orla de Piedade com bares, boates e restaurantes, movimentada nos fins de semana; vida noturna maior fica no Recife (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia diz que Piedade fica afastada do centro do Recife, com pouco transporte público e Uber/táxi mais caros; possível, com restrições.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/praia-de-piedade.html",
+          "titulo": "Praia de Piedade – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis mais baratos e praia menos cheia que Boa Viagem, mas poucos restaurantes na beira-mar e banho limitado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/praia-de-piedade.html",
+          "titulo": "Praia de Piedade – Guia Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2026/06/11715473-praias-de-piedade-e-boa-viagem-concentram-mais-da-metade-dos-ataques-de-tubaroes-em-pernambuco.html",
+          "titulo": "Piedade e Boa Viagem concentram mais da metade dos ataques de tubarão em PE – Diário de Pernambuco (01/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Faixa de areia larga e piscinas na maré baixa, mas risco de tubarão (criança mordida em 2026); comerciantes oferecem piscinas infláveis.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/jaboatao-dos-guararapes/",
+          "titulo": "Jaboatão dos Guararapes: praias e pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares e boates na orla de Piedade; grupos usam a cidade como base barata perto do Recife. Funciona com restrições.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.diariodepernambuco.com.br/economia/2025/12/11703975-pernambuco-registra-alta-de-26-na-ocupacao-hoteleira-para-o-reveillon-2025.html",
+          "titulo": "Pernambuco registra alta de 26% na ocupação hoteleira para o Réveillon 2025 – Diário de Pernambuco (30/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Empetur: ocupação de 90,83% no Réveillon 2025, entre as maiores do estado; jan–fev segue o verão e o Carnaval do Recife vizinho (estimado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Piedade: hotel 2 estrelas R$ 147/noite (momondo) ÷2 (R$ 75) + comida R$ 70 (referência do Recife) + catamarã no Recife R$ 60 (fora). Sem o passeio (issue #67): 200 − 60 = 140.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Piedade no verão: hotel simples ~R$ 250/noite ÷2 (R$ 125) + comida R$ 80 + passeio R$ 60. Alta estimada. Sem o passeio (issue #67): 270 − 60 = 210.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26: hotel de conforto ~R$ 300/noite para casal (guia: a partir de R$ 350 no Grande Recife) ÷2 (R$ 150) + comida R$ 130 + bate-volta R$ 120. Sem o passeio (issue #67): 400 − 120 = 280.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/economia/2025/12/11703975-pernambuco-registra-alta-de-26-na-ocupacao-hoteleira-para-o-reveillon-2025.html",
+          "titulo": "Pernambuco registra alta de 26% na ocupação hoteleira para o Réveillon 2025 – Diário de Pernambuco (30/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2025-26, verão: hotel 3 estrelas ~R$ 500/noite ÷2 (R$ 250) + comida R$ 150 + bate-volta R$ 130. Alta estimada (Réveillon com 90% de ocupação). Sem o passeio (issue #67): 530 − 130 = 400.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (280).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.diariodepernambuco.com.br/economia/2025/12/11703975-pernambuco-registra-alta-de-26-na-ocupacao-hoteleira-para-o-reveillon-2025.html",
+          "titulo": "Pernambuco registra alta de 26% na ocupação hoteleira para o Réveillon 2025 – Diário de Pernambuco (30/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (400).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 20,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2607901. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 85,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2607901. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/onde-ficar-em-recife/",
+          "titulo": "Onde ficar em Recife: Boa Viagem, Pina ou Piedade? – Mala de Aventuras (26/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jaboatao-dos-guararapes.ksp",
+          "titulo": "Hotéis em Jaboatão dos Guararapes – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jaboatão_dos_Guararapes",
+          "titulo": "Jaboatão dos Guararapes – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Bate-volta de ~R$ 120 sem dizer qual passeio; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q271393 (P625)."
+}

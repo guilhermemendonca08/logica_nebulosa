@@ -1,0 +1,556 @@
+{
+  "id": "RJ-rio-de-janeiro",
+  "sessao": "coleta-01",
+  "atributos": {
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Zona Sul e Oeste com ampla gama de praias (Copacabana, Ipanema, Leblon, Recreio); praia é atrativo central, mas divide protagonismo com a cidade.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Morros urbanos (Corcovado 704 m, maciço da Tijuca até 1.021 m) são marcantes, mas não é destino de serra/clima de montanha.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Nacional da Tijuca (1961), floresta urbana, trilhas e paisagem natural reconhecida pela UNESCO; presente e relevante.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Metrópole com centro histórico, museus (Museu do Amanhã, MAR), Theatro Municipal, Maracanã; vida urbana é atrativo principal.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Patrimônio Mundial da UNESCO (2012) como 'Paisagens Cariocas entre a Montanha e o Mar': âncora de reconhecimento internacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias alertam para assaltos e furtos comuns no Centro e Zona Sul, roubos a corredores em Copacabana de madrugada e golpes; pontos turísticos policiados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Oferta ampla de hostels a hotéis de luxo (Copacabana Palace, Emiliano, JW Marriott), concentrada na Zona Sul.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Dois aeroportos na cidade: Galeão (voos internacionais diretos da Europa, EUA, Dubai) e Santos Dumont (ponte aérea e capitais).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas urbanas e de montanha: Pedra da Gávea, Parque Lage–Corcovado, Morro da Urca, Floresta da Tijuca e Trilha Transcarioca (108 km).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há operadora de mergulho na cidade, mas o próprio guia indica a baía de Angra e Ilha Grande para iniciantes; atividade secundária.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de veleiro/escuna na baía e às ilhas Cagarras, barcas para Niterói e Paquetá; presente, mas não central.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Voo livre (asa-delta/parapente) com decolagem na Pedra Bonita e pouso na praia; surfe no Arpoador e Recreio; escalada no Pão de Açúcar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lapa com samba, choro e forró, ensaios de escolas de samba até a madrugada, botecos, clubes; Carnaval e Réveillon com milhões de pessoas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Muitos hostels na Zona Sul e free tours; metrô e transporte público; ressalvas de segurança pesam para quem viaja só.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pores do sol no Arpoador, veleiro ao pôr do sol, hotéis de charme em Santa Teresa e restaurantes; muito estruturado para casais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Atrações acessíveis a famílias (Pão de Açúcar, Cristo, AquaRio, Jardim Botânico, praias de mar calmo na baía); cuidados de segurança.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vida noturna intensa, Carnaval de rua com blocos, praia e esportes; destino muito procurado por grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta temporada de dezembro a março (verão, Réveillon e Carnaval); preços de hospedagem podem triplicar no Réveillon e Carnaval.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "hotel econômico/quarto duplo simples (média FAQ ~R$ 300) R$ 300/noite p/ 2 (R$ 150) + alimentação R$ 80 (média do QCV) + passeio R$ 40 (museu ou Jardim Botânico); preços de 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 380,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "hotel econômico em dez–mar R$ 500/noite p/ 2 (R$ 250) + alimentação R$ 90 (média do QCV) + passeio R$ 40 (museu/ingresso simples); preços de 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 620,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://exame.com/casual/guia-de-viagens/rio-de-janeiro-precos-pontos-turisticos-e-mais/",
+          "titulo": "Rio de Janeiro: preços, pontos turísticos e mais – Exame",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "hotel 3–4 estrelas em Copacabana (ex.: Windsor Martinique a partir de R$ 526) R$ 550/noite p/ 2 (R$ 275) + alimentação R$ 150 (almoço e jantar em restaurante moderado ~R$ 60 cada + café) + passeio R$ 195 (bondinho do Pão de Açúcar); preços de 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 805,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "hotel 4 estrelas na orla (ex.: Olinda Rio a partir de R$ 880) R$ 900/noite p/ 2 (R$ 450) + alimentação R$ 160 (restaurantes moderados) + passeio R$ 195 (bondinho do Pão de Açúcar); preços de 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1810,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "hotel 5 estrelas (Emiliano ~R$ 1.922, JW Marriott ~R$ 1.700) R$ 1800/noite p/ 2 (R$ 900) + alimentação R$ 350 (restaurantes sofisticados) + passeio R$ 560 (tour privado Cristo + Pão de Açúcar ~R$ 561); preços de 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 2960,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-de-janeiro",
+          "titulo": "Quanto custa viajar para o Rio de Janeiro – Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/hoteis-em-copacabana/",
+          "titulo": "Hotéis em Copacabana: os 15 melhores da praia (2026) – Dicas de Viagem",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Copacabana Palace a partir de ~R$ 4.000 R$ 4000/noite p/ 2 (R$ 2000) + alimentação R$ 400 (restaurantes sofisticados) + passeio R$ 560 (tour Cristo + Pão de Açúcar ~R$ 561); preços de 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "notas": "Bloquearam (HTTP 403): whc.unesco.org (status UNESCO 2012 confirmado via Wikivoyage en e Wikipédia), onde-e-quando.net (orçamento) e budgetyourtrip.com. Seções Sleep/Eat da Wikivoyage en não trazem preços. Preços de hotel vêm de listas 'a partir de' (dicasdeviagem.com, set/2026) sem temporada explícita; alimentação de quantocustaviajar.com (estimativa jul/2025, R$ 80/dia) e Exame (R$ 60/refeição moderada). Alta temporada: o Réveillon e o Carnaval sozinhos podem triplicar diárias (Wikivoyage); o valor 'alta' usa média de dez–mar, não as datas de pico. Divergência: ibis Copacabana aparece a R$ 151 e R$ 410 na mesma página. tipo.serra é julgamento (morros urbanos, não destino de serra)."
+}

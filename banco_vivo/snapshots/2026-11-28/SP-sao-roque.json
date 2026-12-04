@@ -1,0 +1,824 @@
+{
+  "id": "SP-sao-roque",
+  "nome": "São Roque",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3550605",
+  "municipios_ibge": [
+    "3550605"
+  ],
+  "coordenadas": {
+    "lat": -23.52889,
+    "lon": -47.135
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 81387,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3550605.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3550605 na categorização vigente (classes nominais adotadas em 2025); região turística: Roteiro dos Bandeirantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        199.6,
+        154.1,
+        133.7,
+        70.8,
+        54.5,
+        48.3,
+        33.0,
+        45.1,
+        69.1,
+        120.0,
+        142.4,
+        167.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.52889&longitude=-47.135&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.52889, -47.135 (célula com elevação 762.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.3,
+        21.8,
+        21.5,
+        19.8,
+        17.6,
+        16.4,
+        16.1,
+        17.1,
+        19.7,
+        20.2,
+        20.2,
+        21.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.52889&longitude=-47.135&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.52889, -47.135 (célula com elevação 762.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 36.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sorocaba (SDCO, Sorocaba-São Paulo), 56 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.52889, -47.135.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 7.55,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 79484 hab. (IBGE) = 7.55 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 5.67,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 15 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior paulista, a 62 km da capital, sem litoral; nenhuma fonte cita praia ou balneário natural.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo de serra com Morro do Saboó (>1.000 m, trilha) e ponto a ~1.200 m do Ski Mountain Park; serra é cenário, não o principal atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mata da Câmara (parque municipal de Mata Atlântica), morros do Saboó e do Cruzeiro com mirantes; natureza é complementar ao vinho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sítio Santo Antônio (séc. XVII, tombado pelo IPHAN em 1941), Matriz (maior templo do Brasil dedicado ao santo), estação de 1930, Museu do Vinho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagem de vinhedos, vindima e plátanos no outono, de interesse regional para a Grande São Paulo; sem reconhecimento nacional encontrado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes lidas; nota só pela ausência de menção (máximo 7). Taxa oficial de homicídios baixa (7,55/100 mil) não usada como evidência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-roque",
+          "titulo": "Hotéis em São Roque – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas e chalés a partir de R$ 146–250, pousadas de charme (~R$ 557–583) e NÖR Hotel & Spa (R$ 1.542); boa oferta com pouco luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "62 km da capital pela Castelo Branco (~1h20 de ônibus); vinícolas espalhadas pela Estrada do Vinho exigem carro ou aplicativo. Aeroporto regular só em Sorocaba (36,6 km, fora do município).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Morro do Saboó (trilha de nível médio, entrada gratuita), Morro do Cruzeiro (~500 m) e Mata da Câmara; trilhas curtas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita rios, piscinas naturais ou mergulho; nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem passeios de barco citados; só hospedagem em bangalô à beira de lago (Alma Galiza). Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Arvorismo infantil nas vinícolas e o Ski Mountain Park (altitude ~1.200 m), cuja situação atual de funcionamento não foi confirmada em fonte lida.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cantinas e pizzarias (Tia Lina, Di Pomodoro) e vinícolas com restaurantes; nenhuma fonte cita bares ou casas noturnas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Roteiro de vinho feito sobretudo de carro e em grupo; museus e Matriz são visitáveis, mas a oferta é voltada a casais e grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Degustações, vinícolas com chalés e bangalô no lago (Alma Galiza, Quinta do Olivardo) e hotel com spa; clima de inverno ameno.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fazendinhas, arvorismo infantil, museu de carros clássicos e vinícolas com atividades para a família; hotéis com brinquedoteca.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/rota-do-vinho-sao-roque.html",
+          "titulo": "Roteiro do Vinho de São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vinícolas, piqueniques, harmonizações e pisa da uva em grupo; a fonte não cita 'amigos' explicitamente (julgamento).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        2,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/São_Roque_(São_Paulo)",
+          "titulo": "São Roque (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "MD: em janeiro e julho até hotéis simples passam de R$ 650; vindima em jan–fev (Wikipédia, eventos Góes 15/01–08/02); jun–jul de frio. momondo aponta dezembro como o mais caro (apoio).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 132,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rancho Acácia R$ 146/2 (R$ 73; a partir de, QCV 01/2025) + comida baixo custo R$ 58,80 (QCV Santos, proxy) + Tour dos Vinhedos Góes R$ 95 (Catraca, 2024/25) = R$ 227. Sem o passeio (issue #67): 227 − 95 = 132.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 179,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 132 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 371,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada Gardenian R$ 557/2 (R$ 278,50; QCV 01/2025; MD R$ 583) + comida econômica R$ 92,40 (QCV Santos, proxy) + tour Góes R$ 95 = R$ 466. Sem o passeio (issue #67): 466 − 95 = 371.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 504,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 371 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 915,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "NÖR Hotel & Spa R$ 1.542/2 (R$ 771; a partir de, MD, sem ano) + comida conforto R$ 144 (QCV Santos, proxy) + tour Góes R$ 95 = R$ 1.010; preço sem data, tratado como baixa. Sem o passeio (issue #67): 1010 − 95 = 915.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 915 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3550605. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 59,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3550605. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.passeio": {
+      "valor": 95,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pousadas-em-sao-roque-sp",
+          "titulo": "Pousadas em São Roque – Quanto Custa Viajar (09/01/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-em-sao-roque.html",
+          "titulo": "Hotéis em São Roque – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+          "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/sao-roque-tour-enogastronomico/",
+          "titulo": "São Roque (SP) tem tour enogastronômico – Catraca Livre (16/11/2024, atual. 12/05/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tour dos Vinhedos Góes, R$ 95 por pessoa (Catraca, 2024/25). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1815958 (P625)."
+}

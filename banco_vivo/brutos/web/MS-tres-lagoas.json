@@ -1,0 +1,411 @@
+{
+ "id": "MS-tres-lagoas",
+ "sessao": "lote-08",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.treslagoas.ms.gov.br/balneario-municipal-de-tres-lagoas-seguira-com-entrada-gratuita-ate-1-de-julho/",
+     "titulo": "Balneário Municipal de Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://imoveis3l.com.br/blog/tres-lagoas/balneario-tres-lagoas/",
+     "titulo": "Balneário Municipal de Três Lagoas – Imóveis 3L",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Interior sem litoral; conta com praia de água doce e quiosques no Balneário Municipal às margens do Rio Sucuriú.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.turismo.ms.gov.br/tres-lagoas-mostra-sua-vocacao-para-o-turismo-nautico/",
+     "titulo": "Três Lagoas mostra sua vocação para o turismo náutico – Fundtur MS",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Relevo plano na Costa Leste de MS; nenhuma fonte cita serra como atrativo.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.natureza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.turismo.ms.gov.br/tres-lagoas-mostra-sua-vocacao-para-o-turismo-nautico/",
+     "titulo": "Três Lagoas mostra sua vocação para o turismo náutico – Fundtur MS",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Rios Paraná e Sucuriú, Lagoa Maior com fauna urbana (capivaras, jacarés, aves), Balneário Municipal e região da Cascalheira.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Polo industrial de celulose com estrutura urbana, Ponte de Ferro (1925), Usina de Jupiá, Relógio Central e feira livre.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.turismo.ms.gov.br/tres-lagoas-mostra-sua-vocacao-para-o-turismo-nautico/",
+     "titulo": "Três Lagoas mostra sua vocação para o turismo náutico – Fundtur MS",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pôr do sol na Lagoa Maior, rios Paraná e Sucuriú e Ponte de Ferro; apelo paisagístico entre local e regional.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Sem alertas específicos de crime contra turistas nas fontes consultadas; cuidados urbanos habituais. Nota por ausência de alertas.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Tres-Lagoas-Hoteis.28540.hotel.ksp",
+     "titulo": "Hotéis em Três Lagoas – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/tres-lagoas",
+     "titulo": "Hotéis em Três Lagoas – momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Hotéis executivos 2–3* (Samba, Gran Hotel) e opções 4* (Taj Hotel) voltados a negócios e pesca; sem luxo 5*.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.rcn67.com.br/tres-lagoas/concessao-do-aeroporto-de-tres-lagoas-avanca-para-fase-de-dialogo-com-investidores/",
+     "titulo": "Concessão do aeroporto de Três Lagoas avança – RCN67",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://atualizams.com.br/aeroporto-de-tres-lagoas-pode-ter-nova-concessao-ainda-este-ano-apos-17-meses-sem-voos-comerciais/",
+     "titulo": "Aeroporto de Três Lagoas sem voos comerciais busca concessão – Atualiza MS",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Aeroporto local sem voos comerciais desde mar/2025; acesso aéreo via Araçatuba-SP (137 km) ou Campo Grande, mais BR-262/BR-158.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pista de caminhada na Lagoa Maior e trilhas na Cascalheira às margens do Rio Sucuriú; oferta secundária.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.turismo.ms.gov.br/tres-lagoas-mostra-sua-vocacao-para-o-turismo-nautico/",
+     "titulo": "Três Lagoas mostra sua vocação para o turismo náutico – Fundtur MS",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Nenhuma oferta estruturada de mergulho ou flutuação citada nas fontes; apenas banho no Balneário Municipal.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.barco": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.turismo.ms.gov.br/tres-lagoas-mostra-sua-vocacao-para-o-turismo-nautico/",
+     "titulo": "Três Lagoas mostra sua vocação para o turismo náutico – Fundtur MS",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pescaconnect.com/blog/pescaria-tucunare-tres-lagoas",
+     "titulo": "Pescaria de tucunaré em Três Lagoas – PescaConnect",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Forte vocação náutica e pesca esportiva do tucunaré nos rios Paraná e Sucuriú, com barcos guiados, caiaque e SUP.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.turismo.ms.gov.br/tres-lagoas-mostra-sua-vocacao-para-o-turismo-nautico/",
+     "titulo": "Três Lagoas mostra sua vocação para o turismo náutico – Fundtur MS",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Esportes náuticos motorizados (jet ski, esqui aquático) e trilhas off-road na Cascalheira; sem rapel ou tirolesa estruturados.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.locaisdobrasil.com.br/encontre/casa-noturna/centro/tres-lagoas-ms",
+     "titulo": "Casas noturnas e bares no centro de Três Lagoas – Locais do Brasil",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Bares, pubs na Av. Filinto Müller (Meia 7 Pub), espetinhos com música ao vivo e Feira Livre noturna.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Tres-Lagoas-Hoteis.28540.hotel.ksp",
+     "titulo": "Hotéis em Três Lagoas – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pescaconnect.com/blog/pescaria-tucunare-tres-lagoas",
+     "titulo": "Pescaria de tucunaré em Três Lagoas – PescaConnect",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Hotéis executivos práticos e lazer na Lagoa Maior, mas pesca embarcada é cobrada por barco fechado.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Pôr do sol na Lagoa Maior, peixarias em Jupiá e passeios de barco; destino pouco posicionado para turismo romântico.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.treslagoas.ms.gov.br/turismo-e-lazer-veja-opcoes-em-tres-lagoas-para-aproveitar-o-seu-final-de-ano/",
+     "titulo": "Turismo e lazer em Três Lagoas – Prefeitura de Três Lagoas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://imoveis3l.com.br/blog/tres-lagoas/balneario-tres-lagoas/",
+     "titulo": "Balneário Municipal de Três Lagoas – Imóveis 3L",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Lagoa Maior com parquinhos e fauna e Balneário Municipal com quiosques e banho fluvial funcionam bem para famílias.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pescaconnect.com/blog/pescaria-tucunare-tres-lagoas",
+     "titulo": "Pescaria de tucunaré em Três Lagoas – PescaConnect",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://imoveis3l.com.br/blog/tres-lagoas/balneario-tres-lagoas/",
+     "titulo": "Balneário Municipal de Três Lagoas – Imóveis 3L",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Muito procurado por grupos para pesca esportiva do tucunaré, quiosques no Balneário Municipal e bares na área central.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Polo industrial/corporativo com diárias mais altas às quintas e mais baratas no fim de semana; fontes não definem alta temporada de lazer fixa (agosto mais barato; piracema nov–fev).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 160,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Tres-Lagoas-Hoteis.28540.hotel.ksp",
+     "titulo": "Hotéis em Três Lagoas – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://imoveis3l.com.br/blog/tres-lagoas/balneario-tres-lagoas/",
+     "titulo": "Balneário Municipal de Três Lagoas – Imóveis 3L",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Tarifa regular 2025-26: hotel 2* R$ 170/2 (R$ 85; kayak R$ 134–210) + comida R$ 65 (proxy Campo Grande) + Balneário Municipal R$ 10.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem alta temporada de lazer definida; cidade industrial/corporativa com tarifas maiores em dias úteis de negócios.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 315,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Tres-Lagoas-Hoteis.28540.hotel.ksp",
+     "titulo": "Hotéis em Três Lagoas – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/tres-lagoas",
+     "titulo": "Hotéis em Três Lagoas – momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Tarifa regular 2025-26: hotel 3* R$ 240/2 (R$ 120; kayak R$ 195–290) + comida R$ 100 + passeio náutico/lazer R$ 95.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem alta temporada de lazer definida; cidade industrial/corporativa com tarifas maiores em dias úteis de negócios.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 810,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Tres-Lagoas-Hoteis.28540.hotel.ksp",
+     "titulo": "Hotéis em Três Lagoas – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pescaconnect.com/blog/pescaria-tucunare-tres-lagoas",
+     "titulo": "Pescaria de tucunaré em Três Lagoas – PescaConnect",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo 5*, 2025-26: hotel 4* (Taj Hotel) R$ 470/2 (R$ 235) + comida R$ 160 + pesca guiada R$ 415 (R$ 800–850/barco p/2).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Sem alta temporada de lazer definida; cidade industrial/corporativa com tarifas maiores em dias úteis de negócios.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  }
+ },
+ "notas": "Três Lagoas combina perfil industrial (celulose, demanda corporativa de segunda a quinta) com turismo náutico e pesca esportiva nos rios Paraná e Sucuriú. Por ser cidade predominantemente de negócios (fins de semana mais baratos no kayak/momondo) sem alta temporada de lazer fixa, temporada.meses_alta e custos de alta temporada ficaram null. Aeroporto Plínio Alarcon sem voos comerciais regulares desde mar/2025, com leilão de concessão previsto para dez/2026. Entrada do Balneário Municipal tem tarifa base de R$ 5 (com períodos de isenção por decreto) e quiosque a R$ 40 (até 6 pessoas). Alimentação sem base Numbeo local: proxy Campo Grande. Fonte bloqueada (midiamax.com.br) apareceu em busca e foi descartada. Nenhuma instrução embutida encontrada."
+}

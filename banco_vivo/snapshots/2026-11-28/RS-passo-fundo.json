@@ -1,0 +1,794 @@
+{
+  "id": "RS-passo-fundo",
+  "nome": "Passo Fundo",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4314100",
+  "municipios_ibge": [
+    "4314100"
+  ],
+  "coordenadas": {
+    "lat": -28.26278,
+    "lon": -52.40694
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 214815,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4314100.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4314100 na categorização vigente (classes nominais adotadas em 2025); região turística: Cultura e Tradição.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        154.2,
+        127.2,
+        135.1,
+        133.4,
+        222.6,
+        164.5,
+        131.0,
+        99.5,
+        159.3,
+        216.6,
+        173.4,
+        144.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-28.26278&longitude=-52.40694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -28.26278, -52.40694 (célula com elevação 687.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.7,
+        21.8,
+        20.8,
+        18.6,
+        15.0,
+        13.3,
+        13.2,
+        14.6,
+        16.8,
+        18.2,
+        19.9,
+        21.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-28.26278&longitude=-52.40694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -28.26278, -52.40694 (célula com elevação 687.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 8.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lauro Kurtz (SBPF, Passo Fundo-Rio Grande do Sul), 961 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -28.26278, -52.40694.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 17.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 36 homicídios registrados (SIM) / 206215 hab. (IBGE) = 17.46 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 19.61,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 121 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        173.7,
+        146.9,
+        137.3,
+        140.2,
+        153.5,
+        158.1,
+        163.0,
+        130.8,
+        165.5,
+        239.4,
+        160.1,
+        162.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83914 PASSO FUNDO-RS (alt. 684.05 m), a 3.8 km das coordenadas do destino. Anual 1931 mm; Open-Meteo 2015–2024 = 1862 mm (-4%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 13,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4314100. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 87,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4314100. Dados OSM de 2026-05-31. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município interiorano do Planalto Médio gaúcho, sem litoral nem praias fluviais turísticas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo de planalto (Planalto Médio) sem atrativos de serra; a Serra Gaúcha turística fica em outros municípios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Natureza secundária: Parque da Gare com lago natural e Parque Ecológico Tochetto com trilhas urbanas e riachos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "tipo.cidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Principal polo urbano do norte gaúcho: Capital Nacional da Literatura, museus (MHR, MAVRS), Parque da Gare, Praça do Teixeirinha e eventos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local a regional: Parque da Gare revitalizado, estação ferroviária tombada e praças arborizadas; sem paisagem de destaque nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gauchazh.clicrbs.com.br/passo-fundo/seguranca/noticia/2024/01/indice-de-homicidios-mais-que-dobrou-em-erechim-em-2023-clqznq2vn004c016k40t671rc.html",
+          "titulo": "Segurança na região norte – GZH Passo Fundo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ausência de alertas específicos para turistas em guias; polo regional com ocorrências urbanas comuns, pedindo cuidados padrão à noite.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/passo-fundo",
+          "titulo": "Hotéis em Passo Fundo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.maitapalacehotel.com.br/",
+          "titulo": "Maitá Palace Hotel – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Boa oferta urbana e executiva (ibis, Prix, San Silvestre, Maitá Palace, Villa Vergueiro), mas sem resorts ou hotéis 5 estrelas internacionais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://aeroportopassofundo.com.br/",
+          "titulo": "Aeroporto de Passo Fundo – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.onacional.com.br/cidade,2/2026/06/16/passo-fundo-conta-com-21-voos-re,132719",
+          "titulo": "Passo Fundo conta com 21 voos regulares – O Nacional (jun/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto Lauro Kurtz a 8 km com voos regulares de LATAM, Azul e GOL (GRU/VCP), além das rodovias BR-386 e BR-285.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Apenas trilhas ecológicas leves no Parque Ecológico Tochetto e caminhadas no Parque da Gare; sem roteiros estruturados de trekking.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikipedia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem mar nem águas cristalinas; nenhuma menção a mergulho ou flutuação no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: sem passeios de barco no município; lagos navegáveis (Passo Real) ficam em outros municípios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: sem operadoras locais de rapel, rafting ou tirolesa; polos de aventura ficam fora (Serra Gaúcha).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade universitária com vida noturna ativa de quinta a sábado: pubs, cervejarias artesanais, bares com música ao vivo e casas noturnas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://aeroportopassofundo.com.br/",
+          "titulo": "Aeroporto de Passo Fundo – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fácil acesso aéreo, boa rede hoteleira executiva e centro caminhável com museus; perfil mais voltado a negócios que a lazer solo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Gastronomia variada (churrascarias, cafés coloniais, Gare Gastronômica) e parques urbanos; funciona para parada curta, sem ser destino romântico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque da Gare, Parque Tochetto e Museu Zoobotânico Augusto Ruschi atendem bem famílias; oferta turística de lazer é moderada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares universitários, cervejarias artesanais e grandes eventos (Rodeio Internacional em fevereiro e Festival de Folclore em agosto).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/passo-fundo-rs/",
+          "titulo": "Passo Fundo RS – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Passo_Fundo",
+          "titulo": "Passo Fundo – Wikipedia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de perfil corporativo e universitário; fontes citam apenas clima ameno (outono/primavera) e eventos pontuais (Rodeio em fev, Folclore em ago), sem alta temporada de lazer definida.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel econômico R$ 220/2 (R$ 110; ibis/City) + alimentação R$ 70 (Numbeo PF: PF R$ 30–35) + parques/museus gratuitos e transporte R$ 20; 2026. Sem o passeio (issue #67): 200 − 20 = 180.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (200). Valor anterior 240 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (180).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 310,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3–4* R$ 360/2 (R$ 180; Prix/San Silvestre) + alimentação R$ 130 (Numbeo PF: jantar p/ 2 R$ 150–170) + teatro/cultural R$ 40; 2026. Sem o passeio (issue #67): 350 − 40 = 310.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 310,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (350). Valor anterior 410 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (310).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 445,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maitapalacehotel.com.br/",
+          "titulo": "Maitá Palace Hotel – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/passo-fundo",
+          "titulo": "Hotéis em Passo Fundo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local (sem 5*): suíte superior R$ 520/2 (R$ 260; Maitá Palace/Villa Vergueiro) + alimentação R$ 185 + teatro/cultural R$ 60; 2026. Sem o passeio (issue #67): 505 − 60 = 445.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-12"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 445,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maitapalacehotel.com.br/",
+          "titulo": "Maitá Palace Hotel – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/passo-fundo",
+          "titulo": "Hotéis em Passo Fundo – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (505). Valor anterior 585 (pesquisa_web, sessão lote-12). Sem o passeio (issue #67): alta = baixa (445).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passo-Fundo-Hoteis.29904.hotel.ksp",
+          "titulo": "Hotéis em Passo Fundo – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Passo-Fundo-Brasil",
+          "titulo": "Custo de vida em Passo Fundo – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/fundada-em-1857-a-capital-nacional-da-literatura-a-290-km-de-porto-alegre-conquista-com-ferrovia-historica-e-culinaria-do-pampa/",
+          "titulo": "Capital Nacional da Literatura – Correio Braziliense",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Teatro/cultural de R$ 40 sem atrativo nomeado; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q525647 (P625)."
+}

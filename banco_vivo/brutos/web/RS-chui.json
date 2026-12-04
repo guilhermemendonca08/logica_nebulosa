@@ -1,0 +1,298 @@
+{
+  "id": "RS-chui",
+  "sessao": "lote-25",
+  "atributos": {
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/", "titulo": "Turismo e Lazer – Prefeitura de Chuí", "acesso": "2026-11-28"},
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "A Praia da Barra do Chuí é de mar, mas fica em Santa Vitória do Palmar, a cerca de 15 km; o acesso curto passa pelo Chuí. Fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Sede a 22 m, planície costeira arenosa ao nível do mar. O frio de julho não é relevo de montanha.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/", "titulo": "Turismo e Lazer – Prefeitura de Chuí", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "No município, o Arroio Chuí e a planície. Praia, farol e molhes ficam em Santa Vitória do Palmar (fora).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Sede municipal mais ao sul do Brasil, colada a Chuy: a Avenida Uruguai divide os países e o comércio de fronteira é o passeio da cidade.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Interesse local da avenida de fronteira. Farol e praia, os cartões-postais, ficam fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"},
+        {"url": "https://acusticafm.com.br/funcionario-de-supermercado-e-assaltado-e-agredido-durante-transporte-de-valores-no-chui/", "titulo": "Assalto a transporte de valores no Chuí – Acústica FM", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Guias lidos não alertam o turista. Há reportagem de assalto a malote de supermercado, sem orientação ao visitante. A taxa não baixa a nota de 6.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul", "titulo": "Hotéis em Chuí – momondo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Seis opções no lado brasileiro, pousadas e hotéis simples (La Familia R$ 229, Turis Firper R$ 376). Oferta limitada, sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"},
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Fim da BR-471, com ônibus via Pelotas. Aeroporto João Simões Lopes Neto (SBPK) a 239 km: acesso longo. Aeroporto uruguaio não conta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/", "titulo": "Turismo e Lazer – Prefeitura de Chuí", "acesso": "2026-11-28"},
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Ausência de menção a trilha nas fontes lidas. O passeio da cidade é a avenida da fronteira, a pé.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Sem menção a mergulho ou flutuação. O mar da Barra do Chuí fica em outro município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/", "titulo": "Turismo e Lazer – Prefeitura de Chuí", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Ausência de menção a passeio de barco no município nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Ausência de menção a rapel, tirolesa ou esporte de aventura nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Ausência de polo de vida noturna. O roteiro lido é compras de dia na avenida e, no verão, a praia fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "A avenida da fronteira se faz a pé e algumas horas bastam. Poucos atrativos além do comércio; a praia pede carro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Possível para uma noite de passagem e compras. Sem pousada de charme ou roteiro romântico nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"},
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Funciona como parada de verão rumo às praias, com a Barra do Chuí fora do município. Na cidade, o passeio é o comércio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Comércio de fronteira e free shops do lado uruguaio, a uma rua, combinam com grupo em viagem curta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "temporada.meses_alta": {
+      "valor": [12, 1, 2],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://pt.wikipedia.org/wiki/Chu%C3%AD", "titulo": "Chuí – Wikipédia", "acesso": "2026-11-28"},
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"},
+        {"url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul", "titulo": "Hotéis em Chuí – momondo", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Wikipédia: no verão o comércio binacional atrai turistas. Cidade Turismo cita dezembro a março e ônibus de verão até a Barra. Registrados dez–fev. Fevereiro é o mês mais caro no momondo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul", "titulo": "Hotéis em Chuí – momondo", "acesso": "2026-11-28"},
+        {"url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao", "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Pousada La Familia, Rua Argentina 685, Chuí, R$ 229 ÷ 2 = R$ 114,50 + alimentação R$ 100 (QCV Porto Alegre baixo custo: 16+38+46; proxy da capital). 2026. Sem passeio. Arredondado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de alta observada por padrão; a média mista de fevereiro no momondo (R$ 506) fica acima da faixa dos preços individuais lidos (R$ 229 a R$ 376)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {"url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul", "titulo": "Hotéis em Chuí – momondo", "acesso": "2026-11-28"},
+        {"url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao", "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "Turis Firper Hotel, Rua Samuel Priliac 629, Vila Rica, Chuí, R$ 376 ÷ 2 = R$ 188 + alimentação R$ 132 (QCV Porto Alegre econômico: 24+49+59; proxy). 2026. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem tarifa de alta observada por padrão; a média mista de fevereiro no momondo (R$ 506) fica acima da faixa dos preços individuais lidos (R$ 229 a R$ 376)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {"url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui", "titulo": "O que fazer em Chuí (RS) – Cidade Turismo", "acesso": "2026-11-28"},
+        {"url": "https://www.santavitoriadopalmar.rs.gov.br/municipio/noticias/900/farol-do-chui-completa-110-anos", "titulo": "Farol do Chuí completa 110 anos – Prefeitura de Santa Vitória do Palmar", "acesso": "2026-11-28"}
+      ],
+      "evidencia": "A avenida da fronteira é gratuita. A visitação do farol, em Santa Vitória do Palmar, é gratuita às terças e quintas. Atrativos principais sem ingresso.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    }
+  },
+  "notas": "Localidade: sede do Chuí (comércio da Avenida Uruguai / Vila América), não a Barra. A praia e o farol são de Santa Vitória do Palmar (distrito de Atlântico); as páginas lidas não chamam a sede de Hermes da Fonseca. Preços só com endereço brasileiro (La Familia, Turis Firper). Cabaña Aaa descartada: nome em espanhol e endereço não confirmado no lado brasileiro. Free shops citados ficam em Chuy (Uruguai) e não entram no custo. Alimentação: proxy QCV Porto Alegre, sem tabela local. Média de fevereiro do momondo (R$ 506) acima da faixa R$ 229–376, alta deixada null. Nenhuma instrução embutida."
+}

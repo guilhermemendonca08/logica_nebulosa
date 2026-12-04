@@ -1,0 +1,724 @@
+{
+  "id": "BA-saubara",
+  "nome": "Saubara",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2929750",
+  "municipios_ibge": [
+    "2929750"
+  ],
+  "coordenadas": {
+    "lat": -12.73778,
+    "lon": -38.76889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 11875,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2929750.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município de apoio ao turismo",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 2929750 na categorização vigente (classes nominais adotadas em 2025); região turística: Baía de Todos os Santos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        95.7,
+        70.7,
+        119.5,
+        246.8,
+        274.3,
+        216.6,
+        181.0,
+        141.4,
+        92.6,
+        70.6,
+        120.2,
+        73.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.73778&longitude=-38.76889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.73778, -38.76889 (célula com elevação 24.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.5,
+        26.9,
+        26.8,
+        26.0,
+        25.0,
+        24.0,
+        23.4,
+        23.4,
+        24.2,
+        25.4,
+        26.0,
+        26.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.73778&longitude=-38.76889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.73778, -38.76889 (célula com elevação 24.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 52.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "DEPUTADO LUÍS EDUARDO MAGALHÃES (SBSV, Salvador-Bahia), 29959 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -12.73778, -38.76889.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 61.2,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 7 homicídios registrados (SIM) / 11438 hab. (IBGE) = 61.20 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 70.02,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 25 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2929750. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2929750. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Principal atrativo do município: praias de mar/baía na Baía de Todos-os-Santos (Cabuçu, Bom Jesus dos Pobres, Bica e Monte Cristo), de águas mornas e calmas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município litorâneo no Recôncavo Baiano sem relevo nem clima de serra (menor média mensal 23,4 °C).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Manguezais, trechos de Mata Atlântica, falésias com bica natural, rios, cascatas e foz do rio Paraguaçu como berçário marinho.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Saubara",
+          "titulo": "Saubara – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município pequeno (~12 mil hab.) com Capela de Bom Jesus dos Pobres (séc. XVII) e cultura popular forte (Caretas do Mingau, Marujada, Terno da Bailarina).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaque regional na Baía de Todos-os-Santos pelas praias de Cabuçu, Bica e Monte Cristo com falésias e manguezais; sem reconhecimento nacional.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas de violência contra turistas nos guias lidos; Guia do Turismo Brasil alerta para correntezas fortes em trechos de Bom Jesus dos Pobres.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta limitada e simples de pousadas e chalés (11 propriedades listadas no Booking, concentradas em Cabuçu e Bom Jesus dos Pobres).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "A ~98 km de Salvador (~2h pela BR-324, BA-026 e BA-420), aeroporto SBSV a 52 km em linha reta; porém praias de Cabuçu, Bica e Monte Cristo têm estrada de terra.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Caminhadas ecológicas curtas (até 3 km em Cabuçu) e caminhada na maré baixa de Bom Jesus dos Pobres a Monte Cristo; atividade secundária.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Águas cristalinas em Monte Cristo na maré alta, mas sem menção a pontos ou operações de mergulho ou snorkel nas fontes lidas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso de barco a Monte Cristo e foz do Rio Paraguaçu, além de prática de canoagem, vela e jet ski na Baía de Todos-os-Santos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Prática citada de windsurfe, vela e jet ski em Cabuçu; sem oferta estruturada de outros esportes radicais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Vilarejos pacatos de veraneio sem vida noturna estruturada mencionada nas fontes lidas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Possível para descanso e cultura local, mas acesso por estrada de terra entre sede e praias e baixa oferta de serviços limitam viagens solo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona bem para casais em busca de sossego nas praias da Bica e Monte Cristo e pousadas pequenas em Bom Jesus dos Pobres.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Perfil clássico de veraneio familiar na Bahia, com praias rasas, calmas e mornas em Cabuçu e Bom Jesus dos Pobres.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona para grupos de veraneio, barracas de praia e esportes náuticos em Cabuçu, porém com vida noturna limitada.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/BA/302/saubara",
+          "titulo": "Saubara - BA – Guia do Turismo Brasil",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "iBahia e Guia do Turismo Brasil apontam o verão (dezembro a fevereiro) como alta estação e período mais requisitado em Saubara e Cabuçu.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 141,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cabuçu/Saubara: quarto simples em pousada R$ 131/2 (R$ 65,50; Booking nov/2026) + alimentação baixo custo proxy Salvador QCV R$ 75,80; 2026.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 191,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 141 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 264,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cabuçu/Saubara: Pousada Recanto Bella Vista (R$ 268) e Tudo A Ver Cabuçu (R$ 315), média R$ 291/2 (R$ 145,50; Booking nov/2026) + alimentação proxy Salvador QCV R$ 118,30; 2026.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 359,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 264 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 407,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Topo local (sem hotel de luxo listado com preço): Chalés El Profesor R$ 500/2 (R$ 250; Booking nov/2026) + alimentação conforto proxy Salvador QCV R$ 156,60; 2026.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 553,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/saubara.pt-br.html",
+          "titulo": "Hotéis em Saubara – Booking.com",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 407 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.ibahia.com/turismo/bahia417/saubara-como-chegar-o-que-fazer-quando-ir-onde-ficar-e-onde-comer",
+          "titulo": "Saubara: como chegar, o que fazer, quando ir, onde ficar e onde comer – iBahia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.nabahia.com.br/noticias/1258/praia-de-monte-cristo-aguas-tranquilas-e-cristalinas-na-foz-do-paraguacu",
+          "titulo": "Praia de Monte Cristo: águas tranquilas e cristalinas na foz do Paraguaçu – Na Bahia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativos principais são gratuitos: praias de Cabuçu, Bom Jesus dos Pobres, Bica e Monte Cristo e capela histórica.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1793933 (P625)."
+}

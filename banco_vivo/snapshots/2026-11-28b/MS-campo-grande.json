@@ -1,0 +1,794 @@
+{
+  "id": "MS-campo-grande",
+  "nome": "Campo Grande",
+  "uf": "MS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5002704",
+  "municipios_ibge": [
+    "5002704"
+  ],
+  "coordenadas": {
+    "lat": -20.44278,
+    "lon": -54.64583
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 970843,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5002704.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 5002704 na categorização vigente (classes nominais adotadas em 2025); região turística: Campo Grande dos Ipês.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        181.5,
+        164.2,
+        121.4,
+        74.1,
+        72.0,
+        43.3,
+        12.7,
+        46.0,
+        70.8,
+        103.2,
+        121.8,
+        176.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.44278&longitude=-54.64583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.44278, -54.64583 (célula com elevação 591.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.3,
+        25.0,
+        25.0,
+        24.1,
+        21.7,
+        20.7,
+        21.3,
+        23.1,
+        25.9,
+        26.1,
+        25.7,
+        25.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.44278&longitude=-54.64583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.44278, -54.64583 (célula com elevação 591.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 3.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto Internacional de Campo Grande - Ueze Elias Zahran (SBCG, Campo Grande-Mato Grosso do Sul), 5047 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.44278, -54.64583.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.93,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 170 homicídios registrados (SIM) / 898100 hab. (IBGE) = 18.93 por 100 mil. A taxa publicada no Ipeadata (2087.68) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 17.09,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 465 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 32,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5002704. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 105,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5002704. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital no planalto de MS, sem litoral nem praias citadas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Relevo de planalto; guias não citam serra como atrativo da cidade.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/o-que-fazer-em-campo-grande-ms/",
+          "titulo": "O que fazer em Campo Grande MS: pontos turísticos e dicas - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fauna urbana marcante (araras, tucanos, capivaras no Lago do Amor), Parque das Nações Indígenas e cachoeiras do Inferninho; Pantanal e Bonito ficam em outros municípios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bioparquepantanal.ms.gov.br/?p=2242",
+          "titulo": "Bioparque Pantanal - site oficial (Governo de MS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pontos-turisticos-de-campo-grande/",
+          "titulo": "8 principais pontos turísticos de Campo Grande no MS - Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital com Bioparque Pantanal (apresentado como maior aquário de água doce do mundo), museus, Mercadão, Feira Central e gastronomia sul-mato-grossense.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/o-que-fazer-em-campo-grande-ms/",
+          "titulo": "O que fazer em Campo Grande MS: pontos turísticos e dicas - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade arborizada, ipês floridos em ago–set e grande parque urbano; interesse entre local e regional, sem paisagem de destaque nacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não trazem alertas de crime para turistas; principal risco citado é a umidade do ar abaixo de 30% na seca (mai–set). Fonte fraca.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.campograndenews.com.br/cidades/capital/as-vesperas-da-cop15-rede-hoteleira-da-capital-tem-apenas-40-de-ocupacao",
+          "titulo": "Às vésperas da COP15, rede hoteleira da capital tem apenas 40% de ocupação - Campo Grande News (20/03/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "71 hotéis (ABIH-MS, mar/2026): hostels, redes (Novotel, Slaviero) e 5 estrelas (Deville Prime); poucas opções de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto internacional (CGR) a ~7 km do centro, com LATAM, Gol e Azul; mas longe dos grandes centros por estrada (SP a 13–15 h de ônibus).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/o-que-fazer-em-campo-grande-ms/",
+          "titulo": "O que fazer em Campo Grande MS: pontos turísticos e dicas - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só caminhadas em parques urbanos (circuito de ~5 km no Parque das Nações) e cachoeiras do Inferninho; trilhas de destaque ficam em Bonito.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem mergulho ou flutuação no município; a flutuação em rios é em Bonito (~300 km), outro município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias da cidade não citam passeios de barco; passeios fluviais são no Pantanal, fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só ciclovias, pista de skate e trilhas de moto no Parque do Prosa; rapel, tirolesa e afins ficam em Bonito.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/o-que-fazer-em-campo-grande-ms/",
+          "titulo": "O que fazer em Campo Grande MS: pontos turísticos e dicas - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Feira Central à noite (sobá), saraus, serestas, bares de cerveja artesanal, música ao vivo; vida noturna sertaneja e eletrônica 'em crescimento'.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels baratos e agenda cultural semanal gratuita; serve mais como escala para Bonito e Pantanal do que como destino solo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pôr do sol no Parque das Nações e gastronomia; guias não posicionam a cidade como destino romântico.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bioparquepantanal.ms.gov.br/?p=2242",
+          "titulo": "Bioparque Pantanal - site oficial (Governo de MS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://viva.com.br/estilo-de-vida/maior-aquario-de-agua-doce-do-mundo-fica-no-brasil-e-a-entrada-e-gratuita.html",
+          "titulo": "Maior aquário de água doce do mundo fica no Brasil e a entrada é gratuita - Viva",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/o-que-fazer-em-campo-grande-ms/",
+          "titulo": "O que fazer em Campo Grande MS: pontos turísticos e dicas - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bioparque Pantanal gratuito (com agendamento), parques com capivaras e Cidade do Natal em dezembro funcionam bem para crianças.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campo_Grande",
+          "titulo": "Campo Grande - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Feira Central, bares e música ao vivo; destino de grupo costuma ser Bonito/Pantanal, com Campo Grande como base de passagem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://acritica.net/economia/ocupacao-dos-hoteis-de-campo-grande-sobe-e-chega-a-59-em-setembro/",
+          "titulo": "Ocupação dos hotéis de Campo Grande sobe e chega a 59% em setembro - A Crítica (23/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.campograndenews.com.br/cidades/capital/as-vesperas-da-cop15-rede-hoteleira-da-capital-tem-apenas-40-de-ocupacao",
+          "titulo": "Às vésperas da COP15, rede hoteleira da capital tem apenas 40% de ocupação - Campo Grande News (20/03/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://acritica.net/economia/eventos-elevam-ocupacao-hoteleira-e-fortalecem-turismo-em-campo-grande/",
+          "titulo": "Eventos elevam ocupação hoteleira e fortalecem turismo em Campo Grande - A Crítica (18/04/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "momondo: maio é o mês mais caro (R$ 330, +16%); seca de mai–set é a melhor época (porta do Pantanal); julho de férias. Ocupação anual ~50%, puxada por eventos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 120,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campo-Grande-Brazil",
+          "titulo": "Cost of Living in Campo Grande - Numbeo (atualizado 02/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro: quarto econômico R$ 100/2 (R$ 50; momondo R$ 103) + comida R$ 70 (QCV café R$ 11–23, almoço R$ 18–48) + Museu Dom Bosco R$ 10 (Bioparque grátis). Sem o passeio (issue #67): 130 − 10 = 120.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 135,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro em maio/julho (+~16%): quarto econômico R$ 120/2 (R$ 60) + comida R$ 75 + passeio R$ 10. Sem o passeio (issue #67): 145 − 10 = 135.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campo-Grande-Brazil",
+          "titulo": "Cost of Living in Campo Grande - Numbeo (atualizado 02/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025, Centro/Av. Afonso Pena: hotel 3* R$ 280/noite (Indaiá Park R$ 280, Mohave R$ 300) /2 (R$ 140) + comida R$ 120 + museu e app R$ 40. Sem o passeio (issue #67): 300 − 40 = 260.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 295,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro/Afonso Pena em maio/julho: hotel 3* R$ 330/noite /2 (R$ 165) + comida R$ 130 + passeio R$ 40. Sem o passeio (issue #67): 335 − 40 = 295.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 520,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campo-Grande-Brazil",
+          "titulo": "Cost of Living in Campo Grande - Numbeo (atualizado 02/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026, Afonso Pena/Parque dos Poderes: 5* R$ 600/noite (Deville Prime R$ 446; momondo 5* R$ 695) /2 (R$ 300) + comida R$ 220 + transporte privado/passeio R$ 100. Sem o passeio (issue #67): 620 − 100 = 520.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 590,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026, Afonso Pena em maio/julho: 5* R$ 700/noite /2 (R$ 350) + comida R$ 240 + passeio R$ 100. Sem o passeio (issue #67): 690 − 100 = 590.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa obrigatória de visitação em Campo Grande encontrada (Bioparque é gratuito). A taxa de Bonito (R$ 15/dia) é de outro município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/campo-grande",
+          "titulo": "Campo Grande - Quanto Custa Viajar (cotações 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-grande",
+          "titulo": "Hotéis em Campo Grande (MS) - momondo (preços médios por categoria e mês)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campo-Grande-Brazil",
+          "titulo": "Cost of Living in Campo Grande - Numbeo (atualizado 02/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Museu e transporte por app de ~R$ 40, sem atrativo nomeado; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q168929 (P625)."
+}

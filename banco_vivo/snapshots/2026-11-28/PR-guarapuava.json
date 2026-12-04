@@ -1,0 +1,700 @@
+{
+  "id": "PR-guarapuava",
+  "nome": "Guarapuava",
+  "uf": "PR",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4109401",
+  "municipios_ibge": [
+    "4109401"
+  ],
+  "coordenadas": {
+    "lat": -25.395,
+    "lon": -51.45778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 190542,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4109401.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4109401 na categorização vigente (classes nominais adotadas em 2025); região turística: Terra dos Pinheirais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        217.6,
+        145.3,
+        149.3,
+        99.0,
+        131.9,
+        128.6,
+        90.3,
+        117.1,
+        132.9,
+        219.8,
+        140.4,
+        182.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25.395&longitude=-51.45778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -25.395, -51.45778 (célula com elevação 1118.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        20.0,
+        19.6,
+        19.0,
+        17.0,
+        14.3,
+        13.1,
+        12.9,
+        14.1,
+        16.9,
+        17.6,
+        18.3,
+        19.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25.395&longitude=-51.45778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -25.395, -51.45778 (célula com elevação 1118.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 100.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "José Cleto (SSUV, União Da Vitória-Paraná), 77 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -25.395, -51.45778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 20.32,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 37 homicídios registrados (SIM) / 182093 hab. (IBGE) = 20.32 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 13.49,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 74 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município de planalto no interior (centro a ~1.030–1.130 m); litoral mais próximo fica a ~250 km, em Curitiba/litoral.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Com-mais-conforto-e-seguranca-Salto-Sao-Francisco-voltara-receber-turistas",
+          "titulo": "Salto São Francisco voltará a receber turistas – AEN-PR (28/03/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Planalto de altitude com geadas; o Salto São Francisco (Serra da Esperança) fica na divisa com Prudentópolis e Turvo, não na sede.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://buser.com.br/destinos/pontos-turisticos/pr/guarapuava/parque-natural-municipal-das-araucarias",
+          "titulo": "Parque Natural Municipal das Araucárias – Buser",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Com-mais-conforto-e-seguranca-Salto-Sao-Francisco-voltara-receber-turistas",
+          "titulo": "Salto São Francisco voltará a receber turistas – AEN-PR (28/03/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque das Araucárias (~3.800 araucárias) e Salto Curucacas no município; Salto São Francisco (196 m) na divisa; trilha dele interditada desde 2022.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Catedral, Museu Visconde de Guarapuava, Entre Rios (imigração alemã), Schoenstatt e festas locais; vocação maior para eventos de negócios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/noticias/a-cidade-do-parana-que-abriga-uma-cachoeira-de-196-metros-de-altura-cercada-por-canions-e-florestas-preservadas-e-surpreende-pelas-paisagens-que-parecem-cenarios-de-filmes/",
+          "titulo": "Cachoeira de 196 metros no Paraná – Catraca Livre",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Salto São Francisco (maior queda do Sul, 196 m) tem destaque regional-nacional, mas é divisa; parques urbanos e araucárias são de alcance regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Homicidios-atingem-menor-patamar-na-serie-historica-do-Parana-no-1o-trimestre-de-2025",
+          "titulo": "Homicídios no menor patamar da série – AEN-PR (1º tri 2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Parana-reduz-em-29-numero-de-homicidios-dolosos-nos-primeiros-nove-meses-de-2025",
+          "titulo": "Paraná reduz em 29% homicídios dolosos – AEN-PR",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas achado; fonte estadual cita queda de homicídios e de roubos na região (7ª AISP). Nota por ausência de alertas; taxa 2022 é de 20,3/100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Redes e hotéis de 3 e 4 estrelas (ibis, Slim, Santoni, Dom Baroni; R$ 250–420), mais lofts/kitnets; nenhum hotel de luxo identificado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-277 e BR-373 cruzam a cidade (Curitiba a 252 km); voos comerciais da Azul encerraram em set/2025, restando só aviação privada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://buser.com.br/destinos/pontos-turisticos/pr/guarapuava/parque-natural-municipal-das-araucarias",
+          "titulo": "Parque Natural Municipal das Araucárias – Buser",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Com-mais-conforto-e-seguranca-Salto-Sao-Francisco-voltara-receber-turistas",
+          "titulo": "Salto São Francisco voltará a receber turistas – AEN-PR (28/03/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas no Parque das Araucárias, inclusive caminhada noturna de lua cheia; trilha do Salto São Francisco (~1 km, divisa) exige condutores credenciados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita flutuação, snorkel ou mergulho; nota por ausência de menção (planalto, sem praia).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeio de barco; há apenas lagos urbanos (Lagoa das Lágrimas, Parque do Lago). Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.parana.pr.gov.br/Audio/Com-mais-conforto-e-seguranca-Salto-Sao-Francisco-voltara-receber-turistas",
+          "titulo": "Salto São Francisco voltará a receber turistas – AEN-PR (28/03/2023)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma operadora de esporte radical encontrada; só caminhada guiada ao Salto São Francisco. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.noturna": {
+      "valor": null,
+      "motivo": "Nenhuma fonte consultada descreve vida noturna de Guarapuava; só festas pontuais (Festa da Cevada e do Malte).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de serviços e negócios com museus e praças; atrativos naturais fortes ficam distantes da sede e sem transporte turístico citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem oferta de pousadas de charme ou hotéis de alto padrão nas fontes; atrações românticas limitadas a parques e Entre Rios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://buser.com.br/destinos/pontos-turisticos/pr/guarapuava/parque-natural-municipal-das-araucarias",
+          "titulo": "Parque Natural Municipal das Araucárias – Buser",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque das Araucárias com museu entomológico, Parque do Lago e praças; infraestrutura turística infantil não detalhada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa da Cevada e do Malte e polo cervejeiro/maltearia; sem informação sobre bares ou balada turística.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapuava",
+          "titulo": "Guarapuava – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://catracalivre.com.br/noticias/a-cidade-do-parana-que-abriga-uma-cachoeira-de-196-metros-de-altura-cercada-por-canions-e-florestas-preservadas-e-surpreende-pelas-paisagens-que-parecem-cenarios-de-filmes/",
+          "titulo": "Cachoeira de 196 metros no Paraná – Catraca Livre",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade de negócios sem temporada de lazer definida; momondo aponta outubro como mês mais caro (apoio apenas, possivelmente eventos).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 161,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Vale do Jordão R$ 142/2 (R$ 71) + comida R$ 90 (QCV Curitiba, perfil econômico, proxy) + passeio gratuito (não somado); 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 161,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (161). Valor anterior 185 (pesquisa_web, sessão lote-10).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 258,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "ibis Guarapuava R$ 266/2 (R$ 133) + comida R$ 125 (QCV Curitiba, perfil intermediário, proxy) + passeio não somado; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 258,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (258). Valor anterior 276 (pesquisa_web, sessão lote-10).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 332,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: média 4 estrelas R$ 297/2 (R$ 149) + comida R$ 183 (QCV Curitiba, conforto, proxy) + passeio não somado; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 332,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (332). Valor anterior 393 (pesquisa_web, sessão lote-10).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4109401. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 32,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4109401. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapuava",
+          "titulo": "Hotéis em Guarapuava – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio gratuito, não somado à diária (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q326354 (P625)."
+}

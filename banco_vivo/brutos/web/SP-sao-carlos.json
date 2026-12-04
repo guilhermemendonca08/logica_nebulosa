@@ -1,0 +1,446 @@
+{
+ "id": "SP-sao-carlos",
+ "sessao": "lote-16",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage lista a Represa do Broa (lago com Iate Clube, acesso pela Estrada do Broa); não confirmei se está no município, outras fontes a colocam em Itirapina.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Serra de Santana e Serrinha do Aracy (cuestas basálticas, APA Corumbataí) entre São Carlos e Rio Claro; paisagem, não atrativo turístico organizado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Ecológico de ~80 ha com zoológico e trilhas, Horto Florestal, Bosque Santa Marta e cuestas da APA Corumbataí; áreas verdes urbanas, sem destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade universitária (2 campi da USP, UFSCar), Teatro Municipal, museus, observatórios, centro histórico e Festa do Clima desde 1961; sem patrimônio de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local: parques urbanos, centro histórico e cuestas da região; nenhuma fonte descreve paisagem de destaque no município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage: centro, Praça XV e USP considerados bastante seguros, com cuidado nos bairros periféricos; taxa de homicídios do script (19,2) impede nota maior.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-carlos",
+     "titulo": "Hotéis em São Carlos – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo: 21 hotéis, de R$ 71 a R$ 264 (Nacional Inn, topo); Wikivoyage lista Quality Hotel Anacã e hotéis simples; sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A 231 km de São Paulo por rodovias (SP-310, SP-318); Wikivoyage: aeroporto local sem voos regulares, comerciais mais próximos em Ribeirão (~100 km) e Campinas (~150 km); script aponta SDSC a 15,8 km.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só trilhas curtas urbanas: Horto (350–400 m), Bosque Santa Marta (1,5 km), Pista da Saúde da UFSCar; Serra do Itaqueri fica fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita mergulho ou flutuação no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage cita Iate Clube na Represa do Broa; localização em relação ao município não confirmada e sem passeios de barco descritos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma atividade radical citada nas fontes lidas; rapel e voo livre da Serra do Itaqueri estão em municípios vizinhos (resumo de busca).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage: casas noturnas e bares na Praça XV e avenidas marginais, animados pela população de mais de 29 mil estudantes de pós e graduação.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade segura no centro (Wikivoyage), com museus, observatórios gratuitos e teatros; poucos atrativos turísticos tradicionais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Teatro, cafés no centro histórico e observatórios; sem pousadas de charme ou atrativos românticos citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Ecológico com zoológico gratuito, observatório e planetário da USP, museus; estrutura simples.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/São_Carlos",
+     "titulo": "São Carlos – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Carlos_(São_Paulo)",
+     "titulo": "São Carlos (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vida noturna universitária, festivais (Matsuri, Rock na Estação) e bares; sem aventura no município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade universitária e de negócios: o mês mais caro no momondo é abril (R$ 526, mês da Festa do Clima/eventos), apenas apoio; nenhuma fonte lida fixa temporada de lazer.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 118,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-carlos",
+     "titulo": "Hotéis em São Carlos – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://wise.com/br/cost-of-living/brazil/sao-carlos",
+     "titulo": "Custo de vida em São Carlos 2026 – Wise",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "2026: Spot São Carlos R$ 118/2 = R$ 59 (momondo) + comida R$ 59 (café R$ 10 + 2 refeições econômicas R$ 24,50; Wise São Carlos) + passeio R$ 0 (Parque Ecológico e observatório gratuitos).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 265,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-carlos",
+     "titulo": "Hotéis em São Carlos – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://wise.com/br/cost-of-living/brazil/sao-carlos",
+     "titulo": "Custo de vida em São Carlos 2026 – Wise",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=2475614",
+     "titulo": "O que fazer em São Carlos – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "2026: Nacional Inn R$ 264/2 = R$ 132 (momondo) + comida R$ 133 (café R$ 10 + almoço R$ 24,50 + jantar intermediário R$ 98; Wise) + passeio R$ 0 (parques gratuitos).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  }
+ },
+ "notas": "Município de 267 mil hab.; localidade representada: sede. Serra do Itaqueri (Itirapina, Analândia, São Pedro) e Brotas ficam FORA. Represa do Broa: Wikivoyage a lista com Iate Clube e Estrada do Broa, mas um resumo de busca (não aberto) a põe em Itirapina; tratada como incerta (praia 2, barco 3). Títulos oficiais: a Wikipédia lida não cita 'estância turística'; apenas apelidos 'Capital da Tecnologia', 'Cidade do Clima', 'Atenas Paulista' e inclusão na Região Turística Histórias e Vales (Mapa do Turismo, 2017); nada disso entra como título oficial. Aeroporto: script dá SDSC a 15,8 km com partidas regulares, Wikivoyage diz sem voos regulares (conflito; acesso 6). Temporada null (abril mais caro no momondo é só apoio). Custos: momondo (21 hotéis; hotéis nomeados, médias por estrelas descartadas) e Wise 2026 para comida; datas dos preços não declaradas, tratadas como baixa. Segurança: taxa de homicídios 19,2 do script; busca sem notícias específicas de São Carlos. Nenhuma instrução embutida encontrada."
+}

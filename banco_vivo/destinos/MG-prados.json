@@ -1,0 +1,747 @@
+{
+  "id": "MG-prados",
+  "nome": "Prados",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3152709",
+  "municipios_ibge": [
+    "3152709"
+  ],
+  "coordenadas": {
+    "lat": -21.05778,
+    "lon": -44.08
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 9409,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3152709.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3152709 na categorização vigente (classes nominais adotadas em 2025); região turística: Trilha dos Inconfidentes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        225.5,
+        179.6,
+        120.9,
+        44.0,
+        32.8,
+        14.4,
+        5.0,
+        22.3,
+        43.3,
+        118.1,
+        204.5,
+        216.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.05778&longitude=-44.08&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.05778, -44.08 (célula com elevação 1005.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        21.6,
+        21.3,
+        21.0,
+        19.4,
+        17.3,
+        16.2,
+        16.0,
+        17.1,
+        19.8,
+        20.6,
+        20.1,
+        20.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.05778&longitude=-44.08&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.05778, -44.08 (célula com elevação 1005.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 106.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Presidente Itamar Franco (SBZM, Goianá-Minas Gerais), 819 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -21.05778, -44.08.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 9048 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 0 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3152709. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3152709. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município no interior de Minas Gerais (Campo das Vertentes, 979 m de altitude); sem praias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.serra": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede a 979 m aos pés da Serra de São José, maciço de quartzito de mais de 10 km compartilhado com Tiradentes e São João del-Rei.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Encostas da Serra de São José em transição de Mata Atlântica, cerrado e campos rupestres, com mirantes e Estrada Parque.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede tricentenária (1704) com Igreja Matriz de N. Sra. da Conceição, além de Bichinho (Igreja de N. Sra. da Penha, ateliês de móveis/artesanato e Casa Torta).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destaque regional no Campo das Vertentes: arquitetura colonial de Prados e Bichinho emoldurada pela Serra de São José, vizinha a Tiradentes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem alertas de segurança a turistas encontrados em guias ou reportagens lidas; nota atribuída por ausência de alertas (teto 7).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pouso-do-Bichinho-1-Prados.7136810.ksp",
+          "titulo": "Pouso do Bichinho 1 e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Templo-do-Sol-Acomodacoes-Prados.4979651.ksp",
+          "titulo": "Templo do Sol Acomodações (Bichinho, Prados) – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas e casas de temporada bem avaliadas em Bichinho e na sede (R$ 230 a R$ 661/noite no KAYAK), sem hotéis de luxo 5 estrelas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Acesso rodoviário fácil pelo Campo das Vertentes (Bichinho a ~9 km da sede e vizinho a Tiradentes); aeroporto comercial mais próximo fica a ~107 km (SBZM).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Travessia da Serra de São José saindo de Prados (Estrada Parque, Mirante do Cruzeiro, campos rupestres) até Tiradentes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município serrano sem pontos de mergulho ou flutuação citados nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Prados",
+          "titulo": "Prados – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem lagos, represas turísticas ou passeios de barco citados nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma oferta estruturada de esportes radicais (rapel, tirolesa, parapente) citada nas fontes lidas; nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede e povoado de Bichinho tranquilos à noite; movimento noturno turístico concentra-se na vizinha Tiradentes (fora do município).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Funciona bem para visitar ateliês em Bichinho, centro histórico e trilhas na Serra de São José; pouca vida noturna própria.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Templo-do-Sol-Acomodacoes-Prados.4979651.ksp",
+          "titulo": "Templo do Sol Acomodações (Bichinho, Prados) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas charmosas e chalés com vista da serra em Bichinho, artesanato, arquitetura colonial e proximidade de Tiradentes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vitoriano_Veloso",
+          "titulo": "Vitoriano Veloso – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Casa Torta em Bichinho (centro cultural interativo para famílias, visita guiada de 60 min), ateliês de artesanato e ambiente interiorano tranquilo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.chicotrekking.com.br/2016/06/serra-de-sao-jose-de-prados-tiradentes.html",
+          "titulo": "Serra de São José: de Prados a Tiradentes – Chico Trekking",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bom para grupos em trilhas na Serra de São José, compras de artesanato e Casa Torta; pouca agitação noturna local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Site oficial da Casa Torta confirma operação ampliada para todos os dias em julho (férias de inverno), ante quarta a domingo no resto do ano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pouso-do-Bichinho-1-Prados.7136810.ksp",
+          "titulo": "Pouso do Bichinho 1 e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bichinho/Prados: hospedagem econômica R$ 230/2 (R$ 115; Casa Recanto Sossego R$ 230, Pouso do Bichinho 2 R$ 264 no KAYAK) + comida R$ 85 (proxy QCV Tiradentes baixo custo almoço+jantar) + Casa Torta R$ 60; 2026. Sem o passeio (issue #67): 260 − 60 = 200.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 272,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pouso-do-Bichinho-1-Prados.7136810.ksp",
+          "titulo": "Pouso do Bichinho 1 e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 200 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 325,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Baoba-Prados.552831.ksp",
+          "titulo": "Pousada Baobá e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bichinho/Prados: pousada intermediária R$ 380/2 (R$ 190; KAYAK Chalés Jatobá R$ 314, Alto do Paraíso R$ 387, Baobá R$ 420) + comida R$ 135 (proxy QCV Tiradentes econômico almoço+jantar) + Casa Torta R$ 60; 2026. Sem o passeio (issue #67): 385 − 60 = 325.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 441,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Baoba-Prados.552831.ksp",
+          "titulo": "Pousada Baobá e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 325 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 325,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Baoba-Prados.552831.ksp",
+          "titulo": "Pousada Baobá e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (325).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 441,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Baoba-Prados.552831.ksp",
+          "titulo": "Pousada Baobá e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (441).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Pousada-Baoba-Prados.552831.ksp",
+          "titulo": "Pousada Baobá e pousadas em Prados – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/tiradentes/alimentacao",
+          "titulo": "Alimentação em Tiradentes – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.casatorta.com/",
+          "titulo": "Casa Torta Bichinho – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Visita à Casa Torta, R$ 60 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1779977 (P625)."
+}

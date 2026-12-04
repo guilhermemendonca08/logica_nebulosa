@@ -1,0 +1,734 @@
+{
+  "id": "MG-bocaina-de-minas",
+  "nome": "Bocaina de Minas",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3107208",
+  "municipios_ibge": [
+    "3107208"
+  ],
+  "coordenadas": {
+    "lat": -22.16778,
+    "lon": -44.395
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 5551,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3107208.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 3107208 na categorização vigente (classes nominais adotadas em 2025); região turística: Terras Altas da Mantiqueira.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        284.8,
+        264.2,
+        251.5,
+        111.3,
+        67.5,
+        41.3,
+        32.4,
+        64.7,
+        92.4,
+        198.6,
+        332.1,
+        311.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.16778&longitude=-44.395&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.16778, -44.395 (célula com elevação 1195.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        20.1,
+        19.7,
+        19.2,
+        17.5,
+        15.6,
+        14.7,
+        14.1,
+        14.8,
+        17.5,
+        18.2,
+        18.0,
+        19.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.16778&longitude=-44.395&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.16778, -44.395 (célula com elevação 1195.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 128.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Major Brigadeiro Trompowsky (SBVG, Varginha-Minas Gerais), 137 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.16778, -44.395.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 56.1,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 5348 hab. (IBGE) = 56.10 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 19.32,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 3 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bocaina_de_Minas",
+          "titulo": "Bocaina de Minas – Wikipédia",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.viscondedemaua.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Município serrano na Serra da Mantiqueira, sem litoral; banhos ocorrem apenas em cachoeiras e poços de rios de montanha.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.serra": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bocaina_de_Minas",
+          "titulo": "Bocaina de Minas – Wikipédia",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://visiteviscondedemaua.com.br/roteiros/",
+          "titulo": "Roteiros em Visconde de Mauá – visiteviscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://vamosfugir.net.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Vamos Fugir",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Polo de Maringá-MG, Maromba e Mirantão na Serra da Mantiqueira, com relevo acidentado, frio intenso com geadas e turismo de montanha central.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://emalgumlugardomundo.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Em Algum Lugar do Mundo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Cachoeiras abundantes (Escorrega, Poção da Maromba, Santa Clara, Vale do Alcantilado, Prata em Mirantão) e vales preservados no entorno de parques serranos.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://visiteviscondedemaua.com.br/roteiros/",
+          "titulo": "Roteiros em Visconde de Mauá – visiteviscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bocaina_de_Minas",
+          "titulo": "Bocaina de Minas – Wikipédia",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sede municipal muito pequena e vilas rústicas; vida urbana resume-se à Alameda Gastronômica Tia Sofia (Maringá-MG) e pequenas lojas de artesanato.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/",
+          "titulo": "Portal Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://emalgumlugardomundo.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Em Algum Lugar do Mundo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Destaque nacional em ecoturismo de montanha: vales de Santa Clara, Alcantilado e Mirantão e cachoeiras cristalinas da Serra da Mantiqueira (região de Mauá).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/noticia/seguranca/",
+          "titulo": "Segurança em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem relatos de violência urbana contra turistas; alertas focam em estradas de serra com neblina, trombas d'água e golpes de reserva. Limitada a 7.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pousadastop.com.br/local/viscondedemaua",
+          "titulo": "Pousadas em Visconde de Mauá – Pousadas Top",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ampla oferta em Maringá-MG, Maromba e vales de Bocaina: de pousadas rústicas a chalés românticos com hidromassagem e opções de luxo (Mauá Brasil).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bocainademinas.mg.gov.br/como-chegar/",
+          "titulo": "Como chegar – Prefeitura de Bocaina de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.viscondedemaua.com.br/noticia/seguranca/",
+          "titulo": "Segurança e estradas em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Subida de serra sinuosa a partir da Via Dutra (Resende-RJ) ou vicinais de terra até Mirantão/vales; aeroporto mais próximo a 128,5 km; carro essencial.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://emalgumlugardomundo.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Em Algum Lugar do Mundo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trilhas no Vale do Alcantilado, Vale da Santa Clara e Mirantão, além de acesso à trilha da Pedra Selada (divisa com Resende/Itatiaia).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Destino de montanha sem mar nem roteiros de mergulho ou flutuação estruturada; apenas banhos de cachoeira.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Rios encachoeirados de serra sem passeios de barco; nenhuma oferta encontrada nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://visiteviscondedemaua.com.br/roteiros/",
+          "titulo": "Roteiros em Visconde de Mauá – visiteviscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque Corredeiras com boia-cross, tirolesa, arvorismo e rapel; passeios de quadriciclo e 4x4, mountain bike rural e saltos no Poção da Maromba.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://visiteviscondedemaua.com.br/roteiros/",
+          "titulo": "Roteiros em Visconde de Mauá – visiteviscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.viscondedemaua.com.br/",
+          "titulo": "Portal Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Noite sossegada voltada a jantares, bistrôs e fondues na Alameda Tia Sofia (Maringá-MG) e bares intimistas na Maromba; sem baladas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/",
+          "titulo": "Portal Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Possível para descanso e trilhas, mas exige carro próprio para deslocamento entre vilas/cachoeiras e tem hospedagem muito focada em casais.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.casal": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://vamosfugir.net.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Vamos Fugir",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Um dos principais destinos românticos de serra do país: chalés com lareira e ofurô em Maringá-MG e vales, fondue, vinho e clima frio.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viscondedemaua.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – viscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://emalgumlugardomundo.com.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Em Algum Lugar do Mundo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Cachoeiras acessíveis (Escorrega, Alcantilado), trutários, Museu Duas Rodas, cavalgadas e hotéis-fazenda funcionam bem para famílias.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://visiteviscondedemaua.com.br/roteiros/",
+          "titulo": "Roteiros em Visconde de Mauá – visiteviscondedemaua.com.br",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trilhas, cachoeiras, parque de aventura e bares da Maromba atendem grupos, mas a vida noturna é discreta e o foco é romântico.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://vamosfugir.net.br/o-que-fazer-em-visconde-de-maua/",
+          "titulo": "O que fazer em Visconde de Mauá – Vamos Fugir",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Inverno (junho a agosto) é o auge no polo Maringá-MG/Visconde de Mauá pelo frio e gastronomia; há pico secundário em janeiro e feriados.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maringá-MG/Maromba (2025-26): pousada simples R$ 180/2 (R$ 90) + comida R$ 100 (PF/caseira) + entrada cachoeira particular R$ 30. Sem o passeio (issue #67): 220 − 30 = 190.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maringá-MG/Maromba inverno (2025-26): pousada simples R$ 360/2 (R$ 180; faixa R$ 250–500) + comida R$ 120 + entrada cachoeira R$ 30. Sem o passeio (issue #67): 330 − 30 = 300.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 390,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maringá-MG/Maromba (2025-26): chalé intermediário R$ 480/2 (R$ 240) + comida R$ 150 (truta/bistrô) + parque de aventura R$ 80. Sem o passeio (issue #67): 470 − 80 = 390.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 580,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pousadastop.com.br/local/viscondedemaua",
+          "titulo": "Pousadas em Visconde de Mauá – Pousadas Top",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maringá-MG/Maromba inverno (2025-26): chalé lareira/hidro R$ 800/2 (R$ 400; faixa R$ 600–1.100) + comida R$ 180 + passeio aventura R$ 100. Sem o passeio (issue #67): 680 − 100 = 580.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 690,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pousadastop.com.br/local/viscondedemaua",
+          "titulo": "Pousadas em Visconde de Mauá – Pousadas Top",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maringá-MG/vales (2025-26): pousada alto padrão R$ 940/2 (R$ 470) + comida R$ 220 (fondue/vinho) + cavalgada/4x4 R$ 180. Sem o passeio (issue #67): 870 − 180 = 690.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1000,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pousadastop.com.br/local/viscondedemaua",
+          "titulo": "Pousadas em Visconde de Mauá – Pousadas Top",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maringá-MG/vales inverno (2025-26): pousada de luxo R$ 1.500/2 (R$ 750; faixa R$ 1.200–2.000+) + comida R$ 250 + passeio privativo R$ 220. Sem o passeio (issue #67): 1220 − 220 = 1000.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3107208. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3107208. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 80,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-visconde-de-maua/",
+          "titulo": "Pousadas em Visconde de Mauá – Quero Viajar Mais",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://prefiroviajar.com.br/brasil/visconde-de-maua-guia-completo-atracoes-restaurante-hoteis-compras",
+          "titulo": "Visconde de Mauá: guia completo – Prefiro Viajar",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque de aventura, R$ 80 por pessoa (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1756950 (P625)."
+}

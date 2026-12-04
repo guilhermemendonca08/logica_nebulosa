@@ -1,0 +1,485 @@
+{
+ "id": "SC-itapoa",
+ "sessao": "lote-13",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Itapoá",
+     "titulo": "Itapoá – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "32 km de praias e mais de 60 balneários; água 2–4 °C mais quente que em Florianópolis, boa para banho de novembro a abril; é o atrativo principal.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Itapoá",
+     "titulo": "Itapoá – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte lida cita serra ou relevo elevado como atrativo; litoral com baía.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Reserva Volta Velha (1.000 ha, trilhas), manguezais com caiaque e Baía da Babitonga; Cachoeira da Vila da Glória fica em São Francisco do Sul.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Itapoá",
+     "titulo": "Itapoá – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sambaquis e cidade de balneários de veraneio em crescimento; Itapema do Norte é polo comercial; sem patrimônio histórico urbano citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praias de mar calmo e água morna, baía e reserva de mata; guias descrevem sem destaque nacional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias lidos não trazem alertas; busca não achou notícia local; taxa oficial do banco é alta (19,51 por 100 mil), que sozinha não baixa a nota de 6.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/itapoa",
+     "titulo": "Hotéis em Itapoá – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo: casas, apartamentos e pousadas de R$ 159 a R$ 388 (Boulevard, Mar Azul, Vila Águamar) e casas até R$ 1.093; poucos hotéis formais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Curitiba a 130 km (BR-101 até Garuva e SC-416) e Joinville a 80 km por estrada; ferry de São Francisco do Sul; carro necessário para os 32 km de orla.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia cita só a Reserva Volta Velha (trilhas na Mata Atlântica) e o farol; sem roteiros detalhados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.mergulho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias citam caiaque nos manguezais e stand up paddle, sem snorkel ou mergulho; água morna favorece banho.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.barco": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Passeios de barco na Baía da Babitonga (ilhas, manguezais, golfinhos) e ferry; preço e operadora locais não encontrados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Surfe em Barra do Saí e em parte da praia principal e stand up paddle; kitesurf, rapel e parapente não citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "atividade.noturna": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "UAI descreve Itapema do Norte como polo comercial e de vida noturna; shows de verão só em resumo de busca.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Destino de veraneio em família, com carro necessário e poucos atrativos urbanos; hospedagens listadas são casas e apartamentos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia indica Barra do Saí (afastada e tranquila) e a pousada Vila Águamar (piscina, café elogiado) para casais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia indica a praia de Itapoá (quiosques, mar calmo) e casas para grupos; água morna de novembro a abril.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Casa Recanto Rústico recomendada a grupos; Itapema do Norte com comércio e vida noturna; festival de verão e frutos do mar.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.uai.com.br/?p=154124",
+     "titulo": "Itapoá (SC) – guia – UAI Serviços",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/itapoa",
+     "titulo": "Hotéis em Itapoá – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "UAI: verão (dezembro a fevereiro, 22–30 °C) é alta temporada; momondo: dezembro é o mês mais caro (R$ 605, +80%); QCV vê movimento de dezembro a março.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 178,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/itapoa",
+     "titulo": "Hotéis em Itapoá – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+     "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Canto das Ondas Apart Studios R$ 159 (~R$ 160)/2 (R$ 80) + comida baixo custo R$ 58 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 280,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/itapoa",
+     "titulo": "Hotéis em Itapoá – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+     "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada Boulevard R$ 294 / Mar Azul R$ 311 (~R$ 300)/2 (R$ 150) + comida 'econômico' R$ 90 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 370,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/itapoa",
+     "titulo": "Hotéis em Itapoá – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+     "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/?p=71806",
+     "titulo": "Guia de Itapoá – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Melhor pousada local, não é luxo: Vila Águamar R$ 388/2 (R$ 194; piscina) + comida 'conforto' R$ 136 + passeio R$ 40. Preços de hotéis listados em 27/11/2026; maio é o mês mais barato (momondo, R$ 232). Passeio: R$ 40 de proxy do passeio de barco da mesma baía em São Francisco do Sul (2017–2019; sem preço de Itapoá). Alimentação: proxy QCV Joinville (ano não informado).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta observada (issue #22)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 433,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/itapoa",
+     "titulo": "Hotéis em Itapoá – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/joinville/alimentacao",
+     "titulo": "Alimentação em Joinville – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Média momondo de dezembro (mês de alta) R$ 605/2 (R$ 303; média de todos os hotéis, usada como nível moderado) + comida R$ 90 + passeio R$ 40 (proxy); 2026, tarifa agregada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem tarifa de alta observada (issue #22)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-13"
+  }
+ },
+ "notas": "Representa as praias do município de Itapoá (orla de 32 km; Itapema do Norte como polo comercial; Barra do Saí e Pontal). Joinville e São Francisco do Sul ficam FORA; a Cachoeira da Vila da Glória (citada nos guias) fica em São Francisco do Sul e não conta. Alta: só o moderado tem preço observado no mês de alta (média momondo de dezembro, R$ 605, de todos os hotéis); econômico e luxo null pela regra provisória (issue #22). Média por estrelas do momondo (1 estrela R$ 196, 5 estrelas R$ 1.387) não é de mês de alta, só apoio. Passeio de barco sem preço local: proxy de São Francisco do Sul (R$ 40, 2017–2019), dito nas evidências. Aeroporto: banco 21,7 km em linha reta; por estrada Joinville 80 km (QCV). Numeração da rodovia diverge entre fontes (Wikipédia cita SC-415 e Estrada Cornelsen; QCV cita SC-416; UAI cita SC-415), mesmo trajeto via Garuva. Segurança só por ausência de alertas; busca não trouxe notícias específicas de Itapoá. Crescimento da população no verão só em títulos de busca do NSC (403), não usado. Nenhuma instrução embutida encontrada. Sem site oficial de turismo acessado."
+}

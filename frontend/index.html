@@ -1,0 +1,3088 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Recomendação Turística com Lógica Nebulosa</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-soft: #1e293b;
+      --blue: #0284c7;
+      --blue-soft: #e0f2fe;
+      --blue-border: #bae6fd;
+      --teal: #0d9488;
+      --teal-soft: #ccfbf1;
+      --amber: #d97706;
+      --amber-soft: #fef3c7;
+      --red: #dc2626;
+      --red-soft: #fee2e2;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --surface: #f1f5f9;
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --radius: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow: 0 4px 12px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-drawer: -12px 0 36px rgba(15, 23, 42, 0.16);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* =========================================================================
+       HEADER & GLOBAL NAVIGATION
+       ========================================================================= */
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 14px 28px;
+      /* 3 colunas: título | abas | ações. As laterais têm a mesma largura (1fr), então as abas
+         ficam no centro exato da barra, qualquer que seja a largura do título. */
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 16px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.2);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      background: #38bdf8;
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand small {
+      display: block;
+      color: #94a3b8;
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 4px;
+      border-radius: 10px;
+    }
+    .nav-btn {
+      background: transparent;
+      color: #cbd5e1;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .nav-btn:hover { color: #fff; background: rgba(255, 255, 255, 0.08); }
+    .nav-btn.active {
+      background: #38bdf8;
+      color: var(--navy);
+    }
+
+    @media (max-width: 760px) {
+      header { grid-template-columns: minmax(0, 1fr) auto; }
+      header .nav-tabs { grid-column: 1 / -1; grid-row: 2; justify-self: center; }
+    }
+
+    .header-actions {
+      justify-self: end;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 7px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.16); }
+
+    /* =========================================================================
+       CONTAINERS & CARDS
+       ========================================================================= */
+    main {
+      /* Ocupa a largura toda da janela (antes: máx. 1400 px, que sobrava dos lados em telas largas). */
+      width: 100%;
+      padding: 28px 28px 64px;
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-title {
+      margin: 0 0 6px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card-sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 18px;
+    }
+
+    /* =========================================================================
+       ABA 1: SIMULADOR (2 COLUMNS)
+       ========================================================================= */
+    /* Simulação em andamento (~1 s no servidor): resultados esmaecidos + aviso, para o clique não parecer ignorado. */
+    .area-resultados { transition: opacity 0.15s ease; }
+    .area-resultados.calculando { opacity: 0.45; }
+    .chaves-rodape {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .chaves-rodape b { color: var(--navy); }
+    .ranking-n { font-size: 12.5px; font-weight: 500; color: var(--muted); margin-right: 6px; }
+
+    .status-simulacao {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: #0369a1;
+      white-space: nowrap;
+    }
+    .status-simulacao.erro { background: var(--red-soft); color: var(--red); white-space: normal; }
+
+    .sim-layout {
+      display: grid;
+      /* minmax(0, ...): sem isso a coluna estica até a largura mínima da tabela e a página
+         passa da borda em telas estreitas (a tabela já rola dentro de .table-wrap). */
+      grid-template-columns: 340px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .sim-layout { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    .sidebar-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      padding: 7px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      text-align: center;
+    }
+    .chip-btn:hover {
+      background: #e2e8f0;
+      border-color: var(--border-strong);
+    }
+    .chip-btn.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .chip-persona {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-align: left;
+      padding: 5px 10px 5px 5px;
+    }
+    .chip-persona img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .persona-card {
+      display: none;
+      gap: 12px;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      margin-bottom: 12px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+    .persona-card.visivel { display: flex; }
+    .persona-card img { width: 56px; height: 56px; border-radius: 50%; flex-shrink: 0; }
+    .persona-card .persona-nome { font-weight: 700; color: var(--text); font-size: 13px; }
+    .persona-card .persona-meta { color: var(--muted); font-size: 11.5px; margin-bottom: 4px; }
+    .persona-card .persona-frase { font-style: italic; margin-bottom: 4px; }
+    /* Bio recolhida: com ela aberta, as Chaves do Modelo caíam abaixo da dobra. */
+    .persona-bio > summary {
+      cursor: pointer;
+      color: var(--blue);
+      font-weight: 600;
+      font-size: 12px;
+      list-style: none;
+      user-select: none;
+    }
+    .persona-bio > summary::-webkit-details-marker { display: none; }
+    .persona-bio > summary::after { content: " ▾"; }
+    .persona-bio[open] > summary { margin-bottom: 4px; }
+    .persona-bio[open] > summary::after { content: " ▴"; }
+
+    .profile-summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+    .profile-summary-main {
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.45;
+    }
+    .profile-summary-reqs {
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .btn-outline-toggle {
+      width: 100%;
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      color: var(--navy-soft);
+      border-radius: var(--radius-sm);
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-outline-toggle:hover {
+      background: var(--surface);
+    }
+    .btn-outline-toggle.open {
+      background: var(--blue-soft);
+      border-color: #7dd3fc;
+      color: #0369a1;
+    }
+
+    .prefs-collapsible {
+      display: none;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    .prefs-collapsible.open {
+      display: block;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+    .form-group:last-child {
+      margin-bottom: 0;
+    }
+    .form-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-secondary);
+    }
+    .check-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.12s;
+    }
+    .pill-label input { display: none; }
+    .pill-label:hover { border-color: var(--border-strong); }
+    .pill-label.checked {
+      background: var(--blue-soft);
+      border-color: #38bdf8;
+      color: #0369a1;
+      font-weight: 600;
+    }
+
+    .slider-row {
+      display: grid;
+      grid-template-columns: 88px 1fr 24px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--blue);
+      cursor: pointer;
+    }
+    .input-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+    }
+    input[type="number"], input[type="text"], select {
+      width: 100%;
+      padding: 7px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      background: #fff;
+      color: var(--text);
+      transition: border-color 0.15s;
+    }
+    input[type="number"]:focus, input[type="text"]:focus, select:focus {
+      outline: none;
+      border-color: var(--blue);
+    }
+
+    /* Compact Toggle Switches for the 6 Keys */
+    .keys-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .key-row-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .key-row-wrap.active {
+      background: #f8fbff;
+      border-color: #bae6fd;
+    }
+    .key-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 12px;
+      gap: 10px;
+    }
+    .key-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      flex: 1;
+      min-width: 0;
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 36px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .switch-slider {
+      position: absolute;
+      inset: 0;
+      background-color: #cbd5e1;
+      border-radius: 999px;
+      transition: 0.2s;
+    }
+    .switch-slider::before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #fff;
+      border-radius: 50%;
+      transition: 0.2s;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+    }
+    .switch input:checked + .switch-slider {
+      background-color: var(--blue);
+    }
+    .switch input:checked + .switch-slider::before {
+      transform: translateX(16px);
+    }
+    .key-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .help-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .help-btn:hover, .help-btn.open {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+    .key-detail-box {
+      display: none;
+      padding: 0 12px 10px 12px;
+      font-size: 12px;
+      color: var(--text-secondary);
+      border-top: 1px dashed var(--border);
+      margin-top: 2px;
+      padding-top: 8px;
+    }
+    .key-detail-box.open {
+      display: block;
+    }
+    .key-detail-formula {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      color: #0369a1;
+      background: var(--blue-soft);
+      padding: 3px 7px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+
+    /* =========================================================================
+       TOP-3 PODIUM CARDS
+       ========================================================================= */
+    .podium-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 820px) {
+      .podium-grid { grid-template-columns: 1fr; }
+    }
+    .podium-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .podium-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+      border-color: #7dd3fc;
+    }
+    .podium-card.rank-1 {
+      border-top: 3px solid var(--blue);
+      background: linear-gradient(180deg, #f8fcff 0%, #ffffff 45%);
+    }
+    .podium-card.rank-2 {
+      border-top: 3px solid var(--teal);
+    }
+    .podium-card.rank-3 {
+      border-top: 3px solid #64748b;
+    }
+    .podium-Card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .podium-rank {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .rank-1 .podium-rank { color: var(--blue); }
+    .rank-2 .podium-rank { color: var(--teal); }
+    .podium-dest {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .podium-uf {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .podium-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--surface);
+    }
+    .podium-cta {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--blue);
+    }
+
+    /* =========================================================================
+       TABLES & CLEAN VISUAL BARS
+       ========================================================================= */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: #fff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th {
+      position: sticky;
+      top: 0;
+      background: #f8fafc;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      z-index: 2;
+      white-space: nowrap;
+    }
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: middle;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tr.clickable-row { cursor: pointer; transition: background 0.12s; }
+    tr.clickable-row:hover { background: #f8fafc; }
+    tr.clickable-row.selected { background: #f0f9ff; }
+
+    .bar-inline {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .bar-track {
+      width: 76px;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .bar-track.sm { width: 52px; height: 6px; }
+    .bar-track.lg { width: 100%; height: 9px; }
+    .bar-fill-score {
+      height: 100%;
+      background: linear-gradient(90deg, #0284c7, #0d9488);
+      border-radius: 999px;
+    }
+    .bar-fill-conf {
+      height: 100%;
+      background: #64748b;
+      border-radius: 999px;
+    }
+    .bar-fill-conf.high { background: #0d9488; }
+    .bar-fill-conf.mid { background: #0284c7; }
+    .bar-fill-conf.low { background: #d97706; }
+
+    .status-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .status-dot::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #94a3b8;
+      flex-shrink: 0;
+    }
+    .status-dot.green::before { background: var(--teal); }
+    .status-dot.amber::before { background: var(--amber); }
+    .status-dot.blue::before { background: var(--blue); }
+    .status-dot.red::before { background: var(--red); }
+
+    .subtle-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .subtle-tag.blue { background: var(--blue-soft); color: #0369a1; }
+    .subtle-tag.green { background: var(--teal-soft); color: #0f766e; }
+    .subtle-tag.amber { background: var(--amber-soft); color: #b45309; }
+    .subtle-tag.red { background: var(--red-soft); color: #b91c1c; }
+
+    .delta-pos { font-weight: 600; font-size: 12.5px; white-space: nowrap; }
+    .delta-up { color: #0f766e; }
+    .delta-down { color: #dc2626; }
+    .delta-same { color: #94a3b8; }
+
+    .table-footer-action {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* =========================================================================
+       ABA 2: SUB-TABS & EXPERIMENT LAYOUT
+       ========================================================================= */
+    .subtabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .subtab-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .subtab-pill:hover {
+      border-color: var(--border-strong);
+      background: var(--surface);
+    }
+    .subtab-pill.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .exp-pane { display: none; }
+    .exp-pane.active { display: block; }
+
+    .conclusion-callout {
+      background: #f0f9ff;
+      border: 1px solid var(--blue-border);
+      border-left: 4px solid var(--blue);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+      color: var(--navy-soft);
+    }
+    .conclusion-callout strong {
+      color: var(--navy);
+    }
+
+    .exp-side-by-side {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .exp-side-by-side { grid-template-columns: 1fr; }
+    }
+
+    .overview-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .overview-kpi-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .overview-kpi-card:hover {
+      border-color: #7dd3fc;
+      transform: translateY(-1px);
+    }
+    .overview-kpi-val {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 6px 0 4px;
+    }
+
+    .fig-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .fig-card img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-sm);
+      cursor: zoom-in;
+      border: 1px solid var(--surface);
+      display: block;
+    }
+    .fig-caption {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 12px;
+      line-height: 1.45;
+    }
+
+    /* =========================================================================
+       ABA 3: EXPLORADOR DO BANCO VIVO
+       ========================================================================= */
+    /* Barra única do Banco Vivo: filtros à esquerda, números do banco à direita */
+    .banco-barra {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+    .banco-barra input[type="text"] { flex: 1 1 240px; max-width: 360px; }
+    .banco-barra select { width: auto; }
+    .banco-kpis { margin-left: auto; display: flex; flex-wrap: wrap; gap: 6px; }
+    .banco-kpi {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+    .banco-kpi b { color: var(--navy); }
+    .banco-kpi.destaque { background: var(--teal-soft); border-color: transparent; color: #0f766e; }
+    .banco-kpi.destaque b { color: #0f766e; }
+    .banco-vista { display: none; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); overflow: hidden; }
+    .banco-vista button { border: none; background: #fff; padding: 7px 14px; font-size: 12.5px; font-weight: 600; color: var(--text-secondary); cursor: pointer; }
+    .banco-vista button.ativo { background: var(--navy); color: #fff; }
+
+    /* Mapa + lista na altura da tela */
+    .banco-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.75fr) minmax(320px, 1fr);
+      height: clamp(480px, calc(100vh - 205px), 1000px);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .mapa-card { position: relative; min-width: 0; height: 100%; }
+    .mapa-card .map-container { height: 100%; border: none; border-radius: 0; }
+    .mapa-reset { position: absolute; top: 12px; right: 12px; z-index: 2; background: #fff; box-shadow: var(--shadow); }
+    .mapa-legenda {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      box-shadow: var(--shadow);
+    }
+    .mapa-legenda i {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 5px;
+      vertical-align: -1px;
+      box-sizing: border-box;
+    }
+
+    .banco-lista {
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      min-width: 0;
+      min-height: 0;
+      border-left: 1px solid var(--border);
+    }
+    .banco-lista-topo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--navy);
+    }
+    .banco-lista-topo select { width: auto; font-size: 12px; padding: 4px 8px; }
+    .banco-itens { overflow-y: auto; min-height: 0; }
+    .banco-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 3px 10px;
+      width: 100%;
+      padding: 9px 14px;
+      border: none;
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+    .banco-item:hover, .banco-item.hover { background: var(--surface); }
+    .banco-item:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+    .banco-item.sel { background: var(--blue-soft); box-shadow: inset 3px 0 0 var(--blue); }
+    .banco-item-nome { font-weight: 600; color: var(--navy); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .banco-item-nome span { font-weight: 400; color: var(--muted); }
+    .banco-item-meta { grid-column: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 12px; color: var(--muted); }
+    .banco-item-meta .status-dot { font-size: 12px; }
+    .banco-item-conf { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+    .banco-item .bar-track, .banco-item .bar-fill-conf { display: block; }
+    .selo { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; }
+    .selo.fora { background: #f1f5f9; color: var(--muted); }
+    .selo.estimado { background: var(--amber-soft); color: #92400e; }
+    .banco-vazio { padding: 28px 14px; text-align: center; color: var(--muted); }
+    .banco-so-visiveis {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    /* Telas estreitas: uma vista por vez, alternada pelo botão Mapa | Lista */
+    @media (max-width: 900px) {
+      .banco-vista { display: inline-flex; }
+      .banco-kpis { margin-left: 0; width: 100%; }
+      .banco-split { grid-template-columns: minmax(0, 1fr); height: 70vh; min-height: 420px; }
+      .banco-split[data-vista="mapa"] .banco-lista { display: none; }
+      .banco-split[data-vista="lista"] .mapa-card { display: none; }
+      .banco-lista { border-left: none; }
+    }
+
+    .map-container {
+      width: 100%;
+      height: 480px;
+      background: #e8f1f8;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      position: relative;
+      z-index: 1;
+      isolation: isolate;
+    }
+    .map-container .leaflet-container {
+      width: 100%;
+      height: 100%;
+      font-family: inherit;
+    }
+    .map-fallback {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* Collapsible Accordion / Details */
+    details.accordion-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-top: 22px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    details.accordion-card > summary {
+      list-style: none;
+      padding: 16px 22px;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+      transition: background 0.15s;
+    }
+    details.accordion-card > summary::-webkit-details-marker { display: none; }
+    details.accordion-card > summary:hover { background: #f8fafc; }
+    details.accordion-card > summary::after {
+      content: "▾";
+      font-size: 14px;
+      color: var(--muted);
+      transition: transform 0.2s;
+    }
+    details.accordion-card[open] > summary {
+      border-bottom: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    details.accordion-card[open] > summary::after {
+      transform: rotate(180deg);
+    }
+    .accordion-body {
+      padding: 20px 22px;
+    }
+
+    /* =========================================================================
+       SLIDE-OVER DRAWERS (RAIO-X & FICHA AUDITÁVEL)
+       ========================================================================= */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.42);
+      backdrop-filter: blur(2px);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(560px, 95vw);
+      background: var(--card);
+      z-index: 100;
+      /* Fechada: sem sombra (a sombra de -12px vazava na borda direita) e fora da ordem do Tab. */
+      box-shadow: none;
+      visibility: hidden;
+      transform: translateX(100%);
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+    .drawer.open {
+      transform: translateX(0);
+      box-shadow: var(--shadow-drawer);
+      visibility: visible;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .drawer-header {
+      padding: 20px 24px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      background: #fff;
+    }
+    .drawer-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .drawer-subtitle {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .drawer-close {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s;
+    }
+    .drawer-close:hover {
+      background: #e2e8f0;
+      color: var(--navy);
+    }
+
+    .drawer-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .drawer-footer {
+      padding: 14px 24px;
+      border-top: 1px solid var(--border);
+      background: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Raio-X Sections inside Drawer */
+    .xray-summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 520px) {
+      .xray-summary-grid { grid-template-columns: 1fr; }
+    }
+    .xray-stat-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 13px 14px;
+    }
+    .xray-stat-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .xray-stat-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 4px 0 2px;
+    }
+    .xray-stat-foot {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .xray-section-box {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      background: #fff;
+    }
+    .xray-section-title {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .subsys-row {
+      margin-bottom: 14px;
+    }
+    .subsys-row:last-child { margin-bottom: 0; }
+    .subsys-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    details.xray-math-details {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      overflow: hidden;
+    }
+    details.xray-math-details > summary {
+      list-style: none;
+      padding: 13px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-soft);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+    }
+    details.xray-math-details > summary::-webkit-details-marker { display: none; }
+    details.xray-math-details > summary::after {
+      content: "Expandir ▾";
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--blue);
+    }
+    details.xray-math-details[open] > summary {
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+    }
+    details.xray-math-details[open] > summary::after {
+      content: "Recolher ▴";
+    }
+    .xray-math-body {
+      padding: 16px;
+    }
+    .math-var-row {
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+    .math-var-row:first-child { padding-top: 0; }
+    .math-var-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .term-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .term-chip {
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #e2e8f0;
+      color: #475569;
+    }
+    .term-chip.active {
+      background: var(--blue);
+      color: #fff;
+      font-weight: 600;
+    }
+    /* Cor pela posição do termo (do pior para o melhor, ordem de modelo.py). */
+    .term-chip.active.ruim { background: var(--red-soft); color: #b91c1c; }
+    .term-chip.active.neutro { background: var(--amber-soft); color: #92400e; }
+    .term-chip.active.bom { background: var(--teal-soft); color: #0f766e; }
+
+    /* Ficha Auditável Tabs & Expandable Attributes */
+    .drawer-tabs {
+      display: flex;
+      gap: 4px;
+      padding: 10px 24px 0;
+      border-bottom: 1px solid var(--border);
+      background: #f8fafc;
+    }
+    .drawer-tab-btn {
+      flex: 1 1 0;
+      text-align: center;
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 9px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .drawer-tab-btn:hover { color: var(--navy); }
+    .drawer-tab-btn.active {
+      color: var(--blue);
+      border-bottom-color: var(--blue);
+    }
+
+    details.attr-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      background: #fff;
+      transition: border-color 0.15s;
+    }
+    details.attr-item:hover { border-color: var(--border-strong); }
+    details.attr-item > summary {
+      list-style: none;
+      padding: 11px 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }
+    details.attr-item > summary::-webkit-details-marker { display: none; }
+    .attr-name-wrap {
+      min-width: 0;
+      flex: 1;
+    }
+    .attr-label {
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--navy);
+      display: block;
+    }
+    .attr-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .attr-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .attr-val {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--navy);
+      text-align: right;
+    }
+    .attr-val.is-null {
+      color: var(--muted);
+      font-weight: 500;
+      font-style: italic;
+    }
+    .attr-chevron {
+      color: var(--muted);
+      font-size: 12px;
+      transition: transform 0.18s;
+    }
+    details.attr-item[open] .attr-chevron {
+      transform: rotate(180deg);
+    }
+    .attr-body {
+      padding: 12px 14px;
+      border-top: 1px solid var(--surface);
+      background: var(--bg);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    }
+    .month-mini-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .month-cell {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 4px 6px;
+      text-align: center;
+      font-size: 11px;
+    }
+    .month-cell span { display: block; color: var(--muted); font-size: 10px; }
+    .month-cell b { color: var(--navy); }
+
+    /* Lightbox modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.85);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      cursor: zoom-out;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-backdrop img {
+      max-width: 95vw;
+      max-height: 90vh;
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <div>
+        <h1> Recomendação Turística com Lógica Nebulosa</h1>
+      </div>
+    </div>
+
+    <nav class="nav-tabs">
+      <button class="nav-btn active" id="nav-btn-simulador" onclick="trocarAba('simulador', this)">1. Simulador Fuzzy</button>
+      <button class="nav-btn" id="nav-btn-banco" onclick="trocarAba('banco', this)">2. Banco Vivo</button>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn-ghost" id="btn-recarregar" onclick="recarregarDados(true)" title="Atualizar dados">↻ Recarregar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         ABA 1: SIMULADOR INTERATIVO EM TEMPO REAL (2 COLUNAS + DRAWER RAIO-X)
+         ===================================================================== -->
+    <section id="aba-simulador" class="tab-pane active">
+      <div class="sim-layout">
+        <!-- Coluna Esquerda Enxuta: Perfil + Chaves -->
+        <aside class="sidebar-stack">
+          <div class="card">
+            <h2 class="card-title">
+              <span>Perfil do Viajante</span>
+              <span class="subtle-tag blue" id="perfil-ativo-nome">—</span>
+            </h2>
+            <p class="card-sub" style="margin-bottom:12px;">Selecione uma das 8 personas fictícias ou ajuste as preferências.</p>
+
+            <div class="preset-grid" id="botoes-perfis"></div>
+            <div class="persona-card" id="cartao-persona"></div>
+
+            <!-- Resumo compacto do perfil ativo -->
+            <div class="profile-summary-box">
+              <div class="profile-summary-main" id="resumo-perfil-texto">—</div>
+              <div class="profile-summary-reqs" id="resumo-perfil-notas">—</div>
+            </div>
+
+            <button type="button" class="btn-outline-toggle" id="btn-toggle-prefs" onclick="alternarPainelPreferencias()">
+              <span>Editar preferências</span>
+              <span id="icone-toggle-prefs">▾</span>
+            </button>
+
+            <!-- Controles completos sob demanda -->
+            <div class="prefs-collapsible" id="painel-preferencias">
+              <div class="form-group">
+                <div class="form-label">
+                  <span>Tipos de destino (1 ou 2)</span>
+                </div>
+                <div class="check-pills" id="pills-tipos"></div>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Exigências mínimas (0 a 10)</span></div>
+                <div class="slider-row">
+                  <span>Beleza</span>
+                  <input type="range" id="sl-beleza" min="0" max="10" step="1" value="9" oninput="atualizarPerfilUI()" />
+                  <b id="val-beleza">9</b>
+                </div>
+                <div class="slider-row">
+                  <span>Segurança</span>
+                  <input type="range" id="sl-seguranca" min="0" max="10" step="1" value="7" oninput="atualizarPerfilUI()" />
+                  <b id="val-seguranca">7</b>
+                </div>
+                <div class="slider-row">
+                  <span>Acomodação</span>
+                  <input type="range" id="sl-acomodacao" min="0" max="10" step="1" value="6" oninput="atualizarPerfilUI()" />
+                  <b id="val-acomodacao">6</b>
+                </div>
+                <div class="slider-row">
+                  <span>Transporte</span>
+                  <input type="range" id="sl-transporte" min="0" max="10" step="1" value="5" oninput="atualizarPerfilUI()" />
+                  <b id="val-transporte">5</b>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label"><span>Atividades desejadas (0 a 5)</span></div>
+                <div class="check-pills" id="pills-atividades"></div>
+              </div>
+
+              <div class="form-group input-grid-3">
+                <div>
+                  <label class="form-label">Orçamento (R$)</label>
+                  <input type="number" id="in-orcamento" min="200" step="250" value="7000" onchange="atualizarPerfilUI()" />
+                </div>
+                <div>
+                  <label class="form-label">Dias</label>
+                  <input type="number" id="in-dias" min="1" max="30" value="5" onchange="atualizarPerfilUI()" />
+                </div>
+                <div>
+                  <label class="form-label">Pessoas</label>
+                  <input type="number" id="in-pessoas" min="1" max="15" value="2" onchange="atualizarPerfilUI()" />
+                </div>
+              </div>
+
+              <div class="form-group input-grid-3">
+                <div>
+                  <label class="form-label">Mês</label>
+                  <select id="sel-mes" onchange="atualizarPerfilUI()">
+                    <option value="1">Jan</option>
+                    <option value="2">Fev</option>
+                    <option value="3">Mar</option>
+                    <option value="4">Abr</option>
+                    <option value="5">Mai</option>
+                    <option value="6">Jun</option>
+                    <option value="7">Jul</option>
+                    <option value="8">Ago</option>
+                    <option value="9">Set</option>
+                    <option value="10">Out</option>
+                    <option value="11">Nov</option>
+                    <option value="12">Dez</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label">Estilo</label>
+                  <select id="sel-estilo" onchange="atualizarPerfilUI()">
+                    <option value="economico">Econômico</option>
+                    <option value="moderado" selected>Moderado</option>
+                    <option value="luxo">Luxo</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="form-label">Companhia</label>
+                  <select id="sel-passeio" onchange="atualizarPerfilUI()">
+                    <option value="sozinho">Sozinho</option>
+                    <option value="casal" selected>Casal</option>
+                    <option value="familia">Família</option>
+                    <option value="amigos">Amigos</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card enxuto das Chaves -->
+          <div class="card">
+            <h2 class="card-title">
+              <span id="titulo-chaves">Chaves do Modelo</span>
+              <span class="subtle-tag" id="contador-chaves-ativas">—</span>
+            </h2>
+            <p class="card-sub" style="margin-bottom:12px;">Clique em <b>?</b> para ver a formulação matemática de cada alteração.</p>
+
+            <div class="preset-grid" style="margin-bottom:10px;">
+              <button type="button" class="chip-btn active" id="btn-cfg-ajustado" onclick="definirTodasChaves(true)">Ajustado</button>
+              <button type="button" class="chip-btn" id="btn-cfg-artigo" onclick="definirTodasChaves(false)">Modelo Base</button>
+            </div>
+
+            <div class="keys-list" id="lista-chaves"></div>
+
+            <!-- Números do cálculo: dependem das chaves, por isso ficam aqui (antes: faixa no topo) -->
+            <div class="chaves-rodape">
+              <b id="kpi-sim-regras">— regras</b> · <span id="kpi-sim-arquitetura">—</span> · <span id="kpi-sim-tempo" title="Tempo de inferência no servidor">—</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Área Central: Pódio Top-3 + Tabela de Ranking -->
+        <div class="area-resultados" id="area-resultados">
+          <div class="podium-grid" id="podium-top3"></div>
+
+          <div class="card">
+            <div class="card-title" style="flex-wrap:wrap;">
+              <div>
+                <span>Ranking de Destinos Recomendados</span>
+                <span class="ranking-n" id="kpi-sim-destinos"></span>
+                <span class="subtle-tag blue" id="kpi-sim-tau-art"
+                      title="τ de Kendall: concordância de ordem entre este ranking e o do modelo base (1 = mesma ordem, 0 = sem relação).">τ —</span>
+                <div style="font-size:12.5px;font-weight:400;color:var(--muted);margin-top:2px;">
+                  Clique em qualquer destino para abrir o <b>Raio-X</b> com os detalhes do cálculo.
+                </div>
+              </div>
+              <div style="display:flex;gap:8px;align-items:center;">
+                <span class="status-simulacao" id="status-simulacao" role="status" aria-live="polite" hidden></span>
+                <input type="text" id="busca-ranking" placeholder="Filtrar destino ou UF..." style="width:220px;" oninput="renderizarTabelaRanking()" />
+              </div>
+            </div>
+
+            <div class="table-wrap" style="margin-top:14px;">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width:52px;">#</th>
+                    <th>Destino</th>
+                    <th>Score (0–20)</th>
+                    <th>Confiança</th>
+                    <th>Custo Viagem</th>
+                    <th>Chuva Mês</th>
+                    <th title="Variação de posição em relação ao modelo base">Δ Base</th>
+                  </tr>
+                </thead>
+                <tbody id="tbody-ranking"></tbody>
+              </table>
+            </div>
+
+            <div class="table-footer-action" id="rodape-tabela-ranking"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABA 2: EXPLORADOR DO BANCO VIVO (MAPA + TABELA + FICHA EM DRAWER)
+         ===================================================================== -->
+    <section id="aba-banco" class="tab-pane">
+      <!-- Uma barra só: busca, filtros e os números do banco valem para o mapa e para a lista -->
+      <div class="card banco-barra">
+        <input type="text" id="busca-banco" placeholder="Buscar destino ou UF..." oninput="aplicarFiltrosBanco(true)" aria-label="Buscar destino ou UF" />
+        <select id="filtro-status-banco" onchange="aplicarFiltrosBanco()" aria-label="Filtrar por status da coleta">
+          <option value="">Todos os status</option>
+          <option value="completo">Completo</option>
+          <option value="parcial">Parcial</option>
+        </select>
+        <select id="filtro-modelo-banco" onchange="aplicarFiltrosBanco()" aria-label="Filtrar por situação no modelo">
+          <option value="">Todas as situações</option>
+          <option value="valido">Válidos no modelo</option>
+          <option value="incompleto">Com dados estimados</option>
+          <option value="excluido">Fora do modelo</option>
+        </select>
+        <div class="banco-vista" role="group" aria-label="Alternar entre mapa e lista">
+          <button type="button" class="ativo" data-vista="mapa" onclick="trocarVistaBanco('mapa')">Mapa</button>
+          <button type="button" data-vista="lista" onclick="trocarVistaBanco('lista')">Lista</button>
+        </div>
+        <div class="banco-kpis" id="banco-kpis"></div>
+      </div>
+
+      <!-- Mapa e lista lado a lado, na altura da tela: só a lista rola -->
+      <div class="banco-split" id="banco-split" data-vista="mapa">
+        <div class="mapa-card">
+          <div class="map-container" id="mapa-brasil"></div>
+          <button type="button" class="chip-btn mapa-reset" onclick="resetarZoomMapa()" title="Voltar à visão completa do Brasil">Resetar zoom</button>
+          <div class="mapa-legenda" aria-label="Legenda do mapa">
+            <span><i style="background:#0d9488;"></i>Completo</span>
+            <span><i style="background:#d97706;"></i>Parcial</span>
+            <span><i style="background:#fff;border:2px solid #64748b;"></i>Fora do modelo</span>
+          </div>
+        </div>
+
+        <aside class="banco-lista" aria-label="Lista de destinos">
+          <div class="banco-lista-topo">
+            <b id="titulo-tabela-banco">Destinos</b>
+            <select id="ordem-banco" onchange="renderizarTabelaBanco()" aria-label="Ordenar a lista">
+              <option value="uf">UF e nome</option>
+              <option value="nome">Nome</option>
+              <option value="conf-desc">Maior confiança</option>
+              <option value="conf-asc">Menor confiança</option>
+            </select>
+          </div>
+          <div class="banco-itens" id="lista-banco"></div>
+          <label class="banco-so-visiveis">
+            <input type="checkbox" id="so-visiveis-banco" onchange="renderizarTabelaBanco()" />
+            Só o que está visível no mapa
+          </label>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       BACKDROP COMPARTILHADO DAS GAVETAS (DRAWERS)
+       ======================================================================= -->
+  <div class="drawer-backdrop" id="drawer-backdrop" onclick="fecharDrawers()"></div>
+
+  <!-- =======================================================================
+       DRAWER 1: RAIO-X DA INFERÊNCIA FUZZY (SOB DEMANDA)
+       ======================================================================= -->
+  <aside class="drawer" id="drawer-raiox" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="subtle-tag blue" id="xray-pos-badge">#1 no Ranking</span>
+        <h2 class="drawer-title" id="xray-titulo-destino" style="margin-top:6px;">—</h2>
+        <div class="drawer-subtitle" id="xray-subtitulo-destino">Detalhes da recomendação</div>
+      </div>
+      <button type="button" class="drawer-close" onclick="fecharDrawers()" title="Fechar (Esc)">✕</button>
+    </div>
+
+    <div class="drawer-body" id="xray-conteudo"></div>
+
+    <div class="drawer-footer">
+      <div style="display:flex;gap:6px;">
+        <button type="button" class="chip-btn" id="btn-xray-ant" onclick="navegarRaioX(-1)">◀ Anterior</button>
+        <button type="button" class="chip-btn" id="btn-xray-prox" onclick="navegarRaioX(1)">Próximo ▶</button>
+      </div>
+      <button type="button" class="chip-btn active" id="btn-xray-abrir-ficha">Ver Ficha Completa →</button>
+    </div>
+  </aside>
+
+  <!-- =======================================================================
+       DRAWER 2: FICHA AUDITÁVEL DO DESTINO (COM ABAS CATEGORIZADAS)
+       ======================================================================= -->
+  <aside class="drawer" id="drawer-ficha" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="subtle-tag" id="ficha-id-badge">—</span>
+        <h2 class="drawer-title" id="ficha-titulo-destino" style="margin-top:6px;">—</h2>
+        <div class="drawer-subtitle" id="ficha-subtitulo-destino">—</div>
+      </div>
+      <button type="button" class="drawer-close" onclick="fecharDrawers()" title="Fechar (Esc)">✕</button>
+    </div>
+
+    <div class="drawer-tabs" id="ficha-abas">
+      <button type="button" class="drawer-tab-btn active" data-ficha-tab="geral" title="Visão geral e alertas" onclick="trocarAbaFicha('geral', this)">Geral</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="notas" title="Notas turísticas" onclick="trocarAbaFicha('notas', this)">Notas</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="custos" title="Custos e temporada" onclick="trocarAbaFicha('custos', this)">Custos</button>
+      <button type="button" class="drawer-tab-btn" data-ficha-tab="clima" title="Clima e infraestrutura medida" onclick="trocarAbaFicha('clima', this)">Clima e infra</button>
+    </div>
+
+    <div class="drawer-body" id="ficha-destino-conteudo"></div>
+
+    <div class="drawer-footer">
+      <button type="button" class="chip-btn" id="btn-ficha-expandir-todos" onclick="alternarTodosAtributosFicha()">Expandir evidências</button>
+      <button type="button" class="chip-btn active" id="btn-ficha-simular" style="display:none;">Ver Raio-X no Simulador →</button>
+    </div>
+  </aside>
+
+  <script>
+    const TIPOS_DISPONIVEIS = [
+      { id: "praia", rotulo: "Praia" },
+      { id: "serra", rotulo: "Serra" },
+      { id: "natureza", rotulo: "Natureza" },
+      { id: "cidade", rotulo: "Cidade / Cultura" },
+    ];
+    const ATIVIDADES_DISPONIVEIS = [
+      { id: "trilha", rotulo: "Trilha" },
+      { id: "mergulho", rotulo: "Mergulho" },
+      { id: "barco", rotulo: "Passeio de Barco" },
+      { id: "radical", rotulo: "Esporte Radical" },
+      { id: "noturna", rotulo: "Vida Noturna" },
+    ];
+    const MESES_ROTULO = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
+    const ESTILOS_ROTULO = { economico: "Econômico", moderado: "Moderado", luxo: "Luxo" };
+    const COMPANHIA_ROTULO = { sozinho: "Sozinho", casal: "Casal", familia: "Família", amigos: "Amigos" };
+
+    const ROTULOS_ATRIBUTOS = {
+      "tipo.praia": "Vocação: Praia",
+      "tipo.serra": "Vocação: Serra",
+      "tipo.natureza": "Vocação: Natureza / Ecoturismo",
+      "tipo.cidade": "Vocação: Cidade / Cultura",
+      "beleza": "Beleza Cênica e Paisagística",
+      "seguranca.percepcao_turista": "Segurança Percebida pelo Turista",
+      "infra.acomodacao_qualidade": "Qualidade de Hospedagem",
+      "transporte.acesso": "Facilidade de Acesso Terrestre/Aéreo",
+      "atividade.trilha": "Oferta de Trilhas",
+      "atividade.mergulho": "Oferta de Mergulho",
+      "atividade.barco": "Passeios de Barco / Náuticos",
+      "atividade.radical": "Esportes de Aventura / Radicais",
+      "atividade.noturna": "Vida Noturna e Gastronomia",
+      "passeio.sozinho": "Adequação: Viajante Solo",
+      "passeio.casal": "Adequação: Casal",
+      "passeio.familia": "Adequação: Família",
+      "passeio.amigos": "Adequação: Grupo de Amigos",
+      "temporada.meses_alta": "Meses de Alta Temporada",
+      "custo.diaria.economico.baixa": "Diária Econômica (Baixa Temp.)",
+      "custo.diaria.economico.alta": "Diária Econômica (Alta Temp.)",
+      "custo.diaria.moderado.baixa": "Diária Moderada (Baixa Temp.)",
+      "custo.diaria.moderado.alta": "Diária Moderada (Alta Temp.)",
+      "custo.diaria.luxo.baixa": "Diária Luxo (Baixa Temp.)",
+      "custo.diaria.luxo.alta": "Diária Luxo (Alta Temp.)",
+      "custo.passeio": "Passeio Médio Pago",
+      "extra.taxas_obrigatorias": "Taxas Obrigatórias de Visitação",
+      "extra.patrimonio_unesco": "Patrimônio da UNESCO",
+      "extra.praia_fluvial": "Vocação: Praia de Rio / Lago",
+      "extra.serra_relevo": "Vocação: Relevo de Serra",
+      "extra.tipo_religioso": "Vocação: Turismo Religioso",
+      "extra.tipo_termal": "Vocação: Águas Termais",
+      "extra.parque_tematico": "Vocação: Parque Temático",
+      "populacao": "População Residente (IBGE)",
+      "clima.chuva_mm_mensal": "Precipitação Mensal (Open-Meteo 10a)",
+      "clima.temp_media_mensal": "Temperatura Média Mensal",
+      "extra.chuva_normal_inmet_mm_mensal": "Normal Climatológica INMET",
+      "transporte.aeroporto_km": "Distância ao Aeroporto Comercial",
+      "seguranca.taxa_homicidios": "Taxa de Homicídios (por 100 mil)",
+      "extra.taxa_homicidios_media_3a": "Taxa de Homicídios (Média 3 anos)",
+      "infra.hospedagens_osm": "Meios de Hospedagem Mapeados (OSM)",
+      "infra.restaurantes_osm": "Restaurantes Mapeados (OSM)",
+      "extra.mtur_categoria_2026": "Categoria Mapa do Turismo (2026)",
+    };
+
+    let DADOS = null;
+    let PERFIL_ATUAL = null;
+    let CFG_ATUAL = {
+      pelo_menos: true,
+      orcamento_pct: true,
+      tipo_min: true,
+      tipo_veto: true,
+      luxo_veto: true,
+      clima: true,
+      incerteza: true,
+      hierarquia: true,
+    };
+    let ULTIMA_SIMULACAO = null;
+    let DESTINO_SIM_SELECIONADO = null;
+    let DESTINO_BANCO_SELECIONADO = null;
+    let MOSTRAR_TODOS_RANKING = false;
+    let ABA_FICHA_ATUAL = "geral";
+
+    function fmtNum(v, casas = 2) {
+      if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+      return Number(v).toFixed(casas).replace(".", ",");
+    }
+    function fmtReais(v) {
+      if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+      return "R$ " + Math.round(Number(v)).toLocaleString("pt-BR");
+    }
+    function classeBarraConf(c) {
+      if (c >= 0.75) return "high";
+      if (c >= 0.5) return "mid";
+      return "low";
+    }
+    function escapaHtml(str) {
+      if (str === null || str === undefined) return "";
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // NAVEGAÇÃO GLOBAL E DRAWERS
+    // =========================================================================
+    let MAPA_LEAFLET = null;
+    let CAMADA_MARCADORES = null;
+    let RENDERER_MAPA = null;
+    let MARCADORES_POR_ID = {};
+    let MAPA_INICIALIZADO_VISIVEL = false;
+    const BRASIL_CENTRO = [-14.2, -52.5];
+    const BRASIL_ZOOM = 4;
+    // Com o mapa em largura total, o zoom fixo mostrava até a África: enquadra pelos limites do país.
+    const BRASIL_LIMITES = [[-33.8, -74.0], [5.3, -34.8]];
+
+    function trocarAba(nome, btn) {
+      fecharDrawers();
+      document.querySelectorAll(".tab-pane").forEach(el => el.classList.remove("active"));
+      document.querySelectorAll(".nav-btn").forEach(el => el.classList.remove("active"));
+      document.getElementById(`aba-${nome}`).classList.add("active");
+      if (btn) btn.classList.add("active");
+      if (nome === "banco") {
+        setTimeout(() => {
+          if (MAPA_LEAFLET) {
+            MAPA_LEAFLET.invalidateSize();
+            if (!MAPA_INICIALIZADO_VISIVEL) {
+              MAPA_LEAFLET.fitBounds(BRASIL_LIMITES, { padding: [20, 20], animate: false });
+              MAPA_INICIALIZADO_VISIVEL = true;
+            }
+          }
+        }, 50);
+      }
+    }
+
+    function abrirDrawer(idDrawer) {
+      document.querySelectorAll(".drawer").forEach(d => {
+        const ativo = d.id === idDrawer;
+        d.classList.toggle("open", ativo);
+        d.setAttribute("aria-hidden", ativo ? "false" : "true");
+      });
+      document.getElementById("drawer-backdrop").classList.add("open");
+    }
+
+    function fecharDrawers() {
+      document.querySelectorAll(".drawer").forEach(d => {
+        d.classList.remove("open");
+        d.setAttribute("aria-hidden", "true");
+      });
+      document.getElementById("drawer-backdrop").classList.remove("open");
+    }
+
+    window.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape") {
+        fecharDrawers();
+      }
+    });
+
+    async function recarregarDados(forcarDisco = false) {
+      const btnRecarregar = document.getElementById("btn-recarregar");
+      if (btnRecarregar) {
+        btnRecarregar.textContent = "↻ Atualizando...";
+        btnRecarregar.disabled = true;
+      }
+      try {
+        const url = forcarDisco ? "/api/inicial?recarregar=1" : "/api/inicial";
+        const resp = await fetch(url);
+        DADOS = await resp.json();
+
+        inicializarControlesSimulador();
+        renderizarExploradorBanco();
+
+        if (!PERFIL_ATUAL && DADOS.perfis_teste.length > 0) {
+          selecionarPerfilPreset(0);
+        } else {
+          atualizarResumoPerfilUI();
+          await executarSimulacao();
+        }
+      } finally {
+        if (btnRecarregar) {
+          btnRecarregar.textContent = "↻ Recarregar";
+          btnRecarregar.disabled = false;
+        }
+      }
+    }
+
+    // =========================================================================
+    // ABA 1: SIMULADOR FUZZY
+    // =========================================================================
+    function inicializarControlesSimulador() {
+      const contPerfis = document.getElementById("botoes-perfis");
+      contPerfis.innerHTML = DADOS.perfis_teste.map((p, idx) =>
+        `<button type="button" class="chip-btn chip-persona" id="btn-preset-${idx}" onclick="selecionarPerfilPreset(${idx})">`
+        + (p.foto ? `<img src="/${escapaHtml(p.foto)}" alt="" />` : "")
+        + `<span>${escapaHtml(p.nome)}</span></button>`
+      ).join("");
+
+      const contChaves = document.getElementById("lista-chaves");
+      contChaves.innerHTML = DADOS.chaves.map(ch => `
+        <div class="key-row-wrap ${CFG_ATUAL[ch.id] ? 'active' : ''}" id="card-key-${ch.id}">
+          <div class="key-row">
+            <label class="key-left" for="chk-key-${ch.id}">
+              <span class="switch">
+                <input type="checkbox" id="chk-key-${ch.id}" ${CFG_ATUAL[ch.id] ? "checked" : ""} onchange="alternarChave('${ch.id}', this.checked)" />
+                <span class="switch-slider"></span>
+              </span>
+              <span class="key-title">${escapaHtml(ch.titulo)}</span>
+            </label>
+            <button type="button" class="help-btn" id="help-btn-${ch.id}"
+              title="${escapaHtml(ch.resumo)} — ${escapaHtml(ch.detalhe)}"
+              onclick="alternarDetalheChave('${ch.id}', event)">?</button>
+          </div>
+          <div class="key-detail-box" id="detail-key-${ch.id}">
+            <div class="key-detail-formula">${escapaHtml(ch.resumo)}</div>
+            <div>${escapaHtml(ch.detalhe)}</div>
+          </div>
+        </div>
+      `).join("");
+      atualizarBotoesPresetChaves();
+    }
+
+    function alternarPainelPreferencias() {
+      const painel = document.getElementById("painel-preferencias");
+      const btn = document.getElementById("btn-toggle-prefs");
+      const icone = document.getElementById("icone-toggle-prefs");
+      const aberto = painel.classList.toggle("open");
+      btn.classList.toggle("open", aberto);
+      btn.firstElementChild.textContent = aberto ? "Ocultar preferências" : "Editar preferências";
+      icone.textContent = aberto ? "▴" : "▾";
+    }
+
+    function alternarDetalheChave(id, ev) {
+      ev.stopPropagation();
+      const box = document.getElementById(`detail-key-${id}`);
+      const btn = document.getElementById(`help-btn-${id}`);
+      const aberto = box.classList.toggle("open");
+      btn.classList.toggle("open", aberto);
+    }
+
+    function atualizarResumoPerfilUI() {
+      if (!PERFIL_ATUAL) return;
+      const nomesTipos = PERFIL_ATUAL.tipos.map(id => {
+        const achado = TIPOS_DISPONIVEIS.find(t => t.id === id);
+        return achado ? achado.rotulo : id;
+      }).join(" + ");
+      const mesTxt = MESES_ROTULO[(Number(PERFIL_ATUAL.mes) || 1) - 1] || "Jan";
+      const estiloTxt = ESTILOS_ROTULO[PERFIL_ATUAL.estilo] || PERFIL_ATUAL.estilo;
+      const compTxt = COMPANHIA_ROTULO[PERFIL_ATUAL.tipo_passeio] || PERFIL_ATUAL.tipo_passeio;
+
+      document.getElementById("resumo-perfil-texto").textContent =
+        `${nomesTipos} · ${PERFIL_ATUAL.dias} ${PERFIL_ATUAL.dias === 1 ? "dia" : "dias"} · ${PERFIL_ATUAL.pessoas} ${PERFIL_ATUAL.pessoas === 1 ? "pessoa" : "pessoas"} · ${fmtReais(PERFIL_ATUAL.orcamento)} · ${mesTxt}`;
+      document.getElementById("resumo-perfil-notas").textContent =
+        `${estiloTxt} · ${compTxt} · Mín.: Bel ${PERFIL_ATUAL.beleza}, Seg ${PERFIL_ATUAL.seguranca}, Acom ${PERFIL_ATUAL.acomodacao}, Transp ${PERFIL_ATUAL.transporte}`;
+    }
+
+    function renderizarPillsTiposAtividades() {
+      const contTipos = document.getElementById("pills-tipos");
+      contTipos.innerHTML = TIPOS_DISPONIVEIS.map(t => {
+        const marcado = PERFIL_ATUAL.tipos.includes(t.id);
+        return `
+          <label class="pill-label ${marcado ? 'checked' : ''}" onclick="alternarTipo('${t.id}', event)">
+            <input type="checkbox" ${marcado ? "checked" : ""} />
+            <span>${t.rotulo}</span>
+          </label>
+        `;
+      }).join("");
+
+      const contAtiv = document.getElementById("pills-atividades");
+      contAtiv.innerHTML = ATIVIDADES_DISPONIVEIS.map(a => {
+        const marcado = PERFIL_ATUAL.atividades.includes(a.id);
+        return `
+          <label class="pill-label ${marcado ? 'checked' : ''}" onclick="alternarAtividade('${a.id}', event)">
+            <input type="checkbox" ${marcado ? "checked" : ""} />
+            <span>${a.rotulo}</span>
+          </label>
+        `;
+      }).join("");
+    }
+
+    function alternarTipo(id, ev) {
+      ev.preventDefault();
+      const idx = PERFIL_ATUAL.tipos.indexOf(id);
+      if (idx >= 0) {
+        if (PERFIL_ATUAL.tipos.length > 1) {
+          PERFIL_ATUAL.tipos.splice(idx, 1);
+        }
+      } else {
+        if (PERFIL_ATUAL.tipos.length >= 2) {
+          PERFIL_ATUAL.tipos.shift();
+        }
+        PERFIL_ATUAL.tipos.push(id);
+      }
+      marcarPerfilPersonalizado();
+      renderizarPillsTiposAtividades();
+      atualizarResumoPerfilUI();
+      agendarSimulacao();
+    }
+
+    function alternarAtividade(id, ev) {
+      ev.preventDefault();
+      const idx = PERFIL_ATUAL.atividades.indexOf(id);
+      if (idx >= 0) {
+        PERFIL_ATUAL.atividades.splice(idx, 1);
+      } else {
+        PERFIL_ATUAL.atividades.push(id);
+      }
+      marcarPerfilPersonalizado();
+      renderizarPillsTiposAtividades();
+      atualizarResumoPerfilUI();
+      agendarSimulacao();
+    }
+
+    function selecionarPerfilPreset(idx) {
+      const p = DADOS.perfis_teste[idx];
+      PERFIL_ATUAL = JSON.parse(JSON.stringify(p));
+      document.querySelectorAll("#botoes-perfis .chip-btn").forEach((b, i) => {
+        b.classList.toggle("active", i === idx);
+      });
+      document.getElementById("perfil-ativo-nome").textContent = p.nome;
+      mostrarCartaoPersona(p);
+
+      document.getElementById("sl-beleza").value = p.beleza;
+      document.getElementById("val-beleza").textContent = p.beleza;
+      document.getElementById("sl-seguranca").value = p.seguranca;
+      document.getElementById("val-seguranca").textContent = p.seguranca;
+      document.getElementById("sl-acomodacao").value = p.acomodacao;
+      document.getElementById("val-acomodacao").textContent = p.acomodacao;
+      document.getElementById("sl-transporte").value = p.transporte;
+      document.getElementById("val-transporte").textContent = p.transporte;
+
+      document.getElementById("in-orcamento").value = p.orcamento;
+      document.getElementById("in-dias").value = p.dias;
+      document.getElementById("in-pessoas").value = p.pessoas;
+      document.getElementById("sel-mes").value = p.mes;
+      document.getElementById("sel-estilo").value = p.estilo;
+      document.getElementById("sel-passeio").value = p.tipo_passeio;
+
+      renderizarPillsTiposAtividades();
+      atualizarResumoPerfilUI();
+      executarSimulacao();
+    }
+
+    function marcarPerfilPersonalizado() {
+      document.querySelectorAll("#botoes-perfis .chip-btn").forEach(b => b.classList.remove("active"));
+      document.getElementById("perfil-ativo-nome").textContent = "Personalizado";
+      mostrarCartaoPersona(null);
+    }
+
+    function mostrarCartaoPersona(p) {
+      const cartao = document.getElementById("cartao-persona");
+      if (!p || !p.bio) {
+        cartao.classList.remove("visivel");
+        cartao.innerHTML = "";
+        return;
+      }
+      const meta = [p.idade ? `${p.idade} anos` : "", p.profissao || "", p.cidade || ""].filter(Boolean).join(" · ");
+      cartao.innerHTML = (p.foto ? `<img src="/${escapaHtml(p.foto)}" alt="Retrato ilustrado de ${escapaHtml(p.nome)}" />` : "")
+        + `<div><div class="persona-nome">${escapaHtml(p.nome_completo || p.nome)}</div>`
+        + `<div class="persona-meta">${escapaHtml(meta)}</div>`
+        + (p.frase ? `<div class="persona-frase">“${escapaHtml(p.frase)}”</div>` : "")
+        + `<details class="persona-bio"><summary>Sobre ${escapaHtml(p.nome)}</summary>`
+        + `<div>${escapaHtml(p.bio)}</div></details></div>`;
+      cartao.classList.add("visivel");
+    }
+
+    function atualizarPerfilUI() {
+      marcarPerfilPersonalizado();
+      PERFIL_ATUAL.beleza = Number(document.getElementById("sl-beleza").value);
+      PERFIL_ATUAL.seguranca = Number(document.getElementById("sl-seguranca").value);
+      PERFIL_ATUAL.acomodacao = Number(document.getElementById("sl-acomodacao").value);
+      PERFIL_ATUAL.transporte = Number(document.getElementById("sl-transporte").value);
+
+      document.getElementById("val-beleza").textContent = PERFIL_ATUAL.beleza;
+      document.getElementById("val-seguranca").textContent = PERFIL_ATUAL.seguranca;
+      document.getElementById("val-acomodacao").textContent = PERFIL_ATUAL.acomodacao;
+      document.getElementById("val-transporte").textContent = PERFIL_ATUAL.transporte;
+
+      PERFIL_ATUAL.orcamento = Math.max(100, Number(document.getElementById("in-orcamento").value) || 3000);
+      PERFIL_ATUAL.dias = Math.max(1, Number(document.getElementById("in-dias").value) || 4);
+      PERFIL_ATUAL.pessoas = Math.max(1, Number(document.getElementById("in-pessoas").value) || 2);
+      PERFIL_ATUAL.mes = Number(document.getElementById("sel-mes").value);
+      PERFIL_ATUAL.estilo = document.getElementById("sel-estilo").value;
+      PERFIL_ATUAL.tipo_passeio = document.getElementById("sel-passeio").value;
+
+      atualizarResumoPerfilUI();
+      agendarSimulacao();
+    }
+
+    function alternarChave(id, valor) {
+      CFG_ATUAL[id] = Boolean(valor);
+      document.getElementById(`card-key-${id}`).classList.toggle("active", Boolean(valor));
+      atualizarBotoesPresetChaves();
+      agendarSimulacao();
+    }
+
+    function definirTodasChaves(valor) {
+      Object.keys(CFG_ATUAL).forEach(k => {
+        CFG_ATUAL[k] = valor;
+        const chk = document.getElementById(`chk-key-${k}`);
+        const card = document.getElementById(`card-key-${k}`);
+        if (chk) chk.checked = valor;
+        if (card) card.classList.toggle("active", valor);
+      });
+      atualizarBotoesPresetChaves();
+      agendarSimulacao();
+    }
+
+    function atualizarBotoesPresetChaves() {
+      const nAtivas = Object.values(CFG_ATUAL).filter(Boolean).length;
+      const nChaves = Object.keys(CFG_ATUAL).length;
+      document.getElementById("titulo-chaves").textContent = `Chaves do Modelo (${nChaves})`;
+      document.getElementById("btn-cfg-ajustado").textContent = `Ajustado (${nChaves})`;
+      document.getElementById("contador-chaves-ativas").textContent = `${nAtivas}/${nChaves} ativas`;
+      document.getElementById("btn-cfg-ajustado").classList.toggle("active", nAtivas === nChaves);
+      document.getElementById("btn-cfg-artigo").classList.toggle("active", nAtivas === 0);
+    }
+
+    // Cada pedido ganha um número; só a resposta do pedido mais recente é desenhada. O servidor é
+    // multi-thread, então dois cliques seguidos podem responder fora de ordem.
+    let SEQ_SIMULACAO = 0;
+    // Uma simulação leva uns 2 s. Arrastar um slider de 0 a 10 disparava 11 delas, e a tela ficava
+    // quase um minuto em "Calculando…". Agora: espera a pessoa parar de mexer (ESPERA_MS), cancela o
+    // pedido anterior, e o servidor pula os pedidos já superados desta aba (CLIENTE_ID).
+    const ESPERA_MS = 400;
+    const CLIENTE_ID = Math.random().toString(36).slice(2) + Date.now().toString(36);
+    let TIMER_SIMULACAO = null;
+    let PEDIDO_EM_CURSO = null;
+
+    function agendarSimulacao() {
+      marcarSimulando(true);
+      clearTimeout(TIMER_SIMULACAO);
+      TIMER_SIMULACAO = setTimeout(executarSimulacao, ESPERA_MS);
+    }
+
+    function marcarSimulando(ativo, erro) {
+      document.getElementById("area-resultados").classList.toggle("calculando", ativo);
+      const st = document.getElementById("status-simulacao");
+      st.classList.toggle("erro", Boolean(erro));
+      st.textContent = erro || (ativo ? "Calculando…" : "");
+      st.hidden = !ativo && !erro;
+    }
+
+    async function executarSimulacao() {
+      clearTimeout(TIMER_SIMULACAO);
+      const seq = ++SEQ_SIMULACAO;
+      if (PEDIDO_EM_CURSO) PEDIDO_EM_CURSO.abort();
+      const pedido = new AbortController();
+      PEDIDO_EM_CURSO = pedido;
+      marcarSimulando(true);
+      let dados;
+      try {
+        const resp = await fetch("/api/simular", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ perfil: PERFIL_ATUAL, cfg: CFG_ATUAL, cliente: CLIENTE_ID }),
+          signal: pedido.signal,
+        });
+        dados = await resp.json();
+        if (dados.superado) return;   // o servidor pulou: já existe um pedido mais novo desta aba
+        if (!resp.ok || dados.erro) throw new Error(dados.erro || `HTTP ${resp.status}`);
+      } catch (e) {
+        if (e.name === "AbortError") return;   // cancelado por um pedido mais novo
+        if (seq === SEQ_SIMULACAO) marcarSimulando(false, `Erro na simulação: ${e.message}`);
+        return;
+      } finally {
+        if (PEDIDO_EM_CURSO === pedido) PEDIDO_EM_CURSO = null;
+      }
+      if (seq !== SEQ_SIMULACAO) return;   // resposta de um clique anterior: descarta
+      ULTIMA_SIMULACAO = dados;
+      marcarSimulando(false);
+
+      // O 1º colocado já aparece no pódio; os demais números ficam junto do que descrevem.
+      const top1 = ULTIMA_SIMULACAO.ranking[0];
+      document.getElementById("kpi-sim-regras").textContent = `${ULTIMA_SIMULACAO.n_regras.toLocaleString("pt-BR")} regras`;
+      document.getElementById("kpi-sim-arquitetura").textContent = CFG_ATUAL.hierarquia
+        ? "Hierárquico (3 subsistemas)"
+        : `Bloco único (${ULTIMA_SIMULACAO.empates} empate${ULTIMA_SIMULACAO.empates === 1 ? "" : "s"})`;
+
+      const cArt = ULTIMA_SIMULACAO.comparacao_artigo;
+      document.getElementById("kpi-sim-tau-art").textContent = `τ ${fmtNum(cArt.tau, 2)} vs modelo base · `
+        + (cArt.mesmo_1o ? "mesmo 1º" : `1º lá: ${cArt.primeiro_artigo}`);
+
+      document.getElementById("kpi-sim-tempo").textContent = `${fmtNum(ULTIMA_SIMULACAO.tempo_ms / 1000, 1)} s`;
+      document.getElementById("kpi-sim-destinos").textContent = `· ${ULTIMA_SIMULACAO.n_destinos} destinos avaliados`;
+
+      if (DESTINO_SIM_SELECIONADO && !ULTIMA_SIMULACAO.ranking.some(r => r.id === DESTINO_SIM_SELECIONADO)) {
+        DESTINO_SIM_SELECIONADO = top1 ? top1.id : null;
+      }
+
+      renderizarTop3Cards();
+      renderizarTabelaRanking();
+      if (document.getElementById("drawer-raiox").classList.contains("open")) {
+        renderizarRaioX();
+      }
+    }
+
+    function formatarDeltaArtigo(d) {
+      if (d.delta_pos_artigo > 0) {
+        return `<span class="delta-pos delta-up" title="Era ${d.pos_artigo}º no modelo base">▲ +${d.delta_pos_artigo}</span>`;
+      }
+      if (d.delta_pos_artigo < 0) {
+        return `<span class="delta-pos delta-down" title="Era ${d.pos_artigo}º no modelo base">▼ ${d.delta_pos_artigo}</span>`;
+      }
+      return `<span class="delta-pos delta-same" title="Mesma posição no modelo base">= (${d.pos_artigo}º)</span>`;
+    }
+
+    function renderizarTop3Cards() {
+      const cont = document.getElementById("podium-top3");
+      if (!ULTIMA_SIMULACAO || !ULTIMA_SIMULACAO.ranking.length) {
+        cont.innerHTML = "";
+        return;
+      }
+      const top3 = ULTIMA_SIMULACAO.ranking.slice(0, 3);
+      const rotulos = ["1º Colocado", "2º Colocado", "3º Colocado"];
+
+      cont.innerHTML = top3.map((d, idx) => {
+        const pctScore = Math.min(100, Math.max(0, (d.score / 20) * 100));
+        const dentroOrc = d.custo_total <= PERFIL_ATUAL.orcamento;
+        return `
+          <div class="podium-card rank-${idx + 1}" onclick="selecionarDestinoSim('${d.id}')">
+            <div class="podium-Card-top">
+              <span class="podium-rank">${rotulos[idx]}</span>
+              <span class="podium-cta">Raio-X →</span>
+            </div>
+            <div class="podium-dest">
+              ${escapaHtml(d.nome)} <span class="podium-uf">(${escapaHtml(d.uf)})</span>
+            </div>
+            <div class="bar-inline">
+              <div class="bar-track" style="flex:1;"><div class="bar-fill-score" style="width:${pctScore}%;"></div></div>
+              <b style="font-size:15px;color:var(--navy);">${fmtNum(d.score, 2)}</b>
+            </div>
+            <div class="podium-meta">
+              <span style="color:${dentroOrc ? '#0f766e' : '#dc2626'};font-weight:600;">${fmtReais(d.custo_total)}</span>
+              <span>· ${fmtNum(d.chuva_mes_mm, 0)} mm</span>
+              <span>· ${formatarDeltaArtigo(d)}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function alternarMostrarTodosRanking() {
+      MOSTRAR_TODOS_RANKING = !MOSTRAR_TODOS_RANKING;
+      renderizarTabelaRanking();
+    }
+
+    function renderizarTabelaRanking() {
+      if (!ULTIMA_SIMULACAO) return;
+      const termo = (document.getElementById("busca-ranking").value || "").trim().toLowerCase();
+      const tbody = document.getElementById("tbody-ranking");
+      const rodape = document.getElementById("rodape-tabela-ranking");
+
+      const filtrados = ULTIMA_SIMULACAO.ranking.filter(d =>
+        !termo || d.nome.toLowerCase().includes(termo) || d.uf.toLowerCase().includes(termo) || d.id.toLowerCase().includes(termo)
+      );
+
+      const limite = (!termo && !MOSTRAR_TODOS_RANKING) ? 15 : filtrados.length;
+      const visiveis = filtrados.slice(0, limite);
+
+      tbody.innerHTML = visiveis.map(d => {
+        const pctScore = Math.min(100, Math.max(0, (d.score / 20) * 100));
+        const pctConf = Math.min(100, Math.max(0, d.confianca * 100));
+        const sel = d.id === DESTINO_SIM_SELECIONADO && document.getElementById("drawer-raiox").classList.contains("open") ? "selected" : "";
+        const dentroOrc = d.custo_total <= PERFIL_ATUAL.orcamento;
+
+        return `
+          <tr class="clickable-row ${sel}" onclick="selecionarDestinoSim('${d.id}')">
+            <td style="color:var(--muted);font-weight:700;">${d.posicao}º</td>
+            <td>
+              <b style="color:var(--navy);">${escapaHtml(d.nome)}</b>
+              <span style="color:var(--muted);">(${escapaHtml(d.uf)})</span>
+            </td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track"><div class="bar-fill-score" style="width:${pctScore}%;"></div></div>
+                <b>${fmtNum(d.score, 2)}</b>
+              </div>
+            </td>
+            <td>
+              <div class="bar-inline">
+                <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(d.confianca)}" style="width:${pctConf}%;"></div></div>
+                <span style="color:var(--text-secondary);font-size:12.5px;">${fmtNum(d.confianca, 2)}</span>
+              </div>
+            </td>
+            <td>
+              <span style="color:${dentroOrc ? '#0f766e' : '#dc2626'};font-weight:600;">${fmtReais(d.custo_total)}</span>
+              <span style="color:var(--muted);font-size:11.5px;margin-left:4px;">${d.alta_temporada ? "Alta" : "Baixa"}</span>
+            </td>
+            <td style="color:var(--text-secondary);">${fmtNum(d.chuva_mes_mm, 0)} mm</td>
+            <td>${formatarDeltaArtigo(d)}</td>
+          </tr>
+        `;
+      }).join("");
+
+      if (!termo && filtrados.length > 15) {
+        rodape.innerHTML = `
+          <button type="button" class="chip-btn" onclick="alternarMostrarTodosRanking()">
+            ${MOSTRAR_TODOS_RANKING
+              ? "Mostrar apenas os Top-15 destinos"
+              : `Mostrar todos os ${filtrados.length} destinos`}
+          </button>
+        `;
+      } else {
+        rodape.innerHTML = "";
+      }
+    }
+
+    function selecionarDestinoSim(id) {
+      DESTINO_SIM_SELECIONADO = id;
+      renderizarRaioX();
+      abrirDrawer("drawer-raiox");
+      renderizarTabelaRanking();
+    }
+
+    function navegarRaioX(delta) {
+      if (!ULTIMA_SIMULACAO || !DESTINO_SIM_SELECIONADO) return;
+      const idx = ULTIMA_SIMULACAO.ranking.findIndex(r => r.id === DESTINO_SIM_SELECIONADO);
+      if (idx < 0) return;
+      const novoIdx = idx + delta;
+      if (novoIdx >= 0 && novoIdx < ULTIMA_SIMULACAO.ranking.length) {
+        selecionarDestinoSim(ULTIMA_SIMULACAO.ranking[novoIdx].id);
+      }
+    }
+
+    function renderizarRaioX() {
+      const cont = document.getElementById("xray-conteudo");
+      if (!ULTIMA_SIMULACAO || !DESTINO_SIM_SELECIONADO) return;
+      const idx = ULTIMA_SIMULACAO.ranking.findIndex(r => r.id === DESTINO_SIM_SELECIONADO);
+      const item = ULTIMA_SIMULACAO.ranking[idx];
+      if (!item) return;
+
+      document.getElementById("xray-pos-badge").textContent = `#${item.posicao} de ${ULTIMA_SIMULACAO.n_destinos}`;
+      document.getElementById("xray-titulo-destino").textContent = `${item.nome} (${item.uf})`;
+      document.getElementById("xray-subtitulo-destino").textContent =
+        `Confiança das entradas do modelo: ${fmtNum(item.confianca, 2)}`;
+
+      document.getElementById("btn-xray-ant").disabled = idx <= 0;
+      document.getElementById("btn-xray-prox").disabled = idx >= ULTIMA_SIMULACAO.ranking.length - 1;
+      document.getElementById("btn-xray-abrir-ficha").onclick = () => abrirDestinoNoBanco(item.id);
+
+      const diffOrc = PERFIL_ATUAL.orcamento - item.custo_total;
+      const pctOrc = Math.round(Math.abs(diffOrc) / PERFIL_ATUAL.orcamento * 100);
+      const orcStatusTxt = diffOrc >= 0
+        ? `Folga de ${fmtReais(diffOrc)} (${pctOrc}%)`
+        : `Excede em ${fmtReais(Math.abs(diffOrc))} (${pctOrc}%)`;
+      const mesNome = MESES_ROTULO[(Number(PERFIL_ATUAL.mes) || 1) - 1] || "";
+
+      // Dimensões (Subsistemas Hierárquicos, barras 0-10)
+      let subsistemasHtml = "";
+      if (CFG_ATUAL.hierarquia && item.intermediarios && Object.keys(item.intermediarios).length > 0) {
+        const rotulosGrupo = {
+          atratividade: { nome: "Atratividade", comp: "Tipo + Beleza + Clima" },
+          viabilidade: { nome: "Viabilidade", comp: "Orçamento + Infraestrutura" },
+          bem_estar: { nome: "Bem-Estar", comp: "Segurança + Passeio" },
+        };
+        subsistemasHtml = `
+          <div class="xray-section-box">
+            <h3 class="xray-section-title">
+              <span>Avaliação por Dimensão (0 a 10)</span>
+            </h3>
+            ${Object.entries(item.intermediarios).map(([g, gInfo]) => {
+              const meta = rotulosGrupo[g] || { nome: g, comp: "" };
+              const pct = Math.min(100, Math.max(0, (gInfo.score / 10) * 100));
+              return `
+                <div class="subsys-row">
+                  <div class="subsys-head">
+                    <span><b style="color:var(--navy);">${meta.nome}</b> <small style="color:var(--muted);">(${meta.comp})</small></span>
+                    <b style="color:var(--navy);">${fmtNum(gInfo.score, 2)} / 10</b>
+                  </div>
+                  <div class="bar-track lg"><div class="bar-fill-score" style="width:${pct}%;"></div></div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        `;
+      } else {
+        subsistemasHtml = `
+          <div class="xray-section-box" style="background:var(--bg);">
+            <h3 class="xray-section-title" style="margin-bottom:4px;"><span>Avaliação por Dimensão</span></h3>
+            <div style="font-size:12.5px;color:var(--muted);">
+              A chave <b>Hierarquia</b> está desligada: os critérios são combinados diretamente sem agrupamento por dimensão.
+            </div>
+          </div>
+        `;
+      }
+
+      // Avaliação detalhada por critério (em linguagem clara, sem siglas internas nem chips zerados)
+      const nomesEntradas = {
+        tipo: "Tipo de destino",
+        beleza: "Beleza cênica",
+        seguranca: "Segurança",
+        orcamento: "Orçamento",
+        infraestrutura: "Infraestrutura",
+        passeio: "Passeio e atividades",
+        clima: `Clima em ${mesNome}`,
+      };
+
+      const rotulosTermos = {
+        BaixaSim: "Baixa compatibilidade",
+        Moderada: "Moderada",
+        AltaSim: "Alta compatibilidade",
+        Baixa: "Baixa",
+        Media: "Média",
+        Alta: "Alta",
+        ExtInseguro: "Muito inseguro",
+        AltInseguro: "Inseguro",
+        ModSeguro: "Moderadamente seguro",
+        AltSeguro: "Seguro",
+        ExtSeguro: "Muito seguro",
+        Inacessivel: "Acima do orçamento",
+        Moderado: "No limite",
+        Altamente: "Dentro do orçamento",
+        Pouco: "Pouco compatível",
+        Compativel: "Compatível",
+        Perfeito: "Ideal",
+        Ruim: "Chuvoso",
+        Regular: "Regular",
+        Bom: "Favorável",
+        MuitoBaixo: "Muito baixo",
+        Baixo: "Baixo",
+        Medio: "Médio",
+        Alto: "Alto",
+        MuitoAlto: "Muito alto",
+      };
+
+      function resumirMetaEntrada(chave, info) {
+        const confTxt = `Confiança ${fmtNum(info.confianca, 2)}`;
+        if (chave === "passeio" || chave === "clima") {
+          return `Nota ${fmtNum(info.valor, 1)}/10 · ${confTxt}`;
+        }
+        if (chave === "orcamento") {
+          if (CFG_ATUAL.orcamento_pct) {
+            // info.valor = (orçamento - custo) / orçamento: negativo = passou do orçamento.
+            const pct = Math.round(Math.abs(info.valor) * 100);
+            const txt = info.valor < 0 ? `${pct}% acima do orçamento` : `folga de ${pct}%`;
+            return `${txt} · ${confTxt}`;
+          }
+          return confTxt;
+        }
+        return confTxt;
+      }
+
+      // Os termos chegam do PIOR para o MELHOR (ordem de TERMOS em modelo.py): a posição define a cor.
+      function classeTermo(termos, rot) {
+        const ordem = Object.keys(termos);
+        const t = ordem.length > 1 ? ordem.indexOf(rot) / (ordem.length - 1) : 1;
+        return t < 0.34 ? "ruim" : t > 0.66 ? "bom" : "neutro";
+      }
+
+      const entradasHtml = Object.entries(item.entradas).map(([chave, info]) => {
+        const ativos = Object.entries(info.termos).filter(([, grau]) => grau > 0.01);
+        const termosHtml = ativos.length > 0
+          ? ativos.map(([rot, grau]) =>
+              `<span class="term-chip active ${classeTermo(info.termos, rot)}">${escapaHtml(rotulosTermos[rot] || rot)}: ${Math.round(grau * 100)}%</span>`
+            ).join("")
+          : `<span class="term-chip">Sem classificação ativa</span>`;
+
+        return `
+          <div class="math-var-row">
+            <div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px;">
+              <b style="color:var(--navy);">${nomesEntradas[chave] || chave}</b>
+              <span style="color:var(--muted);">${resumirMetaEntrada(chave, info)}</span>
+            </div>
+            <div class="term-chips">${termosHtml}</div>
+          </div>
+        `;
+      }).join("");
+
+      const saidasAtivas = Object.entries(item.saida_termos).filter(([, f]) => f > 0.01);
+      const saidaHtml = saidasAtivas.map(([rot, f]) =>
+        `<span class="term-chip active ${classeTermo(item.saida_termos, rot)}">${escapaHtml(rotulosTermos[rot] || rot)}: ${Math.round(f * 100)}%</span>`
+      ).join("");
+
+      cont.innerHTML = `
+        <!-- 1. Resumo principal -->
+        <div class="xray-summary-grid">
+          <div class="xray-stat-card">
+            <div class="xray-stat-label">Score Final</div>
+            <div class="xray-stat-val">${fmtNum(item.score, 2)} <small style="font-size:12px;font-weight:500;color:var(--muted);">/ 20</small></div>
+            <div class="xray-stat-foot">Modelo base: ${fmtNum(item.score_artigo, 2)} (${item.pos_artigo}º)</div>
+          </div>
+          <div class="xray-stat-card">
+            <div class="xray-stat-label">Custo Estimado</div>
+            <div class="xray-stat-val" style="color:${diffOrc >= 0 ? '#0f766e' : '#dc2626'};">${fmtReais(item.custo_total)}</div>
+            <div class="xray-stat-foot">${orcStatusTxt} · ${item.alta_temporada ? "Alta temp." : "Baixa temp."}</div>
+          </div>
+          <div class="xray-stat-card">
+            <div class="xray-stat-label">Chuva em ${mesNome}</div>
+            <div class="xray-stat-val">${fmtNum(item.chuva_mes_mm, 0)} <small style="font-size:12px;font-weight:500;color:var(--muted);">mm</small></div>
+            <div class="xray-stat-foot">Diária média: ${fmtReais(item.diaria_pessoa)}/pessoa</div>
+          </div>
+        </div>
+
+        <!-- 2. Avaliação por Dimensão -->
+        ${subsistemasHtml}
+
+        <!-- 3. Avaliação por critério sob demanda -->
+        <details class="xray-math-details">
+          <summary>Ver avaliação por critério</summary>
+          <div class="xray-math-body">
+            <div style="font-size:12px;color:var(--muted);margin-bottom:12px;">
+              Classificação fuzzy de cada critério para o perfil escolhido (exibindo apenas os termos ativos).
+            </div>
+            ${entradasHtml}
+
+            <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;color:var(--muted);margin:18px 0 8px;">
+              Classificação Final (0 a 20)
+            </div>
+            <div class="term-chips">${saidaHtml}</div>
+            <div style="margin-top:8px;font-size:12px;color:var(--muted);">
+              Pontuação resultante: <b>${fmtNum(item.score, 2)} / 20</b>.
+            </div>
+            ${item.veto && Math.max(item.veto.tipo, item.veto.luxo) > 0.001 ? `
+            <div style="margin-top:10px;font-size:12px;color:#b91c1c;">
+              <b>Penalização aplicada (${Math.round(Math.max(item.veto.tipo, item.veto.luxo) * 100)}%):</b>
+              o destino não atende plenamente ao tipo de viagem ou padrão de hospedagem escolhido.
+            </div>` : ""}
+          </div>
+        </details>
+      `;
+    }
+
+    function abrirDestinoNoBanco(id) {
+      DESTINO_BANCO_SELECIONADO = id;
+      ABA_FICHA_ATUAL = "geral";
+      trocarAba("banco", document.getElementById("nav-btn-banco"));
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+      renderizarFichaDestino();
+      abrirDrawer("drawer-ficha");
+    }
+
+    function abrirDestinoNoSimulador(id) {
+      DESTINO_SIM_SELECIONADO = id;
+      trocarAba("simulador", document.getElementById("nav-btn-simulador"));
+      selecionarDestinoSim(id);
+    }
+
+    // =========================================================================
+    // ABA 2: EXPLORADOR DO BANCO VIVO
+    // =========================================================================
+    function renderizarExploradorBanco() {
+      const nTotal = DADOS.destinos.length;
+      const nValidos = DADOS.destinos.filter(d => d.no_modelo).length;
+      const nCompletos = DADOS.destinos.filter(d => d.status_fila === "completo").length;
+      const nParciais = DADOS.destinos.filter(d => d.status_fila === "parcial").length;
+      const nEstados = new Set(DADOS.destinos.map(d => d.uf).filter(Boolean)).size;
+      const mediaConf = nTotal > 0
+        ? DADOS.destinos.reduce((acc, d) => acc + (Number(d.confianca_media_bruta) || 0), 0) / nTotal
+        : 0;
+
+      // Números do banco como chips na barra de filtros (antes: faixa no topo da aba).
+      document.getElementById("banco-kpis").innerHTML = `
+        <span class="banco-kpi destaque" title="Destinos aptos para recomendação"><b>${nValidos}</b> no modelo</span>
+        <span class="banco-kpi" title="${nCompletos} completos · ${nParciais} parciais"><b>${nTotal}</b> cadastrados</span>
+        <span class="banco-kpi" title="Unidades da federação com pelo menos um destino"><b>${nEstados}</b> UFs</span>
+        <span class="banco-kpi" title="Média geral da base, escala de 0 a 1">confiança média <b>${fmtNum(mediaConf, 2)}</b></span>
+      `;
+
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+    }
+
+    // Busca e filtros do Banco Vivo: a mesma lista alimenta o mapa e a lista lateral.
+    function destinosFiltradosBanco() {
+      const busca = (document.getElementById("busca-banco").value || "").trim().toLowerCase();
+      const fStatus = document.getElementById("filtro-status-banco").value;
+      const fModelo = document.getElementById("filtro-modelo-banco").value;
+      // Duas letras que formam uma UF ("ba", "rj") filtram só pela UF; senão "ba" pegaria "Iranduba".
+      const buscaUf = busca.length === 2 && DADOS.destinos.some(d => (d.uf || "").toLowerCase() === busca);
+      return DADOS.destinos.filter(d => {
+        if (buscaUf) {
+          if ((d.uf || "").toLowerCase() !== busca) return false;
+        } else if (busca && !d.nome.toLowerCase().includes(busca) && !d.id.toLowerCase().includes(busca) && !d.uf.toLowerCase().includes(busca)) {
+          return false;
+        }
+        if (fStatus && d.status_fila !== fStatus) return false;
+        if (fModelo === "valido" && !d.no_modelo) return false;
+        if (fModelo === "incompleto" && !d.incompleto_no_modelo) return false;
+        if (fModelo === "excluido" && d.no_modelo) return false;
+        return true;
+      });
+    }
+
+    function aplicarFiltrosBanco(veioDaBusca) {
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+      if (!veioDaBusca || !MAPA_LEAFLET) return;
+      // Busca: leva o mapa até o que sobrou (um destino, ou o conjunto, como uma UF).
+      const busca = (document.getElementById("busca-banco").value || "").trim();
+      const pontos = destinosFiltradosBanco()
+        .filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null)
+        .map(d => [d.coordenadas.lat, d.coordenadas.lon]);
+      if (!busca) {
+        resetarZoomMapa();
+      } else if (pontos.length === 1) {
+        MAPA_LEAFLET.setView(pontos[0], 10, { animate: true });
+      } else if (pontos.length > 1) {
+        MAPA_LEAFLET.fitBounds(pontos, { padding: [50, 50], maxZoom: 10 });
+      }
+    }
+
+    // Telas estreitas: alterna entre o mapa e a lista.
+    function trocarVistaBanco(vista) {
+      document.getElementById("banco-split").dataset.vista = vista;
+      document.querySelectorAll(".banco-vista button").forEach(b => b.classList.toggle("ativo", b.dataset.vista === vista));
+      if (vista === "mapa" && MAPA_LEAFLET) setTimeout(() => MAPA_LEAFLET.invalidateSize(), 50);
+    }
+
+    // Ligação mapa <-> lista: passar o mouse numa linha acende o ponto, e vice-versa.
+    function destacarMarcadorBanco(id, ligado) {
+      const m = MARCADORES_POR_ID[id];
+      if (!m) return;
+      if (ligado) {
+        m.setStyle({ radius: 9, weight: 3, color: "#0f172a", fillOpacity: 1 });
+        m.bringToFront();
+      } else {
+        m.setStyle(m.estiloBase);
+      }
+    }
+    function destacarItemBanco(id, ligado) {
+      const item = document.querySelector(`#lista-banco .banco-item[data-id="${id}"]`);
+      if (item) item.classList.toggle("hover", ligado);
+    }
+
+    function resetarZoomMapa() {
+      if (MAPA_LEAFLET) {
+        MAPA_LEAFLET.fitBounds(BRASIL_LIMITES, { padding: [20, 20], animate: true });
+      }
+    }
+
+    function garantirMapaLeaflet() {
+      if (MAPA_LEAFLET) return true;
+      const el = document.getElementById("mapa-brasil");
+      if (!el) return false;
+      if (typeof window.L === "undefined") {
+        el.innerHTML = `<div class="map-fallback">Não foi possível carregar o mapa interativo (verifique sua conexão com a internet).</div>`;
+        return false;
+      }
+      el.innerHTML = "";
+      MAPA_LEAFLET = L.map(el, {
+        center: BRASIL_CENTRO,
+        zoom: BRASIL_ZOOM,
+        minZoom: 3,
+        maxZoom: 16,
+        zoomControl: false,
+        zoomSnap: 0.25,       // zoom fracionado: o Brasil preenche o mapa
+        preferCanvas: true,
+      });
+      L.control.zoom({ position: "bottomright" }).addTo(MAPA_LEAFLET);
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+        maxZoom: 18,
+      }).addTo(MAPA_LEAFLET);
+      RENDERER_MAPA = L.canvas({ padding: 0.5 });
+      CAMADA_MARCADORES = L.layerGroup().addTo(MAPA_LEAFLET);
+      // "Só o que está visível no mapa": a lista acompanha zoom e arrasto.
+      MAPA_LEAFLET.on("moveend", () => {
+        if (document.getElementById("so-visiveis-banco").checked) renderizarTabelaBanco();
+      });
+      return true;
+    }
+
+    function renderizarMapaBrasil() {
+      if (!garantirMapaLeaflet()) return;
+      const drawerAberto = document.getElementById("drawer-ficha").classList.contains("open");
+
+      CAMADA_MARCADORES.clearLayers();
+      MARCADORES_POR_ID = {};
+
+      let marcadorSelecionado = null;
+      const filtrados = destinosFiltradosBanco();
+      // O destino com a ficha aberta fica no mapa mesmo que o filtro o esconda.
+      if (drawerAberto && !filtrados.some(d => d.id === DESTINO_BANCO_SELECIONADO)) {
+        const selecionado = DADOS.destinos.find(d => d.id === DESTINO_BANCO_SELECIONADO);
+        if (selecionado) filtrados.push(selecionado);
+      }
+
+      filtrados
+        .filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null)
+        .forEach(d => {
+          let cor = "#0284c7";
+          if (d.status_fila === "completo") cor = "#0d9488";
+          else if (d.status_fila === "parcial") cor = "#d97706";
+          const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO;
+          const fora = !d.no_modelo;   // fora do modelo: ponto vazado com contorno cinza
+
+          const estilo = {
+            radius: sel ? 8 : 5,
+            fillColor: fora ? "#ffffff" : cor,
+            color: sel ? "#0f172a" : (fora ? "#64748b" : "#ffffff"),
+            weight: sel ? 2.5 : (fora ? 2 : 1.2),
+            fillOpacity: sel || fora ? 1 : 0.88,
+          };
+          const marcador = L.circleMarker([d.coordenadas.lat, d.coordenadas.lon], { renderer: RENDERER_MAPA, ...estilo });
+          marcador.estiloBase = estilo;
+
+          marcador.bindTooltip(`${escapaHtml(d.nome)} (${escapaHtml(d.uf)})${fora ? " · fora do modelo" : ""}`, {
+            direction: "top",
+            offset: [0, -6],
+          });
+          marcador.on("click", () => selecionarDestinoBanco(d.id));
+          marcador.on("mouseover", () => destacarItemBanco(d.id, true));
+          marcador.on("mouseout", () => destacarItemBanco(d.id, false));
+          marcador.addTo(CAMADA_MARCADORES);
+          MARCADORES_POR_ID[d.id] = marcador;
+          if (sel) marcadorSelecionado = marcador;
+        });
+
+      if (marcadorSelecionado) {
+        marcadorSelecionado.bringToFront();
+        if (MAPA_INICIALIZADO_VISIVEL) {
+          MAPA_LEAFLET.panTo(marcadorSelecionado.getLatLng(), { animate: true });
+        }
+      }
+    }
+
+    // Lista lateral (antes: tabela recolhível abaixo do mapa).
+    function renderizarTabelaBanco() {
+      const drawerAberto = document.getElementById("drawer-ficha").classList.contains("open");
+      const nTotal = DADOS.destinos.length;
+      let lista = destinosFiltradosBanco();
+
+      if (document.getElementById("so-visiveis-banco").checked && MAPA_LEAFLET) {
+        const limites = MAPA_LEAFLET.getBounds();
+        lista = lista.filter(d => d.coordenadas && d.coordenadas.lat != null && d.coordenadas.lon != null
+          && limites.contains([d.coordenadas.lat, d.coordenadas.lon]));
+      }
+
+      const ordem = document.getElementById("ordem-banco").value;
+      const porNome = (a, b) => a.nome.localeCompare(b.nome, "pt-BR");
+      const conf = d => Number(d.confianca_media_bruta) || 0;
+      if (ordem === "nome") lista.sort(porNome);
+      else if (ordem === "conf-desc") lista.sort((a, b) => conf(b) - conf(a) || porNome(a, b));
+      else if (ordem === "conf-asc") lista.sort((a, b) => conf(a) - conf(b) || porNome(a, b));
+      else lista.sort((a, b) => (a.uf || "").localeCompare(b.uf || "") || porNome(a, b));
+
+      document.getElementById("titulo-tabela-banco").textContent = lista.length === nTotal
+        ? `${nTotal} destinos`
+        : `${lista.length} de ${nTotal} destinos`;
+
+      const el = document.getElementById("lista-banco");
+      if (lista.length === 0) {
+        el.innerHTML = `<div class="banco-vazio">Nenhum destino com esses filtros.</div>`;
+        return;
+      }
+
+      el.innerHTML = lista.map(d => {
+        const sel = drawerAberto && d.id === DESTINO_BANCO_SELECIONADO ? "sel" : "";
+        let clsSt = "blue";
+        let txtSt = "Em andamento";
+        if (d.status_fila === "completo") { clsSt = "green"; txtSt = "Completo"; }
+        else if (d.status_fila === "parcial") { clsSt = "amber"; txtSt = "Parcial"; }
+
+        // A coluna "Situação" virou um selo, só nas linhas que precisam.
+        let selo = "";
+        if (!d.no_modelo) {
+          selo = `<span class="selo fora" title="${escapaHtml(d.motivo_exclusao || '')}">Fora do modelo</span>`;
+        } else if (d.incompleto_no_modelo) {
+          selo = `<span class="selo estimado" title="Atributos estimados: ${escapaHtml(d.imputados_no_modelo.join(', '))}">Estimado (${d.imputados_no_modelo.length})</span>`;
+        }
+
+        const c = conf(d);
+        const pctConf = Math.min(100, Math.max(0, c * 100));
+        return `
+          <button type="button" class="banco-item ${sel}" data-id="${d.id}"
+                  onclick="selecionarDestinoBanco('${d.id}')"
+                  onmouseenter="destacarMarcadorBanco('${d.id}', true)" onmouseleave="destacarMarcadorBanco('${d.id}', false)">
+            <span class="banco-item-nome">${escapaHtml(d.nome)} <span>(${escapaHtml(d.uf)})</span></span>
+            <span class="banco-item-conf bar-inline" title="Confiança média do cadastro">
+              <span class="bar-track sm"><span class="bar-fill-conf ${classeBarraConf(c)}" style="width:${pctConf}%;"></span></span>
+              <span>${fmtNum(c, 2)}</span>
+            </span>
+            <span class="banco-item-meta">
+              <span class="status-dot ${clsSt}">${txtSt}</span>
+              <span>Cat. ${escapaHtml(d.mtur_categoria || "—")}</span>
+              ${selo}
+            </span>
+          </button>
+        `;
+      }).join("");
+
+      // Ponto clicado no mapa: a lista vai até a linha dele.
+      const itemSel = el.querySelector(".banco-item.sel");
+      if (itemSel) itemSel.scrollIntoView({ block: "nearest" });
+    }
+
+    function selecionarDestinoBanco(id) {
+      DESTINO_BANCO_SELECIONADO = id;
+      renderizarFichaDestino();
+      abrirDrawer("drawer-ficha");
+      renderizarMapaBrasil();
+      renderizarTabelaBanco();
+    }
+
+    function trocarAbaFicha(aba, btn) {
+      ABA_FICHA_ATUAL = aba;
+      document.querySelectorAll("#ficha-abas .drawer-tab-btn").forEach(b => {
+        b.classList.toggle("active", b.getAttribute("data-ficha-tab") === aba);
+      });
+      renderizarConteudoAbaFicha();
+    }
+
+    function categorizarAtributo(chave) {
+      if (
+        chave.startsWith("tipo.") ||
+        chave === "beleza" ||
+        chave === "seguranca.percepcao_turista" ||
+        chave === "infra.acomodacao_qualidade" ||
+        chave === "transporte.acesso" ||
+        chave.startsWith("atividade.") ||
+        chave.startsWith("passeio.")
+      ) {
+        return "notas";
+      }
+      if (chave.startsWith("custo.") || chave.startsWith("temporada.")) {
+        return "custos";
+      }
+      return "clima";
+    }
+
+    // Unidade do banco (ESQUEMA.md) -> sufixo legível na ficha. "" = só o número.
+    const UNIDADES_LEGIVEIS = {
+      nota_0_10: "/10",
+      contagem: "",
+      por_100mil_hab: " por 100 mil hab.",
+      graus_C_jan_dez: " °C",
+      mm_mes_jan_dez: " mm",
+      km: " km",
+      habitantes: " hab.",
+    };
+    function sufixoUnidade(unidade) {
+      if (!unidade) return "";
+      return unidade in UNIDADES_LEGIVEIS ? UNIDADES_LEGIVEIS[unidade] : ` ${unidade}`;
+    }
+
+    function formatarValorResumoAtributo(chave, reg) {
+      if (!reg || reg.valor === null || reg.valor === undefined) {
+        return { texto: "Não disponível (nulo)", nulo: true, extraHtml: "" };
+      }
+      const val = reg.valor;
+      if (chave === "temporada.meses_alta" && Array.isArray(val)) {
+        if (val.length === 0) return { texto: "Sem alta definida", nulo: false, extraHtml: "" };
+        const nomes = val.map(m => MESES_ROTULO[(Number(m) || 1) - 1] || m).join(", ");
+        return { texto: nomes, nulo: false, extraHtml: "" };
+      }
+      if (Array.isArray(val) && val.length === 12) {
+        const nums = val.map(Number).filter(n => !Number.isNaN(n));
+        const gradeHtml = `
+          <div class="month-mini-grid">
+            ${val.map((v, idx) => `
+              <div class="month-cell">
+                <span>${MESES_ROTULO[idx]}</span>
+                <b>${v === null ? "—" : fmtNum(v, 0)}</b>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        if (chave.includes("chuva")) {
+          const soma = nums.reduce((a, b) => a + b, 0);
+          return { texto: `${Math.round(soma).toLocaleString("pt-BR")} mm/ano`, nulo: false, extraHtml: gradeHtml };
+        }
+        const media = nums.length ? nums.reduce((a, b) => a + b, 0) / nums.length : 0;
+        return { texto: `Média ${fmtNum(media, 1)}${sufixoUnidade(reg.unidade || "graus_C_jan_dez")}`, nulo: false, extraHtml: gradeHtml };
+      }
+      if (Array.isArray(val)) {
+        return { texto: val.join(", "), nulo: false, extraHtml: "" };
+      }
+      if (chave.startsWith("custo.")) {
+        return { texto: `${fmtReais(val)} / dia`, nulo: false, extraHtml: "" };
+      }
+      if (chave === "populacao") {
+        return { texto: `${Math.round(Number(val)).toLocaleString("pt-BR")} hab.`, nulo: false, extraHtml: "" };
+      }
+      if (reg.unidade === "booleano_0_1") {
+        return { texto: Number(val) ? "Sim" : "Não", nulo: false, extraHtml: "" };
+      }
+      if (reg.unidade === "R$_pessoa") {
+        return { texto: `${fmtReais(val)} por pessoa`, nulo: false, extraHtml: "" };
+      }
+      if (typeof val === "number") {
+        const casas = Number.isInteger(val) ? 0 : 1;
+        return { texto: `${fmtNum(val, casas)}${sufixoUnidade(reg.unidade)}`, nulo: false, extraHtml: "" };
+      }
+      return { texto: String(val), nulo: false, extraHtml: "" };
+    }
+
+    function renderizarListaAtributosCategoria(d, categoria) {
+      const entradas = Object.entries(d.atributos || {}).filter(([k, reg]) =>
+        reg && typeof reg === "object" && categorizarAtributo(k) === categoria
+      );
+      if (entradas.length === 0) {
+        return `<p style="color:var(--muted);">Nenhum atributo registrado nesta categoria.</p>`;
+      }
+
+      return entradas.map(([nomeAtr, reg]) => {
+        const rotulo = ROTULOS_ATRIBUTOS[nomeAtr] || nomeAtr;
+        const { texto, nulo, extraHtml } = formatarValorResumoAtributo(nomeAtr, reg);
+        const conf = (!nulo && reg.confianca != null) ? Number(reg.confianca) : null;
+        const pctConf = conf !== null ? Math.min(100, Math.max(0, conf * 100)) : 0;
+
+        const fontesHtml = (reg.fontes || []).map(f =>
+          `<div style="margin-top:4px;">
+            <a href="${escapaHtml(f.url)}" target="_blank" rel="noopener" style="color:var(--blue);text-decoration:none;font-weight:500;">
+              🔗 ${escapaHtml(f.titulo || f.url)}
+            </a>
+          </div>`
+        ).join("");
+
+        return `
+          <details class="attr-item">
+            <summary>
+              <div class="attr-name-wrap">
+                <span class="attr-label">${escapaHtml(rotulo)}</span>
+                <span class="attr-code">${escapaHtml(nomeAtr)}</span>
+              </div>
+              <div class="attr-right">
+                <div>
+                  <div class="attr-val ${nulo ? 'is-null' : ''}">${escapaHtml(texto)}</div>
+                  ${conf !== null ? `
+                    <div class="bar-inline" style="justify-content:flex-end;margin-top:3px;">
+                      <div class="bar-track sm"><div class="bar-fill-conf ${classeBarraConf(conf)}" style="width:${pctConf}%;"></div></div>
+                      <span style="font-size:11px;color:var(--muted);">${fmtNum(conf, 2)}</span>
+                    </div>
+                  ` : ""}
+                </div>
+                <span class="attr-chevron">▾</span>
+              </div>
+            </summary>
+            <div class="attr-body">
+              ${extraHtml}
+              <div>
+                ${nulo
+                  ? `<b>Motivo do nulo:</b> ${escapaHtml(reg.motivo || "Ainda não coletado nesta etapa.")}`
+                  : (reg.evidencia ? escapaHtml(reg.evidencia) : `<span style="color:var(--muted);">Sem observação textual adicional.</span>`)}
+              </div>
+              ${fontesHtml ? `<div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border-strong);">${fontesHtml}</div>` : ""}
+            </div>
+          </details>
+        `;
+      }).join("");
+    }
+
+    function renderizarFichaDestino() {
+      const d = DADOS.destinos.find(x => x.id === DESTINO_BANCO_SELECIONADO);
+      if (!d) return;
+
+      const tagEl = document.getElementById("ficha-id-badge");
+      tagEl.textContent = `${d.id} · ${d.status_fila}`;
+      tagEl.className = "subtle-tag " + (d.status_fila === "completo" ? "green" : (d.status_fila === "parcial" ? "amber" : "blue"));
+
+      document.getElementById("ficha-titulo-destino").textContent = `${d.nome} (${d.uf})`;
+      document.getElementById("ficha-subtitulo-destino").textContent =
+        `Categoria MTur ${d.mtur_categoria || "—"} · Confiança média do cadastro ${fmtNum(d.confianca_media_bruta, 2)}`;
+
+      document.querySelectorAll("#ficha-abas .drawer-tab-btn").forEach(b => {
+        b.classList.toggle("active", b.getAttribute("data-ficha-tab") === ABA_FICHA_ATUAL);
+      });
+
+      const btnSim = document.getElementById("btn-ficha-simular");
+      if (d.no_modelo) {
+        btnSim.style.display = "inline-block";
+        btnSim.onclick = () => abrirDestinoNoSimulador(d.id);
+      } else {
+        btnSim.style.display = "none";
+      }
+
+      renderizarConteudoAbaFicha();
+    }
+
+    function renderizarConteudoAbaFicha() {
+      const cont = document.getElementById("ficha-destino-conteudo");
+      const d = DADOS.destinos.find(x => x.id === DESTINO_BANCO_SELECIONADO);
+      if (!d) return;
+
+      const btnExp = document.getElementById("btn-ficha-expandir-todos");
+      btnExp.style.visibility = ABA_FICHA_ATUAL === "geral" ? "hidden" : "visible";
+      btnExp.textContent = "Expandir evidências";
+
+      if (ABA_FICHA_ATUAL === "geral") {
+        const alertasDest = (DADOS.alertas || []).filter(a => a.id === d.id);
+        const alertasHtml = alertasDest.length > 0 ? `
+          <div class="xray-section-box" style="background:#fffbeb;border-color:#fde68a;">
+            <h3 class="xray-section-title" style="color:#b45309;">
+              <span>Alertas de Qualidade Revisados (${alertasDest.length})</span>
+            </h3>
+            ${alertasDest.map(a => `
+              <div style="font-size:12.5px;padding:8px 0;border-top:1px dashed #fcd34d;">
+                <div><span class="subtle-tag amber">${escapaHtml(a.regra)}</span> <b>${escapaHtml(a.detalhe)}</b></div>
+                <div style="color:var(--text-secondary);margin-top:4px;"><b>Resolução (${escapaHtml(a.status)}):</b> ${escapaHtml(a.resolucao)}</div>
+              </div>
+            `).join("")}
+          </div>
+        ` : `
+          <div class="xray-section-box" style="background:var(--bg);">
+            <span class="status-dot green">Nenhum alerta de qualidade pendente para este destino.</span>
+          </div>
+        `;
+
+        cont.innerHTML = `
+          <div class="xray-summary-grid">
+            <div class="xray-stat-card">
+              <div class="xray-stat-label">Preenchimento</div>
+              <div class="xray-stat-val">${d.n_atributos_preenchidos} <small style="font-size:12px;color:var(--muted);">atrs</small></div>
+              <div class="xray-stat-foot">${d.n_atributos_nulos} não informado(s)</div>
+            </div>
+            <div class="xray-stat-card">
+              <div class="xray-stat-label">Confiança do cadastro</div>
+              <div class="xray-stat-val">${fmtNum(d.confianca_media_bruta, 2)}</div>
+              <div class="xray-stat-foot">Média de ${d.n_atributos_preenchidos} atributos (0 a 1)</div>
+            </div>
+            <div class="xray-stat-card">
+              <div class="xray-stat-label">Uso no Modelo</div>
+              <div class="xray-stat-val" style="font-size:16px;color:${d.no_modelo ? '#0f766e' : '#dc2626'};">
+                ${d.no_modelo ? (d.incompleto_no_modelo ? "Válido (Estim.)" : "Válido (100%)") : "Fora do modelo"}
+              </div>
+              <div class="xray-stat-foot">Categoria MTur: ${escapaHtml(d.mtur_categoria || "—")}</div>
+            </div>
+          </div>
+
+          <div class="xray-section-box">
+            <h3 class="xray-section-title"><span>Informações Gerais</span></h3>
+            <div style="font-size:13px;color:var(--text-secondary);display:grid;gap:6px;">
+              <div><b>Tipo geográfico:</b> ${escapaHtml(d.tipo_destino)} · <b>Atualizado em:</b> ${escapaHtml(d.atualizado_em || "—")}</div>
+              ${d.coordenadas && d.coordenadas.lat != null ? `<div><b>Coordenadas:</b> ${d.coordenadas.lat}, ${d.coordenadas.lon}</div>` : ""}
+              ${d.incompleto_no_modelo ? `<div style="color:var(--amber);"><b>Atributos estimados no modelo:</b> ${escapaHtml(d.imputados_no_modelo.join(", "))}</div>` : ""}
+              ${d.motivo_exclusao ? `<div style="color:var(--red);"><b>Motivo de exclusão do ranking:</b> ${escapaHtml(d.motivo_exclusao)}</div>` : ""}
+              ${d.notas ? `<div style="margin-top:6px;padding-top:10px;border-top:1px solid var(--border);line-height:1.55;">${escapaHtml(d.notas)}</div>` : ""}
+            </div>
+          </div>
+
+          ${alertasHtml}
+        `;
+        return;
+      }
+
+      cont.innerHTML = `
+        <div style="font-size:12.5px;color:var(--muted);margin-bottom:12px;">
+          Clique em qualquer atributo abaixo para revelar a evidência textual e os links das fontes primárias.
+        </div>
+        ${renderizarListaAtributosCategoria(d, ABA_FICHA_ATUAL)}
+      `;
+    }
+
+    function alternarTodosAtributosFicha() {
+      const itens = Array.from(document.querySelectorAll("#ficha-destino-conteudo details.attr-item"));
+      if (!itens.length) return;
+      const algumFechado = itens.some(el => !el.open);
+      itens.forEach(el => { el.open = algumFechado; });
+      document.getElementById("btn-ficha-expandir-todos").textContent =
+        algumFechado ? "Recolher evidências" : "Expandir evidências";
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      recarregarDados(false);
+    });
+  </script>
+</body>
+</html>

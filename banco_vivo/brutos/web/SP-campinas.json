@@ -1,0 +1,521 @@
+{
+ "id": "SP-campinas",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Município do interior, sem litoral; guias não citam praias de rio ou represa.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sousas e Joaquim Egídio têm relevo montanhoso (Estrada das Cabras) com mirantes; serra é secundária no destino.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "APA de Campinas (Sousas/Joaquim Egídio, ~60% da Mata Atlântica do município), Mata de Santa Genebra e Taquaral; secundário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Metrópole do interior com catedral, Largo do Café, museus, Bosque dos Jequitibás e Cambuí; turismo urbano presente, focado em negócios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Interesse local/regional: Lagoa do Taquaral, centros históricos de Sousas e Joaquim Egídio; guias não destacam paisagem notável.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia en desaconselha o Centro à noite e cita cracolândia no Botafogo; Cambuí, Barão Geraldo e Sousas tidos como mais seguros.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/campinas",
+     "titulo": "Hotéis em Campinas - momondo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hotéis de vários níveis: pousadas, redes (ibis, Meliá, Radisson RED) e resort 5* Royal Palm Plaza; poucas opções de luxo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Viracopos a 14 km do centro (hub da Azul, voos a várias capitais e alguns internacionais) e rodovias Anhanguera/Bandeirantes; ônibus de SP a cada ~15 min.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.mochileiros.com/topic/53015-roteiro-trilhas-em-campinas-joaquim-eg%C3%ADdio/",
+     "titulo": "Roteiro trilhas em Campinas (Joaquim Egídio) - Mochileiros.com",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas em Sousas/Joaquim Egídio (Trilha do Vicente, das Siriemas) e na Mata Santa Genebra; atividade secundária.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nenhum guia consultado cita mergulho, snorkel ou flutuação (nota por ausência de menção).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Único passeio aquático citado são os pedalinhos da Lagoa do Taquaral.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia cita tirolesa, sky jump e arvorismo em Joaquim Egídio e Sousas; secundário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cambuí é polo boêmio de bares; botecos em Barão Geraldo e Castelo; casas noturnas sertanejas e eletrônicas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/campinas",
+     "titulo": "Hotéis em Campinas - momondo",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Funciona para viagem a trabalho/estudo (Unicamp), com hostels e ônibus; atrativos de lazer limitados e cuidado no Centro à noite.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Restaurantes em fazendas de Sousas e Joaquim Egídio e bares do Cambuí; poucos atrativos românticos marcantes.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Lagoa do Taquaral (bonde, planetário, pedalinhos), Bosque dos Jequitibás e Maria Fumaça até Jaguariúna.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Campinas",
+     "titulo": "Campinas - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares do Cambuí e Barão Geraldo, casas noturnas; rodeio de Jaguariúna é em outro município.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade de negócios e eventos: fontes só ligam a ocupação hoteleira a eventos corporativos (CRC&VB); nenhuma fonte define temporada de lazer para Campinas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 190,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024, Centro: hotel/pousada simples R$ 200/2 (R$ 100) + comida R$ 70 (QCV baixo custo/econômico) + passeio R$ 20 (Taquaral gratuito, ônibus).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 230,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024, Centro em semana de evento: quarto duplo simples R$ 260/2 (R$ 130) + comida R$ 75 + passeio R$ 25.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 430,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024, Cambuí (Meliá R$ 401, Nacional Inn R$ 334): R$ 380/2 (R$ 190) + comida R$ 150 (QCV conforto) + Maria Fumaça R$ 280 rateada em 3 dias (R$ 90).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 500,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://brasilturis.com.br/2023/10/11/campinas-fecha-setembro-com-6194-de-taxa-de-ocupacao-hoteleira",
+     "titulo": "Campinas fecha setembro com 61,94% de taxa de ocupação hoteleira - Brasilturis (2023)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024, Cambuí em eventos corporativos (diária média regional chegou a R$ 400 em set/2023): R$ 480/2 (R$ 240) + comida R$ 170 + passeio R$ 90.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viamichelin.at/web/Hotel/Campinas-13051_092-_-cstndzsu",
+     "titulo": "Royal Palm Plaza Resort - ViaMichelin",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/o-que-fazer",
+     "titulo": "O que fazer em Campinas - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024, Royal Palm Plaza (a partir de ~R$ 900 a R$ 2.500): R$ 1.200/2 (R$ 600) + comida R$ 300 + Maria Fumaça inteira R$ 280.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1600,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-campinas-em-sao-paulo/",
+     "titulo": "Hotéis em Campinas - Quero Viajar Mais (preços Booking de jun/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/campinas",
+     "titulo": "Hotéis em Campinas - momondo",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024, Royal Palm Plaza em alta (QVM R$ 2.500; momondo média 5* ~R$ 2.285): R$ 2.000/2 (R$ 1.000) + comida R$ 320 + passeio R$ 280.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Campinas é sobretudo destino de negócios, eventos e estudo (Unicamp); o lazer se concentra em Cambuí (noite), Taquaral e nos distritos de Sousas e Joaquim Egídio (APA, trilhas, restaurantes rurais). Maria Fumaça vai de Campinas (estação Anhumas) a Jaguariúna; considerei atrativo do município por partir dele. Holambra, Jaguariúna (rodeio) e Botucatu são outros municípios e não entraram nas notas. Custos por região: econômico = Centro; moderado = Cambuí; luxo = Royal Palm Plaza (resort, Jd. Nova Califórnia, não informado na fonte). Preços de hotel são 'a partir de' do Booking em jun/2024 via Quero Viajar Mais; refeições do QCV sem data; Maria Fumaça R$ 280 (QCV, sem data). Não há série 2025 de diária média para Campinas (último dado regional achado: set/2023, R$ 399,78, CRC&VB via Brasilturis). Baixa/alta aproximadas; para cidade de negócios a 'alta' corresponde a semanas de eventos, não a férias. Momondo dá média de 5* em ~R$ 2.285, que parece incluir categorias superiores. Classificação do Royal Palm Plaza diverge (5* x 4,5*). Temporada: null (só eventos de negócios nas fontes). Nenhuma taxa obrigatória encontrada; extra.taxas_obrigatorias não criado. Bloqueios: mercadoeeventos.com.br e gazetasp.com.br apareceram nas buscas e não foram acessados. Nenhuma instrução embutida encontrada."
+}

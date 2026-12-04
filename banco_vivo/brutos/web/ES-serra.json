@@ -1,0 +1,600 @@
+{
+ "id": "ES-serra",
+ "sessao": "lote-06",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-de-guarapari-vila-velha-vitoria-e-serra",
+     "titulo": "Verão: conheça as praias de Guarapari, Vila Velha, Vitória e Serra – Governo do ES (11/02/2017)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Litoral com Bicanga, Carapebus, Jacaraípe (a mais movimentada), Manguinhos e Nova Almeida; procurado em bate-volta da Grande Vitória.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.serra": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Mestre Álvaro (833 m), com mata atlântica de altitude e vista da Grande Vitória; morro isolado, secundário ao litoral.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/nova-almeida-espirito-santo",
+     "titulo": "Conheça a pacata Nova Almeida – Quanto Custa Viajar (03/12/2019)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Mestre Álvaro, lagoas (Juara, Carapebus), restinga, falésias de Nova Almeida e desova de tartarugas em Carapebus.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/roteiro-de-final-de-semana-pela-serra-une-cultura-natureza-e-sabores-capixabas-0825",
+     "titulo": "Roteiro de fim de semana pela Serra – A Gazeta (02/08/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Igreja dos Reis Magos (~1580, tombada pelo Iphan), ruínas do Queimado (1849), Museu Histórico e Vila das Artes; atrativos de Vitória ficam fora.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/roteiro-de-final-de-semana-pela-serra-une-cultura-natureza-e-sabores-capixabas-0825",
+     "titulo": "Roteiro de fim de semana pela Serra – A Gazeta (02/08/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-de-guarapari-vila-velha-vitoria-e-serra",
+     "titulo": "Verão: conheça as praias de Guarapari, Vila Velha, Vitória e Serra – Governo do ES (11/02/2017)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Reis Magos no alto do morro com vista para o mar, falésias e Mestre Álvaro; entre interesse local e destaque regional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/es/policia/assalto-com-turistas-refens-tem-reviravolta-e-prisoes-na-serra-entenda-0325",
+     "titulo": "Assalto com turistas reféns tem reviravolta e prisões na Serra – A Gazeta (03/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/policia/assaltantes-amarram-adolescentes-e-roubam-apartamento-em-jacaraipe-1025",
+     "titulo": "Assaltantes amarram adolescentes e roubam apartamento em Jacaraípe – A Gazeta (10/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://ijsn.es.gov.br/Media/IJSN/PublicacoesAnexos/IJSN_Especial/IJSN%20Especial%20-%20Vitimas%20Afogamento.pdf",
+     "titulo": "Pesquisa de Prevenção Aquática e Vítimas por Afogamento – IJSN (jul/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Turistas mineiros reféns em casa alugada em Jacaraípe (2025) e roubos em imóveis; Operação Verão 2026: 194 resgates, 0 óbitos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/nova-almeida-espirito-santo",
+     "titulo": "Conheça a pacata Nova Almeida – Quanto Custa Viajar (03/12/2019)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ibis Aeroporto e Hotel Jardins, pousadas pequenas bem avaliadas (Manguinhos) e muitos apartamentos de temporada; sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/nova-almeida-espirito-santo",
+     "titulo": "Conheça a pacata Nova Almeida – Quanto Custa Viajar (03/12/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto de Vitória a ~15 km (Ibis Aeroporto fica na Serra); balneários a 23–40 km de Vitória pela ES-010.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.trilha": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/roteiro-de-final-de-semana-pela-serra-une-cultura-natureza-e-sabores-capixabas-0825",
+     "titulo": "Roteiro de fim de semana pela Serra – A Gazeta (02/08/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Quatro trilhas difíceis no Mestre Álvaro (4–6,5 km, guia recomendado) e trilhas leves no Circuito Guaranhuns.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/nova-almeida-espirito-santo",
+     "titulo": "Conheça a pacata Nova Almeida – Quanto Custa Viajar (03/12/2019)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Flutuação nas piscinas naturais de maré baixa de Nova Almeida e Capuba; nenhuma fonte cita mergulho com operadora.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita passeio de barco ou escuna no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.radical": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-de-guarapari-vila-velha-vitoria-e-serra",
+     "titulo": "Verão: conheça as praias de Guarapari, Vila Velha, Vitória e Serra – Governo do ES (11/02/2017)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/nova-almeida-espirito-santo",
+     "titulo": "Conheça a pacata Nova Almeida – Quanto Custa Viajar (03/12/2019)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Surfe em Jacaraípe (Solemar) e Carapebus e voo livre/parapente nas falésias de Nova Almeida.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-de-guarapari-vila-velha-vitoria-e-serra",
+     "titulo": "Verão: conheça as praias de Guarapari, Vila Velha, Vitória e Serra – Governo do ES (11/02/2017)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bares e restaurantes no calçadão de Jacaraípe e shows de verão; a noite forte da Grande Vitória fica em Vitória (fora).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Um hostel listado (Onda Azul) e surfe em Jacaraípe; balneários dispersos e relatos de roubos a visitantes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/roteiro-de-final-de-semana-pela-serra-une-cultura-natureza-e-sabores-capixabas-0825",
+     "titulo": "Roteiro de fim de semana pela Serra – A Gazeta (02/08/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vila de Manguinhos com ateliês, moquecas e pousadas pequenas bem avaliadas; pouca hotelaria de charme.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/nova-almeida-espirito-santo",
+     "titulo": "Conheça a pacata Nova Almeida – Quanto Custa Viajar (03/12/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nova Almeida e Bicanga com águas rasas e mornas, Parque da Cidade; Carapebus tem guarda-vidas mas correnteza.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-de-guarapari-vila-velha-vitoria-e-serra",
+     "titulo": "Verão: conheça as praias de Guarapari, Vila Velha, Vitória e Serra – Governo do ES (11/02/2017)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Surfe, bares do calçadão de Jacaraípe, shows de verão e casas de temporada perto da praia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.es.gov.br/Noticia/verao-conheca-as-praias-de-guarapari-vila-velha-vitoria-e-serra",
+     "titulo": "Verão: conheça as praias de Guarapari, Vila Velha, Vitória e Serra – Governo do ES (11/02/2017)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://eshoje.com.br/turismo/2026/09/serra-alem-dos-numeros-historia-trilha-e-mar/",
+     "titulo": "Turismo na Serra: a cidade com histórias, trilhas e mar – ES Hoje (16/09/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lazer: shows e campeonatos de verão em Jacaraípe e Carnaval em Manguinhos; momondo (maio caro, outubro barato) reflete negócios.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 145,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: balneários (Jacaraípe/Manguinhos). apto de temporada R$ 160/2 (R$ 80; momondo R$ 147–182) + comida R$ 58 (QCV Vitória, proxy) + Vila das Artes R$ 5; 2023–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: balneários (Jacaraípe/Manguinhos). apto ~R$ 230/2 (R$ 115; alta estimada) + comida R$ 60 (proxy) + Vila das Artes R$ 5; 2023–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 240,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: balneários (Jacaraípe/Manguinhos). pousada R$ 285/2 (R$ 143; Mar de Corais R$ 276, Eco Manguinhos R$ 294, Jardins R$ 288) + comida R$ 90 (proxy) + R$ 5; 2023–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 300,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: balneários (Jacaraípe/Manguinhos). pousada ~R$ 400/2 (R$ 200; alta estimada) + comida R$ 95 (proxy) + R$ 5; 2023–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 330,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: Pousada Serraninhos/do Caju R$ 347–400 → R$ 380/2 (R$ 190) + comida R$ 134 (proxy) + R$ 5; 2023–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 420,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/serra",
+     "titulo": "Hotéis em Serra – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/vitoria/alimentacao",
+     "titulo": "Alimentação em Vitória – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/verao-2023-balnearios-da-serra-reunem-praias-historia-arte-e-gastronomia-0123",
+     "titulo": "Verão 2023: balneários da Serra reúnem praias, história, arte e gastronomia – A Gazeta (24/01/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: ~R$ 550/2 (R$ 275; alta estimada) + comida R$ 140 (proxy) + R$ 5; 2023–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  }
+ },
+ "notas": "Localidades: balneários (Jacaraípe, Manguinhos, Nova Almeida, Carapebus, Bicanga) para praia, custos e atividades; Serra-Sede e Mestre Álvaro para cidade, serra e trilha. Atrativos e vida noturna de Vitória e Vila Velha contam como fora do município. Município industrial e de negócios (polo de Carapina/Laranjeiras): o momondo (média R$ 504; 1* R$ 161, 2* R$ 300, 3* R$ 281 — incoerentes; maio R$ 482 o mais caro, outubro R$ 255 o mais barato) reflete demanda de negócios, por isso a temporada [12,1,2] segue o lazer de verão (confiança 0,4) e os custos de alta são estimados. Listagem do momondo é dominada por apartamentos e casas de temporada; Ibis Vitória Aeroporto fica em Carapina (Serra). Passeio médio = atrações gratuitas ou baratas (Reis Magos grátis; Casa de Pedra na Vila das Artes R$ 5, 2023): não achei preço de aula de surfe, voo de parapente ou guia do Mestre Álvaro. QCV Serra não testado; proxy QCV Vitória (confiança 0,3). Pousadas de Nova Almeida citadas pelo QCV (2019, R$ 109–228) só como apoio. Segurança: além das reportagens da A Gazeta, resumos de busca citam matérias da Folha Vitória (lista de bloqueio, não acessada) sobre turista agredido e roubado em Jacaraípe e carros de surfistas roubados, sem data clara; reforço de policiamento nas orlas no Réveillon/Carnaval. Wikivoyage pt (Serra_(Espírito_Santo)) deu 404. A matéria do ES Hoje (09/2026) contém uma nota editorial interna visível ('LEMBRETE PRA MIM: FAZER GALERIA...'), não dirigida a IA; nenhuma instrução embutida encontrada."
+}

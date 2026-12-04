@@ -1,0 +1,446 @@
+{
+ "id": "SP-taubate",
+ "sessao": "lote-16",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do interior do Vale do Paraíba, sem litoral nem praia citada; SP-125 liga a Ubatuba, fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Zona rural acima de 700 m com Pico do Macuco (1.500 m) perto da Mantiqueira; nenhuma fonte de turismo cita a serra como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Natural Municipal do Vale do Itaim (1,7 milhão m², trilhas), Parque Monteiro Lobato (90 mil m²) e Horto; áreas verdes urbanas, sem atrativo natural de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Capital Nacional da Literatura Infantil (lei de 2011), Sítio do Picapau Amarelo, 12 museus (Lobato, Mazzaropi), Convento de Santa Clara (1673) e prédios tombados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse sobretudo cultural e local (casarão, museus, parques); nenhuma fonte descreve paisagem de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikivoyage (sem seção de segurança) e guias não trazem alertas a turistas; sem alertas, nota limitada a 7; taxa de homicídios do script (10,3) pesa para baixo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/taubate",
+     "titulo": "Hotéis em Taubaté – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo: 31 hotéis, de R$ 81 a R$ 283 (ibis Styles, topo); Wikivoyage cita Continental Inn e Samambaia Executive; sem hotel de luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Dutra (BR-116) atravessa a cidade, a 130 km de São Paulo; Carvalho Pinto; rodovias a Campos do Jordão e Ubatuba; duas rodoviárias; aeroporto de SJC a ~39 km (script).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilhas só nos parques urbanos (Vale do Itaim, Cesar Varejão); sem roteiro de trilha de destaque nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita mergulho ou flutuação no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita passeio de barco no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma atividade radical citada nas fontes lidas (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia lista La Casa Lounge, Mutley Music Bar, Dona Bier (shows sexta/sábado até 4h) e bar com música ao vivo; cidade de 323 mil habitantes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Museus de entrada gratuita (Lobato, Arte Sacra) e parques; poucos serviços turísticos organizados (Wikivoyage incompleto).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/taubate",
+     "titulo": "Hotéis em Taubaté – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem pousadas de charme ou hotel de alto padrão nas fontes; passeios culturais e bares, mas sem foco romântico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Taubaté",
+     "titulo": "Taubaté – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sítio do Picapau Amarelo com teatro de personagens, parques com playground, museus gratuitos ou de R$ 11 (Mazzaropi); forte apelo infantil.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bares com música ao vivo e festas, shoppings e Carnaval; sem atrativo de aventura.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade de negócios e cultura: momondo mostra outubro como mês mais caro (R$ 508), sem relação com lazer, e nenhuma fonte lida fixa temporada de lazer.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 159,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/taubate",
+     "titulo": "Hotéis em Taubaté – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://wise.com/br/cost-of-living/brazil/taubate",
+     "titulo": "Custo de vida em Taubaté 2026 – Wise",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "2026: Olavo Bilac Hotel R$ 139/2 = R$ 69,5 (momondo) + comida R$ 79 (café R$ 10 + 2 refeições econômicas R$ 34,30; Wise Taubaté) + Museu Mazzaropi R$ 11.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/taubate",
+     "titulo": "Hotéis em Taubaté – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://wise.com/br/cost-of-living/brazil/taubate",
+     "titulo": "Custo de vida em Taubaté 2026 – Wise",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=480753",
+     "titulo": "O que fazer em Taubaté – QuintoAndar Guias",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "2026: ibis Styles R$ 283/2 = R$ 141,5 (momondo) + comida R$ 137 (café R$ 10 + almoço R$ 34 + jantar intermediário R$ 93; Wise) + Mazzaropi R$ 11.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  }
+ },
+ "notas": "Município de 323 mil hab.; localidade representada: sede (centro, museus, Sítio do Picapau Amarelo / Museu Monteiro Lobato; Quiririm e Mazzaropi também dentro do município). Campos do Jordão, Aparecida, Ubatuba ficam fora. Títulos oficiais: a Wikipédia lida confirma 'Capital Nacional da Literatura Infantil' (Lei 12.388/2011) e tombamentos pelo Condephaat/Iphan (Convento de Santa Clara, Capela do Pilar, Chácara do Visconde, estação); não menciona 'estância turística', que não entra como fato. Temporada null (outubro mais caro no momondo é apoio, não fonte). Custos: momondo (31 hotéis; hotéis nomeados, médias por estrelas descartadas) e Wise 2026 para alimentação; datas de preço da página não declaradas, tratadas como baixa. QuintoAndar: só o preço do Mazzaropi (R$ 11) foi usado. Segurança sem fonte específica: busca trouxe só dados do Vale do Paraíba (mortes violentas +7,3% no 1º semestre de 2026 segundo resumo de busca, não aberto). Estado de Minas, Correio Braziliense, Revista Oeste (403 conhecido) e Decolar não usados. Nenhuma instrução embutida encontrada."
+}

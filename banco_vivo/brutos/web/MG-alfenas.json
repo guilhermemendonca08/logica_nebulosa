@@ -1,0 +1,410 @@
+{
+ "id": "MG-alfenas",
+ "sessao": "lote-18",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Matéria cita 'praia de água doce' no lago de Furnas e verão ideal para banho, mas sem detalhar praias; rampa náutica pública perto do centro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude média de 768 m; nenhuma serra citada como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago de Furnas (1.457 km², porta de entrada do 'Mar de Minas') e Parque Zoológico Municipal de ~2,5 milhões de m² com trilhas e piscinas de nascente.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade universitária (UNIFAL, UNIFENAS) com igreja matriz e festas (queijo e vinho, EXPOAL, cerveja); sem conjunto histórico de destaque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago de Furnas com margens e distrito de Barranco Alto: destaque regional (Mar de Minas); sem reconhecimento nacional ou internacional lido.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Não achei alertas a turistas em guias ou reportagens; nota só por ausência de alertas (teto 7); matéria só recomenda evitar barco em vento forte.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/alfenas",
+     "titulo": "Hotéis em Alfenas – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo: 12 ofertas de R$ 161 a R$ 535 (Class Hotel, Alfenas Palace, hotel-fazenda com pensão completa); sem hotel de luxo claro.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "BR-491, BR-267 e BR-369, a 335 km de Belo Horizonte; aeroporto local sem voos regulares, o mais próximo com voos é Varginha, a ~52 km (medido por script).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Zoológico Municipal tem trilhas, indicadas para o inverno; sem roteiros de trilha fora do parque nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.mergulho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só banho no lago no verão; nenhuma flutuação ou mergulho organizado citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.barco": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago de Furnas com rampa náutica pública, passeios de barco no outono, esportes náuticos e pesca de tucunaré.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Matéria cita esportes náuticos na rampa pública; nenhuma operadora de atividade radical encontrada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.noturna": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade universitária com Rodeio Universitário (agosto) e Festa da Cerveja (outubro); circuito noturno turístico não descrito.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/alfenas",
+     "titulo": "Hotéis em Alfenas – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis simples a partir de R$ 161 e poucos atrativos guiados; cidade de serviços e estudantes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/alfenas",
+     "titulo": "Hotéis em Alfenas – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago e restaurantes de margem com traíra frita; hospedagem em hotel-fazenda, mas sem pousadas de charme identificadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Zoológico Municipal com piscinas de fonte natural, banho no lago e passeios de barco.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Alfenas",
+     "titulo": "Alfenas – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago com pesca, barco e restaurantes de margem; festas universitárias e de cerveja.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.em.com.br/emfoco/2026/08/01/1-457-km2-de-agua-doce-e-uma-universidade-fundada-em-1914-a-porta-de-entrada-do-mar-de-minas-fica-no-interior-mineiro/",
+     "titulo": "Porta de entrada do Mar de Minas – Estado de Minas (01/08/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Matéria indica o verão (dez-fev) como melhor época para banho e esportes náuticos no lago; sem dado de preço de alta (momondo: maio é o mais caro, sem relação com lazer).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 136,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/alfenas",
+     "titulo": "Hotéis em Alfenas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pocos-de-caldas/alimentacao",
+     "titulo": "Alimentação em Poços de Caldas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel Valadares R$ 172/2 = R$ 86 (momondo, 2026) + alimentação de baixo custo de Poços de Caldas R$ 50,40 (proxy QCV) = R$ 136; sem passeio pago local.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem preço econômico observado na alta (verão); derivado pelo script",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 203,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/alfenas",
+     "titulo": "Hotéis em Alfenas – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/pocos-de-caldas/alimentacao",
+     "titulo": "Alimentação em Poços de Caldas – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Class Hotel R$ 262/2 = R$ 131 (momondo, 2026) + alimentação econômica de Poços de Caldas R$ 72 (proxy QCV) = R$ 203; sem passeio pago local.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem preço moderado observado na alta (verão); derivado pelo script",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 268,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/alfenas",
+     "titulo": "Hotéis em Alfenas – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Melhor hotel local, não confirmado como luxo: Porto Fazenda Hotel R$ 535 com pensão completa/2 = ~R$ 268 (momondo, 2026); refeições já incluídas, sem passeio.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "há luxo local sem preço de alta publicado; derivado pelo script",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  }
+ },
+ "notas": "Notas representam a sede de Alfenas e as margens do lago de Furnas dentro do município (rampa náutica, Barranco Alto). Poços de Caldas e Capitólio, fora do município, não entram (proxy de alimentação QCV de Poços de Caldas, cidade vizinha, provável superestimativa). Temporada dez-fev vem só de recomendação editorial (Estado de Minas); momondo mostra novembro como o mês mais barato (R$ 203) e maio o mais caro (R$ 360), provavelmente por eventos universitários, não por lazer. Sem passeio pago local precificado (rampa pública; zoológico municipal sem preço lido). Resumos de busca (não lidos, só contexto): Setur-MG cita Alfenas com rampa náutica e pesca de tucunaré; Museu da UNIFAL e Campo do Pôr do Sol. Hotel Valadares e Class Hotel sem estrelas informadas. Aeroporto citado no script: Varginha. Sem acesso a minasgerais.com.br (não consultado). Nenhuma instrução embutida encontrada."
+}

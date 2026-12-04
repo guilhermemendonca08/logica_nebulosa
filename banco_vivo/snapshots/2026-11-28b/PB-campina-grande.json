@@ -1,0 +1,822 @@
+{
+  "id": "PB-campina-grande",
+  "nome": "Campina Grande",
+  "uf": "PB",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2504009",
+  "municipios_ibge": [
+    "2504009"
+  ],
+  "coordenadas": {
+    "lat": -7.23056,
+    "lon": -35.88111
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 446720,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2504009.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2504009 na categorização vigente (classes nominais adotadas em 2025); região turística: Serra da Borborema.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        66.9,
+        77.4,
+        106.6,
+        94.4,
+        96.0,
+        95.2,
+        91.7,
+        54.1,
+        41.9,
+        34.7,
+        34.5,
+        48.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.23056&longitude=-35.88111&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.23056, -35.88111 (célula com elevação 510.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.1,
+        24.3,
+        24.1,
+        23.8,
+        23.1,
+        21.9,
+        21.1,
+        21.3,
+        22.1,
+        23.3,
+        24.0,
+        24.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.23056&longitude=-35.88111&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.23056, -35.88111 (célula com elevação 510.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 4.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Presidente João Suassuna (SBKG, Campina Grande-Paraíba), 988 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -7.23056, -35.88111.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 13.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 56 homicídios registrados (SIM) / 419379 hab. (IBGE) = 13.35 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 9.16,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 114 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do interior no Planalto da Borborema, a ~128 km de João Pessoa; nenhuma fonte cita praia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede a ~550 m no Planalto da Borborema, com clima mais ameno; guias não tratam a serra como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Açudes urbanos (Velho, Novo), Louzeiro com caatinga e Parque das Pedras; Lajedo de Pai Mateus fica fora, em Cabaceiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.cidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Turismo de eventos: São João de ~30 dias no Parque do Povo; MAPP (Niemeyer), Museu do Algodão, SESI Museu Digital e Feira Central.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local: Açude Velho é o cartão-postal urbano; paisagens de destaque regional (Lajedo de Pai Mateus) ficam em Cabaceiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://auniao.pb.gov.br/noticias/caderno_paraiba/semana-registra-38-conducoes-de-suspeitos-em-cg",
+          "titulo": "Semana registra 38 conduções de suspeitos em CG – A União (17/06/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias sem alertas a turistas; no São João há furtos de celular no Parque do Povo (241–255 por fim de semana em 2025, depois 36) e Delegacia do Forró.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-para-o-sao-joao-de-campina-grande-na-paraiba/",
+          "titulo": "Lista dos hotéis para o São João de Campina Grande – Quero Viajar Mais (preços de mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campina-grande",
+          "titulo": "Hotéis em Campina Grande (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://brasilturis.com.br/2026/04/20/campina-grande-amplia-oferta-hoteleira-as-vesperas-do-sao-joao/",
+          "titulo": "Campina Grande amplia oferta hoteleira às vésperas do São João – Brasilturis (20/04/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 49 hotéis (momondo): redes de 3–4 estrelas (Slaviero, ibis Styles, Intercity, Nord) e pousadas; nenhum luxo; esgota no São João.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://jornaldaparaiba.com.br/_/221730",
+          "titulo": "Gol corta voos após alta do combustível e rota em Campina Grande vai ser suspensa – Jornal da Paraíba (15/10/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto próprio com Azul (Recife, BH) e Latam (Brasília); Gol deixa a rota de Salvador; BR-230 a ~130 km de João Pessoa.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só caminhada e ciclovia nos açudes e no Parque da Criança; trilhas do Lajedo de Pai Mateus ficam fora (Cabaceiras).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior, sem mar; nenhuma fonte cita rio ou poço para banho ou flutuação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte consultada cita passeio de barco; nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte consultada cita rapel, tirolesa ou parapente na cidade; nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.noturna": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "São João: ~30 noites de forró e shows a partir das 20h no Parque do Povo; fora de junho, bares no Catolé e no Açude Velho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-para-o-sao-joao-de-campina-grande-na-paraiba/",
+          "titulo": "Lista dos hotéis para o São João de Campina Grande – Quero Viajar Mais (preços de mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campina_Grande",
+          "titulo": "Campina Grande – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Há hostel e ônibus frequentes de João Pessoa; festa gratuita favorece quem vai só; fora de junho a oferta turística é pequena.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Forró e quadrilhas no São João; fora da festa, museus e açudes; sem pousadas de charme ou hotéis de luxo citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque da Criança, Sítio São João, Museu dos Três Pandeiros e Vila do Artesão; Parque do Povo lotado nas noites de junho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/campina-grande/",
+          "titulo": "Campina Grande: o que fazer na Capital do Forró – Viagens e Caminhos (atual. 08/12/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Perfil forte no São João: forró noturno, ônibus do forró, trem/locomotiva até Galante e festas em sítios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campina-grande",
+          "titulo": "Hotéis em Campina Grande (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jornaldaparaiba.com.br/_/173025",
+          "titulo": "Hospedagens para o fim de semana de São João podem custar R$ 11 mil por noite – Jornal da Paraíba (25/05/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/sao-joao-de-campina-grande/",
+          "titulo": "São João de Campina Grande: guia completo – Quero Viajar Mais",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Junho (São João) é o mês mais caro no Kayak (R$ 1.161) e no momondo (R$ 1.168), contra ~R$ 190 em maio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 135,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campina-grande",
+          "titulo": "Hotéis em Campina Grande (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada ~R$ 150/noite (Kayak nov/2026; momondo 2* R$ 190) ÷2 (R$ 75) + comida R$ 60 (Numbeo 2026) + ônibus/app e museus R$ 20. Sem o passeio (issue #67): 155 − 20 = 135.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://jornaldaparaiba.com.br/_/173025",
+          "titulo": "Hospedagens para o fim de semana de São João podem custar R$ 11 mil por noite – Jornal da Paraíba (25/05/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campina-grande",
+          "titulo": "Hotéis em Campina Grande (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Junho: pousada simples ~R$ 400/noite (estimado; diárias de R$ 50 a 11 mil em 2024) ÷2 (R$ 200) + comida R$ 70 + app R$ 20; 2024–26. Sem o passeio (issue #67): 290 − 20 = 270.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-para-o-sao-joao-de-campina-grande-na-paraiba/",
+          "titulo": "Lista dos hotéis para o São João de Campina Grande – Quero Viajar Mais (preços de mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3–4* (Serrano, ibis Styles, Slaviero) R$ 250–390 (Kayak nov/2026) → R$ 300 ÷2 + comida R$ 110 (Numbeo) + app pelo circuito R$ 50. Sem o passeio (issue #67): 310 − 50 = 260.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 710,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campina-grande",
+          "titulo": "Hotéis em Campina Grande (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Junho: diária média R$ 1.161–1.168 (Kayak, momondo 2026) ÷2 (R$ 580) + comida R$ 130 + app R$ 50; Parque do Povo é gratuito. Sem o passeio (issue #67): 760 − 50 = 710.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 415,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-para-o-sao-joao-de-campina-grande-na-paraiba/",
+          "titulo": "Lista dos hotéis para o São João de Campina Grande – Quero Viajar Mais (preços de mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, sem luxo: Slaviero/Village Premium ~R$ 430/noite (Kayak 2026) ÷2 (R$ 215) + comida R$ 200 + táxi com espera R$ 100. Sem o passeio (issue #67): 515 − 100 = 415.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1000,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campina-grande",
+          "titulo": "Hotéis em Campina Grande (PB) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jornaldaparaiba.com.br/_/173025",
+          "titulo": "Hospedagens para o fim de semana de São João podem custar R$ 11 mil por noite – Jornal da Paraíba (25/05/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local em junho ~R$ 1.500/noite (estimado acima da média de R$ 1.168, momondo) ÷2 (R$ 750) + comida R$ 250 + táxi R$ 100; 2024–26. Sem o passeio (issue #67): 1100 − 100 = 1000.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 19,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2504009. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 83,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2504009. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Campina-Grande-Hoteis.29401.hotel.ksp",
+          "titulo": "Hotéis em Campina Grande – Kayak",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-para-o-sao-joao-de-campina-grande-na-paraiba/",
+          "titulo": "Lista dos hotéis para o São João de Campina Grande – Quero Viajar Mais (preços de mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Campina-Grande-Brazil",
+          "titulo": "Cost of Living in Campina Grande – Numbeo (atual. 02/10/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Transporte por app pelo circuito de ~R$ 50 sem serviço nomeado (2026); não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q193016 (P625)."
+}

@@ -1,0 +1,803 @@
+{
+  "id": "ES-guarapari",
+  "nome": "Guarapari",
+  "uf": "ES",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3202405",
+  "municipios_ibge": [
+    "3202405"
+  ],
+  "coordenadas": {
+    "lat": -20.65778,
+    "lon": -40.51083
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-14",
+  "atributos": {
+    "populacao": {
+      "valor": 137659,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3202405.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 3202405 na categorização vigente (classes nominais adotadas em 2025); região turística: Metropolitana.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        116.1,
+        108.5,
+        89.1,
+        84.2,
+        70.1,
+        46.5,
+        37.8,
+        79.5,
+        69.4,
+        119.2,
+        192.8,
+        145.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.65778&longitude=-40.51083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.65778, -40.51083 (célula com elevação 4.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.0,
+        26.0,
+        25.9,
+        24.3,
+        22.7,
+        21.8,
+        21.2,
+        21.3,
+        22.7,
+        23.5,
+        23.9,
+        25.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.65778&longitude=-40.51083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.65778, -40.51083 (célula com elevação 4.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 50.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Eurico de Aguiar Salles (SBVT, Vitória-Espírito Santo), 13118 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.65778, -40.51083.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 20.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 26 homicídios registrados (SIM) / 124656 hab. (IBGE) = 20.86 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 23.96,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 91 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Prefeitura conta mais de 50 praias (Praia do Morro, Meaípe, Setiba, Enseada Azul); praia é o motivo central da visita.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município litorâneo; nenhuma fonte cita serra ou montanha como atrativo (região serrana fica em outros municípios).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parque Estadual Paulo César Vinha (restinga, Lagoa de Caraís), Parque Morro da Pescaria e APA das Três Ilhas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Atrativos urbanos secundários: ruínas da Igreja N. S. da Conceição (1677), feiras de artesanato e orla.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/colunas/leonel-ximenes/site-escolhe-3-praias-imperdiveis-do-es-nenhuma-na-grande-vitoria-0325",
+          "titulo": "Site escolhe 3 praias imperdíveis do ES – A Gazeta (04/03/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://tribunaonline.com.br/cotidiano/regional/navio-afundado-em-guarapari-atrai-turistas-do-mundo-todo-144188",
+          "titulo": "Navio afundado em Guarapari atrai turistas do mundo todo – A Tribuna (05/07/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praias e ilhas de águas claras de destaque regional (Meaípe entre 3 imperdíveis do ES na Catraca Livre, 2025); sem listas internacionais.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.folhavitoria.com.br/policia/sequencia-de-assaltos-a-predios-em-bairro-de-guarapari-assusta-moradores/",
+          "titulo": "Sequência de assaltos a prédios em bairro de Guarapari assusta moradores – Folha Vitória",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.folhavitoria.com.br/policia/video-turista-pede-para-ciclista-sair-do-calcadao-e-e-espancado-em-guarapari/",
+          "titulo": "Turista pede para ciclista sair do calçadão e é espancado em Guarapari – Folha Vitória",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Reportagens de roubos e agressão a turista na Praia do Morro (datas incertas); várias praias com ondas fortes e trechos impróprios para banho.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapari",
+          "titulo": "Hotéis em Guarapari – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ampla oferta de pousadas, apartamentos e hotéis 3–4 estrelas (Gaeta, Bristol, Atlântico); nenhum hotel 5 estrelas nas fontes.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "A ~53 km do aeroporto de Vitória pela Rodovia do Sol; ônibus direto do aeroporto (R$ 20, 1h30) e linhas para o Rio.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Trilhas curtas: Morro da Pescaria e duas trilhas no Parque Paulo César Vinha (uma de 1,5 km); atividade secundária.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.mergulho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://tribunaonline.com.br/cotidiano/regional/navio-afundado-em-guarapari-atrai-turistas-do-mundo-todo-144188",
+          "titulo": "Navio afundado em Guarapari atrai turistas do mundo todo – A Tribuna (05/07/2023)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Naufrágios Victory 8B (maior recife artificial da América Latina, ~30 m) e Bellucia nas Ilhas Rasas/Escalvada, batismo e snorkel nas Três Ilhas e Enseada Azul.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Escuna panorâmica (2 h, R$ 80) e saídas às Três Ilhas (3–5 h, R$ 100–200) em fins de semana e feriados.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/o-que-fazer",
+          "titulo": "O que fazer em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Surfe no Setibão e Praia do Morro, aluguel de windsurf; parque em antiga pedreira com rapel e tirolesa (status atual não confirmado).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praia do Morro movimentada no verão com bares de música ao vivo e quiosques; Meaípe e casas de show; fraca fora da temporada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapari",
+          "titulo": "Hotéis em Guarapari – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://tribunaonline.com.br/cotidiano/regional/navio-afundado-em-guarapari-atrai-turistas-do-mundo-todo-144188",
+          "titulo": "Navio afundado em Guarapari atrai turistas do mundo todo – A Tribuna (05/07/2023)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hostel (Villa Virtudes, ~R$ 77) e mergulho atraem viajante solo, mas o destino é voltado a famílias e veranistas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousadas e hotéis bem avaliados em Meaípe e Praia do Morro, enseadas calmas e ilhas; sem estrutura de charme destacada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praias calmas indicadas para crianças (Praia da Fonte, Meaípe) e muitos apartamentos de temporada; veraneio familiar tradicional.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Apartamentos de temporada, vida noturna de verão na Praia do Morro, surfe e saídas de mergulho/escuna.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Guarapari",
+          "titulo": "Guarapari – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/quando-ir",
+          "titulo": "Quando ir a Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Wikivoyage: pico do Natal ao Carnaval (picos menores nas férias escolares); QCV: alta de dezembro a março.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapari",
+          "titulo": "Hotéis em Guarapari – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Praia do Morro/Centro (+ Meaípe e Setiba). pousada simples R$ 150/2 (R$ 75; junho média ~R$ 104) + comida R$ 60 (QCV baixo custo R$ 56) + escuna R$ 80; preços 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapari",
+          "titulo": "Hotéis em Guarapari – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Praia do Morro/Centro (+ Meaípe e Setiba). pousada simples ~R$ 250/2 (R$ 125; alta estimada) + comida R$ 65 + escuna R$ 80; preços 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/guarapari",
+          "titulo": "Hotéis em Guarapari – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Praia do Morro/Centro (+ Meaípe e Setiba). hotel 3–4* R$ 400/2 (R$ 200; médias R$ 385–448) + comida R$ 90 (QCV) + Três Ilhas R$ 150; preços 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 550,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Praia do Morro/Centro (+ Meaípe e Setiba). hotel 3–4* ~R$ 600/2 (R$ 300; alta estimada) + comida R$ 100 + Três Ilhas R$ 150; preços 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 745,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local, não 5*: Gaeta/Bristol ~R$ 820/2 (R$ 410; Kayak nov/2026) + comida R$ 135 (QCV conforto) + Três Ilhas R$ 200; 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 950,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Guarapari-Hoteis.43881.hotel.ksp",
+          "titulo": "Hotéis em Guarapari – Kayak",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+          "titulo": "Alimentação em Guarapari – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+          "titulo": "Veja dicas de passeios para aproveitar ao máximo Guarapari – A Gazeta (03/01/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local, não 5*: Gaeta/Bristol ~R$ 1.200/2 (R$ 600; alta estimada) + comida R$ 150 + Três Ilhas R$ 200; 2025–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 50,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3202405. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 161,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3202405. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q267439 (P625)."
+}

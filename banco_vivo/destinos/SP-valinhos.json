@@ -1,0 +1,738 @@
+{
+  "id": "SP-valinhos",
+  "nome": "Valinhos",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3556206",
+  "municipios_ibge": [
+    "3556206"
+  ],
+  "coordenadas": {
+    "lat": -22.97083,
+    "lon": -46.99583
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 132862,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3556206.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3556206 na categorização vigente (classes nominais adotadas em 2025); região turística: Circuito das Frutas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        217.4,
+        165.1,
+        130.1,
+        58.6,
+        56.8,
+        40.2,
+        22.7,
+        41.2,
+        57.8,
+        107.9,
+        149.5,
+        189.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.97083&longitude=-46.99583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.97083, -46.99583 (célula com elevação 678.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.3,
+        22.9,
+        22.6,
+        21.3,
+        19.0,
+        17.8,
+        17.8,
+        18.8,
+        21.7,
+        22.0,
+        21.9,
+        22.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.97083&longitude=-46.99583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.97083, -46.99583 (célula com elevação 678.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 14.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Viracopos (SBKP, Campinas-São Paulo), 54230 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.97083, -46.99583.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 2.37,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 126373 hab. (IBGE) = 2.37 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 1.79,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 7 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3556206. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 41,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3556206. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do interior paulista (RMC, altitude 660 m), sem litoral nem praia fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Relevo de colinas e morrotes (660 m de altitude), sem serra de destaque turístico.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://circuitodasfrutasoficial.sp.gov.br/destinos/valinhos/",
+          "titulo": "Valinhos – Circuito das Frutas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Forte turismo rural no Circuito das Frutas (mais de 400 chácaras produtoras nos bairros Reforma Agrária, Macuco e Capivari) e áreas verdes como o Camping Macuco.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://circuitodasfrutasoficial.sp.gov.br/destinos/valinhos/",
+          "titulo": "Valinhos – Circuito das Frutas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Capital do Figo Roxo, sede da tradicional Festa do Figo e Expogoiaba (Parque Monsenhor Bruno Nardini), CACC Adoniran Barbosa e gastronomia típica de frutas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://circuitodasfrutasoficial.sp.gov.br/destinos/valinhos/",
+          "titulo": "Valinhos – Circuito das Frutas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Paisagem rural de pomares de figo e goiaba e colinas arborizadas no Circuito das Frutas, de apelo local a regional (Fonte Sônia fechada desde 2013).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.infomoney.com.br/brasil/sao-caetano-lidera-ranking-das-cidades-mais-seguras-do-brasil-veja-o-top-30/",
+          "titulo": "São Caetano lidera ranking das cidades mais seguras do Brasil – InfoMoney (20/10/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "12º lugar no Anuário Cidades Mais Seguras do Brasil 2026 (MySide/InfoMoney, 3,9/100 mil) e Guarda Municipal integrada à PM; sem alertas a turistas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Boa oferta de hotéis 3 e 4 estrelas (Valinhos Plaza Hotel, Blue Tree Towers, Hotel Itapema) e pousadas (Mirante Fonte Sônia), sem hotel de luxo 5 estrelas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A 14,7 km do Aeroporto de Viracopos (Campinas) e cercada por rodovias de alto padrão (Anhanguera, Dom Pedro I e anel viário Magalhães Teixeira).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Caminhadas leves em propriedades rurais e área do Camping Macuco nos roteiros de agroturismo; sem trilhas de ecoturismo estruturadas citadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do interior sem litoral nem pontos de mergulho ou flutuação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a passeios de barco nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a esportes radicais nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Grandes shows noturnos e Tenda do Rock durante a Festa do Figo (jan–fev); no restante do ano, vida noturna discreta (polo maior fica em Campinas).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.infomoney.com.br/brasil/sao-caetano-lidera-ranking-das-cidades-mais-seguras-do-brasil-veja-o-top-30/",
+          "titulo": "São Caetano lidera ranking das cidades mais seguras do Brasil – InfoMoney",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade muito segura, de fácil acesso e com passeios guiados de agroturismo/city tour na Festa do Figo; boa também para viagens corporativas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://circuitodasfrutasoficial.sp.gov.br/destinos/valinhos/",
+          "titulo": "Valinhos – Circuito das Frutas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Roteiros de adegas artesanais, degustação de frutas, doces de figo com chocolate e bons hotéis 4 estrelas para fins de semana tranquilos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa do Figo gratuita com parque de diversões e praça de alimentação, visitas a chácaras de frutas, Camping Macuco e cidade muito segura.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Valinhos",
+          "titulo": "Valinhos – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Shows da Festa do Figo, Tenda do Rock e roteiros em adegas e chácaras do Circuito das Frutas; fora da festa, ritmo mais pacato.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa do Figo e Expogoiaba ocorre em janeiro e início de fevereiro (17/01 a 01/02/2026, ~300 mil visitantes); momondo confirma janeiro como mês mais caro (R$ 459/noite, +53%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 196,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada Mirante Fonte Sônia R$ 286/2 (R$ 143, momondo; motéis excluídos) + alimentação R$ 53 (QCV Campinas baixo custo, proxy RMC) + passeio agroturismo R$ 30; 2026. Sem o passeio (issue #67): 226 − 30 = 196.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 266,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 196 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 267,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Valinhos Plaza Hotel R$ 353/2 (R$ 177, momondo; Blue Tree R$ 291, Itapema R$ 308) + alimentação R$ 90 (QCV Campinas econômico, proxy RMC) + passeio agroturismo R$ 30; 2026. Sem o passeio (issue #67): 297 − 30 = 267.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 363,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 267 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 267,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (267).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 363,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (363).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/valinhos",
+          "titulo": "Hotéis em Valinhos – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://campinas.com.br/agenda/festa-do-figo-e-expogoiaba-em-valinhos-oferecem-roteiros-de-agroturismo-e-city-tour/",
+          "titulo": "Festa do Figo e Expogoiaba oferecem roteiros de agroturismo – Campinas.com.br",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de agroturismo a R$ 30 sem operador ou atrativo nomeado; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q983511 (P625)."
+}

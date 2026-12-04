@@ -1,0 +1,546 @@
+{
+ "id": "SE-aracaju",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Orla de Atalaia (~6 km, hotéis e bares) é o centro do turismo; Crôa do Goré e praias do Mosqueiro completam; praia presente e relevante, sem fama de mar excepcional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Capital litorânea plana entre os rios Sergipe e Vaza-Barris; guias não citam serra.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Crôa do Goré e Ilha dos Namorados no Vaza-Barris (banco de areia na maré baixa); Xingó e foz do São Francisco ficam em outros municípios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Museu da Gente Sergipana, Palácio Olímpio Campos, Arcos da Orla e cerca de oito museus; São Cristóvão (Patrimônio Mundial) é outro município.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Entre interesse local e regional: orla urbanizada e Crôa do Goré; guias não destacam paisagem de projeção nacional dentro do município.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia a cita entre as capitais mais seguras do Nordeste; pede atenção à noite na orla de Atalaia (roubos a turistas) e no centro.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/hoteis-de-luxo-em-aracaju/",
+     "titulo": "Hotéis de luxo em Aracaju: melhores opções na orla - Grupo Dicas",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.buenasdicas.com/melhores-hoteis-aracaju-15317/",
+     "titulo": "Os melhores hotéis de Aracaju – opções 4 e 5 estrelas - Buenas Dicas",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Boa oferta na orla de Atalaia (Celi, Del Mar, Aquarios, Real Classic); guias citam o Vidam como único ou principal 5 estrelas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://movimentoeconomico.com.br/economia/transporte/malha-aerea/2025/03/06/latam-amplia-voos-para-o-nordeste-e-cria-rota-sazonal-para-aracaju/",
+     "titulo": "Latam amplia voos para o Nordeste e cria rota sazonal para Aracaju - Movimento Econômico (06/03/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://movimentoeconomico.com.br/economia/transporte/malha-aerea/2025/01/15/azul-anuncia-20-voos-extras-para-sergipe-no-periodo-de-carnaval/",
+     "titulo": "Azul anuncia 20 voos extras para Sergipe no período de Carnaval - Movimento Econômico (15/01/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto Santa Maria na zona sul, perto de Atalaia, com voos diretos a hubs (Azul, LATAM) e reforços sazonais; malha menor que Recife/Salvador.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Única trilha citada (Rota do Cangaço) fica no sertão do Xingó, fora do município; na cidade, guias não citam trilhas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nenhum guia consultado cita mergulho ou snorkel; a piscina da Crôa do Goré é de banho. Nota por ausência de menção.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Catamarã/lancha da Orla Pôr do Sol à Crôa do Goré e Ilha dos Namorados (R$ 25–143), principal passeio da cidade; também catamarã no Vaza-Barris.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://se.kiteforum.com/kitesurf/spot/coroa_do_meio",
+     "titulo": "Coroa do Meio - spot de kitesurf - Kiteforum",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Spot de kitesurf na Coroa do Meio (iniciante a avançado) e caiaque/SUP na Crôa; atividade secundária, pouco citada pelos guias gerais.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares e restaurantes de caranguejo com cerveja na orla de Atalaia, passeio noturno na avenida; guias não destacam baladas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia sugere hostel para quem viaja só e ficar na orla para andar a pé; oferta de hostels e vida noturna modestas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pôr do sol na Orla Pôr do Sol, Crôa do Goré e restaurantes de frutos do mar; funciona, sem ser destino romântico típico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Orla de Atalaia com parquinho, kart, oceanário/Tamar; piscina natural da Crôa com boias para crianças; cidade tida como mais segura.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Aracaju",
+     "titulo": "Aracaju - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares de orla e passeios de barco funcionam para grupos; sem vida noturna de destaque nos guias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://movimentoeconomico.com.br/economia/transporte/malha-aerea/2025/03/06/latam-amplia-voos-para-o-nordeste-e-cria-rota-sazonal-para-aracaju/",
+     "titulo": "Latam amplia voos para o Nordeste e cria rota sazonal para Aracaju - Movimento Econômico (06/03/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "QCV: alta de dezembro a fevereiro; Grupo Dicas: janeiro e julho; LATAM criou rota sazonal de 23/jun a 10/ago (2025). Fontes divergem.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 280,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Atalaia: hotel 2 estrelas R$ 240/noite (momondo) ÷2 (R$ 120) + comida R$ 75 + catamarã Crôa do Goré R$ 85. Guia: R$ 250–300/dia.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 350,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Atalaia: pousada ~R$ 330/noite no verão ÷2 (R$ 165) + comida R$ 85 + passeio R$ 100. Alta estimada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/ilha-croa-do-gore-aracaju/",
+     "titulo": "Ilha Crôa do Goré revela beleza inóspita e piscinas naturais em Aracaju - Quanto Custa Viajar (18/02/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024-26, orla de Atalaia: hotel 3 estrelas R$ 351/noite (momondo) ÷2 (R$ 175) + comida R$ 150 + Crôa com transfer R$ 143.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 630,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Atalaia: hotel de frente ao mar ~R$ 600/noite ÷2 (R$ 300) + comida R$ 180 + passeio R$ 150. Guia conforto: R$ 500–700/dia.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1080,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Atalaia: 5 estrelas R$ 1.077/noite (momondo) ÷2 (R$ 540) + comida R$ 250 + excursão ao Xingó R$ 293.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1350,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aracaju",
+     "titulo": "Hotéis em Aracaju - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.grupodicas.com/quanto-custa-viajar-para-aracaju/",
+     "titulo": "Quanto custa viajar para Aracaju: guia completo - Grupo Dicas",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Atalaia: 5 estrelas ~R$ 1.500/noite na alta ÷2 (R$ 750) + comida R$ 300 + passeio privado R$ 300. Alta estimada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Destino = município de Aracaju (hospedagem concentrada na Orla de Atalaia/Coroa do Meio; Crôa do Goré e Orla Pôr do Sol ficam no Mosqueiro, dentro do município). Fora do município e tratados só como passeios: Cânion do Xingó (Canindé de São Francisco), foz do São Francisco, São Cristóvão (Patrimônio Mundial), Laranjeiras, Mangue Seco (BA). Preços: momondo (2* R$ 240, 3* R$ 351, 5* R$ 1.077; agosto mais barato R$ 475; NOVEMBRO apontado como mais caro, R$ 1.201 — estranho para lazer, talvez eventos; não usei como temporada), QCV (comida e passeios, sem data; 3* ~R$ 300/noite), Grupo Dicas (sem data clara; econômico R$ 250–300/dia, conforto R$ 500–700/dia). Wikivoyage en é artigo 'outline' (pouco conteúdo) e tem preços de 2021. Temporada: fontes divergem (dez–fev x jan e jul); ABIH-SE: jan/2025 com 85% de ocupação e Páscoa 2025 com 92% (via busca, não aberto). Kitesurf: só fonte de spot (kiteforum), sem guia turístico confirmando escolas. Tubarões: nenhuma fonte cita risco em Aracaju. Taxa obrigatória por pessoa: não encontrada (atributo extra não criado). Sites bloqueados: gazetasp e viajenaviagem apareceram na busca e não foram abertos. Nenhuma instrução embutida encontrada."
+}

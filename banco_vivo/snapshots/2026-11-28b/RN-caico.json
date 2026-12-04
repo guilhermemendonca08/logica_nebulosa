@@ -1,0 +1,707 @@
+{
+  "id": "RN-caico",
+  "nome": "Caicó",
+  "uf": "RN",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2402006",
+  "municipios_ibge": [
+    "2402006"
+  ],
+  "coordenadas": {
+    "lat": -6.45778,
+    "lon": -37.09778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 63338,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2402006.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2402006 na categorização vigente (classes nominais adotadas em 2025); região turística: IGR Seridó.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        62.1,
+        133.5,
+        201.1,
+        114.2,
+        54.7,
+        30.1,
+        18.2,
+        5.0,
+        1.0,
+        2.4,
+        12.9,
+        42.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.45778&longitude=-37.09778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -6.45778, -37.09778 (célula com elevação 158.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        28.9,
+        28.3,
+        27.6,
+        27.3,
+        27.6,
+        26.9,
+        26.6,
+        27.4,
+        28.4,
+        29.5,
+        29.9,
+        29.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.45778&longitude=-37.09778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -6.45778, -37.09778 (célula com elevação 158.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 66.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BRIGADEIRO FIRMINO AYRES (SNTS, Patos-Paraíba), 153 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -6.45778, -37.09778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 29.44,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 18 homicídios registrados (SIM) / 61146 hab. (IBGE) = 29.44 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 32.79,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 65 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do sertão, semiárida, a ~208 m; só açudes e balneários (Itans) e o rio Seridó, sem praia marítima.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serra de São Bernardo (638 m, inselberg), Serrote Branco e Reserva Stoessel de Brito no município; atrativo secundário, sem roteiro citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serrotes, Reserva Natural Stoessel de Brito e açudes (Itans, 81 milhões de m³) com área de lazer; natureza secundária ao turismo cultural.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa de Sant'Ana (julho), Patrimônio Imaterial do Brasil (2010), centro histórico, Catedral de 1735, Museu do Seridó, bordado e carnaval próprio; turismo religioso.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local e regional: Ilha de Sant'Ana no rio Seridó, serrotes e centro histórico; nenhuma fonte cita destaque nacional de paisagem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum guia consultado alerta turistas; nota por ausência de menção; taxa oficial de homicídios é só contexto, e não busquei reportagens específicas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Momondo lista só 6 hotéis (Seridó Acomodações R$ 244, nota 9,6; motel R$ 161); Wikipédia diz que a oferta cresce com o turismo; oferta limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade no cruzamento da BR-427, a ~267–282 km de Natal; sem aeroporto no município (Patos-PB a 67 km, poucos voos); precisa de carro ou ônibus longo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serra de São Bernardo e serrotes existem, mas nenhuma fonte descreve trilhas ou operadoras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Açudes e rio Seridó sem fonte sobre banho guiado, flutuação ou mergulho; nota por ausência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Açude Itans (81,75 milhões de m³) com balneários, mas nenhuma fonte confiável cita passeio de barco turístico; nota por ausência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Inselbergues poderiam servir à escalada, mas nenhuma fonte cita operadora ou prática; nota por ausência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festas profanas na Ilha de Sant'Ana e clubes durante a festa de julho e carnaval próprio; no resto do ano sem fonte.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos hotéis e atrativos concentrados em julho; museu e centro histórico visitáveis sem acompanhante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem hospedagem de charme nem atrativos românticos citados; hotéis simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ilha de Sant'Ana e balneários do Açude Itans com área de lazer; oferta turística e hoteleira limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa de Sant'Ana com festas profanas (Festa do Coroa) e carnaval próprio atraem grupos; fora disso, pouca oferta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://tribunadonorte.com.br/?p=505600",
+          "titulo": "Festa de Sant'Ana em Caicó segue até domingo – Tribuna do Norte",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa de Sant'Ana, principal atrativo, de quinta anterior a 26/7 até domingo; carnaval também tem demanda alta (data móvel, não incluído).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 192,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel R$ 195/2 = 98 (menor preço momondo em 7 dias; motel R$ 161) + comida baixo custo R$ 94 (QCV Natal, proxy) + passeio R$ 0 (Ilha de Sant'Ana livre); 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 249,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Seridó Acomodações R$ 244/2 = 122 (nota 9,6) + comida econômico R$ 127 (QCV Natal, proxy) + passeio R$ 0 (sem preço do Museu do Seridó); 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 249,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (249).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 261,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 192 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 338,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 249 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 338,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (338).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2402006. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2402006. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/caico",
+          "titulo": "Hotéis em Caicó – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/alimentacao",
+          "titulo": "Alimentação em Natal – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Caicó",
+          "titulo": "Caicó – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem preço do Museu do Seridó; passeio R$ 0 na conta, não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1751350 (P625)."
+}

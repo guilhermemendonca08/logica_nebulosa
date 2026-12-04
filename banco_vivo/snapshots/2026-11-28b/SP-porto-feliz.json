@@ -1,0 +1,735 @@
+{
+  "id": "SP-porto-feliz",
+  "nome": "Porto Feliz",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3540606",
+  "municipios_ibge": [
+    "3540606"
+  ],
+  "coordenadas": {
+    "lat": -23.215,
+    "lon": -47.52389
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 58837,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3540606.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3540606 na categorização vigente (classes nominais adotadas em 2025); região turística: Roteiro dos Bandeirantes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        201.1,
+        159.5,
+        131.2,
+        63.5,
+        48.8,
+        41.6,
+        26.4,
+        41.1,
+        56.3,
+        106.3,
+        133.4,
+        171.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.215&longitude=-47.52389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.215, -47.52389 (célula com elevação 535.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.3,
+        23.8,
+        23.4,
+        21.9,
+        19.4,
+        17.9,
+        17.7,
+        19.0,
+        22.0,
+        22.7,
+        22.7,
+        23.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.215&longitude=-47.52389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.215, -47.52389 (célula com elevação 535.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 29.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sorocaba (SDCO, Sorocaba-São Paulo), 56 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.215, -47.52389.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 1.77,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 1 homicídios registrados (SIM) / 56497 hab. (IBGE) = 1.77 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 1.83,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 3 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3540606. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 11,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3540606. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do interior paulista na Região Metropolitana de Sorocaba, a 523 m de altitude, sem litoral nem praias.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sede a 523 m de altitude no interior paulista; nenhuma fonte cita relevo serrano como atrativo turístico.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque das Monções com área verde e Paredão Salitroso às margens do rio Tietê, além de hotéis-fazenda; Fazenda Capoava fica fora, em Itu.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.portofeliz.sp.gov.br/",
+          "titulo": "Prefeitura de Porto Feliz",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Berço das monções bandeirantes: Parque das Monções tombado pelo Condephaat, Casa da Cultura em taipa (séc. XIX) e antigo Engenho Central (1878).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Interesse local a regional: Paredão Salitroso e Parque das Monções às margens do Tietê, somados às áreas verdes de fazendas privadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alertas de segurança contra turistas nas fontes lidas; perfil tranquilo de interior e condomínios fechados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Abriga hotel 5 estrelas de alto luxo (Fasano Boa Vista, nota 9,1), Boa Vista Surf Lodge, Hotel Fazenda Ararita e hotel executivo; oferta total pequena (11 no momondo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acesso rodoviário duplicado pela Castello Branco (Km 102,5) e Marechal Rondon (SP-300); aeroporto de Sorocaba a ~29 km e Viracopos próximo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Caminhadas curtas no Parque das Monções e em propriedades rurais; sem roteiros de trilhas estruturadas no município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município sem litoral nem pontos de mergulho ou flutuação citados nas fontes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Tietê compõe o cenário histórico do Parque das Monções, mas sem passeios regulares de barco citados nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem operadoras locais confirmadas; anúncios de temporada citam paraquedismo e balão, cuja prática fica na vizinha Boituva (fora do município).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Wikivoyage cita apenas pizzaria/choperia de ambiente calmo; destino voltado ao descanso rural e gastronomia de hotel.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Poucos atrativos urbanos para viagem solo longa; hotelaria voltada sobretudo a casais, famílias e eventos corporativos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Forte apelo romântico de luxo: momondo aponta quarto Romântico como o mais procurado (média R$ 4.277), puxado pelo Fasano Boa Vista.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona bem para fins de semana em família com Parque das Monções, Hotel Fazenda Ararita e casas/chácaras com piscina.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "29 imóveis de temporada (casas com piscina e chácaras) atendem grupos, mas vida noturna e atividades coletivas são limitadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.portofeliz.sp.gov.br/",
+          "titulo": "Prefeitura de Porto Feliz",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida; turismo concentrado em fins de semana ao longo do ano (momondo mostra sexta como dia mais caro R$ 4.772 vs domingo R$ 150, e outubro como mês mais caro por eventos/fer",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 171,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hospedagem simples R$ 235/2 (R$ 118; Aconchego da dona dulce, momondo) + comida baixo custo R$ 53 (QCV Campinas, proxy) + Parque das Monções gratuito (R$ 0); 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 171,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 171 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 267,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Porto Feliz Executive Hotel R$ 353/2 (R$ 177; momondo) + comida econômica R$ 90 (QCV Campinas, proxy) + Parque das Monções gratuito (R$ 0); 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 267,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 267 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 2097,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Fasano Boa Vista (5*) R$ 3.885/2 (R$ 1.943; momondo) + comida conforto R$ 154 (QCV Campinas, proxy; gastronomia no resort tende a ser mais cara) + lazer local R$ 0; 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 2097,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://fasano.com.br/hotel/fasano-boa-vista/",
+          "titulo": "Fasano Boa Vista – Fasano",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 2097 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/porto-feliz",
+          "titulo": "Hotéis em Porto Feliz – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Porto_Feliz",
+          "titulo": "Porto Feliz – Wikivoyage",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque das Monções gratuito (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1645090 (P625)."
+}

@@ -1,0 +1,719 @@
+{
+  "id": "SP-ribeirao-preto",
+  "nome": "Ribeirão Preto",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3543402",
+  "municipios_ibge": [
+    "3543402"
+  ],
+  "coordenadas": {
+    "lat": -21.17763,
+    "lon": -47.8101
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 734538,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3543402.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 3543402 na categorização vigente (classes nominais adotadas em 2025); região turística: Raízes do Campo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        189.6,
+        135.6,
+        123.8,
+        48.0,
+        37.9,
+        18.8,
+        8.5,
+        18.2,
+        54.9,
+        116.4,
+        140.9,
+        203.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.17763&longitude=-47.8101&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.17763, -47.8101 (célula com elevação 548.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.7,
+        24.5,
+        24.4,
+        23.1,
+        20.6,
+        19.6,
+        19.9,
+        21.7,
+        25.1,
+        25.3,
+        24.5,
+        24.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.17763&longitude=-47.8101&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.17763, -47.8101 (célula com elevação 548.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 5.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Leite Lopes (SBRP, Ribeirão Preto-São Paulo), 4202 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -21.17763, -47.8101.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 10.02,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 70 homicídios registrados (SIM) / 698642 hab. (IBGE) = 10.02 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 7.04,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 150 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 61,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3543402. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 178,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3543402. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade do interior sem litoral; guias não citam praias de rio ou represa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Relevo plano; só mirantes urbanos (Pico da Unaerp, mirante do Bosque) citados; nenhuma serra.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Natureza limitada a parques urbanos: Curupira, Bosque Fábio Barreto, Parque Ecológico Raya; nenhuma unidade de conservação de destaque.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Theatro Pedro II (3º maior teatro de ópera do país), Catedral, Museu do Café, Mercado Municipal e cultura do chope; turismo urbano presente.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Interesse local/regional: Theatro Pedro II, Sete Capelas e Bosque com jardim japonês; sem paisagem de destaque nacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": null,
+      "motivo": "Nenhum guia ou reportagem encontrado trata da segurança do turista em Ribeirão Preto (Wikivoyage en/pt e guia Accor omitem o tema; busca só trouxe SP e RJ).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/ribeir%C3%A3o-preto-25491.ksp",
+          "titulo": "Hotéis em Ribeirão Preto - Mundi",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boa oferta de redes e hotéis executivos (ibis, Wyndham, TRYP) e 5* Royal Tulip JP e Mont Blanc; poucas opções de luxo e 1 hostel citado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto Leite Lopes a ~18 km do centro, com voos domésticos (SP, Campinas, BH, Rio, Brasília) e Via Anhanguera; rodoviária interestadual.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só trilhas curtas no Parque Curupira (parque urbano de 15 ha); guias não citam trilhas de ecoturismo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhum guia consultado cita mergulho, snorkel ou flutuação (nota por ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhum guia consultado cita passeio de barco (nota por ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhum guia consultado cita rapel, tirolesa, parapente ou similares (nota por ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "'Capital do chope': Choperia Pinguim, cervejarias (Colorado, Invicta, Toca do Urso), botecos e eventos (João Rock, Ribeirão Rodeio Music).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Viável para viagem a trabalho, com hotéis executivos e bares; atrativos de lazer limitados e só 1 hostel citado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Teatro, gastronomia e cervejarias; guia aponta hotéis 'românticos', mas destino romântico não é o foco.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/top-things-to-do/o-que-fazer-em-ribeirao-preto.html",
+          "titulo": "O que fazer em Ribeirão Preto - Accor (guia)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bosque Municipal com zoológico (100+ espécies) e aquário, Parque Curupira e Mercado; atrativos infantis modestos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ribeir%C3%A3o_Preto",
+          "titulo": "Ribeirão Preto - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cultura de chope e cervejarias e festivais (João Rock, Ribeirão Rodeio Music, Carnabeirão) atraem grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": null,
+      "motivo": "Cidade de negócios: o pico de demanda citado é a Agrishow (fim de abril/início de maio), feira de negócios; nenhuma fonte define temporada de lazer.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2024–26, Centro: hotel simples (Hotel Canada R$ 188) R$ 190/2 (R$ 95) + comida R$ 100 (Numbeo: refeição barata R$ 45) + passeio R$ 15 (Bosque, parques).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 410,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
+          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Semana da Agrishow (Folha, 2024: diárias 'em geral triplicam'), Centro: R$ 570/2 (R$ 285) + comida R$ 110 + passeio R$ 15.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 415,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2024–26, região da Av. 9 de Julho/Wyndham: hotel R$ 390/2 (R$ 195) + comida R$ 170 (Numbeo: jantar médio R$ 205 p/ 2) + passeio/cervejaria R$ 50 (estimado).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 815,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
+          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Semana da Agrishow (diárias triplicam, Folha 2024): hotel R$ 1.170/2 (R$ 585) + comida R$ 180 + passeio R$ 50.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 750,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Cost of Living in Ribeirão Preto - Numbeo (atualizado 05/11/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2024, Royal Tulip JP 5* (a partir de R$ 647) R$ 700/2 (R$ 350) + comida R$ 300 + passeio privado R$ 100 (estimado).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1470,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/hoteis-triplicam-preco-em-eventos-do-agro-e-geram-onda-de-queixas/",
+          "titulo": "Hotéis triplicam preço em eventos do agro e geram onda de queixas - Folha via Jornal de Brasília (02/05/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-ribeirao-preto-em-sao-paulo/",
+          "titulo": "Hotéis em Ribeirão Preto - Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Semana da Agrishow (diárias triplicam): 5* R$ 2.100/2 (R$ 1.050) + comida R$ 320 + passeio R$ 100.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q188892 (P625)."
+}

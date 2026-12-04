@@ -1,0 +1,769 @@
+{
+  "id": "RS-bage",
+  "nome": "Bagé",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4301602",
+  "municipios_ibge": [
+    "4301602"
+  ],
+  "coordenadas": {
+    "lat": -31.33083,
+    "lon": -54.10694
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 121929,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4301602.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4301602 na categorização vigente (classes nominais adotadas em 2025); região turística: Pampa Gaúcho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        156.9,
+        83.7,
+        101.7,
+        105.2,
+        128.9,
+        102.8,
+        129.7,
+        126.4,
+        199.7,
+        155.3,
+        101.8,
+        101.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.33083&longitude=-54.10694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -31.33083, -54.10694 (célula com elevação 209.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.8,
+        23.3,
+        21.6,
+        19.0,
+        14.8,
+        13.2,
+        12.6,
+        13.9,
+        15.3,
+        17.2,
+        19.9,
+        22.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-31.33083&longitude=-54.10694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -31.33083, -54.10694 (célula com elevação 209.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 173.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto Internacional de Pelotas/RS - João Simões Lopes Neto (SBPK, Pelotas-Rio Grande do Sul), 451 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -31.33083, -54.10694.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.78,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 8 homicídios registrados (SIM) / 117938 hab. (IBGE) = 6.78 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 9.7,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 35 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        137.3,
+        129.1,
+        113.9,
+        173.2,
+        129.6,
+        122.9,
+        130.5,
+        112.6,
+        135.6,
+        176.0,
+        116.9,
+        122.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83980 BAGÉ-RS (alt. 245.66 m), a 3.1 km das coordenadas do destino. Anual 1600 mm; Open-Meteo 2015–2024 = 1494 mm (-7%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior gaúcho (Pampa, 212–217 m), a ~56–62 km do Uruguai; sem litoral nem praia citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bioma Pampa de coxilhas e planícies; picos de trekking (Morcego, Elefante, Galpão de Pedra) são formações menores, não serra turística.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pampa, picos para trekking e escalada, Alto Camaquã e Descida do Rio Camaquã (18 km, janeiro); localização dos picos vem de Wikivoyage antigo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Museu Dom Diogo de Souza, Museu da Gravura, Vila de Santa Thereza, Forte de Santa Tecla, praças e festas gaúchas; cultura campeira como foco.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagem de campos e coxilhas e cidade cenográfica de Santa Fé; nenhuma fonte cita reconhecimento nacional de beleza (interesse local).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://estado.rs.gov.br/rio-grande-do-sul-registra-o-menor-indice-de-roubo-a-pedestres-para-o-mes-de-setembro-na-serie-historica",
+          "titulo": "RS registra o menor índice de roubo a pedestres em setembro – Governo do RS",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas em Bagé achado; só balanços estaduais de queda de roubos (set/2026). Nota por ausência (teto 7).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis econômicos, médios e Obino Hotel (alto padrão, 100 aptos) mais hotéis-fazenda; momondo: 16 opções, de R$ 83 a R$ 355 por noite.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "374–377 km de Porto Alegre (BR-290/BR-153, ~4h30, pedágio), 8 ônibus diários; Wikipédia cita voo Azul (2019), mas o banco não mede aeroporto regular em Bagé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trekking nos picos (Morcego, Elefante) e Trilha da Casa de Pedra no Alto Camaquã; roteiros pouco estruturados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência: nenhuma fonte cita mergulho ou flutuação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Descida do Rio Camaquã em caiaque e bote (18 km, uma vez por ano em janeiro, ~150 participantes); sem passeio de barco regular.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Escalada e trekking nos picos, descida de rio em janeiro e Kartódromo Ayrton Senna; sem operadoras de aventura citadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência: fontes só citam festas sazonais (Festa do Churrasco, Semana Crioula, FIMP); sem bares ou casas noturnas descritos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Museus e centro histórico acessíveis a pé/ônibus (R$ 4,15) e hotéis de R$ 83–122; poucos roteiros turísticos estruturados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis-fazenda (Chácara das Roseiras, Estância Retiro) e Vila de Santa Thereza; oferta romântica limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque do Gaúcho (243 ha, churrasqueiras, cidade cenográfica de Santa Fé), museus e planetário; estrutura simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa Internacional do Churrasco (~60 mil pessoas), Parque do Gaúcho com churrasqueiras e festas campeiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida (issue #22): fontes citam só eventos e feiras pontuais (Descida do Camaquã em jan, Semana Crioula em mar/abr, FIMP em jul, Expofeira em out, Festa do Churrasco em nov);",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 139.7,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel simples R$ 120/2 (R$ 60; momondo: mais barato R$ 83, hotel 2 estrelas ~R$ 122–207) + comida R$ 80 (Numbeo nacional: café R$ 10 + 2 refeições R$ 35) + ônibus urbano 2×R$ 4,15; 2026. Sem o passeio (issue #67): 148 − 8.3 = 139.7.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 139.7 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 282,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3 estrelas R$ 294/2 (R$ 147; média momondo) + comida R$ 135 (Numbeo: café R$ 15, almoço R$ 35, jantar intermediário R$ 85) + ônibus urbano R$ 8; 2026. Sem o passeio (issue #67): 290 − 8 = 282.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 282,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 282 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 368,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local, não é luxo: Hotel Obino Bagé R$ 355/2 (R$ 178; mais caro do momondo) + comida R$ 190 (Numbeo: café R$ 20 + 2 refeições a R$ 85) + ônibus urbano R$ 8; 2026. Sem o passeio (issue #67): 376 − 8 = 368.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 368,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 368 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4301602. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 16,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4301602. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bage",
+          "titulo": "Hotéis em Bagé – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Bag%C3%A9",
+          "titulo": "Bagé – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Ônibus urbano, R$ 8 por pessoa no dia (2026); sem atrativo pago; é transporte, não preço de passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q119140 (P625)."
+}

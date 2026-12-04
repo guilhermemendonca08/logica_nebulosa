@@ -1,0 +1,732 @@
+{
+  "id": "RS-chui",
+  "nome": "Chuí",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4305439",
+  "municipios_ibge": [
+    "4305439"
+  ],
+  "coordenadas": {
+    "lat": -33.65923,
+    "lon": -53.43276
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 6409,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4305439.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        112.2,
+        86.6,
+        98.3,
+        98.3,
+        99.1,
+        92.1,
+        105.7,
+        118.6,
+        121.9,
+        110.7,
+        76.1,
+        87.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.65923&longitude=-53.43276&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -33.65923, -53.43276 (célula com elevação 13.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.1,
+        22.9,
+        21.5,
+        19.1,
+        15.3,
+        12.8,
+        12.0,
+        13.0,
+        14.2,
+        16.1,
+        18.9,
+        21.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-33.65923&longitude=-53.43276&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -33.65923, -53.43276 (célula com elevação 13.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 239.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Aeroporto Internacional de Pelotas/RS - João Simões Lopes Neto (SBPK, Pelotas-Rio Grande do Sul), 451 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -33.65923, -53.43276.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 47.91,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 6262 hab. (IBGE) = 47.91 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 20.14,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 4 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        81.4,
+        128.0,
+        116.4,
+        123.3,
+        119.2,
+        113.1,
+        112.7,
+        108.2,
+        97.0,
+        102.4,
+        70.0,
+        91.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83997 SANTA VITORIA DO PALMAR-RS (alt. 24.01 m), a 16.1 km das coordenadas do destino. Anual 1263 mm; Open-Meteo 2015–2024 = 1207 mm (-4%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4305439. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4305439. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/",
+          "titulo": "Turismo e Lazer – Prefeitura de Chuí",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A Praia da Barra do Chuí é de mar, mas fica em Santa Vitória do Palmar, a cerca de 15 km; o acesso curto passa pelo Chuí. Fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sede a 22 m, planície costeira arenosa ao nível do mar. O frio de julho não é relevo de montanha.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/",
+          "titulo": "Turismo e Lazer – Prefeitura de Chuí",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "No município, o Arroio Chuí e a planície. Praia, farol e molhes ficam em Santa Vitória do Palmar (fora).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sede municipal mais ao sul do Brasil, colada a Chuy: a Avenida Uruguai divide os países e o comércio de fronteira é o passeio da cidade.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Interesse local da avenida de fronteira. Farol e praia, os cartões-postais, ficam fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://acusticafm.com.br/funcionario-de-supermercado-e-assaltado-e-agredido-durante-transporte-de-valores-no-chui/",
+          "titulo": "Assalto a transporte de valores no Chuí – Acústica FM",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Guias lidos não alertam o turista. Há reportagem de assalto a malote de supermercado, sem orientação ao visitante. A taxa não baixa a nota de 6.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Seis opções no lado brasileiro, pousadas e hotéis simples (La Familia R$ 229, Turis Firper R$ 376). Oferta limitada, sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Fim da BR-471, com ônibus via Pelotas. Aeroporto João Simões Lopes Neto (SBPK) a 239 km: acesso longo. Aeroporto uruguaio não conta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/",
+          "titulo": "Turismo e Lazer – Prefeitura de Chuí",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a trilha nas fontes lidas. O passeio da cidade é a avenida da fronteira, a pé.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem menção a mergulho ou flutuação. O mar da Barra do Chuí fica em outro município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://chui.rs.gov.br/o-municipio/turismo-e-lazer/",
+          "titulo": "Turismo e Lazer – Prefeitura de Chuí",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a passeio de barco no município nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de menção a rapel, tirolesa ou esporte de aventura nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de polo de vida noturna. O roteiro lido é compras de dia na avenida e, no verão, a praia fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A avenida da fronteira se faz a pé e algumas horas bastam. Poucos atrativos além do comércio; a praia pede carro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Possível para uma noite de passagem e compras. Sem pousada de charme ou roteiro romântico nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona como parada de verão rumo às praias, com a Barra do Chuí fora do município. Na cidade, o passeio é o comércio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Comércio de fronteira e free shops do lado uruguaio, a uma rua, combinam com grupo em viagem curta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Chu%C3%AD",
+          "titulo": "Chuí – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Wikipédia: no verão o comércio binacional atrai turistas. Cidade Turismo cita dezembro a março e ônibus de verão até a Barra. Registrados dez–fev. Fevereiro é o mês mais caro no momondo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada La Familia, Rua Argentina 685, Chuí, R$ 229 ÷ 2 = R$ 114,50 + alimentação R$ 100 (QCV Porto Alegre baixo custo: 16+38+46; proxy da capital). 2026. Sem passeio. Arredondado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 292,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 215 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Turis Firper Hotel, Rua Samuel Priliac 629, Vila Rica, Chuí, R$ 376 ÷ 2 = R$ 188 + alimentação R$ 132 (QCV Porto Alegre econômico: 24+49+59; proxy). 2026. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 435,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 320 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (320).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 435,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/chui-rio-grande-do-sul",
+          "titulo": "Hotéis em Chuí – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (435).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://cidadeturismo.com.br/sul/rio-grande-do-sul/chui",
+          "titulo": "O que fazer em Chuí (RS) – Cidade Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.santavitoriadopalmar.rs.gov.br/municipio/noticias/900/farol-do-chui-completa-110-anos",
+          "titulo": "Farol do Chuí completa 110 anos – Prefeitura de Santa Vitória do Palmar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A avenida da fronteira é gratuita. A visitação do farol, em Santa Vitória do Palmar, é gratuita às terças e quintas. Atrativos principais sem ingresso.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q665968 (P625)."
+}

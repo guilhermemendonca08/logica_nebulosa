@@ -1,0 +1,705 @@
+{
+  "id": "SP-bananal",
+  "nome": "Bananal",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3504909",
+  "municipios_ibge": [
+    "3504909"
+  ],
+  "coordenadas": {
+    "lat": -22.68389,
+    "lon": -44.32278
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 10089,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3504909.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 3504909 na categorização vigente (classes nominais adotadas em 2025); região turística: Vale das Histórias.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 103.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Jacarepaguá - Roberto Marinho (SBJR, Rio De Janeiro-Rio de Janeiro), 499 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -22.68389, -44.32278.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 9969 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 3.12,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 1 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        263.8,
+        226.2,
+        189.9,
+        82.4,
+        46.2,
+        30.7,
+        18.6,
+        34.9,
+        49.4,
+        110.0,
+        188.8,
+        225.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.68389&longitude=-44.32278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.68389, -44.32278 (célula com elevação 454.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.9,
+        24.4,
+        23.9,
+        22.1,
+        20.1,
+        19.1,
+        18.7,
+        19.4,
+        22.1,
+        22.8,
+        22.7,
+        23.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.68389&longitude=-44.32278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.68389, -44.32278 (célula com elevação 454.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3504909. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3504909. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do interior paulista no Vale do Paraíba/Serra da Bocaina, sem litoral.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.serra": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/estacao-ecologica-bananal/",
+          "titulo": "Estação Ecológica Bananal – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Encravada na Serra da Bocaina com paisagens montanhosas, cachoeiras de altitude e inverno ameno (mês mais frio 18,7 °C).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/estacao-ecologica-bananal/",
+          "titulo": "Estação Ecológica Bananal – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estação Ecológica de Bananal (884 ha de Mata Atlântica, +300 espécies de aves), Cachoeira Sete Quedas, Trilha do Ouro e Serra da Bocaina.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estância Turística histórica do Ciclo do Café: Solar Aguiar Valim (IPHAN), Estação Ferroviária de 1888 (Liverpool) e fazendas imperiais tombadas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaque regional/estadual combinando casarões e fazendas históricas tombadas pelo IPHAN com Mata Atlântica e cachoeiras da Serra da Bocaina.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas de segurança contra turistas nas fontes lidas; cidade histórica pequena (10 mil hab.) com centro percorrível a pé.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Bananal-Hoteis.318239.hotel.ksp",
+          "titulo": "Hotéis em Bananal – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa oferta de charme para cidade pequena: hotéis-fazenda históricos (Boa Vista, Capuava, Coqueiros), chalés na Bocaina e Pousada Béni.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/estacao-ecologica-bananal/",
+          "titulo": "Estação Ecológica Bananal – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso rodoviário via Dutra (BR-116) e RJ-157/SP-064 (160–240 km do RJ, 320 km de SP; aeroporto a >100 km); estradas de terra para a serra.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/estacao-ecologica-bananal/",
+          "titulo": "Estação Ecológica Bananal – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilha histórica do Ouro (800 m calçados por pedras na Estação Ecológica), Trilha da Cachoeira Sete Quedas e trilhas da Serra da Bocaina.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem oferta de mergulho ou flutuação citada; banho natural ocorre em cachoeiras da serra.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem passeios de barco no município citados nas fontes lidas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiadeareasprotegidas.sp.gov.br/ap/estacao-ecologica-bananal/",
+          "titulo": "Estação Ecológica Bananal – Guia de Áreas Protegidas SP",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ciclorrotas (Caminho da Madeiriti) e trekking na serra, além de tirolesa/arvorismo em hotel-fazenda; atividade secundária.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cidade histórica pequena de perfil tranquilo e rural; sem oferta relevante de vida noturna citada.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Centro histórico fácil a pé, mas fazendas e cachoeiras exigem carro e agendamento prévio (day use na Fazenda dos Coqueiros pede mínimo 4 pessoas).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Muito procurado por casais pelo clima histórico, chalés com vista para a Serra da Bocaina, cafés e pousadas de charme.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotéis-fazenda com pensão completa, piscinas, parquinhos, visitas históricas guiadas e day use rural atendem muito bem famílias.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bom para grupos em trilhas, cachoeiras e day use em fazendas históricas (que exigem mínimo de 4 pessoas), mas sem vida noturna.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://hotelfazendacapuava.com.br/o-que-fazer-em-bananal",
+          "titulo": "O que fazer em Bananal/SP – Hotel Fazenda Capuava",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: fontes lidas citam apenas melhor época climática (jun–ago), sem definir alta temporada de lazer; pico do KAYAK em set não cai em férias/feriado",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Bananal-Hoteis.318239.hotel.ksp",
+          "titulo": "Hotéis em Bananal – KAYAK (nov/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Jose-dos-Campos?displayCurrency=BRL",
+          "titulo": "Cost of Living in São José dos Campos – Numbeo (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hosp. econômica média R$ 200/2 = R$ 100 (KAYAK a partir de R$ 179 nov/2026; Fazenda Coqueiros R$ 220 fev/2024) + alim. R$ 70 (Numbeo SJC nov/2026) = R$ 170.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Bananal-Hoteis.318239.hotel.ksp",
+          "titulo": "Hotéis em Bananal – KAYAK (nov/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Jose-dos-Campos?displayCurrency=BRL",
+          "titulo": "Cost of Living in São José dos Campos – Numbeo (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 170 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 324,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Bananal-Hoteis.318239.hotel.ksp",
+          "titulo": "Hotéis em Bananal – KAYAK (nov/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Jose-dos-Campos?displayCurrency=BRL",
+          "titulo": "Cost of Living in São José dos Campos – Numbeo (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hosp. moderada média KAYAK R$ 378/2 = R$ 189 (nov/2026; Chalés/Villas Bocaina R$ 298–500 fev/2024) + alim. R$ 135 (Numbeo SJC nov/2026) = R$ 324.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 324,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Bananal-Hoteis.318239.hotel.ksp",
+          "titulo": "Hotéis em Bananal – KAYAK (nov/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Jose-dos-Campos?displayCurrency=BRL",
+          "titulo": "Cost of Living in São José dos Campos – Numbeo (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 324 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 420,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotel Fazenda Boa Vista (padrão superior local): pacote sex–dom (2 noites) R$ 1.680/casal com pensão completa (fev/2024) = R$ 420/pessoa/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 420,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 420 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.odiariodeumaviajante.com.br/o-que-fazer-em-bananal/",
+          "titulo": "O que fazer em Bananal (SP): Guia Completo 2026 – O Diário de uma Viajante",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Visita guiada à Fazenda dos Coqueiros: R$ 30 por pessoa (jan/2024).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q268774 (P625)."
+}

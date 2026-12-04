@@ -1,0 +1,411 @@
+{
+ "id": "SP-botucatu",
+ "sessao": "lote-14",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do interior no alto da cuesta, sem litoral nem represa de banho citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.serra": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade no topo da cuesta ('cidade dos bons ares'), mirantes e relevo singular; escarpa, não serra de grande porte.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.natureza": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Mais de 70 cachoeiras segundo a Wikipédia, Parque Natural Cachoeira da Marta e Ecoparque Pedra do Índio; presente e relevante.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pinacoteca Fórum das Artes, estação ferroviária restaurada e museu MAGMA; secundários frente à natureza.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cuesta, mirantes (pôr do sol na Pedra do Índio) e cachoeiras; destaque regional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta nas fontes lidas; taxa oficial baixa (2,76/100 mil). Risco natural: Cachoeira da Marta fecha na chuva. Nota pela ausência de alertas, teto 7.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/botucatu",
+     "titulo": "Hoteis em Botucatu - momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Listagem com quartos e pousadas simples (R$ 65-159), ibis (R$ 311) e Pousada Verde Perto (R$ 382); sem hotel de luxo citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cerca de 225-235 km de São Paulo por Castelo Branco e SP-300 (pedágio até R$ 52 ida e volta); ônibus da capital desde R$ 99; aeroporto de Bauru a 103 km.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.trilha": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilha do Peabiru (13 km, moderada a difícil), trilhas do Ecoparque Pedra do Índio e acesso por trilha à Cachoeira da Marta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.mergulho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cachoeiras permitem banho, mas nenhuma fonte lida cita flutuação ou mergulho.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma menção a passeio de barco.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.radical": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ecoparque Pedra do Índio com rapel, tirolesa e grutas; cidade sedia competições de parapente a rali.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade universitária (Unesp), mas nenhuma vida noturna turística citada; nota por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilhas e cachoeiras com reserva de horário, mirantes e museus; sem estrutura específica.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/botucatu",
+     "titulo": "Hoteis em Botucatu - momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pôr do sol na Pedra do Índio e pousadas de campo (Verde Perto); funciona.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cachoeira da Marta gratuita, Ecoparque a partir de R$ 10 e atrativos de fácil acesso; bem estruturado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Botucatu",
+     "titulo": "Botucatu - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilhas, rapel e tirolesa, cachoeiras e competições de aventura; atividades em grupo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 118,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/botucatu",
+     "titulo": "Hoteis em Botucatu - momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+     "titulo": "Cost of Living in Sorocaba - Numbeo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem R$ 85 casal (Pousada 4 Estações R$ 71, Nostra Cuesta R$ 88; momondo 2026) = R$ 42 pp + refeições baratas R$ 65 + passeio: Pedra do Índio day use a partir de R$ 10 (jan/2025). Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 325,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/botucatu",
+     "titulo": "Hoteis em Botucatu - momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://saopaulosecreto.com/o-que-fazer-em-botucatu-sp/",
+     "titulo": "O que fazer em Botucatu - São Paulo Secreto (jan/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+     "titulo": "Cost of Living in Sorocaba - Numbeo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem R$ 346 casal (média de ibis R$ 311 e Pousada Verde Perto R$ 382; momondo 2026) = R$ 173 pp + refeições médias R$ 142 + passeio R$ 10. Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado: as listagens lidas não trazem hotel superior ao ibis e à Pousada Verde Perto (a média de 5 estrelas do momondo, R$ 481, não nomeia hotel)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer definida: guias discordam (maio a setembro, época seca, contra verão chuvoso) e os preços do momondo não marcam pico de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  }
+ },
+ "notas": "Localidade: sede de Botucatu e atrativos no município (Cachoeira da Marta, Pedra do Índio, Peabiru). Temporada null: São Paulo Secreto indica maio a setembro (seco) para cachoeiras e trilhas, e fontes de resumo indicam o verão chuvoso para encher cachoeiras; sem consenso nem preço de pico (momondo: mês mais caro março R$ 372, mais barato setembro R$ 223; só apoio). Custos de alta null; derivar_custos.py completa. Fatos só em resumo de busca: cerca de 15 cachoeiras abertas, rampa de voo livre na estrada Geraldo Biral, Cachoeiras da Pavuna. Luxo null: sem hotel superior ao moderado nas listagens lidas, a confirmar. Nenhuma instrução embutida em páginas."
+}

@@ -1,0 +1,838 @@
+{
+  "id": "ES-domingos-martins",
+  "nome": "Domingos Martins",
+  "uf": "ES",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3201902",
+  "municipios_ibge": [
+    "3201902"
+  ],
+  "coordenadas": {
+    "lat": -20.36278,
+    "lon": -40.65889
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-14",
+  "atributos": {
+    "populacao": {
+      "valor": 38498,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3201902.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 3201902 na categorização vigente (classes nominais adotadas em 2025); região turística: Montanhas Capixabas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        179.5,
+        179.2,
+        120.1,
+        103.3,
+        77.6,
+        50.2,
+        45.6,
+        64.0,
+        62.2,
+        169.6,
+        246.4,
+        219.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.36278&longitude=-40.65889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.36278, -40.65889 (célula com elevação 532.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.6,
+        23.5,
+        23.1,
+        21.5,
+        19.9,
+        19.0,
+        18.3,
+        18.5,
+        20.3,
+        21.3,
+        21.5,
+        22.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.36278&longitude=-40.65889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.36278, -40.65889 (célula com elevação 532.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 40.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Eurico de Aguiar Salles (SBVT, Vitória-Espírito Santo), 13118 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.36278, -40.65889.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 14.12,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 5 homicídios registrados (SIM) / 35416 hab. (IBGE) = 14.12 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.69,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 9 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município serrano no interior, sem litoral; praias só em municípios vizinhos da costa.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.serra": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Região serrana com Pedra Azul (1.822 m) e Pedra das Flores (1.909 m), clima Cfb; serra é o principal motivo da visita.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Pedra_Azul",
+          "titulo": "Parque Estadual da Pedra Azul – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-domingos-martins-es/",
+          "titulo": "O que fazer em Domingos Martins (ES) – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Parque Estadual da Pedra Azul (1.240 ha, piscinas naturais), Reserva Águia Branca, cachoeiras e Mata Atlântica ('Cidade do Verde').",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://eshoje.com.br/?p=879447",
+          "titulo": "Festival Internacional de Inverno reúne mais de 350 músicos em Domingos Martins – ES Hoje",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Herança alemã e pomerana: igreja luterana de 1887, museu, Festival de Inverno (XXXI edição em 2026) e agroturismo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Pedra_Azul",
+          "titulo": "Parque Estadual da Pedra Azul – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/pedra-azul-no-espirito-santo",
+          "titulo": "Pedra Azul no Espírito Santo – Quanto Custa Viajar (16/06/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pedra Azul, formação granítica que muda de cor, é ícone estadual e aparece em guias nacionais; sem reconhecimento internacional.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-domingos-martins-es/",
+          "titulo": "O que fazer em Domingos Martins (ES) – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.es.gov.br/Noticia/trilha-para-piscinas-naturais-do-parque-estadual-da-pedra-azul-esta-temporariamente-interditada-para-manutencao",
+          "titulo": "Trilha para piscinas naturais do Parque da Pedra Azul temporariamente interditada – Governo do ES (2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum alerta de crime contra turistas nas fontes; riscos citados são subida com corda às piscinas, trechos de pista simples na BR-262 e chuva.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/domingos-martins",
+          "titulo": "Hotéis em Domingos Martins – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/pedra-azul-espirito-santo",
+          "titulo": "Hotéis em Pedra Azul – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ampla oferta de pousadas e chalés, do simples (~R$ 300) ao luxo: Aroso Paço (5*), Pousada Pedra Azul, Rabo do Lagarto (~R$ 2.000).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-domingos-martins-es/",
+          "titulo": "O que fazer em Domingos Martins (ES) – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede a ~50 km de Vitória pela BR-262; Pedra Azul a ~90–110 km (até 2h30) por pista simples; ônibus ~R$ 30, carro recomendado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Pedra_Azul",
+          "titulo": "Parque Estadual da Pedra Azul – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-domingos-martins-es/",
+          "titulo": "O que fazer em Domingos Martins (ES) – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Quatro trilhas no Parque da Pedra Azul (até as nove piscinas, 3,5 km), subida guiada ao cume e trilhas da Reserva Águia Branca.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Pedra_Azul",
+          "titulo": "Parque Estadual da Pedra Azul – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só banho nas piscinas naturais do parque; nenhuma atividade de mergulho ou flutuação citada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/pedra-azul-no-espirito-santo",
+          "titulo": "Pedra Azul no Espírito Santo – Quanto Custa Viajar (16/06/2022)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Apenas canoagem citada genericamente; sem passeios de barco.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/pedra-azul-no-espirito-santo",
+          "titulo": "Pedra Azul no Espírito Santo – Quanto Custa Viajar (16/06/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/pedra-azul-tera-passeios-de-balao-com-precos-a-partir-de-r-140-0524",
+          "titulo": "Pedra Azul terá passeios de balão a partir de R$ 140 – A Gazeta (13/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Rafting no rio Jucu, rapel, escalada e parapente citados; voos de balão em Pedra Azul (R$ 140–790); subida com corda de ~90 m.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-domingos-martins-es/",
+          "titulo": "O que fazer em Domingos Martins (ES) – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Noites calmas (fondue, vinho, cafés); música ao vivo no Centro Agrotur da sede de quinta a sábado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-domingos-martins-es/",
+          "titulo": "O que fazer em Domingos Martins (ES) – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sem hostels encontrados, pousadas caras e transporte público escasso; trilhas atraem viajante solo com carro.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Pousadas de charme e chalés com vista, fondue e vinho, cafés e restaurantes autorais; perfil romântico de serra.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_da_Pedra_Azul",
+          "titulo": "Parque Estadual da Pedra Azul – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Colha-e-pague de morangos, agroturismo e trilhas curtas; subida com corda às piscinas tem idade mínima de 10 anos.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cervejarias (Ronchi Beer), trilhas e passeios de balão; vida noturna fraca.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Domingos_Martins",
+          "titulo": "Domingos Martins – Wikivoyage (en)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/domingos-martins",
+          "titulo": "Hotéis em Domingos Martins – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Wikivoyage e Mala de Aventuras: alta no inverno (jun–ago) com Festival de Inverno; momondo: junho o mês mais caro (R$ 1.210).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/pedra-azul-espirito-santo",
+          "titulo": "Hotéis em Pedra Azul – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Pedra Azul/Aracê (Rota do Lagarto). flat/pousada simples R$ 280/2 (R$ 140; Flat Hotel R$ 266) + comida R$ 100 (buffet R$ 62 + lanche) + Lavandário R$ 20 (parque grátis); 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/domingos-martins",
+          "titulo": "Hotéis em Domingos Martins – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-pedra-azul/",
+          "titulo": "O que fazer em Pedra Azul – Mala de Aventuras",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Pedra Azul/Aracê (Rota do Lagarto). pousada simples ~R$ 450/2 (R$ 225; inverno, junho média R$ 1.210) + comida R$ 100 + Lavandário R$ 20; 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 575,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/pedra-azul-espirito-santo",
+          "titulo": "Hotéis em Pedra Azul – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/pedra-azul-tera-passeios-de-balao-com-precos-a-partir-de-r-140-0524",
+          "titulo": "Pedra Azul terá passeios de balão a partir de R$ 140 – A Gazeta (13/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Pedra Azul/Aracê (Rota do Lagarto). pousada R$ 550/2 (R$ 275; Vista Azul R$ 580, Pinhos R$ 548) + comida R$ 160 (restaurantes R$ 60–145) + balão cativo R$ 140; 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 735,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/domingos-martins",
+          "titulo": "Hotéis em Domingos Martins – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/pedra-azul-tera-passeios-de-balao-com-precos-a-partir-de-r-140-0524",
+          "titulo": "Pedra Azul terá passeios de balão a partir de R$ 140 – A Gazeta (13/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Pedra Azul/Aracê (Rota do Lagarto). pousada ~R$ 850/2 (R$ 425; inverno, alta estimada) + comida R$ 170 + balão cativo R$ 140; 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 890,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/pedra-azul-espirito-santo",
+          "titulo": "Hotéis em Pedra Azul – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/pedra-azul-tera-passeios-de-balao-com-precos-a-partir-de-r-140-0524",
+          "titulo": "Pedra Azul terá passeios de balão a partir de R$ 140 – A Gazeta (13/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Pedra Azul/Aracê (Rota do Lagarto). Aroso Paço/Pousada Pedra Azul ~R$ 1.000/2 (R$ 500; R$ 524–2.000) + comida R$ 250 (alta gastronomia) + balão cativo R$ 140; 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1310,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/domingos-martins",
+          "titulo": "Hotéis em Domingos Martins – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-em-pedra-azul/",
+          "titulo": "Pousadas em Pedra Azul: 12 melhores opções – Mala de Aventuras (06/04/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/gastronomia/10-restaurantes-cervejarias-e-cafes-para-visitar-em-pedra-azul-0724",
+          "titulo": "10 restaurantes, cervejarias e cafés em Pedra Azul – A Gazeta (13/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.agazeta.com.br/hz/turismo/pedra-azul-tera-passeios-de-balao-com-precos-a-partir-de-r-140-0524",
+          "titulo": "Pedra Azul terá passeios de balão a partir de R$ 140 – A Gazeta (13/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Localidade: Pedra Azul/Aracê (Rota do Lagarto). pousada de luxo ~R$ 1.800/2 (R$ 900; inverno estimado) + comida R$ 270 + balão cativo R$ 140; 2024–26.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 61,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3201902. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 37,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3201902. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q616475 (P625)."
+}

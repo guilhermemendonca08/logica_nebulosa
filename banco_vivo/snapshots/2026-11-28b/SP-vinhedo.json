@@ -1,0 +1,759 @@
+{
+  "id": "SP-vinhedo",
+  "nome": "Vinhedo",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3556701",
+  "municipios_ibge": [
+    "3556701"
+  ],
+  "coordenadas": {
+    "lat": -23.03,
+    "lon": -46.975
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 79477,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3556701.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3556701 na categorização vigente (classes nominais adotadas em 2025); região turística: Circuito das Frutas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        214.5,
+        168.4,
+        128.0,
+        60.0,
+        56.9,
+        43.1,
+        25.0,
+        42.1,
+        57.6,
+        112.6,
+        143.5,
+        181.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.03&longitude=-46.975&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.03, -46.975 (célula com elevação 725.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.5,
+        23.1,
+        22.7,
+        21.4,
+        19.0,
+        17.8,
+        17.7,
+        18.8,
+        21.8,
+        22.1,
+        22.0,
+        23.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.03&longitude=-46.975&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.03, -46.975 (célula com elevação 725.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 16.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Viracopos (SBKP, Campinas-São Paulo), 54230 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.03, -46.975.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.53,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 5 homicídios registrados (SIM) / 76540 hab. (IBGE) = 6.53 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.4,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 20 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3556701. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 96,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3556701. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do interior paulista na Região Metropolitana de Campinas, sem litoral nem praia fluvial citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Relevo de planalto interiorano; ausência de menção a atrativos de serra ou montanha nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Áreas verdes urbanas e turismo rural de adegas e propriedades agrícolas; sem parque natural de destaque como foco principal.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Hopi_Hari",
+          "titulo": "Hopi Hari – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Abriga o parque temático Hopi Hari (2 milhões de visitantes/ano), Portal dos Imigrantes, Igreja Matriz de Sant'Ana, Mosteiro de São Bento e adegas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade organizada com alto IDH, áreas verdes e arquitetura de imigração italiana; interesse paisagístico local/regional, sem patrimônio natural ou cultural nacional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alertas de segurança para turistas nas fontes lidas; cuidados comuns de cidade turística do interior paulista.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Boa oferta corporativa e de lazer (Intercity Vinhedo, Vinhedo Plaza Hotel, Recanto Campestre, Pousada Fazenda Sant'Ana, Espaço Siloé); sem hotel de luxo distinto.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Hopi_Hari",
+          "titulo": "Hopi Hari – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "A 75 km de São Paulo e 16,5 km do Aeroporto de Viracopos (ligação pela SP-324), servida pela Anhanguera (SP-330) e Bandeirantes (SP-348).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de trilhas estruturadas como atrativo principal nas fontes lidas; caminhadas restritas a parques urbanos e áreas rurais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do interior sem mar ou rios de mergulho/flutuação citados nas fontes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de passeios de barco ou corpos d'água navegáveis turísticos citados nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Hopi_Hari",
+          "titulo": "Hopi Hari – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Atrações radicais em parque temático (montanhas-russas do Hopi Hari); sem esportes radicais de natureza (rafting, rapel, parapente) citados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vinhedo",
+          "titulo": "Vinhedo – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Oferta local de restaurantes, bares e eventos sazonais; não é destino voltado à vida noturna intensa (Campinas vizinha concentra essa oferta).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Fácil acesso, hotéis corporativos e retiros no Espaço Siloé; porém o apelo principal (Hopi Hari e adegas) é voltado a famílias e grupos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.vinhedo.sp.gov.br/portal/turismo",
+          "titulo": "Prefeitura de Vinhedo – Turismo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona bem para escapadas curtas de fim de semana com turismo rural, adegas e pousadas como a Fazenda Sant'Ana e o Vinhedo Plaza.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Hopi_Hari",
+          "titulo": "Hopi Hari – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://wetnwild.com.br/",
+          "titulo": "Wet'n Wild – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Muito procurado por famílias pelo Hopi Hari no município (2 mi visitantes/ano), além do Wet'n Wild na divisa (Itupeva) e hotéis com lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://wetnwild.com.br/",
+          "titulo": "Wet'n Wild – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona bem para grupos de amigos no Hopi Hari, roteiros de adegas e acesso imediato ao Wet'n Wild (Itupeva).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        2,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "momondo: janeiro é o mês mais caro (média R$ 712/noite, +61%) e julho tem o segundo pico (R$ 487), acompanhando férias escolares e início de ano; março é o mais barato (R$ 353).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hospedagem simples R$ 207/2 (R$ 104; Pousada Siloé/Fazenda Sant'Ana na momondo, mínimo R$ 140) + comida R$ 53 (QCV Campinas econômico, proxy) + Hopi Hari R$ 135; 2026. Sem o passeio (issue #67): 290 − 135 = 155.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 155 × fator 1.68 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 265,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel moderado R$ 353/2 (R$ 177; média de março na momondo; Villagio D'Itália R$ 336, Vinhedo Plaza R$ 465) + comida R$ 90 (QCV Campinas médio, proxy) + Hopi Hari R$ 135; 2026. Sem o passeio (issue #67): 400 − 135 = 265.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 445,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel em janeiro R$ 712/2 (R$ 356; média mensal observada em jan na momondo) + comida R$ 90 (QCV Campinas médio, proxy) + Hopi Hari R$ 135; 2026. Sem o passeio (issue #67): 580 − 135 = 445.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 265,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (265).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 445,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (445).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 135,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vinhedo",
+          "titulo": "Hotéis em Vinhedo – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.hopihari.com.br/",
+          "titulo": "Hopi Hari – Site oficial",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ingresso do Hopi Hari, R$ 135 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-40"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q983534 (P625)."
+}

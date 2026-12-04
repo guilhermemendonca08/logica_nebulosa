@@ -1,0 +1,476 @@
+{
+ "id": "MG-contagem",
+ "sessao": "lote-07",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.otempo.com.br/cidades/lagoa-varzea-das-flores-1.331680",
+     "titulo": "Lagoa Várzea das Flores - O Tempo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Município interiorano da RMBH sem litoral; a Lagoa Várzea das Flores é represa de abastecimento com alertas contra banho.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/turismo/0/9/66972/parque-gentil-diniz",
+     "titulo": "Parque Gentil Diniz - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Cidade urbano-industrial da RMBH sem serras turísticas no município; destinos serranos ficam em municípios vizinhos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/turismo/0/9/66972/parque-gentil-diniz",
+     "titulo": "Parque Gentil Diniz - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://portal.contagem.mg.gov.br/parque-ecologico-eldorado",
+     "titulo": "Parque Ecológico do Eldorado - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.otempo.com.br/cidades/lagoa-varzea-das-flores-1.331680",
+     "titulo": "Lagoa Várzea das Flores - O Tempo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Áreas verdes urbanas (Parque Gentil Diniz, Parque Ecológico do Eldorado) e Lagoa Várzea das Flores (compartilhada com Betim); atrativo secundário.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/77916/pontos-de-cultura-guardam-tradicao-e-curiosidades-e-visitas-sao-agendadas-pela-internet",
+     "titulo": "Pontos de cultura de Contagem - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Grande polo urbano-industrial com centro histórico setecentista (Casa da Cultura, Casa dos Cacos, Matriz São Gonçalo) e shoppings; atrações da capital ficam em BH.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/77916/pontos-de-cultura-guardam-tradicao-e-curiosidades-e-visitas-sao-agendadas-pela-internet",
+     "titulo": "Pontos de cultura de Contagem - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/turismo/0/9/66972/parque-gentil-diniz",
+     "titulo": "Parque Gentil Diniz - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Interesse local: Casa dos Cacos, Parque Gentil Diniz e Lagoa Várzea das Flores; paisagem predominantemente urbano-industrial.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.otempo.com.br/cidades/lagoa-varzea-das-flores-1.331680",
+     "titulo": "Lagoa Várzea das Flores - O Tempo",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/81204/fiscalizacao-na-orla-de-varzea-das-flores-busca-garantir-seguranca-e-preservacao-ambiental",
+     "titulo": "Fiscalização na orla de Várzea das Flores - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/57819/patrulha-pacto-pela-vida-intensifica-rondas-noturnas",
+     "titulo": "Patrulha intensifica rondas noturnas - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Cuidados urbanos de grande centro metropolitano com rondas noturnas e alertas recorrentes de risco de afogamento na Lagoa Várzea das Flores.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.booking.com/city/br/contagem-minas-gerais.pt-br.html",
+     "titulo": "Hotéis em Contagem - Booking.com",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/contagem",
+     "titulo": "Hotéis em Contagem - momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Boa rede corporativa 2–4* (Ibis Ceasa, Go Inn, Transamerica Fit, Actuall Convention); oferta de luxo 5* inexistente no município (concentrada em BH).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.transcon.contagem.mg.gov.br/portal/carta-servicos/36/",
+     "titulo": "Transporte e integração Eldorado - Transcon Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Conurbado a BH com Estação Eldorado do Metrô, BR-381, BR-040 e Anel Rodoviário; Aeroporto da Pampulha a 14 km e Confins a ~40 km.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/parque-ecologico-eldorado",
+     "titulo": "Parque Ecológico do Eldorado - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/turismo/0/9/66972/parque-gentil-diniz",
+     "titulo": "Parque Gentil Diniz - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Apenas trilhas urbanas curtas (trilha suspensa no Parque do Eldorado, Gentil Diniz) e estradas de terra para caminhada/MTB na Várzea das Flores.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.otempo.com.br/cidades/lagoa-varzea-das-flores-1.331680",
+     "titulo": "Lagoa Várzea das Flores - O Tempo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Sem mar nem pontos de mergulho ou flutuação; banho na Lagoa Várzea das Flores é desaconselhado pelos bombeiros por risco de afogamento.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/81204/fiscalizacao-na-orla-de-varzea-das-flores-busca-garantir-seguranca-e-preservacao-ambiental",
+     "titulo": "Fiscalização na orla de Várzea das Flores - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Passeios pontuais de lancha e SUP em espaços privados de day use na Lagoa Várzea das Flores, com forte fiscalização por ser manancial.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/turismo/0/9/66972/parque-gentil-diniz",
+     "titulo": "Parque Gentil Diniz - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Sem menção a esportes radicais estruturados no município nas fontes consultadas; apenas MTB recreativo no entorno da Várzea das Flores.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/57819/patrulha-pacto-pela-vida-intensifica-rondas-noturnas",
+     "titulo": "Patrulha intensifica rondas noturnas - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Polos locais de bares, botecos e restaurantes nos bairros Eldorado, Industrial e Inconfidentes; vida noturna mais intensa fica em BH (fora do município).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.transcon.contagem.mg.gov.br/portal/carta-servicos/36/",
+     "titulo": "Transporte e integração Eldorado - Transcon Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Prático para viagens corporativas com metrô, ônibus e hotéis acessíveis, mas com poucos atrativos turísticos próprios para lazer solo.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Cidade de perfil industrial e corporativo, sem hotéis de charme nem roteiros românticos consolidados no município.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/parque-ecologico-eldorado",
+     "titulo": "Parque Ecológico do Eldorado - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/turismo/0/9/66972/parque-gentil-diniz",
+     "titulo": "Parque Gentil Diniz - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parques urbanos (Eldorado, Gentil Diniz), Casa dos Cacos e shoppings atendem passeios locais; atrações turísticas maiores ficam em BH e Brumadinho.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://portal.contagem.mg.gov.br/portal/noticias/0/3/57819/patrulha-pacto-pela-vida-intensifica-rondas-noturnas",
+     "titulo": "Patrulha intensifica rondas noturnas - Prefeitura de Contagem",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Bares no Eldorado e espaços de day use na Várzea das Flores atendem encontros locais; grupos de turistas costumam focar em BH.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Polo industrial e corporativo sem alta temporada de lazer turística definida; fontes apontam apenas picos de demanda corporativa (ex.: maio).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 175,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/contagem",
+     "titulo": "Hotéis em Contagem - momondo",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Preços 2025-26: hotel econômico R$ 170/2 (R$ 85; faixa R$ 110–230) + comida R$ 70 (proxy BH/RMBH QCV) + transporte/parques gratuitos R$ 20.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 210,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/contagem",
+     "titulo": "Hotéis em Contagem - momondo",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Preços 2025-26, picos corporativos/eventos (maio): hotel econômico R$ 220/2 (R$ 110) + comida R$ 80 (proxy RMBH) + deslocamento/passeio R$ 20.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 300,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.booking.com/city/br/contagem-minas-gerais.pt-br.html",
+     "titulo": "Hotéis em Contagem - Booking.com",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Preços 2025-26: hotel 3* R$ 300/2 (R$ 150; Ibis/Go Inn/Transamerica Fit R$ 250–390) + comida R$ 110 (proxy RMBH) + passeio/deslocamento R$ 40.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.booking.com/city/br/contagem-minas-gerais.pt-br.html",
+     "titulo": "Hotéis em Contagem - Booking.com",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Preços 2025-26, picos corporativos (maio): hotel 3* R$ 380/2 (R$ 190) + comida R$ 120 (proxy RMBH) + passeio/day use R$ 50.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo 5*: Actuall Convention/superior R$ 460/2 (R$ 230; faixa R$ 400–550) + comida R$ 160 (proxy RMBH) + passeio/day use R$ 80; 2025-26.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 560,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Contagem-Hoteis.64428.hotel.ksp",
+     "titulo": "Hotéis em Contagem - KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (proxy alimentação RMBH)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo 5*, picos corporativos/eventos: superior R$ 600/2 (R$ 300) + comida R$ 170 (proxy RMBH) + day use/passeio R$ 90; 2025-26.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  }
+ },
+ "notas": "Contagem é grande polo industrial e de negócios conurbado a Belo Horizonte. Atrativos da capital (Pampulha, Savassi, Circuito Liberdade) e Inhotim (Brumadinho) ficam fora do município e não entraram nas notas. temporada.meses_alta deixada null pois a cidade não possui alta temporada de lazer turística definida (apenas picos corporativos em maio); as diárias de 'alta' refletem esses picos de demanda corporativa/eventos. Não há hotéis de luxo 5* no município: faixa 'luxo' representa o topo executivo local (Actuall Convention). Alimentação aproximada pelo proxy da RMBH/BH (Quanto Custa Viajar). Nenhuma fonte bloqueou; nenhuma instrução embutida encontrada."
+}

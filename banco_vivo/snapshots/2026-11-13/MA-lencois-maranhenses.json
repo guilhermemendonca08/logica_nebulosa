@@ -1,0 +1,715 @@
+{
+  "id": "MA-lencois-maranhenses",
+  "nome": "Lençóis Maranhenses",
+  "uf": "MA",
+  "tipo_destino": "regiao",
+  "municipio_base_ibge": "2101707",
+  "municipios_ibge": [
+    "2101707",
+    "2109403",
+    "2110278"
+  ],
+  "coordenadas": {
+    "lat": -2.74694,
+    "lon": -42.82583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 96651,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Soma das estimativas IBGE 2026 de 3 municípios: 2101707, 2109403, 2110278.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        176.6,
+        285.8,
+        457.4,
+        357.0,
+        233.0,
+        88.0,
+        49.8,
+        16.9,
+        12.1,
+        14.2,
+        32.7,
+        69.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-2.74694&longitude=-42.82583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -2.74694, -42.82583 (célula com elevação 5.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.8,
+        26.3,
+        25.9,
+        26.2,
+        26.6,
+        26.6,
+        26.8,
+        27.3,
+        27.7,
+        27.9,
+        28.0,
+        27.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-2.74694&longitude=-42.82583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -2.74694, -42.82583 (célula com elevação 5.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 79,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: raio de 35 km em torno de -2.74694, -42.82583. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 71,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: raio de 35 km em torno de -2.74694, -42.82583. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 122.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Prefeito Doutor João Silva Filho (SBPB, Parnaíba-Piauí), 112 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -2.74694, -42.82583.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.1,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 4 homicídios registrados (SIM) / 65589 hab. (IBGE) = 6.10 por 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.3,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 16 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/esportes/2023/02/atins-e-considerado-um-dos-melhores-locais-do-pais-para-a-pratica-de-kitesurf/",
+          "titulo": "Atins é considerado um dos melhores locais do país para a prática de kitesurf – O Imparcial",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há praias (Atins, Caburé) e passeio ao litoral, mas o atrativo central são dunas e lagoas de água doce.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Planície costeira de dunas; nenhuma fonte cita serra ou montanha na região.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/ma/lencois-maranhenses-ganham-titulo-de-patrimonio-natural-da-humanidade-pela-unesco-1.3538953",
+          "titulo": "Lençóis Maranhenses ganham título de Patrimônio Natural da Humanidade pela Unesco – Diário do Nordeste",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Nacional de dunas com lagoas sazonais de água doce, Patrimônio Natural da UNESCO desde 2024; é o motivo da viagem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreirinhas",
+          "titulo": "Barreirinhas – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barreirinhas é base de apoio (~50 mil hab.) com poucos atrativos urbanos; Atins e Santo Amaro são vilarejos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/ma/lencois-maranhenses-ganham-titulo-de-patrimonio-natural-da-humanidade-pela-unesco-1.3538953",
+          "titulo": "Lençóis Maranhenses ganham título de Patrimônio Natural da Humanidade pela Unesco – Diário do Nordeste",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://movimentoeconomico.com.br/economia/turismo/2024/07/26/unesco-declara-parque-dos-lencois-maranhenses-patrimonio-da-humanidade/",
+          "titulo": "Unesco declara Parque dos Lençóis Maranhenses Patrimônio da Humanidade – Movimento Econômico",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Inscrito como Patrimônio Natural da Humanidade pela UNESCO em 26/07/2024, citando beleza natural e formações geológicas únicas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://oimparcial.com.br/brasil/2026/06/turista-morre-apos-se-afogar-em-lagoa-nos-lencois-maranhenses/",
+          "titulo": "Turista morre após se afogar em lagoa nos Lençóis Maranhenses – O Imparcial",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem alertas de crime contra turistas nas fontes lidas; afogamentos e lesões em lagoas (2024, 2026) e acidentes com veículos nas dunas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas simples a partir de ~R$ 150 e várias de alto padrão (Porto Preguiças Resort, Vila Aty, Vila Vento), mas oferta de luxo pequena.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/roteiro-lencois-maranhenses/",
+          "titulo": "Roteiro nos Lençóis Maranhenses – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/noticias/2026/04/aeroporto-de-barreirinhas-recebera-r-58-milhoes-em-investimentos-apos-concessao-federal/",
+          "titulo": "Aeroporto de Barreirinhas receberá R$ 58 milhões em investimentos – O Imparcial",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "São Luís a ~240–260 km (~4 h por estrada); aeroporto de Barreirinhas sem voos regulares em 2026; parque só em 4x4 credenciado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Caminhadas pelas dunas até as lagoas em todos os circuitos e travessias de vários dias (Atins–Santo Amaro) com guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://oimparcial.com.br/brasil/2026/06/turista-morre-apos-se-afogar-em-lagoa-nos-lencois-maranhenses/",
+          "titulo": "Turista morre após se afogar em lagoa nos Lençóis Maranhenses – O Imparcial",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só banho em lagoas de água doce; autoridades desaconselham mergulhar de cabeça; não há mergulho recreativo citado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreirinhas",
+          "titulo": "Barreirinhas – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio clássico de barco de dia inteiro pelo Rio Preguiças (Vassouras, Mandacaru, Caburé), R$ 80 compartilhado em 2021.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://oimparcial.com.br/esportes/2023/02/atins-e-considerado-um-dos-melhores-locais-do-pais-para-a-pratica-de-kitesurf/",
+          "titulo": "Atins é considerado um dos melhores locais do país para a prática de kitesurf – O Imparcial",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Atins é considerado um dos melhores pontos de kitesurf do país; há sobrevoo das dunas e passeios de quadriciclo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreirinhas",
+          "titulo": "Barreirinhas – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barreirinhas tem alguns bares e um pub listados; vida noturna não é atrativo citado nas fontes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios em veículos compartilhados com vagas individuais; em Santo Amaro exigem mínimo de 5 pessoas; travessias pedem guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lodges e chalés de charme em Atins e Barreirinhas (Vila Aty, Vila Vento, Limbo Chalets) e paisagem de lagoas e dunas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/brasil/2026/06/turista-morre-apos-se-afogar-em-lagoa-nos-lencois-maranhenses/",
+          "titulo": "Turista morre após se afogar em lagoa nos Lençóis Maranhenses – O Imparcial",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Circuitos curtos (~4 h) em 4x4 e banho em lagoas atraem famílias; lagoas com trechos >5 m exigem vigilância.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Len%C3%A7%C3%B3is_Maranhenses_National_Park",
+          "titulo": "Lençóis Maranhenses National Park – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/esportes/2023/02/atins-e-considerado-um-dos-melhores-locais-do-pais-para-a-pratica-de-kitesurf/",
+          "titulo": "Atins é considerado um dos melhores locais do país para a prática de kitesurf – O Imparcial",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Travessias a pé, kitesurf em Atins, quadriciclo e passeios compartilhados favorecem grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/lencois-maranhenses-quando-ir/",
+          "titulo": "Lençóis Maranhenses: quando ir – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/lencois-maranhenses-melhor-viajar-na-alta-ou-na-baixa-temporada/",
+          "titulo": "Lençóis Maranhenses: melhor viajar na alta ou na baixa temporada? – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Viciada em Viajar: alta de junho ao início de setembro, pico em julho; Catraca Livre: julho a setembro. Lagoas cheias jun–ago.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada simples em Barreirinhas R$ 150–180/noite (R$ 85 p/pessoa) + 2 refeições self-service R$ 25 (R$ 50) + circuito compartilhado R$ 80. Hospedagem 2024–26; demais 2021.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 255,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/lencois-maranhenses-quando-ir/",
+          "titulo": "Lençóis Maranhenses: quando ir – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada simples ~R$ 250/noite p/2 na alta (R$ 125) + refeições R$ 50 + circuito R$ 80. Aumento de alta estimado; fontes só dizem que preços sobem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada intermediária R$ 210–290/noite p/2 (R$ 125) + refeições R$ 100 (almoço p/2 R$ 95 em 2021) + passeio a Atins R$ 120.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 420,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/lencois-maranhenses-quando-ir/",
+          "titulo": "Lençóis Maranhenses: quando ir – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada intermediária/superior ~R$ 400/noite p/2 na alta (R$ 200) + refeições R$ 100 + passeio a Atins R$ 120. Alta estimada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1050,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Resort/lodge R$ 840–890/noite p/2 (Porto Preguiças, Vila Aty; R$ 435) + refeições R$ 180 + sobrevoo das dunas R$ 420–450 (R$ 435).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-pousadas-lencois-maranhenses/",
+          "titulo": "Onde ficar nos Lençóis Maranhenses – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/parque-nacional-dos-lencois-maranhenses/",
+          "titulo": "Parque Nacional dos Lençóis Maranhenses: preços e dicas – Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alto padrão R$ 1.400–1.900/noite p/2 (Casa Família RZ, Vila Vento; R$ 825) + refeições R$ 180 + sobrevoo R$ 435. Alta estimada pelo topo da faixa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "observacoes": "Região do Parque Nacional dos Lençóis Maranhenses. Base: Barreirinhas-MA. Municípios: Barreirinhas, Primeira Cruz, Santo Amaro do Maranhão. Raio de 35 km em torno de Barreirinhas inclui Atins e Caburé; não inclui a sede de Santo Amaro. Coordenadas: Wikidata Q2040600 (P625)."
+}

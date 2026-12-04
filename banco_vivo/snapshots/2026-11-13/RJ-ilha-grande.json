@@ -1,0 +1,785 @@
+{
+  "id": "RJ-ilha-grande",
+  "nome": "Ilha Grande",
+  "uf": "RJ",
+  "tipo_destino": "regiao",
+  "municipio_base_ibge": "3300100",
+  "municipios_ibge": [
+    "3300100"
+  ],
+  "coordenadas": {
+    "lat": -23.15,
+    "lon": -44.16667
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 179152,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3300100. Destino é parte do município: valor é do município inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 3300100 na categorização vigente (classes nominais adotadas em 2025); região turística: COSTA VERDE.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        194.7,
+        215.4,
+        206.3,
+        158.0,
+        101.4,
+        74.9,
+        55.5,
+        84.2,
+        81.3,
+        119.0,
+        176.3,
+        148.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.15&longitude=-44.16667&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.15, -44.16667 (célula com elevação 157.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.6,
+        25.5,
+        25.0,
+        23.4,
+        21.7,
+        20.7,
+        20.1,
+        20.2,
+        21.4,
+        22.2,
+        22.7,
+        24.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.15&longitude=-44.16667&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.15, -44.16667 (célula com elevação 157.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 123,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: área da relação OSM 3766465 (ilha Ilha Grande, place=island, wikidata Q1369095). Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 81,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: área da relação OSM 3766465 (ilha Ilha Grande, place=island, wikidata Q1369095). Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 83.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Jacarepaguá - Roberto Marinho (SBJR, Rio De Janeiro-Rio de Janeiro), 636 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.15, -44.16667.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 39.42,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 66 homicídios registrados (SIM) / 167434 hab. (IBGE) = 39.42 por 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.29,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 218 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias são o principal atrativo: Lopes Mendes (citada pela Vogue entre as mais bonitas do mundo), Aventureiro, Dois Rios, Abraãozinho, Praia Preta.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilha montanhosa (Pico do Papagaio ~960 m), mas não é destino de serra/clima de montanha.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paraty_e_Ilha_Grande",
+          "titulo": "Paraty e Ilha Grande – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem carros; Parque Estadual da Ilha Grande e Reserva Biológica da Praia do Sul (sítio UNESCO), Mata Atlântica, 16 trilhas oficiais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Única base urbana é a Vila do Abraão, vila sem carros; sem bancos na ilha.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paraty_e_Ilha_Grande",
+          "titulo": "Paraty e Ilha Grande – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Integra o sítio misto UNESCO 'Paraty e Ilha Grande: cultura e biodiversidade' (2019).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-na-ilha-grande-191-2350-p.html",
+          "titulo": "Passeios na Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fontes não citam crime; alertam para barcos ilegais em Conceição de Jacareí, correntes fortes em Lopes Mendes, trilhas longas no calor, escuro após 18h.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Muitas pousadas, hostels e campings no Abraão; padrão predominantemente simples, poucas opções de alto padrão (Casablanca, Pousada dos Meros).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Acesso só por barco (Angra, Mangaratiba ~1h45, Conceição de Jacareí ~20 min); ilha sem carros; travessia obrigatória.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "16 trilhas oficiais com mais de 100 km, Pico do Papagaio, Abraão–Dois Rios (16,4 km); volta à ilha em vários dias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Rio_de_Janeiro",
+          "titulo": "Rio de Janeiro – Wikivoyage (pt) (seção mergulho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Snorkel nas Lagoas Azul e Verde, mergulho em Sítio Forte e Grande das Palmas; guia do Rio indica Ilha Grande para iniciantes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-na-ilha-grande-191-2350-p.html",
+          "titulo": "Passeios na Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de escuna e lancha (Meia Volta, Volta à Ilha, Ilhas de Angra), táxi-boats entre praias; meio de transporte principal.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Surfe em Lopes Mendes e Aventureiro; fontes consultadas não citam rapel, tirolesa ou parapente.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem baladas; noites com cerveja na praça, música ao vivo (forró, reggae, samba) em bares e hostel no Abraão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels, campings e passeios compartilhados de escuna no Abraão; destino tradicional de mochileiros.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas de charme, praias isoladas e passeio noturno ao Saco do Céu.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praia Preta de fácil acesso e passeios de canoa para famílias, mas travessia de barco, trilhas longas e falta de carros restringem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas, passeios de barco, camping e bares com música no Abraão; destino procurado por grupos jovens.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        3,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/quando-ir-a-ilha-grande-191-2305-p.html",
+          "titulo": "Quando ir a Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta de dezembro até a Semana Santa e feriados prolongados; julho lota com férias escolares; pousadas cheias no Réveillon e Carnaval.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-na-ilha-grande-191-2350-p.html",
+          "titulo": "Passeios na Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada simples (Yes Hotel a partir de R$ 250 na baixa) R$ 250/noite p/ 2 (R$ 125) + alimentação R$ 90 (refeições simples no Abraão) + passeio R$ 60 (escuna Rota 1 ~R$ 60); preços de 2022–2024",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 360,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-na-ilha-grande-191-2350-p.html",
+          "titulo": "Passeios na Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada simples (várias a partir de R$ 400) R$ 400/noite p/ 2 (R$ 200) + alimentação R$ 90 (refeições simples) + passeio R$ 70 (escuna Rota 2 ~R$ 70); preços de 2022–2024",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 505,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-na-ilha-grande-191-2350-p.html",
+          "titulo": "Passeios na Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada média (O Pescador/Caúca R$ 410–420, Recreio da Praia R$ 495) R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 160 (almoço + jantar ~R$ 110 p/p (Lua e Mar ~R$ 220 o casal)) + passeio R$ 120 (lancha Meia Volta ~R$ 120); preços de 2022–2024",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 570,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-na-ilha-grande-191-2350-p.html",
+          "titulo": "Passeios na Ilha Grande – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada média no topo da faixa (Só Natureza a partir de R$ 500) R$ 500/noite p/ 2 (R$ 250) + alimentação R$ 160 (almoço + jantar) + passeio R$ 160 (lancha Volta à Ilha ~R$ 160); preços de 2022–2024",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1080,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/onde-ficar-em-ilha-grande-vila-do-abraao",
+          "titulo": "Onde ficar em Ilha Grande – Esse Mundo É Nosso",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/meia-volta-ilha-grande/",
+          "titulo": "Meia Volta Ilha Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada alto padrão (Casablanca a partir de R$ 800) R$ 800/noite p/ 2 (R$ 400) + alimentação R$ 300 (restaurante sofisticado (Dom Mario R$ 180–300)) + passeio R$ 380 (lancha Meia Volta ~R$ 380 (ago/2024)); preços de 2022–2024",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1258,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Ilha_Grande",
+          "titulo": "Ilha Grande – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/vila-do-abraao-ilha-grande",
+          "titulo": "Vila do Abraão (Ilha Grande): passeios, praias e restaurantes – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/meia-volta-ilha-grande/",
+          "titulo": "Meia Volta Ilha Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada dos Meros R$ 1.155+ (preço antigo da Wikivoyage) R$ 1155/noite p/ 2 (R$ 578) + alimentação R$ 300 (restaurante sofisticado) + passeio R$ 380 (lancha Meia Volta ~R$ 380); preços de 2017–2024",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "observacoes": "Ilha do município de Angra dos Reis (IBGE 3300100), distrito de Abraão. Coordenadas: Vila do Abraão (Wikidata Q2524661). Dados oficiais (população, homicídios) são do município de Angra dos Reis inteiro. Angra dos Reis continua na fila como destino separado (continente e baía). Coordenadas: Wikidata Q2524661 (P625)."
+}

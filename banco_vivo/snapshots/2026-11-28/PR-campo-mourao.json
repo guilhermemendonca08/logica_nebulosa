@@ -1,0 +1,739 @@
+{
+  "id": "PR-campo-mourao",
+  "nome": "Campo Mourão",
+  "uf": "PR",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4104303",
+  "municipios_ibge": [
+    "4104303"
+  ],
+  "coordenadas": {
+    "lat": -24.04583,
+    "lon": -52.38278
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 104881,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4104303.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4104303 na categorização vigente (classes nominais adotadas em 2025); região turística: Ecoaventuras, Histórias e Sabores.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        200.4,
+        162.6,
+        140.3,
+        99.2,
+        114.9,
+        86.7,
+        63.0,
+        96.4,
+        97.9,
+        201.5,
+        154.8,
+        206.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.04583&longitude=-52.38278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.04583, -52.38278 (célula com elevação 601.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.8,
+        23.6,
+        23.2,
+        21.5,
+        18.5,
+        17.2,
+        17.2,
+        18.6,
+        21.7,
+        22.4,
+        23.0,
+        23.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.04583&longitude=-52.38278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.04583, -52.38278 (célula com elevação 601.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 73.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sílvio Name Júnior (SBMG, Maringá-Paraná), 3650 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -24.04583, -52.38278.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.1,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 18 homicídios registrados (SIM) / 99432 hab. (IBGE) = 18.10 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 15.81,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 46 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        221.1,
+        177.0,
+        138.8,
+        112.6,
+        131.8,
+        128.3,
+        97.2,
+        68.3,
+        137.5,
+        183.5,
+        152.8,
+        173.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83783 CAMPO MOURAO-PR (alt. 602.17 m), a 4.4 km das coordenadas do destino. Anual 1722 mm; Open-Meteo 2015–2024 = 1624 mm (-6%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 26,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4104303. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 18,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4104303. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do interior do Paraná; nenhuma fonte cita praia, só lagos e represa (Lago Azul, Represa Mourão).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita serra; clima subtropical em planalto.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Estadual Lago Azul (~12 km da cidade) com mata de Mata Atlântica/Cerrado, trilhas e cachoeiras Salto Belo e São João; visita agendada, sem destaque nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Catedral São José, Parque do Lago, Rota da Fé e o Festival Nacional do Carneiro no Buraco (julho), evento principal; sem centro histórico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lago Azul com mata fechada e cachoeiras; atrativos de interesse regional, sem reconhecimento nacional citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota só pela ausência de alertas a turistas nas fontes consultadas; sem guia ou reportagem de risco, taxa de homicídios moderada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "18 hotéis ativos (Sebrae, 2025), com hotel 4 estrelas (Paraná Palace), Riva Apart Hotel (9,3) e pousada rural; oferta mediana, nenhum luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto regular mais próximo em Maringá, a ~73 km; ~452 km de Curitiba por várias rodovias; Lago Azul na BR-487.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Estadual Lago Azul tem duas trilhas (Peroba e Aventura, esta com guia) e cicloturismo; visita agendada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só esportes náuticos e pesca na represa e no lago; nenhum snorkel ou flutuação citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barcos a pedal no Parque do Lago e turismo náutico e pesca na Represa Mourão; sem passeio de barco comercial detalhado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilha de aventura e circuito de cicloturismo no Lago Azul; nenhuma operadora de rapel ou rafting encontrada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pizzarias, churrascarias e restaurantes tradicionais; nenhuma fonte cita bares ou baladas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos atrativos próprios e visita ao parque agendada; oferta hoteleira simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lago Azul e gastronomia (carneiro no buraco); sem pousadas de charme, só pousada rural.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque do Lago com trilhas, pedalinhos e áreas esportivas; entrada gratuita no Lago Azul.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festival do Carneiro no Buraco, pesca e esportes náuticos; sem vida noturna turística citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+          "titulo": "Campo Mourão – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade regional de serviços e agronegócio: o único evento turístico é o Festival do Carneiro no Buraco (julho) e o momondo dá outubro como mês mais caro (R$ 493) e agosto como mais barato; sem tempora",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel/pousada simples ~R$ 150 (momondo: mínimo R$ 129, agosto R$ 135)/2=R$ 75 + comida R$ 95 (proxy QCV Maringá R$ 93–163, 2026) + passeio R$ 10 (entrada do Lago Azul é gratuita). Sem o passeio (issue #67): 180 − 10 = 170.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 170 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel 3 estrelas ~R$ 290 (momondo: média R$ 232; 3 estrelas R$ 343)/2=R$ 145 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20; 2026. Sem o passeio (issue #67): 295 − 20 = 275.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 385,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: Riva Apart Hotel R$ 447 (momondo; média de 4 estrelas R$ 478)/2=R$ 224 + comida R$ 160 (proxy QCV Maringá) + passeio R$ 20; 2026. Sem o passeio (issue #67): 405 − 20 = 385.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 385,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 385 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+          "titulo": "Hotéis em Campo Mourão – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/maringa",
+          "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+          "titulo": "Campo Mourão – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio de R$ 20 sem dizer qual; não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1773327 (P625)."
+}

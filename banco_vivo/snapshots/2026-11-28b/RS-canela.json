@@ -1,0 +1,791 @@
+{
+  "id": "RS-canela",
+  "nome": "Canela",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4304408",
+  "municipios_ibge": [
+    "4304408"
+  ],
+  "coordenadas": {
+    "lat": -29.36583,
+    "lon": -50.81583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 50717,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4304408.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4304408 na categorização vigente (classes nominais adotadas em 2025); região turística: Hortênsias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        192.1,
+        137.2,
+        148.3,
+        119.3,
+        188.5,
+        158.7,
+        144.4,
+        109.3,
+        189.2,
+        185.7,
+        158.8,
+        161.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.36583&longitude=-50.81583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -29.36583, -50.81583 (célula com elevação 827.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        20.2,
+        19.6,
+        18.4,
+        16.3,
+        12.8,
+        11.5,
+        11.3,
+        12.7,
+        14.4,
+        15.5,
+        17.0,
+        19.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.36583&longitude=-50.81583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -29.36583, -50.81583 (célula com elevação 827.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 40.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hugo Cantergiani (SBCX, Caxias Do Sul-Rio Grande do Sul), 1016 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -29.36583, -50.81583.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 12.26,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 48946 hab. (IBGE) = 12.26 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 22.79,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 32 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município serrano a 837 m de altitude na Região das Hortênsias, sem litoral; nenhuma fonte cita praia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.serra": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade serrana a 837 m, frio de inverno com geada e neve ocasional; turismo gira em torno da Serra Gaúcha (Caracol, Ferradura).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cascata do Caracol (131 m) no Parque Estadual do Caracol e cânion do Vale da Ferradura (420 m) com trilhas e mirantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Catedral gótica (torre 65 m), Castelinho Caracol (1913) e parques temáticos; título de Capital Nacional dos Parques Temáticos (2023); turismo mais temático que urbano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cascata do Caracol e cânion da Ferradura são ícones da Serra Gaúcha; textos falam em destaque nacional, mas sem lista internacional (entre 6 e 8).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.estado.rs.gov.br/rio-grande-do-sul-se-consolida-como-terceiro-estado-mais-seguro-para-turistas-no-brasil",
+          "titulo": "RS é o 3º estado mais seguro para turistas – Governo do RS (abr/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.travelsafe-abroad.com/br/brasil/gramado/",
+          "titulo": "Gramado é seguro? – Travelsafe-abroad (cidade vizinha)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta específico sobre Canela achado; nota por ausência de alertas (teto 7). Guia da vizinha Gramado cita furtos em eventos e arrombamento de carros.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 60 hotéis e pousadas; chalés e pousadas de R$ 200–300 a apartamentos de até ~R$ 635; hotéis bem avaliados citados; luxo não confirmado nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A 123 km de Porto Alegre por rodovia pavimentada (RS-020, ~2 h), ônibus a partir do aeroporto da capital; aeroporto local só charter.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vale da Ferradura com 3 trilhas de 8 min a 2 h e mirantes; escadaria de 715 degraus no Caracol; sem roteiros longos de montanha.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência: nenhuma fonte cita rio, lago ou ponto de mergulho/flutuação em Canela.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência: nenhuma fonte cita passeio de barco em Canela.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Alpen Park, parque alpino com esportes radicais a ~5 min do centro (passaporte R$ 138,90); cânion da Ferradura como cenário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência: Wikivoyage sem informação de vida noturna; atrações são diurnas e temáticas (parques, cafés coloniais).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques pagos por pessoa e ônibus turístico de 24 h a R$ 69 facilitam ir só, mas a oferta é voltada a casais e famílias (julgamento).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Frio de inverno chamado de 'Europa no Brasil', chalés e pousadas bem avaliadas, cafés coloniais e Castelinho Caracol.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canela_(Rio_Grande_do_Sul)",
+          "titulo": "Canela (Rio Grande do Sul) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Capital Nacional dos Parques Temáticos (2023): Alpen Park, Mundo a Vapor, Museu da Moda, Parque do Caracol; muitos atrativos para crianças.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Canela",
+          "titulo": "Canela – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Alpen Park e alambique com visitação e trilhas funcionam para grupos; sem vida noturna descrita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        11,
+        12,
+        1
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Grupo Dicas: alta em jun, jul e nov–jan (Sonho de Natal, verão); QCV: inverno (jun–ago) e festas/Natal Luz; feriados prolongados encarecem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 136,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel/pousada simples R$ 170/2 (R$ 85; aluguéis a partir de R$ 100–118, pousadas simples ~R$ 200) + comida R$ 51 (QCV, extremos baixos) + Parque do Caracol R$ 15; 2026. Sem o passeio (issue #67): 151 − 15 = 136.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 216,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel simples R$ 170 +80% (alta de julho cita até +80%) = R$ 306/2 (R$ 153) + comida R$ 63 (QCV, média) + Caracol R$ 15; 2026. Sem o passeio (issue #67): 231 − 15 = 216.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 216,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel R$ 305/2 (R$ 153; média momondo nov/2026 de aluguéis, faixa R$ 166–615) + comida R$ 63 + Mundo a Vapor R$ 60 (QCV R$ 40–80); 2026. Sem o passeio (issue #67): 276 − 60 = 216.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 351,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel R$ 305 +80% = R$ 549/2 (R$ 275) + comida R$ 76 (QCV, extremos altos) + Mundo a Vapor R$ 60; 2026. Sem o passeio (issue #67): 411 − 60 = 351.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 394,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não confirmado como luxo: R$ 635/2 (R$ 318; maior aluguel listado no momondo) + comida R$ 76 + Alpen Park R$ 139; 2026. Sem o passeio (issue #67): 533 − 139 = 394.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 648,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local R$ 635 +80% = R$ 1.143/2 (R$ 572; acréscimo extrapolado da alta de julho) + comida R$ 76 + Alpen Park R$ 139; 2026. Sem o passeio (issue #67): 787 − 139 = 648.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 43,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4304408. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 73,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4304408. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/canela/",
+          "titulo": "Canela – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canela-vacation-rentals-41971.ksp",
+          "titulo": "Hotéis em Canela – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://grupodicas.com/melhores-meses-para-ir-a-canela/",
+          "titulo": "Melhores meses para ir a Canela – Grupo Dicas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Mundo a Vapor, R$ 60 por pessoa (QCV R$ 40–80, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q995318 (P625)."
+}

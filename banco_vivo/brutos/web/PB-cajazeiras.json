@@ -1,0 +1,402 @@
+{
+ "id": "PB-cajazeiras",
+ "sessao": "lote-19",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikivoyage (pt)",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Município do sertão paraibano, a 468 km da capital, sem litoral nem praia fluvial citada; só açudes.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Ponto mais alto é a Serra do Vital (746 m), na divisa com São José de Piranhas; relevo é depressão sertaneja e nenhuma fonte a cita como atrativo.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Açudes (Engenheiro Ávidos, Lagoa do Arroz, Açude Grande), APA Rosilda Cartaxo e Parque Ecológico de Engenheiro Ávidos existem, mas são secundários frente ao turismo urbano.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Centro histórico delimitado pelo IPHAEP (12 imóveis tombados), estação ferroviária tombada, catedral, Teatro Íracles Pires e roteiro religioso Saberes da Fé (Padre Rolim). Turismo religioso/cultural.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "extra.tipo_religioso": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Roteiro religioso 'Saberes da Fé' (Padre Rolim, Mãe Aninha, catedral com a torre mais alta da Paraíba); é parte do apelo, não um fluxo de romaria citado.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikivoyage (pt)",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Atrativos de interesse local (Cristo Redentor com vista da cidade, açude no centro, catedral); nenhuma fonte lida aponta destaque estadual ou nacional.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikivoyage (pt)",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Nenhum alerta para turistas encontrado nas fontes lidas (nota por ausência de menção, limitada a 7); Wikivoyage não traz seção de segurança.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cajazeiras",
+     "titulo": "Hotéis em Cajazeiras – momondo",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Poucos hotéis de padrão médio (Cachoeira, Comfort, Oasis, hotel-fazenda Arena Green), notas 8,1 a 9,1; sem luxo nem hostel/pousada simples listados.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Cortada pela BR-230 e com aeroporto regional a 6 km (130 partidas regulares); porém a capital fica a 475 km e a malha de voos é pequena.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Nenhuma trilha citada; só a Serra do Vital no limite do município, sem uso turístico lido.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Sem rios ou piscinas naturais citados; apenas açudes de abastecimento, sem flutuação ou mergulho mencionados.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Açudes existem (Engenheiro Ávidos, Lagoa do Arroz), mas nenhuma fonte lida cita passeio de barco.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikivoyage (pt)",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Nenhuma atividade radical citada em Wikipédia, Wikivoyage ou matéria turística.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Teatro Íracles Pires, festival de cinema Cine Açude Grande e festival de teatro Cajazeirato; vida noturna de cidade média, sem polo boêmio citado.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Funciona para roteiro cultural-religioso curto (museu, igrejas, teatro); poucas opções além disso.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Possível (pôr do sol, Cristo, peixe na telha), mas sem estrutura romântica ou hotelaria de lazer destacada.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://paraibabusiness.com.br/cajazeiras-celebra-162-anos-com-turismo-religioso-e-cultural/",
+     "titulo": "Cajazeiras celebra 162 anos com turismo religioso e cultural – Paraíba Business",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Roteiro urbano, museu do futebol e açude no centro funcionam para família; sem parques ou atrações infantis citados.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cajazeiras",
+     "titulo": "Cajazeiras – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Eventos culturais (Cajazeirato, Cine Açude Grande, carnaval) e cidade universitária/regional; sem vida noturna de destaque.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Nenhuma fonte textual lida fala de época de maior procura turística; o pico de preço do momondo (abril) não cai em férias nem feriado certo e é agregador único. Sem temporada de lazer.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 232,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cajazeiras",
+     "titulo": "Hotéis em Cajazeiras – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hotel Cachoeira R$ 254 (momondo, 2026) ÷ 2 = R$ 127 + alimentação 3 refeições baratas × R$ 35 = R$ 105 (Numbeo, média nacional, 27/11/2026) + passeio local R$ 0 (atrativos visitados são gratuitos, nenhum ingresso lido) = R$ 232. Preço sem data de mês específica; tratado como baixa.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 270,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cajazeiras",
+     "titulo": "Hotéis em Cajazeiras – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+     "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Cajazeiras Comfort Hotel R$ 300 (momondo, 2026) ÷ 2 = R$ 150 + alimentação (almoço barato R$ 35 + jantar de restaurante médio R$ 170 ÷ 2 = R$ 85, Numbeo média nacional; café incluso) = R$ 120 + passeio R$ 0 = R$ 270.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem temporada de lazer identificada: alta fica null e o derivar_custos.py iguala à baixa.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem temporada de lazer identificada: alta fica null e o derivar_custos.py iguala à baixa.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Sem temporada de lazer identificada: alta fica null e o derivar_custos.py iguala à baixa.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado: o mais caro (Oasis Hotel, R$ 381, 3,5 estrelas) é de padrão médio.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-19"
+  }
+ },
+ "notas": "Localidade representada: sede de Cajazeiras (PB). Nenhuma fonte A União acessada. Momondo traz só preço do mês mais barato (nov, média R$ 296) e do mais caro (abril, ~R$ 450), sem apoio textual de temporada; por isso temporada null. Hotéis: Cachoeira 254, Fazenda Arena Green 277, Comfort 300, Oasis 381 (diárias em R$ no momondo). Expedia deu 429; kayak 404. Festival de Inverno do resultado de busca é do Curimataú, não de Cajazeiras. Fatos de turismo vistos só em resumo de busca não usados. Passeio contado como R$ 0 por falta de ingresso lido."
+}

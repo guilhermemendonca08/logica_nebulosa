@@ -1,0 +1,758 @@
+{
+  "id": "MG-uberaba",
+  "nome": "Uberaba",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3170107",
+  "municipios_ibge": [
+    "3170107"
+  ],
+  "coordenadas": {
+    "lat": -19.74778,
+    "lon": -47.93194
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 359275,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3170107.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 3170107 na categorização vigente (classes nominais adotadas em 2025); região turística: Rota do Triângulo.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        228.6,
+        184.2,
+        165.6,
+        66.8,
+        27.9,
+        9.8,
+        2.8,
+        8.3,
+        37.7,
+        131.2,
+        186.3,
+        235.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.74778&longitude=-47.93194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -19.74778, -47.93194 (célula com elevação 767.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.0,
+        23.7,
+        23.7,
+        22.9,
+        20.9,
+        20.2,
+        20.6,
+        22.5,
+        25.6,
+        25.3,
+        23.9,
+        23.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-19.74778&longitude=-47.93194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -19.74778, -47.93194 (célula com elevação 767.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 4.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Mario de Almeida Franco (SBUR, Uberaba-Minas Gerais), 464 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -19.74778, -47.93194.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.51,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 22 homicídios registrados (SIM) / 337836 hab. (IBGE) = 6.51 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 5.42,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 55 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        328.2,
+        228.3,
+        241.4,
+        94.9,
+        49.6,
+        21.9,
+        9.6,
+        14.6,
+        53.1,
+        130.9,
+        203.4,
+        282.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83577 UBERABA-MG (alt. 753.41 m), a 2.2 km das coordenadas do destino. Anual 1658 mm; Open-Meteo 2015–2024 = 1285 mm (-23%).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3170107. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 66,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3170107. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.clickbus.com.br/blog/dicas-de-viagem/uberaba-mg/",
+          "titulo": "Uberaba (MG): dicas de viagem – ClickBus",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Cidade no interior do Triângulo Mineiro, sem litoral nem praias turísticas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.uberaba.mg.gov.br/portal/acervo/links/Arquivos/GUIA%20TURISTICO%20GEOPARK%20UBERABA.pdf",
+          "titulo": "Guia Turístico Geopark Uberaba – Prefeitura de Uberaba",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Relevo de planalto no Cerrado; guias não citam serra como atrativo principal.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://visiteuberaba.com.br/locais/peiropolis/",
+          "titulo": "Peirópolis – Visite Uberaba",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.uberaba.mg.gov.br/portal/acervo/links/Arquivos/GUIA%20TURISTICO%20GEOPARK%20UBERABA.pdf",
+          "titulo": "Guia Turístico Geopark Uberaba – Prefeitura de Uberaba",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Geoparque Mundial UNESCO com geossítios, cachoeiras em Peirópolis (25 km) e parques urbanos (Mata do Ipê, Acácias).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.uberaba.mg.gov.br/portal/acervo/links/Arquivos/GUIA%20TURISTICO%20GEOPARK%20UBERABA.pdf",
+          "titulo": "Guia Turístico Geopark Uberaba – Prefeitura de Uberaba",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Turismo religioso/espírita (Memorial Chico Xavier), Museu dos Dinossauros, ExpoZebu/Museu do Zebu, igrejas históricas e gastronomia.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://visiteuberaba.com.br/locais/peiropolis/",
+          "titulo": "Peirópolis – Visite Uberaba",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.uberaba.mg.gov.br/portal/acervo/links/Arquivos/GUIA%20TURISTICO%20GEOPARK%20UBERABA.pdf",
+          "titulo": "Guia Turístico Geopark Uberaba – Prefeitura de Uberaba",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Destaque regional e científico: Geoparque UNESCO com geossítios e cachoeiras em Peirópolis, além de patrimônio sacro.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.clickbus.com.br/blog/dicas-de-viagem/uberaba-mg/",
+          "titulo": "Uberaba (MG): dicas de viagem – ClickBus",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem alertas de segurança para turistas nos guias; cidade percebida como tranquila, adotando cuidados urbanos comuns.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uberaba-Hoteis.14792.hotel.ksp",
+          "titulo": "Hotéis em Uberaba – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.booking.com/city/br/uberaba.pt-br.html",
+          "titulo": "Hotéis em Uberaba – Booking.com",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa oferta corporativa e de eventos (Ibis, Tamareiras Park/Prime, Havana Palace, Dan Inn); poucas opções de luxo.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.aenabrasil.com.br/pt/aeroportos/aeroporto-mario-de-almeida-franco/index.html",
+          "titulo": "Aeroporto de Uberaba – Aena Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.clickbus.com.br/blog/dicas-de-viagem/uberaba-mg/",
+          "titulo": "Uberaba (MG): dicas de viagem – ClickBus",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Aeroporto próprio (UBA, Aena) a ~3–4 km do centro com voos comerciais (malha enxuta) e entroncamento BR-050/BR-262.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://visiteuberaba.com.br/locais/peiropolis/",
+          "titulo": "Peirópolis – Visite Uberaba",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.clickbus.com.br/blog/dicas-de-viagem/uberaba-mg/",
+          "titulo": "Uberaba (MG): dicas de viagem – ClickBus",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trilhas monitoradas para cachoeiras em Peirópolis (Primeira e Vale Encantado) e caminhadas na Mata do Ipê.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://visiteuberaba.com.br/locais/peiropolis/",
+          "titulo": "Peirópolis – Visite Uberaba",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem mar ou rios de mergulho/flutuação citados nas fontes; apenas banhos de cachoeira em Peirópolis.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.clickbus.com.br/blog/dicas-de-viagem/uberaba-mg/",
+          "titulo": "Uberaba (MG): dicas de viagem – ClickBus",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Guias turísticos não mencionam passeios de barco ou turismo náutico no município.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Passeios de quadriciclo pelos geossítios em Peirópolis; sem esportes radicais clássicos (rapel, parapente) destacados.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.clickbus.com.br/blog/dicas-de-viagem/uberaba-mg/",
+          "titulo": "Uberaba (MG): dicas de viagem – ClickBus",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Cidade universitária com bares, choperias, pubs e música ao vivo (sertanejo) no Centro, São Benedito e Santa Maria.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa estrutura para viajantes individuais a negócios, turismo espírita (Chico Xavier) e visitas a museus.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Gastronomia mineira e passeio a Peirópolis funcionam bem, mas guias não posicionam a cidade como destino romântico.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://visiteuberaba.com.br/locais/peiropolis/",
+          "titulo": "Peirópolis – Visite Uberaba",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://visite.museus.gov.br/instituicoes/museu-dos-dinossauros-universidade-federal-do-triangulo-mineiro-uftm/",
+          "titulo": "Museu dos Dinossauros (UFTM) – MuseusBR",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Museu dos Dinossauros gratuito em Peirópolis (muito procurado com crianças), parques urbanos, Memorial Chico Xavier e ExpoZebu.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Shows e agito na ExpoZebu, bares universitários e passeio de quadriciclo em Peirópolis.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        4,
+        5
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Uberaba-Hoteis.14792.hotel.ksp",
+          "titulo": "Hotéis em Uberaba – KAYAK",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "ExpoZebu no fim de abril/início de maio gera pico máximo de turismo e diárias; janeiro tem tarifas mais baixas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 120,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/uberaba.pt-br.html",
+          "titulo": "Hotéis em Uberaba – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://visite.museus.gov.br/instituicoes/museu-dos-dinossauros-universidade-federal-do-triangulo-mineiro-uftm/",
+          "titulo": "Museu dos Dinossauros (UFTM) – MuseusBR",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2026: hotel econômico R$ 120/2 (R$ 60) + comida R$ 60 (refeição R$ 20–30, Numbeo) + transporte a Peirópolis R$ 15 (museu grátis). Sem o passeio (issue #67): 135 − 15 = 120.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/uberaba.pt-br.html",
+          "titulo": "Hotéis em Uberaba – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2026 (alta/ExpoZebu): hotel econômico R$ 170/2 (R$ 85) + comida R$ 65 + deslocamento a Peirópolis R$ 15. Sem o passeio (issue #67): 165 − 15 = 150.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uberaba-Hoteis.14792.hotel.ksp",
+          "titulo": "Hotéis em Uberaba – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2026: hotel 3* R$ 280/2 (R$ 140; Ibis/Havana R$ 250–350) + comida R$ 120 (Numbeo médio R$ 100/pessoa) + passeio/táxi Peirópolis R$ 40. Sem o passeio (issue #67): 300 − 40 = 260.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 325,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uberaba-Hoteis.14792.hotel.ksp",
+          "titulo": "Hotéis em Uberaba – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2026 (alta/ExpoZebu): hotel 3* R$ 390/2 (R$ 195) + comida R$ 130 + passeio/táxi Peirópolis R$ 40. Sem o passeio (issue #67): 365 − 40 = 325.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 420,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/uberaba.pt-br.html",
+          "titulo": "Hotéis em Uberaba – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2026 (topo local, Tamareiras Prime): hotel R$ 480/2 (R$ 240; faixa R$ 350–600) + comida R$ 180 + quadriciclo Peirópolis R$ 125. Sem o passeio (issue #67): 545 − 125 = 420.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 530,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/uberaba.pt-br.html",
+          "titulo": "Hotéis em Uberaba – Booking.com",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Preços 2026 (topo local em alta/ExpoZebu): hotel R$ 680/2 (R$ 340) + comida R$ 190 + quadriciclo Peirópolis R$ 125. Sem o passeio (issue #67): 655 − 125 = 530.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "extra.tipo_religioso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/gastronomia-cultura-e-fe-uberaba-revela-seus-principais-atrativos-turisticos/",
+          "titulo": "Gastronomia, cultura e fé: atrativos de Uberaba – Diário do Turismo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.uberaba.mg.gov.br/portal/acervo/links/Arquivos/GUIA%20TURISTICO%20GEOPARK%20UBERABA.pdf",
+          "titulo": "Guia Turístico Geopark Uberaba – Prefeitura de Uberaba",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Um dos maiores polos de turismo espírita do Brasil (Memorial Chico Xavier e roteiro espírita), além de igrejas históricas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Uberaba-Hoteis.14792.hotel.ksp",
+          "titulo": "Hotéis em Uberaba – KAYAK",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://pt.numbeo.com/custo-de-vida/cidade/Uberaba-Brasil",
+          "titulo": "Custo de Vida em Uberaba – Numbeo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Passeio/táxi até Peirópolis, R$ 40 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-08"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q381733 (P625)."
+}

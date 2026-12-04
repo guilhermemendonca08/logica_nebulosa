@@ -1,0 +1,3792 @@
+{
+ "banco": {
+  "origem": "banco vivo (banco_vivo/destinos/)",
+  "n_validos": 503,
+  "n_excluidos": 31,
+  "n_incompletos": 30,
+  "fixture": false
+ },
+ "e1": {
+  "bate": 8,
+  "n": 8,
+  "rmse_artigo": 2.1460696156089845,
+  "linhas": [
+   {
+    "experimento": 1,
+    "local": "Cox's Bazar",
+    "score_artigo": 15.06,
+    "m1_anterior": 15.87,
+    "nosso": 15.868691675080127,
+    "bate_m1": true
+   },
+   {
+    "experimento": 1,
+    "local": "Goa",
+    "score_artigo": 14.38,
+    "m1_anterior": 14.0,
+    "nosso": 14.000000000000004,
+    "bate_m1": true
+   },
+   {
+    "experimento": 1,
+    "local": "Bandarban",
+    "score_artigo": 11.54,
+    "m1_anterior": 14.0,
+    "nosso": 14.000000000000004,
+    "bate_m1": true
+   },
+   {
+    "experimento": 1,
+    "local": "Kuakata",
+    "score_artigo": 11.1,
+    "m1_anterior": 12.0,
+    "nosso": 12.001040798096454,
+    "bate_m1": true
+   },
+   {
+    "experimento": 2,
+    "local": "Cox's Bazar",
+    "score_artigo": 17.6,
+    "m1_anterior": 16.0,
+    "nosso": 15.999999351599476,
+    "bate_m1": true
+   },
+   {
+    "experimento": 2,
+    "local": "Goa",
+    "score_artigo": 16.08,
+    "m1_anterior": 16.0,
+    "nosso": 15.999999999915492,
+    "bate_m1": true
+   },
+   {
+    "experimento": 2,
+    "local": "Kuakata",
+    "score_artigo": 13.53,
+    "m1_anterior": 16.0,
+    "nosso": 15.998959201819035,
+    "bate_m1": true
+   },
+   {
+    "experimento": 2,
+    "local": "Bandarban",
+    "score_artigo": 9.47,
+    "m1_anterior": 14.0,
+    "nosso": 14.000000000000004,
+    "bate_m1": true
+   }
+  ],
+  "ordem": {
+   "1": [
+    0.9128709291752769,
+    1
+   ],
+   "2": [
+    0.7071067811865476,
+    3
+   ]
+  }
+ },
+ "e2": {
+  "n_comuns": 20,
+  "mesmo_1o": 2,
+  "n_perfis": 8,
+  "top3_pct": 29.166666666666664,
+  "tau_medio": 0.3157894736842105,
+  "top_notas": [
+   {
+    "destino": "Jericoacoara",
+    "atributo": "seguranca",
+    "manual": 8.0,
+    "vivo": 3.986379310344828,
+    "diferenca": -4.013620689655172,
+    "unidade": "pontos 0-10",
+    "confianca_vivo": 0.725,
+    "imputado_no_vivo": false
+   },
+   {
+    "destino": "Chapada Diamantina",
+    "atributo": "tipo.serra",
+    "manual": 8.0,
+    "vivo": 4.0,
+    "diferenca": -4.0,
+    "unidade": "pontos 0-10",
+    "confianca_vivo": 0.7,
+    "imputado_no_vivo": false
+   },
+   {
+    "destino": "Chapada Diamantina",
+    "atributo": "transporte",
+    "manual": 4.0,
+    "vivo": 7.696000000000001,
+    "diferenca": 3.6960000000000006,
+    "unidade": "pontos 0-10",
+    "confianca_vivo": 0.75,
+    "imputado_no_vivo": false
+   },
+   {
+    "destino": "Arraial do Cabo",
+    "atributo": "transporte",
+    "manual": 5.0,
+    "vivo": 8.666000000000002,
+    "diferenca": 3.666000000000002,
+    "unidade": "pontos 0-10",
+    "confianca_vivo": 0.75,
+    "imputado_no_vivo": false
+   },
+   {
+    "destino": "Bonito",
+    "atributo": "transporte",
+    "manual": 5.0,
+    "vivo": 8.290714285714287,
+    "diferenca": 3.2907142857142873,
+    "unidade": "pontos 0-10",
+    "confianca_vivo": 0.7,
+    "imputado_no_vivo": false
+   }
+  ],
+  "media_atr_notas": [
+   [
+    "transporte",
+    2.185991754201681
+   ],
+   [
+    "seguranca",
+    1.2150277344661007
+   ],
+   [
+    "tipo.cidade",
+    1.05
+   ],
+   [
+    "atividade.radical",
+    0.95
+   ],
+   [
+    "acomodacao",
+    0.8777991175325482
+   ]
+  ],
+  "media_atr_custos": [
+   [
+    "custo.economico.baixa",
+    92.1508732280791
+   ],
+   [
+    "custo.economico.alta",
+    57.87093733352384
+   ],
+   [
+    "custo.moderado.baixa",
+    52.15631818839056
+   ]
+  ]
+ },
+ "e3": {
+  "linhas": [
+   {
+    "variante": "artigo",
+    "n_regras": 1215,
+    "mesmo_1o_pct": 100.0,
+    "top3_pct": 100.0,
+    "tau_medio": 1.0,
+    "empates": 26437
+   },
+   {
+    "variante": "artigo + pelo_menos",
+    "n_regras": 1215,
+    "mesmo_1o_pct": 35.18518518518518,
+    "top3_pct": 40.74074074074075,
+    "tau_medio": 0.6720410897460156,
+    "empates": 37433
+   },
+   {
+    "variante": "artigo + orcamento_pct",
+    "n_regras": 1215,
+    "mesmo_1o_pct": 83.33333333333334,
+    "top3_pct": 89.19753086419753,
+    "tau_medio": 0.9437117885867615,
+    "empates": 26652
+   },
+   {
+    "variante": "artigo + tipo_min",
+    "n_regras": 1215,
+    "mesmo_1o_pct": 79.62962962962963,
+    "top3_pct": 80.55555555555556,
+    "tau_medio": 0.9287609153988567,
+    "empates": 26963
+   },
+   {
+    "variante": "artigo + tipo_veto",
+    "n_regras": 1216,
+    "mesmo_1o_pct": 89.81481481481481,
+    "top3_pct": 83.33333333333334,
+    "tau_medio": 0.5073776024684121,
+    "empates": 45103
+   },
+   {
+    "variante": "artigo + luxo_veto",
+    "n_regras": 1216,
+    "mesmo_1o_pct": 72.22222222222221,
+    "top3_pct": 71.29629629629629,
+    "tau_medio": 0.7012336487200451,
+    "empates": 33677
+   },
+   {
+    "variante": "artigo + clima",
+    "n_regras": 3645,
+    "mesmo_1o_pct": 34.25925925925926,
+    "top3_pct": 42.28395061728396,
+    "tau_medio": 0.6990323075564613,
+    "empates": 29932
+   },
+   {
+    "variante": "artigo + incerteza",
+    "n_regras": 1215,
+    "mesmo_1o_pct": 31.48148148148148,
+    "top3_pct": 37.65432098765433,
+    "tau_medio": 0.6472500396763583,
+    "empates": 6803
+   },
+   {
+    "variante": "artigo + hierarquia",
+    "n_regras": 60,
+    "mesmo_1o_pct": 25.0,
+    "top3_pct": 32.71604938271605,
+    "tau_medio": 0.6740086264176781,
+    "empates": 27518
+   },
+   {
+    "variante": "ajustado (8 chaves)",
+    "n_regras": 80,
+    "mesmo_1o_pct": 17.59259259259259,
+    "top3_pct": 18.827160493827158,
+    "tau_medio": 0.3406191154680299,
+    "empates": 40259
+   }
+  ],
+  "n_perfis": 108,
+  "n_destinos": 503
+ },
+ "e4": {
+  "mesmo_1o_pct": 36.11111111111111,
+  "top3_pct": 39.19753086419753,
+  "tau_medio": 0.8978866948816177,
+  "linhas": [
+   {
+    "destino": "Jundiaí",
+    "posicoes_ganhas_media": 42.26851851851852,
+    "delta_score_medio": -0.3480154952722017,
+    "confianca_media": 0.48646935626102283
+   },
+   {
+    "destino": "São Francisco do Sul",
+    "posicoes_ganhas_media": 41.02777777777778,
+    "delta_score_medio": -0.07584819094762692,
+    "confianca_media": 0.5012951940035273
+   },
+   {
+    "destino": "Itanhaém",
+    "posicoes_ganhas_media": 40.388888888888886,
+    "delta_score_medio": -0.1327716329084943,
+    "confianca_media": 0.4898533950617284
+   },
+   {
+    "destino": "Nova Friburgo",
+    "posicoes_ganhas_media": 40.30555555555556,
+    "delta_score_medio": -0.74419746357551,
+    "confianca_media": 0.4921241181657847
+   },
+   {
+    "destino": "Estância",
+    "posicoes_ganhas_media": 38.666666666666664,
+    "delta_score_medio": -0.3503254966133355,
+    "confianca_media": 0.4898533950617284
+   },
+   {
+    "destino": "Laguna",
+    "posicoes_ganhas_media": 33.53703703703704,
+    "delta_score_medio": -0.3777358792522068,
+    "confianca_media": 0.49087852733686066
+   },
+   {
+    "destino": "Bragança",
+    "posicoes_ganhas_media": 33.4537037037037,
+    "delta_score_medio": -0.2674324490883322,
+    "confianca_media": 0.5111992945326279
+   },
+   {
+    "destino": "Vacaria",
+    "posicoes_ganhas_media": 32.7962962962963,
+    "delta_score_medio": -0.04336688113898948,
+    "confianca_media": 0.5408516296106143
+   },
+   {
+    "destino": "Niterói",
+    "posicoes_ganhas_media": 32.592592592592595,
+    "delta_score_medio": -0.42427151730809587,
+    "confianca_media": 0.49377755731922396
+   },
+   {
+    "destino": "São João da Boa Vista",
+    "posicoes_ganhas_media": 31.185185185185187,
+    "delta_score_medio": -0.37194159588530423,
+    "confianca_media": 0.5266754850088184
+   },
+   {
+    "destino": "Tabatinga",
+    "posicoes_ganhas_media": 30.925925925925927,
+    "delta_score_medio": -0.3647950863456945,
+    "confianca_media": 0.5533564814814815
+   },
+   {
+    "destino": "Prados",
+    "posicoes_ganhas_media": 29.37037037037037,
+    "delta_score_medio": -0.3721866695433944,
+    "confianca_media": 0.5245260141093475
+   },
+   {
+    "destino": "Chapecó",
+    "posicoes_ganhas_media": 28.694444444444443,
+    "delta_score_medio": -0.61576995323354,
+    "confianca_media": 0.46692570546737205
+   },
+   {
+    "destino": "Viçosa",
+    "posicoes_ganhas_media": 28.59259259259259,
+    "delta_score_medio": -1.1223368629482076,
+    "confianca_media": 0.5096395502645502
+   },
+   {
+    "destino": "Campos dos Goytacazes",
+    "posicoes_ganhas_media": 28.074074074074073,
+    "delta_score_medio": -2.073828831118681,
+    "confianca_media": 0.45886243386243386
+   },
+   {
+    "destino": "Porto Ferreira",
+    "posicoes_ganhas_media": 27.185185185185187,
+    "delta_score_medio": -0.23862038215886627,
+    "confianca_media": 0.48240740740740734
+   },
+   {
+    "destino": "São José dos Campos",
+    "posicoes_ganhas_media": 26.805555555555557,
+    "delta_score_medio": -0.893250276280665,
+    "confianca_media": 0.47588734567901236
+   },
+   {
+    "destino": "Oiapoque",
+    "posicoes_ganhas_media": 26.35185185185185,
+    "delta_score_medio": -0.25863775792644017,
+    "confianca_media": 0.45696169772256734
+   },
+   {
+    "destino": "Pontal do Paraná",
+    "posicoes_ganhas_media": 26.0,
+    "delta_score_medio": -0.10839213668476962,
+    "confianca_media": 0.48163580246913573
+   },
+   {
+    "destino": "Macaé",
+    "posicoes_ganhas_media": 25.72222222222222,
+    "delta_score_medio": -2.4108550923614867,
+    "confianca_media": 0.4962577160493826
+   },
+   {
+    "destino": "Ilhéus",
+    "posicoes_ganhas_media": 25.61111111111111,
+    "delta_score_medio": -0.37070406322159677,
+    "confianca_media": 0.5580056374401613
+   },
+   {
+    "destino": "Seabra",
+    "posicoes_ganhas_media": 24.77777777777778,
+    "delta_score_medio": -0.7315525196810648,
+    "confianca_media": 0.5136739417989418
+   },
+   {
+    "destino": "Itacoatiara",
+    "posicoes_ganhas_media": 24.194444444444443,
+    "delta_score_medio": -1.2597530150869811,
+    "confianca_media": 0.45396825396825385
+   },
+   {
+    "destino": "Cariacica",
+    "posicoes_ganhas_media": 24.046296296296298,
+    "delta_score_medio": -0.44573551476210205,
+    "confianca_media": 0.46209766313932976
+   },
+   {
+    "destino": "Canela",
+    "posicoes_ganhas_media": 24.02777777777778,
+    "delta_score_medio": -0.6830522002708771,
+    "confianca_media": 0.5277391975308643
+   },
+   {
+    "destino": "Resende",
+    "posicoes_ganhas_media": 23.694444444444443,
+    "delta_score_medio": -0.7123456620280485,
+    "confianca_media": 0.5070987654320988
+   },
+   {
+    "destino": "Mucuri",
+    "posicoes_ganhas_media": 23.47222222222222,
+    "delta_score_medio": -0.16278956678271683,
+    "confianca_media": 0.4882550705467372
+   },
+   {
+    "destino": "Delmiro Gouveia",
+    "posicoes_ganhas_media": 23.15740740740741,
+    "delta_score_medio": -0.3149469147785963,
+    "confianca_media": 0.48705908289241623
+   },
+   {
+    "destino": "Santa Cruz Cabrália",
+    "posicoes_ganhas_media": 23.15740740740741,
+    "delta_score_medio": -1.3749228438246612,
+    "confianca_media": 0.5283471812370513
+   },
+   {
+    "destino": "Guaratuba",
+    "posicoes_ganhas_media": 23.083333333333332,
+    "delta_score_medio": -0.0893899476750074,
+    "confianca_media": 0.4959435626102293
+   },
+   {
+    "destino": "Paranaguá",
+    "posicoes_ganhas_media": 22.72222222222222,
+    "delta_score_medio": -0.38057296395169626,
+    "confianca_media": 0.5327215608465609
+   },
+   {
+    "destino": "Cascavel",
+    "posicoes_ganhas_media": 22.685185185185187,
+    "delta_score_medio": -0.11527520264280496,
+    "confianca_media": 0.4905533509700176
+   },
+   {
+    "destino": "Guajará-Mirim",
+    "posicoes_ganhas_media": 22.333333333333332,
+    "delta_score_medio": -1.1626642899220978,
+    "confianca_media": 0.45406194885361545
+   },
+   {
+    "destino": "Duque de Caxias",
+    "posicoes_ganhas_media": 22.11111111111111,
+    "delta_score_medio": -1.3767405428239459,
+    "confianca_media": 0.4610394620811288
+   },
+   {
+    "destino": "Farroupilha",
+    "posicoes_ganhas_media": 21.796296296296298,
+    "delta_score_medio": -0.2993337903472952,
+    "confianca_media": 0.5452316108290503
+   },
+   {
+    "destino": "Poços de Caldas",
+    "posicoes_ganhas_media": 21.75,
+    "delta_score_medio": -1.6285173821373877,
+    "confianca_media": 0.537521230245868
+   },
+   {
+    "destino": "Manacapuru",
+    "posicoes_ganhas_media": 21.61111111111111,
+    "delta_score_medio": -1.2836538480950366,
+    "confianca_media": 0.4652649984495221
+   },
+   {
+    "destino": "Arroio do Sal",
+    "posicoes_ganhas_media": 21.166666666666668,
+    "delta_score_medio": -0.145197709072672,
+    "confianca_media": 0.47962962962962963
+   },
+   {
+    "destino": "Parnaíba",
+    "posicoes_ganhas_media": 20.65740740740741,
+    "delta_score_medio": -0.8139215239828881,
+    "confianca_media": 0.5102733686067019
+   },
+   {
+    "destino": "Gramado",
+    "posicoes_ganhas_media": 20.583333333333332,
+    "delta_score_medio": -0.10843742799108691,
+    "confianca_media": 0.5954266010003374
+   },
+   {
+    "destino": "Valença",
+    "posicoes_ganhas_media": 20.11111111111111,
+    "delta_score_medio": -0.5498396423605378,
+    "confianca_media": 0.49328271885724645
+   },
+   {
+    "destino": "Mangaratiba",
+    "posicoes_ganhas_media": 20.10185185185185,
+    "delta_score_medio": -0.3984953703728255,
+    "confianca_media": 0.47865961199294527
+   },
+   {
+    "destino": "Dianópolis",
+    "posicoes_ganhas_media": 19.87037037037037,
+    "delta_score_medio": -0.691632765319609,
+    "confianca_media": 0.45684523809523797
+   },
+   {
+    "destino": "Guarapuava",
+    "posicoes_ganhas_media": 19.824074074074073,
+    "delta_score_medio": -1.3676562361880071,
+    "confianca_media": 0.4601466049382716
+   },
+   {
+    "destino": "Sete Lagoas",
+    "posicoes_ganhas_media": 19.574074074074073,
+    "delta_score_medio": -0.3432239541842166,
+    "confianca_media": 0.5463462069491244
+   },
+   {
+    "destino": "Cachoeiras de Macacu",
+    "posicoes_ganhas_media": 19.40740740740741,
+    "delta_score_medio": -0.6679400375254197,
+    "confianca_media": 0.48977623456790115
+   },
+   {
+    "destino": "São Mateus",
+    "posicoes_ganhas_media": 19.14814814814815,
+    "delta_score_medio": -0.4780675634745814,
+    "confianca_media": 0.5225198412698413
+   },
+   {
+    "destino": "Areia Branca",
+    "posicoes_ganhas_media": 19.13888888888889,
+    "delta_score_medio": -0.1189180826742149,
+    "confianca_media": 0.47595899470899466
+   },
+   {
+    "destino": "São Pedro",
+    "posicoes_ganhas_media": 19.083333333333332,
+    "delta_score_medio": -0.4250899716574572,
+    "confianca_media": 0.49904752479073616
+   },
+   {
+    "destino": "São José da Coroa Grande",
+    "posicoes_ganhas_media": 19.00925925925926,
+    "delta_score_medio": 0.11198067676668283,
+    "confianca_media": 0.5268017267139834
+   },
+   {
+    "destino": "Bebedouro",
+    "posicoes_ganhas_media": 18.61111111111111,
+    "delta_score_medio": -0.17697055195529743,
+    "confianca_media": 0.5280533509700176
+   },
+   {
+    "destino": "Vera Cruz",
+    "posicoes_ganhas_media": 18.287037037037038,
+    "delta_score_medio": 0.07025939857341644,
+    "confianca_media": 0.5645864521031273
+   },
+   {
+    "destino": "Acaraú",
+    "posicoes_ganhas_media": 18.185185185185187,
+    "delta_score_medio": -0.3313199634707396,
+    "confianca_media": 0.4904100529100528
+   },
+   {
+    "destino": "Ribeirão Pires",
+    "posicoes_ganhas_media": 17.944444444444443,
+    "delta_score_medio": -0.7788600809355755,
+    "confianca_media": 0.553706987595099
+   },
+   {
+    "destino": "Jataí",
+    "posicoes_ganhas_media": 17.87962962962963,
+    "delta_score_medio": -0.6027663569529859,
+    "confianca_media": 0.4551587301587301
+   },
+   {
+    "destino": "Bom Jesus",
+    "posicoes_ganhas_media": 17.61111111111111,
+    "delta_score_medio": -0.06103179833450228,
+    "confianca_media": 0.46256613756613746
+   },
+   {
+    "destino": "Pirassununga",
+    "posicoes_ganhas_media": 17.36111111111111,
+    "delta_score_medio": -0.587169690000935,
+    "confianca_media": 0.4729276895943562
+   },
+   {
+    "destino": "Luís Correia",
+    "posicoes_ganhas_media": 17.333333333333332,
+    "delta_score_medio": 0.008254479014506029,
+    "confianca_media": 0.5397597001763669
+   },
+   {
+    "destino": "Cotia",
+    "posicoes_ganhas_media": 17.305555555555557,
+    "delta_score_medio": -0.1864394345600121,
+    "confianca_media": 0.5287144379854368
+   },
+   {
+    "destino": "Naviraí",
+    "posicoes_ganhas_media": 17.09259259259259,
+    "delta_score_medio": -0.44916595918424834,
+    "confianca_media": 0.4971064814814814
+   },
+   {
+    "destino": "Altamira",
+    "posicoes_ganhas_media": 16.925925925925927,
+    "delta_score_medio": -1.0561865812202629,
+    "confianca_media": 0.48601190476190476
+   },
+   {
+    "destino": "Macapá",
+    "posicoes_ganhas_media": 16.787037037037038,
+    "delta_score_medio": -0.5594871637878909,
+    "confianca_media": 0.48107363315696644
+   },
+   {
+    "destino": "Araxá",
+    "posicoes_ganhas_media": 16.40740740740741,
+    "delta_score_medio": -1.332766574927577,
+    "confianca_media": 0.5616878507753794
+   },
+   {
+    "destino": "Itajubá",
+    "posicoes_ganhas_media": 15.99074074074074,
+    "delta_score_medio": -0.41368312766269855,
+    "confianca_media": 0.5374578630941522
+   },
+   {
+    "destino": "Cachoeiro de Itapemirim",
+    "posicoes_ganhas_media": 15.962962962962964,
+    "delta_score_medio": -1.4795829962415046,
+    "confianca_media": 0.502965167548501
+   },
+   {
+    "destino": "Bom Jardim da Serra",
+    "posicoes_ganhas_media": 15.925925925925926,
+    "delta_score_medio": -0.5265957925262911,
+    "confianca_media": 0.5002314814814816
+   },
+   {
+    "destino": "Paracatu",
+    "posicoes_ganhas_media": 15.796296296296296,
+    "delta_score_medio": -0.13098524660832592,
+    "confianca_media": 0.54007998284784
+   },
+   {
+    "destino": "Paracuru",
+    "posicoes_ganhas_media": 15.50925925925926,
+    "delta_score_medio": -0.2018130703274043,
+    "confianca_media": 0.5111111111111112
+   },
+   {
+    "destino": "Unaí",
+    "posicoes_ganhas_media": 15.416666666666666,
+    "delta_score_medio": -0.5335172139670925,
+    "confianca_media": 0.4840277777777778
+   },
+   {
+    "destino": "Barão de Melgaço",
+    "posicoes_ganhas_media": 15.351851851851851,
+    "delta_score_medio": -0.2201556387331882,
+    "confianca_media": 0.45857583774250443
+   },
+   {
+    "destino": "Saubara",
+    "posicoes_ganhas_media": 15.287037037037036,
+    "delta_score_medio": -0.6866288856092457,
+    "confianca_media": 0.5498842592592593
+   },
+   {
+    "destino": "Canarana",
+    "posicoes_ganhas_media": 15.24074074074074,
+    "delta_score_medio": 0.03095754750179327,
+    "confianca_media": 0.5121582892416225
+   },
+   {
+    "destino": "Sacramento",
+    "posicoes_ganhas_media": 15.148148148148149,
+    "delta_score_medio": -0.6378442614778758,
+    "confianca_media": 0.5241306618407772
+   },
+   {
+    "destino": "Armação dos Búzios",
+    "posicoes_ganhas_media": 15.12962962962963,
+    "delta_score_medio": -0.48861157186976484,
+    "confianca_media": 0.5913860636222741
+   },
+   {
+    "destino": "Cornélio Procópio",
+    "posicoes_ganhas_media": 15.101851851851851,
+    "delta_score_medio": -0.26223272258880026,
+    "confianca_media": 0.5405202821869489
+   },
+   {
+    "destino": "Domingos Martins",
+    "posicoes_ganhas_media": 14.86111111111111,
+    "delta_score_medio": -1.2807607433953407,
+    "confianca_media": 0.5732220411603495
+   },
+   {
+    "destino": "Rio Grande",
+    "posicoes_ganhas_media": 14.74074074074074,
+    "delta_score_medio": -0.12616014626531594,
+    "confianca_media": 0.6183651185841212
+   },
+   {
+    "destino": "Caxias",
+    "posicoes_ganhas_media": 14.703703703703704,
+    "delta_score_medio": -0.5464035476182092,
+    "confianca_media": 0.4766148589065256
+   },
+   {
+    "destino": "Tupã",
+    "posicoes_ganhas_media": 14.13888888888889,
+    "delta_score_medio": -0.25224261453632807,
+    "confianca_media": 0.51331569664903
+   },
+   {
+    "destino": "Gravatá",
+    "posicoes_ganhas_media": 14.046296296296296,
+    "delta_score_medio": -1.8144695766821055,
+    "confianca_media": 0.5187888855275197
+   },
+   {
+    "destino": "Laranjal do Jari",
+    "posicoes_ganhas_media": 13.99074074074074,
+    "delta_score_medio": -0.13607178567182807,
+    "confianca_media": 0.45071097883597877
+   },
+   {
+    "destino": "Barbalha",
+    "posicoes_ganhas_media": 13.87962962962963,
+    "delta_score_medio": -1.407941258153202,
+    "confianca_media": 0.5051256613756614
+   },
+   {
+    "destino": "Baependi",
+    "posicoes_ganhas_media": 13.86111111111111,
+    "delta_score_medio": -0.41922128607773984,
+    "confianca_media": 0.5518628747795414
+   },
+   {
+    "destino": "Matinhos",
+    "posicoes_ganhas_media": 13.842592592592593,
+    "delta_score_medio": -0.11141840627124709,
+    "confianca_media": 0.5328979276895943
+   },
+   {
+    "destino": "Bertioga",
+    "posicoes_ganhas_media": 13.787037037037036,
+    "delta_score_medio": -0.35017550207979414,
+    "confianca_media": 0.506983024691358
+   },
+   {
+    "destino": "Amontada",
+    "posicoes_ganhas_media": 13.564814814814815,
+    "delta_score_medio": -0.4462502640689492,
+    "confianca_media": 0.5146825396825397
+   },
+   {
+    "destino": "Linhares",
+    "posicoes_ganhas_media": 13.462962962962964,
+    "delta_score_medio": -0.12988563571547027,
+    "confianca_media": 0.525710978835979
+   },
+   {
+    "destino": "Alta Floresta",
+    "posicoes_ganhas_media": 13.444444444444445,
+    "delta_score_medio": -0.1536351882951098,
+    "confianca_media": 0.47775022045855375
+   },
+   {
+    "destino": "Ponta Grossa",
+    "posicoes_ganhas_media": 13.407407407407407,
+    "delta_score_medio": -0.47966793045497425,
+    "confianca_media": 0.48742835097001763
+   },
+   {
+    "destino": "Mossoró",
+    "posicoes_ganhas_media": 13.37962962962963,
+    "delta_score_medio": -0.5275137531038392,
+    "confianca_media": 0.47115850970017636
+   },
+   {
+    "destino": "Rio Verde",
+    "posicoes_ganhas_media": 13.287037037037036,
+    "delta_score_medio": -0.7405858227057346,
+    "confianca_media": 0.4551587301587301
+   },
+   {
+    "destino": "Conceição da Barra",
+    "posicoes_ganhas_media": 12.935185185185185,
+    "delta_score_medio": -0.28509085574199317,
+    "confianca_media": 0.5118716931216932
+   },
+   {
+    "destino": "Cabo Frio",
+    "posicoes_ganhas_media": 12.898148148148149,
+    "delta_score_medio": -0.659664346812976,
+    "confianca_media": 0.5539042543816597
+   },
+   {
+    "destino": "Coruripe",
+    "posicoes_ganhas_media": 12.583333333333334,
+    "delta_score_medio": -1.0825087785078666,
+    "confianca_media": 0.4927799823633157
+   },
+   {
+    "destino": "Quixadá",
+    "posicoes_ganhas_media": 12.472222222222221,
+    "delta_score_medio": -1.4545091481911698,
+    "confianca_media": 0.5039276742135269
+   },
+   {
+    "destino": "Lages",
+    "posicoes_ganhas_media": 12.472222222222221,
+    "delta_score_medio": -1.1948259308441176,
+    "confianca_media": 0.48101300705467376
+   },
+   {
+    "destino": "Camaçari",
+    "posicoes_ganhas_media": 12.203703703703704,
+    "delta_score_medio": -0.11990586049969292,
+    "confianca_media": 0.5651397164460741
+   },
+   {
+    "destino": "Águas de São Pedro",
+    "posicoes_ganhas_media": 11.981481481481481,
+    "delta_score_medio": -0.593634873686667,
+    "confianca_media": 0.5782958553791888
+   },
+   {
+    "destino": "Cabo de Santo Agostinho",
+    "posicoes_ganhas_media": 11.5,
+    "delta_score_medio": -0.7468716121293907,
+    "confianca_media": 0.5482309833140034
+   },
+   {
+    "destino": "Alcobaça",
+    "posicoes_ganhas_media": 11.416666666666666,
+    "delta_score_medio": -0.4481012231945502,
+    "confianca_media": 0.477662037037037
+   },
+   {
+    "destino": "Ilha Comprida",
+    "posicoes_ganhas_media": 11.277777777777779,
+    "delta_score_medio": -0.3086812990565808,
+    "confianca_media": 0.5069058641975308
+   },
+   {
+    "destino": "Botucatu",
+    "posicoes_ganhas_media": 11.083333333333334,
+    "delta_score_medio": -1.135683415368745,
+    "confianca_media": 0.4991402116402117
+   },
+   {
+    "destino": "Niquelândia",
+    "posicoes_ganhas_media": 10.944444444444445,
+    "delta_score_medio": -0.22394565209773526,
+    "confianca_media": 0.5531674916083519
+   },
+   {
+    "destino": "Aquidauana",
+    "posicoes_ganhas_media": 10.87962962962963,
+    "delta_score_medio": -0.9533278246214549,
+    "confianca_media": 0.4793430335097001
+   },
+   {
+    "destino": "Rio das Ostras",
+    "posicoes_ganhas_media": 10.87962962962963,
+    "delta_score_medio": -1.0662634669756215,
+    "confianca_media": 0.5025407848324515
+   },
+   {
+    "destino": "Bento Gonçalves",
+    "posicoes_ganhas_media": 10.694444444444445,
+    "delta_score_medio": -1.896684325869772,
+    "confianca_media": 0.5040895061728395
+   },
+   {
+    "destino": "São Thomé das Letras",
+    "posicoes_ganhas_media": 10.564814814814815,
+    "delta_score_medio": -0.32653995418601794,
+    "confianca_media": 0.5802057815273063
+   },
+   {
+    "destino": "Monte Alegre do Sul",
+    "posicoes_ganhas_media": 10.481481481481481,
+    "delta_score_medio": -0.31500068416639776,
+    "confianca_media": 0.5705302028218695
+   },
+   {
+    "destino": "SantAna do Livramento",
+    "posicoes_ganhas_media": 10.416666666666666,
+    "delta_score_medio": -0.12772141019407746,
+    "confianca_media": 0.5728302285440152
+   },
+   {
+    "destino": "São Miguel dos Milagres",
+    "posicoes_ganhas_media": 10.36111111111111,
+    "delta_score_medio": -1.4923914718246734,
+    "confianca_media": 0.6138209356959133
+   },
+   {
+    "destino": "Fraiburgo",
+    "posicoes_ganhas_media": 10.11111111111111,
+    "delta_score_medio": -1.2381517162470526,
+    "confianca_media": 0.58724919713068
+   },
+   {
+    "destino": "Japaratinga",
+    "posicoes_ganhas_media": 9.731481481481481,
+    "delta_score_medio": -0.3138723259835305,
+    "confianca_media": 0.5308564814814815
+   },
+   {
+    "destino": "Propriá",
+    "posicoes_ganhas_media": 9.657407407407407,
+    "delta_score_medio": -0.1398274662846504,
+    "confianca_media": 0.582688492063492
+   },
+   {
+    "destino": "Salto",
+    "posicoes_ganhas_media": 9.546296296296296,
+    "delta_score_medio": -0.20109511814351955,
+    "confianca_media": 0.5382881393298059
+   },
+   {
+    "destino": "Tianguá",
+    "posicoes_ganhas_media": 9.472222222222221,
+    "delta_score_medio": -0.6676361312476655,
+    "confianca_media": 0.526643851091223
+   },
+   {
+    "destino": "Telêmaco Borba",
+    "posicoes_ganhas_media": 9.296296296296296,
+    "delta_score_medio": -0.22593253988735712,
+    "confianca_media": 0.4551587301587301
+   },
+   {
+    "destino": "Cruzeiro do Sul",
+    "posicoes_ganhas_media": 9.0,
+    "delta_score_medio": -1.7179007164759008,
+    "confianca_media": 0.4578758818342152
+   },
+   {
+    "destino": "Miguel Pereira",
+    "posicoes_ganhas_media": 9.0,
+    "delta_score_medio": -0.6550459550172628,
+    "confianca_media": 0.5597745839215608
+   },
+   {
+    "destino": "Porto Velho",
+    "posicoes_ganhas_media": 8.75,
+    "delta_score_medio": -0.6478342410166389,
+    "confianca_media": 0.501432136277677
+   },
+   {
+    "destino": "Sorriso",
+    "posicoes_ganhas_media": 8.675925925925926,
+    "delta_score_medio": -0.34418218162861214,
+    "confianca_media": 0.5495830183925423
+   },
+   {
+    "destino": "Vassouras",
+    "posicoes_ganhas_media": 8.675925925925926,
+    "delta_score_medio": -0.4926175732534521,
+    "confianca_media": 0.6195259945368977
+   },
+   {
+    "destino": "Natal",
+    "posicoes_ganhas_media": 8.675925925925926,
+    "delta_score_medio": -1.2345349022509569,
+    "confianca_media": 0.5650139133033312
+   },
+   {
+    "destino": "Caxias do Sul",
+    "posicoes_ganhas_media": 8.648148148148149,
+    "delta_score_medio": -0.6787196785992676,
+    "confianca_media": 0.5856976894458518
+   },
+   {
+    "destino": "Caucaia",
+    "posicoes_ganhas_media": 8.472222222222221,
+    "delta_score_medio": -0.8934477632366933,
+    "confianca_media": 0.5453635662866406
+   },
+   {
+    "destino": "Juazeiro",
+    "posicoes_ganhas_media": 8.333333333333334,
+    "delta_score_medio": -1.2912194801953403,
+    "confianca_media": 0.4796296296296295
+   },
+   {
+    "destino": "Andradas",
+    "posicoes_ganhas_media": 8.157407407407407,
+    "delta_score_medio": -1.2105273103158642,
+    "confianca_media": 0.4979166666666667
+   },
+   {
+    "destino": "Foz do Iguaçu",
+    "posicoes_ganhas_media": 7.972222222222222,
+    "delta_score_medio": -0.236483613896643,
+    "confianca_media": 0.6303511756473483
+   },
+   {
+    "destino": "Curitiba",
+    "posicoes_ganhas_media": 7.851851851851852,
+    "delta_score_medio": -2.2218015400837,
+    "confianca_media": 0.5651130157402764
+   },
+   {
+    "destino": "Balsas",
+    "posicoes_ganhas_media": 7.824074074074074,
+    "delta_score_medio": -0.6670567596805917,
+    "confianca_media": 0.4653514929894031
+   },
+   {
+    "destino": "Bagé",
+    "posicoes_ganhas_media": 7.75,
+    "delta_score_medio": -0.8931623569556081,
+    "confianca_media": 0.4631558641975309
+   },
+   {
+    "destino": "Primavera do Leste",
+    "posicoes_ganhas_media": 7.462962962962963,
+    "delta_score_medio": -0.373873176484526,
+    "confianca_media": 0.5387400793650794
+   },
+   {
+    "destino": "Barra de São Miguel",
+    "posicoes_ganhas_media": 7.453703703703703,
+    "delta_score_medio": -0.7673346084853037,
+    "confianca_media": 0.5326217227485343
+   },
+   {
+    "destino": "Colombo",
+    "posicoes_ganhas_media": 7.342592592592593,
+    "delta_score_medio": -0.1740685877270262,
+    "confianca_media": 0.5436067019400354
+   },
+   {
+    "destino": "Campo Largo",
+    "posicoes_ganhas_media": 7.175925925925926,
+    "delta_score_medio": -0.8137789856793453,
+    "confianca_media": 0.5594979400803062
+   },
+   {
+    "destino": "Imbituba",
+    "posicoes_ganhas_media": 7.148148148148148,
+    "delta_score_medio": -0.5075567153144538,
+    "confianca_media": 0.5177358906525574
+   },
+   {
+    "destino": "Magé",
+    "posicoes_ganhas_media": 7.092592592592593,
+    "delta_score_medio": -2.2893850811316607,
+    "confianca_media": 0.5229552469135803
+   },
+   {
+    "destino": "Guamaré",
+    "posicoes_ganhas_media": 7.083333333333333,
+    "delta_score_medio": -0.15901522222968903,
+    "confianca_media": 0.5859623015873017
+   },
+   {
+    "destino": "Itapoá",
+    "posicoes_ganhas_media": 7.064814814814815,
+    "delta_score_medio": -0.5406353961012352,
+    "confianca_media": 0.4801973104056437
+   },
+   {
+    "destino": "Caraguatatuba",
+    "posicoes_ganhas_media": 7.064814814814815,
+    "delta_score_medio": -1.6341327633137925,
+    "confianca_media": 0.503587962962963
+   },
+   {
+    "destino": "Cacoal",
+    "posicoes_ganhas_media": 7.055555555555555,
+    "delta_score_medio": -0.333958377269893,
+    "confianca_media": 0.4552910052910053
+   },
+   {
+    "destino": "Parauapebas",
+    "posicoes_ganhas_media": 7.037037037037037,
+    "delta_score_medio": -0.8145720678561149,
+    "confianca_media": 0.4953593474426808
+   },
+   {
+    "destino": "Prado",
+    "posicoes_ganhas_media": 6.972222222222222,
+    "delta_score_medio": -0.23701130037917625,
+    "confianca_media": 0.5481536596119929
+   },
+   {
+    "destino": "Trairi",
+    "posicoes_ganhas_media": 6.925925925925926,
+    "delta_score_medio": -0.7373449652996518,
+    "confianca_media": 0.5772017747338694
+   },
+   {
+    "destino": "Abadiânia",
+    "posicoes_ganhas_media": 6.888888888888889,
+    "delta_score_medio": -0.35796849064083525,
+    "confianca_media": 0.4583719135802469
+   },
+   {
+    "destino": "Ariquemes",
+    "posicoes_ganhas_media": 6.87037037037037,
+    "delta_score_medio": -0.29565338360258464,
+    "confianca_media": 0.4534722222222221
+   },
+   {
+    "destino": "Aragarças",
+    "posicoes_ganhas_media": 6.833333333333333,
+    "delta_score_medio": -0.8758978201587797,
+    "confianca_media": 0.5030588624338624
+   },
+   {
+    "destino": "Belém",
+    "posicoes_ganhas_media": 6.546296296296297,
+    "delta_score_medio": -2.490624902736325,
+    "confianca_media": 0.5550191159419915
+   },
+   {
+    "destino": "Nazaré Paulista",
+    "posicoes_ganhas_media": 6.4907407407407405,
+    "delta_score_medio": -0.7538688842863451,
+    "confianca_media": 0.5785383597883599
+   },
+   {
+    "destino": "Timóteo",
+    "posicoes_ganhas_media": 6.222222222222222,
+    "delta_score_medio": -0.715853281801094,
+    "confianca_media": 0.4916556437389772
+   },
+   {
+    "destino": "Eusébio",
+    "posicoes_ganhas_media": 6.064814814814815,
+    "delta_score_medio": -1.1566088613948518,
+    "confianca_media": 0.5426421957671959
+   },
+   {
+    "destino": "Cascavel",
+    "posicoes_ganhas_media": 6.037037037037037,
+    "delta_score_medio": -0.8770914143820532,
+    "confianca_media": 0.4650738536155203
+   },
+   {
+    "destino": "Cruzeiro",
+    "posicoes_ganhas_media": 6.037037037037037,
+    "delta_score_medio": -0.30442185171518205,
+    "confianca_media": 0.5791170634920634
+   },
+   {
+    "destino": "Pitanga",
+    "posicoes_ganhas_media": 6.0,
+    "delta_score_medio": -1.3336800462989993,
+    "confianca_media": 0.5292603615520283
+   },
+   {
+    "destino": "Itaparica",
+    "posicoes_ganhas_media": 5.916666666666667,
+    "delta_score_medio": -0.6551318062872743,
+    "confianca_media": 0.5431957755741875
+   },
+   {
+    "destino": "Conceição do Araguaia",
+    "posicoes_ganhas_media": 5.851851851851852,
+    "delta_score_medio": -0.6344569778218561,
+    "confianca_media": 0.562223980222398
+   },
+   {
+    "destino": "Valinhos",
+    "posicoes_ganhas_media": 5.814814814814815,
+    "delta_score_medio": -0.42643140481187214,
+    "confianca_media": 0.542770931427277
+   },
+   {
+    "destino": "Urubici",
+    "posicoes_ganhas_media": 5.481481481481482,
+    "delta_score_medio": -0.45860345174536543,
+    "confianca_media": 0.5321759259259261
+   },
+   {
+    "destino": "Saquarema",
+    "posicoes_ganhas_media": 5.314814814814815,
+    "delta_score_medio": -1.12316272930105,
+    "confianca_media": 0.5046296296296297
+   },
+   {
+    "destino": "Conde",
+    "posicoes_ganhas_media": 5.268518518518518,
+    "delta_score_medio": -0.3751190746132555,
+    "confianca_media": 0.5364767564987842
+   },
+   {
+    "destino": "Santa Bárbara",
+    "posicoes_ganhas_media": 5.185185185185185,
+    "delta_score_medio": -0.2726860724453005,
+    "confianca_media": 0.6109985935979901
+   },
+   {
+    "destino": "Salinópolis",
+    "posicoes_ganhas_media": 5.166666666666667,
+    "delta_score_medio": -0.19106664241709165,
+    "confianca_media": 0.5632257755721269
+   },
+   {
+    "destino": "Ilha Grande",
+    "posicoes_ganhas_media": 5.157407407407407,
+    "delta_score_medio": -0.045778351808757806,
+    "confianca_media": 0.6306993463056529
+   },
+   {
+    "destino": "Brumadinho",
+    "posicoes_ganhas_media": 5.12962962962963,
+    "delta_score_medio": -0.3298436150387437,
+    "confianca_media": 0.5846214893464727
+   },
+   {
+    "destino": "Camocim",
+    "posicoes_ganhas_media": 5.092592592592593,
+    "delta_score_medio": -0.9701639312962032,
+    "confianca_media": 0.5306886191284369
+   },
+   {
+    "destino": "Valença",
+    "posicoes_ganhas_media": 5.092592592592593,
+    "delta_score_medio": -1.946198141728862,
+    "confianca_media": 0.4732804232804232
+   },
+   {
+    "destino": "Três Lagoas",
+    "posicoes_ganhas_media": 5.074074074074074,
+    "delta_score_medio": -0.5054239375429934,
+    "confianca_media": 0.5169317620210476
+   },
+   {
+    "destino": "Beberibe",
+    "posicoes_ganhas_media": 5.037037037037037,
+    "delta_score_medio": -0.44039733573657325,
+    "confianca_media": 0.5408112852634032
+   },
+   {
+    "destino": "Muriaé",
+    "posicoes_ganhas_media": 5.037037037037037,
+    "delta_score_medio": -1.3265368492770082,
+    "confianca_media": 0.5194788433368879
+   },
+   {
+    "destino": "Aracaju",
+    "posicoes_ganhas_media": 5.027777777777778,
+    "delta_score_medio": -1.2969377104558037,
+    "confianca_media": 0.524178535790071
+   },
+   {
+    "destino": "Registro",
+    "posicoes_ganhas_media": 4.972222222222222,
+    "delta_score_medio": -0.5501476264143608,
+    "confianca_media": 0.5389543961116541
+   },
+   {
+    "destino": "Aquiraz",
+    "posicoes_ganhas_media": 4.962962962962963,
+    "delta_score_medio": -1.5823977187614602,
+    "confianca_media": 0.527470405725014
+   },
+   {
+    "destino": "Caxambu",
+    "posicoes_ganhas_media": 4.907407407407407,
+    "delta_score_medio": -0.5923392185462008,
+    "confianca_media": 0.5858300264550265
+   },
+   {
+    "destino": "Diamantina",
+    "posicoes_ganhas_media": 4.888888888888889,
+    "delta_score_medio": -0.4977853634104108,
+    "confianca_media": 0.621820015669222
+   },
+   {
+    "destino": "Paulo Afonso",
+    "posicoes_ganhas_media": 4.861111111111111,
+    "delta_score_medio": -1.7732588690752653,
+    "confianca_media": 0.48026895943562603
+   },
+   {
+    "destino": "Ilha de Itamaracá",
+    "posicoes_ganhas_media": 4.685185185185185,
+    "delta_score_medio": -0.36393226593395955,
+    "confianca_media": 0.6224408090976882
+   },
+   {
+    "destino": "Porto Nacional",
+    "posicoes_ganhas_media": 4.518518518518518,
+    "delta_score_medio": -1.0518347912210548,
+    "confianca_media": 0.5589010141093474
+   },
+   {
+    "destino": "Atibaia",
+    "posicoes_ganhas_media": 4.5092592592592595,
+    "delta_score_medio": -2.5217014148034,
+    "confianca_media": 0.4962191358024692
+   },
+   {
+    "destino": "Palmitos",
+    "posicoes_ganhas_media": 4.398148148148148,
+    "delta_score_medio": -0.6716609972685597,
+    "confianca_media": 0.5136704061428904
+   },
+   {
+    "destino": "Alexânia",
+    "posicoes_ganhas_media": 4.37962962962963,
+    "delta_score_medio": -0.47613707374202013,
+    "confianca_media": 0.45569334215167556
+   },
+   {
+    "destino": "Uberaba",
+    "posicoes_ganhas_media": 4.37962962962963,
+    "delta_score_medio": -0.3572809061741882,
+    "confianca_media": 0.5730444951027116
+   },
+   {
+    "destino": "Paraguaçu Paulista",
+    "posicoes_ganhas_media": 4.138888888888889,
+    "delta_score_medio": -1.0383685426765665,
+    "confianca_media": 0.4540399029982363
+   },
+   {
+    "destino": "Serro",
+    "posicoes_ganhas_media": 4.064814814814815,
+    "delta_score_medio": -0.3119183961795596,
+    "confianca_media": 0.598625546709912
+   },
+   {
+    "destino": "Porto Seguro",
+    "posicoes_ganhas_media": 4.037037037037037,
+    "delta_score_medio": -0.46576804861352916,
+    "confianca_media": 0.5911294576856273
+   },
+   {
+    "destino": "Barcarena",
+    "posicoes_ganhas_media": 3.8796296296296298,
+    "delta_score_medio": -1.3791582366099076,
+    "confianca_media": 0.4947585978835979
+   },
+   {
+    "destino": "Arraial do Cabo",
+    "posicoes_ganhas_media": 3.8333333333333335,
+    "delta_score_medio": -0.2576402767767614,
+    "confianca_media": 0.5622086524270707
+   },
+   {
+    "destino": "Monte Verde",
+    "posicoes_ganhas_media": 3.6944444444444446,
+    "delta_score_medio": -2.094148753968832,
+    "confianca_media": 0.5606156507695917
+   },
+   {
+    "destino": "Barra do Piraí",
+    "posicoes_ganhas_media": 3.638888888888889,
+    "delta_score_medio": -2.0274212807511143,
+    "confianca_media": 0.45429894179894176
+   },
+   {
+    "destino": "Miguelópolis",
+    "posicoes_ganhas_media": 3.6296296296296298,
+    "delta_score_medio": -0.8912930512973927,
+    "confianca_media": 0.5235229276895944
+   },
+   {
+    "destino": "Itaguaí",
+    "posicoes_ganhas_media": 3.5925925925925926,
+    "delta_score_medio": -1.9393029603833793,
+    "confianca_media": 0.475655864197531
+   },
+   {
+    "destino": "Bananal",
+    "posicoes_ganhas_media": 3.2777777777777777,
+    "delta_score_medio": -0.6083239500373567,
+    "confianca_media": 0.5931501285385467
+   },
+   {
+    "destino": "Maraú",
+    "posicoes_ganhas_media": 3.259259259259259,
+    "delta_score_medio": -0.9771101676043638,
+    "confianca_media": 0.5592238090505862
+   },
+   {
+    "destino": "Campo Grande",
+    "posicoes_ganhas_media": 3.240740740740741,
+    "delta_score_medio": -1.0562779520973822,
+    "confianca_media": 0.49152474647266303
+   },
+   {
+    "destino": "Barra dos Coqueiros",
+    "posicoes_ganhas_media": 3.1944444444444446,
+    "delta_score_medio": -0.6997691860825946,
+    "confianca_media": 0.4888282627865961
+   },
+   {
+    "destino": "São Lourenço",
+    "posicoes_ganhas_media": 3.138888888888889,
+    "delta_score_medio": -0.6992707750165409,
+    "confianca_media": 0.574835763582823
+   },
+   {
+    "destino": "Itaituba",
+    "posicoes_ganhas_media": 3.0277777777777777,
+    "delta_score_medio": -1.263178971315212,
+    "confianca_media": 0.539754188712522
+   },
+   {
+    "destino": "Erechim",
+    "posicoes_ganhas_media": 2.9166666666666665,
+    "delta_score_medio": -0.7017394538834099,
+    "confianca_media": 0.5120370370370371
+   },
+   {
+    "destino": "Avaré",
+    "posicoes_ganhas_media": 2.8333333333333335,
+    "delta_score_medio": -2.0821510491048456,
+    "confianca_media": 0.4759645061728395
+   },
+   {
+    "destino": "Tibau do Sul",
+    "posicoes_ganhas_media": 2.7222222222222223,
+    "delta_score_medio": -0.978415134459933,
+    "confianca_media": 0.5797297047193454
+   },
+   {
+    "destino": "Campos do Jordão",
+    "posicoes_ganhas_media": 2.6666666666666665,
+    "delta_score_medio": -0.6143325705861201,
+    "confianca_media": 0.5911366046234467
+   },
+   {
+    "destino": "São Bernardo do Campo",
+    "posicoes_ganhas_media": 2.638888888888889,
+    "delta_score_medio": -0.4071041230288036,
+    "confianca_media": 0.5588268693221523
+   },
+   {
+    "destino": "Jaraguá do Sul",
+    "posicoes_ganhas_media": 2.6018518518518516,
+    "delta_score_medio": -1.9862603994116237,
+    "confianca_media": 0.4717482363315696
+   },
+   {
+    "destino": "Suzano",
+    "posicoes_ganhas_media": 2.537037037037037,
+    "delta_score_medio": -0.7296540987434439,
+    "confianca_media": 0.5049437830687831
+   },
+   {
+    "destino": "Jericoacoara",
+    "posicoes_ganhas_media": 2.462962962962963,
+    "delta_score_medio": -0.2861887290171563,
+    "confianca_media": 0.6140908212303907
+   },
+   {
+    "destino": "Panorama",
+    "posicoes_ganhas_media": 2.361111111111111,
+    "delta_score_medio": -0.9366363872421118,
+    "confianca_media": 0.5109678130511464
+   },
+   {
+    "destino": "Boa Vista",
+    "posicoes_ganhas_media": 2.324074074074074,
+    "delta_score_medio": -1.5507448508039319,
+    "confianca_media": 0.4963819298167223
+   },
+   {
+    "destino": "Cuiabá",
+    "posicoes_ganhas_media": 2.212962962962963,
+    "delta_score_medio": -0.8155003540637691,
+    "confianca_media": 0.5172721587527066
+   },
+   {
+    "destino": "Pindamonhangaba",
+    "posicoes_ganhas_media": 2.1944444444444446,
+    "delta_score_medio": -0.6993158744354143,
+    "confianca_media": 0.5518122195757845
+   },
+   {
+    "destino": "Uruaçu",
+    "posicoes_ganhas_media": 2.1666666666666665,
+    "delta_score_medio": -1.670527204444721,
+    "confianca_media": 0.4932429453262787
+   },
+   {
+    "destino": "São João del Rei",
+    "posicoes_ganhas_media": 2.1018518518518516,
+    "delta_score_medio": -0.39036329759424404,
+    "confianca_media": 0.5813351748588979
+   },
+   {
+    "destino": "Timbó",
+    "posicoes_ganhas_media": 2.0462962962962963,
+    "delta_score_medio": -1.383556243239391,
+    "confianca_media": 0.5566082451499118
+   },
+   {
+    "destino": "Sinop",
+    "posicoes_ganhas_media": 1.9537037037037037,
+    "delta_score_medio": -1.1084025014782015,
+    "confianca_media": 0.5834544002209527
+   },
+   {
+    "destino": "Mogi das Cruzes",
+    "posicoes_ganhas_media": 1.8518518518518519,
+    "delta_score_medio": -1.4557459705983906,
+    "confianca_media": 0.582985085201564
+   },
+   {
+    "destino": "Euclides da Cunha",
+    "posicoes_ganhas_media": 1.712962962962963,
+    "delta_score_medio": -0.724860095052174,
+    "confianca_media": 0.5056768077601412
+   },
+   {
+    "destino": "Petrópolis",
+    "posicoes_ganhas_media": 1.6203703703703705,
+    "delta_score_medio": -1.5564663647610306,
+    "confianca_media": 0.5913100177476883
+   },
+   {
+    "destino": "Brotas",
+    "posicoes_ganhas_media": 1.6203703703703705,
+    "delta_score_medio": -0.14374024239233515,
+    "confianca_media": 0.5252881480844779
+   },
+   {
+    "destino": "Toritama",
+    "posicoes_ganhas_media": 1.6111111111111112,
+    "delta_score_medio": 0.006361801831702578,
+    "confianca_media": 0.510163139329806
+   },
+   {
+    "destino": "Presidente Figueiredo",
+    "posicoes_ganhas_media": 1.5648148148148149,
+    "delta_score_medio": -0.07523162705449843,
+    "confianca_media": 0.5901705985492245
+   },
+   {
+    "destino": "Paulicéia",
+    "posicoes_ganhas_media": 1.5555555555555556,
+    "delta_score_medio": -0.8996231953611674,
+    "confianca_media": 0.5127124161783623
+   },
+   {
+    "destino": "Cidreira",
+    "posicoes_ganhas_media": 1.5,
+    "delta_score_medio": -0.8520421767925355,
+    "confianca_media": 0.5680335097001765
+   },
+   {
+    "destino": "Aparecida",
+    "posicoes_ganhas_media": 1.4537037037037037,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.5041131579151978
+   },
+   {
+    "destino": "Embu das Artes",
+    "posicoes_ganhas_media": 1.3796296296296295,
+    "delta_score_medio": -0.00772609461451275,
+    "confianca_media": 0.48875110229276897
+   },
+   {
+    "destino": "Serra Negra",
+    "posicoes_ganhas_media": 1.3518518518518519,
+    "delta_score_medio": -1.3942844408994604,
+    "confianca_media": 0.5860994235356481
+   },
+   {
+    "destino": "Formiga",
+    "posicoes_ganhas_media": 1.3425925925925926,
+    "delta_score_medio": -0.5833713900663767,
+    "confianca_media": 0.5643224265498605
+   },
+   {
+    "destino": "Canindé",
+    "posicoes_ganhas_media": 1.2407407407407407,
+    "delta_score_medio": -0.007726094614893005,
+    "confianca_media": 0.493157709897051
+   },
+   {
+    "destino": "Martins",
+    "posicoes_ganhas_media": 1.2407407407407407,
+    "delta_score_medio": -1.2386853684819839,
+    "confianca_media": 0.5779982363315697
+   },
+   {
+    "destino": "Pau dos Ferros",
+    "posicoes_ganhas_media": 1.1296296296296295,
+    "delta_score_medio": -0.009903830818718559,
+    "confianca_media": 0.4986331569664902
+   },
+   {
+    "destino": "Bombinhas",
+    "posicoes_ganhas_media": 1.1296296296296295,
+    "delta_score_medio": -0.43412897426408226,
+    "confianca_media": 0.5759063919819736
+   },
+   {
+    "destino": "Ribeirão Preto",
+    "posicoes_ganhas_media": 1.1296296296296295,
+    "delta_score_medio": -0.08115577267474129,
+    "confianca_media": 0.48979828042328033
+   },
+   {
+    "destino": "Sertãozinho",
+    "posicoes_ganhas_media": 1.1111111111111112,
+    "delta_score_medio": -0.011013407497416876,
+    "confianca_media": 0.4705908289241621
+   },
+   {
+    "destino": "São Francisco",
+    "posicoes_ganhas_media": 1.0648148148148149,
+    "delta_score_medio": -1.7227063849020923,
+    "confianca_media": 0.4994598765432099
+   },
+   {
+    "destino": "Lençóis Paulista",
+    "posicoes_ganhas_media": 0.9351851851851852,
+    "delta_score_medio": -0.010068368844994693,
+    "confianca_media": 0.4915454144620811
+   },
+   {
+    "destino": "Trindade",
+    "posicoes_ganhas_media": 0.9074074074074074,
+    "delta_score_medio": -0.00764687859656597,
+    "confianca_media": 0.5171130952380951
+   },
+   {
+    "destino": "Arapiraca",
+    "posicoes_ganhas_media": 0.8981481481481481,
+    "delta_score_medio": -0.042258072659144996,
+    "confianca_media": 0.4587962962962962
+   },
+   {
+    "destino": "São Caetano do Sul",
+    "posicoes_ganhas_media": 0.8611111111111112,
+    "delta_score_medio": -0.00802269038249878,
+    "confianca_media": 0.5233851410934744
+   },
+   {
+    "destino": "Feira de Santana",
+    "posicoes_ganhas_media": 0.8425925925925926,
+    "delta_score_medio": -0.011566974655159977,
+    "confianca_media": 0.49388601200714205
+   },
+   {
+    "destino": "Jaboatão dos Guararapes",
+    "posicoes_ganhas_media": 0.8240740740740741,
+    "delta_score_medio": -0.3133441769932492,
+    "confianca_media": 0.5068631341425459
+   },
+   {
+    "destino": "Cáceres",
+    "posicoes_ganhas_media": 0.8148148148148148,
+    "delta_score_medio": -0.882387415500015,
+    "confianca_media": 0.6157826278659614
+   },
+   {
+    "destino": "Cachoeira",
+    "posicoes_ganhas_media": 0.7962962962962963,
+    "delta_score_medio": -0.0036160159584202457,
+    "confianca_media": 0.5172508818342152
+   },
+   {
+    "destino": "Aparecida de Goiânia",
+    "posicoes_ganhas_media": 0.7685185185185185,
+    "delta_score_medio": -0.040385360504542236,
+    "confianca_media": 0.450595238095238
+   },
+   {
+    "destino": "Penápolis",
+    "posicoes_ganhas_media": 0.75,
+    "delta_score_medio": -0.04233763011320773,
+    "confianca_media": 0.450595238095238
+   },
+   {
+    "destino": "Catalão",
+    "posicoes_ganhas_media": 0.7407407407407407,
+    "delta_score_medio": -0.042264772004288784,
+    "confianca_media": 0.450595238095238
+   },
+   {
+    "destino": "Apucarana",
+    "posicoes_ganhas_media": 0.7129629629629629,
+    "delta_score_medio": -0.040385360504542236,
+    "confianca_media": 0.4650738536155203
+   },
+   {
+    "destino": "Ponta Porã",
+    "posicoes_ganhas_media": 0.6851851851851852,
+    "delta_score_medio": -0.0066682785588531145,
+    "confianca_media": 0.5397156084656085
+   },
+   {
+    "destino": "Barretos",
+    "posicoes_ganhas_media": 0.6759259259259259,
+    "delta_score_medio": -0.08392685415968094,
+    "confianca_media": 0.4913966049382716
+   },
+   {
+    "destino": "Fernando de Noronha",
+    "posicoes_ganhas_media": 0.6574074074074074,
+    "delta_score_medio": -0.3456909281819665,
+    "confianca_media": 0.6517453774603972
+   },
+   {
+    "destino": "Jacareí",
+    "posicoes_ganhas_media": 0.6574074074074074,
+    "delta_score_medio": -0.04226477200271522,
+    "confianca_media": 0.45680665784832447
+   },
+   {
+    "destino": "Osasco",
+    "posicoes_ganhas_media": 0.6018518518518519,
+    "delta_score_medio": -0.010946920368469016,
+    "confianca_media": 0.5063774825550189
+   },
+   {
+    "destino": "Santa Cruz do Sul",
+    "posicoes_ganhas_media": 0.5833333333333334,
+    "delta_score_medio": -0.3255246516624737,
+    "confianca_media": 0.5908804599641156
+   },
+   {
+    "destino": "Volta Redonda",
+    "posicoes_ganhas_media": 0.5740740740740741,
+    "delta_score_medio": -0.04226477200271522,
+    "confianca_media": 0.4651675485008819
+   },
+   {
+    "destino": "São João Nepomuceno",
+    "posicoes_ganhas_media": 0.5277777777777778,
+    "delta_score_medio": -0.03606082308588331,
+    "confianca_media": 0.4907242063492063
+   },
+   {
+    "destino": "Belo Jardim",
+    "posicoes_ganhas_media": 0.48148148148148145,
+    "delta_score_medio": -0.9573448521981555,
+    "confianca_media": 0.469780643738977
+   },
+   {
+    "destino": "Três Rios",
+    "posicoes_ganhas_media": 0.48148148148148145,
+    "delta_score_medio": -1.0893461794193604,
+    "confianca_media": 0.5913130135456677
+   },
+   {
+    "destino": "Ubá",
+    "posicoes_ganhas_media": 0.46296296296296297,
+    "delta_score_medio": -0.03606082308588331,
+    "confianca_media": 0.4858300264550264
+   },
+   {
+    "destino": "São Raimundo Nonato",
+    "posicoes_ganhas_media": 0.46296296296296297,
+    "delta_score_medio": -0.1283967024208288,
+    "confianca_media": 0.6248370185375841
+   },
+   {
+    "destino": "Cruz Alta",
+    "posicoes_ganhas_media": 0.37962962962962965,
+    "delta_score_medio": -0.011064443198510587,
+    "confianca_media": 0.5089781746031745
+   },
+   {
+    "destino": "Olinda",
+    "posicoes_ganhas_media": 0.32407407407407407,
+    "delta_score_medio": -0.003189683862233411,
+    "confianca_media": 0.5892076281732206
+   },
+   {
+    "destino": "Alagoinhas",
+    "posicoes_ganhas_media": 0.3148148148148148,
+    "delta_score_medio": -0.06278070689318493,
+    "confianca_media": 0.4550925925925926
+   },
+   {
+    "destino": "Votuporanga",
+    "posicoes_ganhas_media": 0.3148148148148148,
+    "delta_score_medio": -0.009903830818257265,
+    "confianca_media": 0.5159281305114639
+   },
+   {
+    "destino": "Maringá",
+    "posicoes_ganhas_media": 0.3055555555555556,
+    "delta_score_medio": -0.0832563735292154,
+    "confianca_media": 0.4778236002115474
+   },
+   {
+    "destino": "Balneário Piçarras",
+    "posicoes_ganhas_media": 0.3055555555555556,
+    "delta_score_medio": -0.5530402450528275,
+    "confianca_media": 0.5750220458553792
+   },
+   {
+    "destino": "Afogados da Ingazeira",
+    "posicoes_ganhas_media": 0.2962962962962963,
+    "delta_score_medio": -0.06278070689318493,
+    "confianca_media": 0.4517912257495592
+   },
+   {
+    "destino": "Araçatuba",
+    "posicoes_ganhas_media": 0.2962962962962963,
+    "delta_score_medio": -0.06278070689318493,
+    "confianca_media": 0.4551587301587301
+   },
+   {
+    "destino": "Maceió",
+    "posicoes_ganhas_media": 0.25,
+    "delta_score_medio": -1.7491965845874247,
+    "confianca_media": 0.5878651295625142
+   },
+   {
+    "destino": "Campina Grande",
+    "posicoes_ganhas_media": 0.23148148148148148,
+    "delta_score_medio": -0.009230195745165466,
+    "confianca_media": 0.5342155653539584
+   },
+   {
+    "destino": "São José do Rio Pardo",
+    "posicoes_ganhas_media": 0.2222222222222222,
+    "delta_score_medio": -0.7604829221110186,
+    "confianca_media": 0.5158344356261023
+   },
+   {
+    "destino": "Águas de Lindóia",
+    "posicoes_ganhas_media": 0.21296296296296297,
+    "delta_score_medio": -2.73250547634697,
+    "confianca_media": 0.4956845238095237
+   },
+   {
+    "destino": "Anápolis",
+    "posicoes_ganhas_media": 0.17592592592592593,
+    "delta_score_medio": -0.03687830408901735,
+    "confianca_media": 0.4949239417989418
+   },
+   {
+    "destino": "Aparecida do Taboado",
+    "posicoes_ganhas_media": 0.17592592592592593,
+    "delta_score_medio": -0.06278070689318493,
+    "confianca_media": 0.442063492063492
+   },
+   {
+    "destino": "Arapongas",
+    "posicoes_ganhas_media": 0.17592592592592593,
+    "delta_score_medio": -0.06278070689318493,
+    "confianca_media": 0.45429894179894176
+   },
+   {
+    "destino": "Itá",
+    "posicoes_ganhas_media": 0.17592592592592593,
+    "delta_score_medio": -1.519141656414074,
+    "confianca_media": 0.5531380999161087
+   },
+   {
+    "destino": "Birigui",
+    "posicoes_ganhas_media": 0.1388888888888889,
+    "delta_score_medio": -0.022843452095782583,
+    "confianca_media": 0.5058585640293045
+   },
+   {
+    "destino": "Chapada dos Veadeiros",
+    "posicoes_ganhas_media": 0.1111111111111111,
+    "delta_score_medio": -0.28690688594535985,
+    "confianca_media": 0.6152226631393298
+   },
+   {
+    "destino": "Itabuna",
+    "posicoes_ganhas_media": 0.10185185185185185,
+    "delta_score_medio": -0.06278070689318493,
+    "confianca_media": 0.4593143738977072
+   },
+   {
+    "destino": "Itaperuna",
+    "posicoes_ganhas_media": 0.10185185185185185,
+    "delta_score_medio": -0.06376841490393777,
+    "confianca_media": 0.45429894179894176
+   },
+   {
+    "destino": "Franca",
+    "posicoes_ganhas_media": 0.09259259259259259,
+    "delta_score_medio": -0.06376841490393777,
+    "confianca_media": 0.45886243386243386
+   },
+   {
+    "destino": "Araraquara",
+    "posicoes_ganhas_media": 0.08333333333333333,
+    "delta_score_medio": -0.06376054530617431,
+    "confianca_media": 0.4551587301587301
+   },
+   {
+    "destino": "Santo André",
+    "posicoes_ganhas_media": 0.08333333333333333,
+    "delta_score_medio": -0.7629375833987665,
+    "confianca_media": 0.5754175775713034
+   },
+   {
+    "destino": "Pesqueira",
+    "posicoes_ganhas_media": 0.018518518518518517,
+    "delta_score_medio": -1.1414536908551092,
+    "confianca_media": 0.5923886684303352
+   },
+   {
+    "destino": "Americana",
+    "posicoes_ganhas_media": 0.018518518518518517,
+    "delta_score_medio": -0.06376841490393777,
+    "confianca_media": 0.4551587301587301
+   },
+   {
+    "destino": "Bacabal",
+    "posicoes_ganhas_media": 0.009259259259259259,
+    "delta_score_medio": -0.06556564673658409,
+    "confianca_media": 0.4514300014300013
+   },
+   {
+    "destino": "Nova Alvorada do Sul",
+    "posicoes_ganhas_media": 0.009259259259259259,
+    "delta_score_medio": -0.061470103226217924,
+    "confianca_media": 0.49465388007054684
+   },
+   {
+    "destino": "Açailândia",
+    "posicoes_ganhas_media": 0.0,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.450595238095238
+   },
+   {
+    "destino": "Araucária",
+    "posicoes_ganhas_media": 0.0,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.45766644620811286
+   },
+   {
+    "destino": "Cesário Lange",
+    "posicoes_ganhas_media": 0.0,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.4519235008818342
+   },
+   {
+    "destino": "Valparaíso",
+    "posicoes_ganhas_media": 0.0,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.47281194885361555
+   },
+   {
+    "destino": "Colinas do Tocantins",
+    "posicoes_ganhas_media": 0.0,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.4454420194003526
+   },
+   {
+    "destino": "Gurupi",
+    "posicoes_ganhas_media": 0.0,
+    "delta_score_medio": 0.0,
+    "confianca_media": 0.44974137250256635
+   },
+   {
+    "destino": "Jequié",
+    "posicoes_ganhas_media": -0.009259259259259259,
+    "delta_score_medio": -0.06277937672783136,
+    "confianca_media": 0.48971560846560847
+   },
+   {
+    "destino": "Vilhena",
+    "posicoes_ganhas_media": -0.046296296296296294,
+    "delta_score_medio": -0.3611248838132588,
+    "confianca_media": 0.46758156966490305
+   },
+   {
+    "destino": "São Pedro da Aldeia",
+    "posicoes_ganhas_media": -0.05555555555555555,
+    "delta_score_medio": -1.0741808800720904,
+    "confianca_media": 0.5730654761904761
+   },
+   {
+    "destino": "Mauá",
+    "posicoes_ganhas_media": -0.05555555555555555,
+    "delta_score_medio": -0.06004106520510391,
+    "confianca_media": 0.49738205467372126
+   },
+   {
+    "destino": "Piratuba",
+    "posicoes_ganhas_media": -0.10185185185185185,
+    "delta_score_medio": -0.06980735451578259,
+    "confianca_media": 0.47400242504409174
+   },
+   {
+    "destino": "Teixeira de Freitas",
+    "posicoes_ganhas_media": -0.1111111111111111,
+    "delta_score_medio": -0.06278070689314298,
+    "confianca_media": 0.48388999118165765
+   },
+   {
+    "destino": "Goianésia",
+    "posicoes_ganhas_media": -0.12037037037037036,
+    "delta_score_medio": -0.8863921968583633,
+    "confianca_media": 0.4601741622574956
+   },
+   {
+    "destino": "Canoas",
+    "posicoes_ganhas_media": -0.1388888888888889,
+    "delta_score_medio": -0.06402892245681553,
+    "confianca_media": 0.471577380952381
+   },
+   {
+    "destino": "Jaú",
+    "posicoes_ganhas_media": -0.2037037037037037,
+    "delta_score_medio": -0.8513171976991848,
+    "confianca_media": 0.45429894179894176
+   },
+   {
+    "destino": "Boituva",
+    "posicoes_ganhas_media": -0.24074074074074073,
+    "delta_score_medio": -0.03382436494513083,
+    "confianca_media": 0.5373413075769891
+   },
+   {
+    "destino": "Manaus",
+    "posicoes_ganhas_media": -0.2777777777777778,
+    "delta_score_medio": -2.403646678812506,
+    "confianca_media": 0.5723261396226513
+   },
+   {
+    "destino": "Sobral",
+    "posicoes_ganhas_media": -0.3333333333333333,
+    "delta_score_medio": -0.7128108913838206,
+    "confianca_media": 0.49758046737213407
+   },
+   {
+    "destino": "Piúma",
+    "posicoes_ganhas_media": -0.3611111111111111,
+    "delta_score_medio": -0.5243978353858767,
+    "confianca_media": 0.5218033509700177
+   },
+   {
+    "destino": "Cachoeira Paulista",
+    "posicoes_ganhas_media": -0.42592592592592593,
+    "delta_score_medio": -0.7931493591251355,
+    "confianca_media": 0.45680665784832447
+   },
+   {
+    "destino": "Bocaina de Minas",
+    "posicoes_ganhas_media": -0.4351851851851852,
+    "delta_score_medio": -0.7305126627896392,
+    "confianca_media": 0.6062114197530865
+   },
+   {
+    "destino": "São Gabriel",
+    "posicoes_ganhas_media": -0.4444444444444444,
+    "delta_score_medio": -0.8614414273733265,
+    "confianca_media": 0.5048280423280422
+   },
+   {
+    "destino": "Andradina",
+    "posicoes_ganhas_media": -0.5370370370370371,
+    "delta_score_medio": -0.06917030953327148,
+    "confianca_media": 0.45852072310405645
+   },
+   {
+    "destino": "Mongaguá",
+    "posicoes_ganhas_media": -0.5462962962962963,
+    "delta_score_medio": -0.8488394428378272,
+    "confianca_media": 0.5314237815259057
+   },
+   {
+    "destino": "Aracati",
+    "posicoes_ganhas_media": -0.5648148148148148,
+    "delta_score_medio": -0.7204789756512455,
+    "confianca_media": 0.5617720343012927
+   },
+   {
+    "destino": "Alfenas",
+    "posicoes_ganhas_media": -0.6111111111111112,
+    "delta_score_medio": -1.8191464484537132,
+    "confianca_media": 0.48021384479717816
+   },
+   {
+    "destino": "Morretes",
+    "posicoes_ganhas_media": -0.6388888888888888,
+    "delta_score_medio": -0.47655943763479236,
+    "confianca_media": 0.6511172184764762
+   },
+   {
+    "destino": "Tamandaré",
+    "posicoes_ganhas_media": -0.7222222222222222,
+    "delta_score_medio": -0.2832238701202858,
+    "confianca_media": 0.5772994725580932
+   },
+   {
+    "destino": "Osório",
+    "posicoes_ganhas_media": -0.9907407407407407,
+    "delta_score_medio": -0.9689689091939943,
+    "confianca_media": 0.5854349525481661
+   },
+   {
+    "destino": "Anchieta",
+    "posicoes_ganhas_media": -1.037037037037037,
+    "delta_score_medio": -0.9190499128896948,
+    "confianca_media": 0.5197585978835979
+   },
+   {
+    "destino": "Pouso Alegre",
+    "posicoes_ganhas_media": -1.0648148148148149,
+    "delta_score_medio": -2.0532454373709004,
+    "confianca_media": 0.5411151989241071
+   },
+   {
+    "destino": "Formosa",
+    "posicoes_ganhas_media": -1.1574074074074074,
+    "delta_score_medio": -1.670008877318749,
+    "confianca_media": 0.5160262635514805
+   },
+   {
+    "destino": "Lajeado",
+    "posicoes_ganhas_media": -1.3703703703703705,
+    "delta_score_medio": -0.6956927598470235,
+    "confianca_media": 0.5331023242630386
+   },
+   {
+    "destino": "Penha",
+    "posicoes_ganhas_media": -1.3888888888888888,
+    "delta_score_medio": -0.783013702182238,
+    "confianca_media": 0.49458131585284104
+   },
+   {
+    "destino": "Lorena",
+    "posicoes_ganhas_media": -1.5185185185185186,
+    "delta_score_medio": -0.9389218810652443,
+    "confianca_media": 0.5032903439153438
+   },
+   {
+    "destino": "Sumaré",
+    "posicoes_ganhas_media": -1.537037037037037,
+    "delta_score_medio": -0.4989779037188378,
+    "confianca_media": 0.5285824514991182
+   },
+   {
+    "destino": "Barreiras",
+    "posicoes_ganhas_media": -1.5648148148148149,
+    "delta_score_medio": -3.17577051732161,
+    "confianca_media": 0.48148699294532615
+   },
+   {
+    "destino": "Santana do Riacho",
+    "posicoes_ganhas_media": -1.5740740740740742,
+    "delta_score_medio": -0.7422928184453964,
+    "confianca_media": 0.6454552462200732
+   },
+   {
+    "destino": "Vargem Grande Paulista",
+    "posicoes_ganhas_media": -1.6111111111111112,
+    "delta_score_medio": -0.4592796340121217,
+    "confianca_media": 0.49523809523809526
+   },
+   {
+    "destino": "Piracicaba",
+    "posicoes_ganhas_media": -1.7222222222222223,
+    "delta_score_medio": -0.27802937613612533,
+    "confianca_media": 0.6084817501788312
+   },
+   {
+    "destino": "Novo Hamburgo",
+    "posicoes_ganhas_media": -1.8981481481481481,
+    "delta_score_medio": -0.7669259150098009,
+    "confianca_media": 0.5361867367669056
+   },
+   {
+    "destino": "Joinville",
+    "posicoes_ganhas_media": -1.9166666666666667,
+    "delta_score_medio": -1.802053250058249,
+    "confianca_media": 0.5094303078289566
+   },
+   {
+    "destino": "Serra",
+    "posicoes_ganhas_media": -2.009259259259259,
+    "delta_score_medio": -2.4247352195196084,
+    "confianca_media": 0.5107363315696648
+   },
+   {
+    "destino": "Guarulhos",
+    "posicoes_ganhas_media": -2.037037037037037,
+    "delta_score_medio": -1.1306634755930245,
+    "confianca_media": 0.4803185626102292
+   },
+   {
+    "destino": "São Gotardo",
+    "posicoes_ganhas_media": -2.138888888888889,
+    "delta_score_medio": -1.6385921846591183,
+    "confianca_media": 0.5380070546737213
+   },
+   {
+    "destino": "Poconé",
+    "posicoes_ganhas_media": -2.1944444444444446,
+    "delta_score_medio": -0.15235096343393714,
+    "confianca_media": 0.6504393293304153
+   },
+   {
+    "destino": "Governador Valadares",
+    "posicoes_ganhas_media": -2.324074074074074,
+    "delta_score_medio": -1.2582132962990233,
+    "confianca_media": 0.5954015330327157
+   },
+   {
+    "destino": "Vitória",
+    "posicoes_ganhas_media": -2.3333333333333335,
+    "delta_score_medio": -1.1228816491096185,
+    "confianca_media": 0.5389547866538307
+   },
+   {
+    "destino": "São Roque",
+    "posicoes_ganhas_media": -2.388888888888889,
+    "delta_score_medio": -2.3513806743016743,
+    "confianca_media": 0.4832947530864197
+   },
+   {
+    "destino": "Itatiaia",
+    "posicoes_ganhas_media": -2.4166666666666665,
+    "delta_score_medio": -2.4925868446834927,
+    "confianca_media": 0.5424835968153049
+   },
+   {
+    "destino": "Aracruz",
+    "posicoes_ganhas_media": -2.435185185185185,
+    "delta_score_medio": -0.8694105975835169,
+    "confianca_media": 0.5324349647266314
+   },
+   {
+    "destino": "Praia Grande",
+    "posicoes_ganhas_media": -2.5555555555555554,
+    "delta_score_medio": -0.33937030160882187,
+    "confianca_media": 0.5214588909334226
+   },
+   {
+    "destino": "Ouro Preto",
+    "posicoes_ganhas_media": -2.5925925925925926,
+    "delta_score_medio": -1.2431682175091607,
+    "confianca_media": 0.6245367959378739
+   },
+   {
+    "destino": "Maragogi",
+    "posicoes_ganhas_media": -2.685185185185185,
+    "delta_score_medio": -0.8302030099053598,
+    "confianca_media": 0.5827463535919417
+   },
+   {
+    "destino": "Guaratinguetá",
+    "posicoes_ganhas_media": -2.7222222222222223,
+    "delta_score_medio": -2.053874026605197,
+    "confianca_media": 0.45885692239858916
+   },
+   {
+    "destino": "São Miguel do Gostoso",
+    "posicoes_ganhas_media": -2.8333333333333335,
+    "delta_score_medio": -1.088608756680015,
+    "confianca_media": 0.49883156966490305
+   },
+   {
+    "destino": "São Luís do Paraitinga",
+    "posicoes_ganhas_media": -2.9722222222222223,
+    "delta_score_medio": -0.3784554947933138,
+    "confianca_media": 0.6310247864577927
+   },
+   {
+    "destino": "Tramandaí",
+    "posicoes_ganhas_media": -3.0555555555555554,
+    "delta_score_medio": -0.8664851778817649,
+    "confianca_media": 0.5551421957671958
+   },
+   {
+    "destino": "São Luís",
+    "posicoes_ganhas_media": -3.1944444444444446,
+    "delta_score_medio": -0.5200151766997642,
+    "confianca_media": 0.5576052169360423
+   },
+   {
+    "destino": "Piranhas",
+    "posicoes_ganhas_media": -3.212962962962963,
+    "delta_score_medio": -0.170604111466101,
+    "confianca_media": 0.6300937004207806
+   },
+   {
+    "destino": "Campo Mourão",
+    "posicoes_ganhas_media": -3.314814814814815,
+    "delta_score_medio": -1.0851719370141695,
+    "confianca_media": 0.4595899470899471
+   },
+   {
+    "destino": "Ijuí",
+    "posicoes_ganhas_media": -3.4074074074074074,
+    "delta_score_medio": -0.7215341401282342,
+    "confianca_media": 0.5219576719576721
+   },
+   {
+    "destino": "Umuarama",
+    "posicoes_ganhas_media": -3.509259259259259,
+    "delta_score_medio": -0.9165286648860095,
+    "confianca_media": 0.45165343915343914
+   },
+   {
+    "destino": "Montes Claros",
+    "posicoes_ganhas_media": -3.6018518518518516,
+    "delta_score_medio": -1.6430967913547803,
+    "confianca_media": 0.5678727257959714
+   },
+   {
+    "destino": "Mineiros",
+    "posicoes_ganhas_media": -3.6481481481481484,
+    "delta_score_medio": -0.41620246419612644,
+    "confianca_media": 0.5578317901234568
+   },
+   {
+    "destino": "Marabá",
+    "posicoes_ganhas_media": -3.8055555555555554,
+    "delta_score_medio": -1.4506981652720552,
+    "confianca_media": 0.5060214628616797
+   },
+   {
+    "destino": "Tangará da Serra",
+    "posicoes_ganhas_media": -3.8333333333333335,
+    "delta_score_medio": -1.1550887172521487,
+    "confianca_media": 0.5982749766573296
+   },
+   {
+    "destino": "Itumbiara",
+    "posicoes_ganhas_media": -4.0,
+    "delta_score_medio": -1.105223206266429,
+    "confianca_media": 0.459837962962963
+   },
+   {
+    "destino": "Tiradentes",
+    "posicoes_ganhas_media": -4.092592592592593,
+    "delta_score_medio": -0.4584570593350951,
+    "confianca_media": 0.6414406966490301
+   },
+   {
+    "destino": "Esplanada",
+    "posicoes_ganhas_media": -4.37962962962963,
+    "delta_score_medio": -0.6116632530345869,
+    "confianca_media": 0.574535386383968
+   },
+   {
+    "destino": "Pirenópolis",
+    "posicoes_ganhas_media": -4.416666666666667,
+    "delta_score_medio": -1.5444398737765883,
+    "confianca_media": 0.5859464192157905
+   },
+   {
+    "destino": "Treze Tílias",
+    "posicoes_ganhas_media": -4.851851851851852,
+    "delta_score_medio": -0.9972142805447288,
+    "confianca_media": 0.5979072785866667
+   },
+   {
+    "destino": "Jaciara",
+    "posicoes_ganhas_media": -4.898148148148148,
+    "delta_score_medio": -0.5830436364531904,
+    "confianca_media": 0.556106131788603
+   },
+   {
+    "destino": "Santa Maria",
+    "posicoes_ganhas_media": -5.046296296296297,
+    "delta_score_medio": -0.8623413103625938,
+    "confianca_media": 0.5378842277651802
+   },
+   {
+    "destino": "Tarauacá",
+    "posicoes_ganhas_media": -5.157407407407407,
+    "delta_score_medio": -0.9873589337316007,
+    "confianca_media": 0.45132275132275124
+   },
+   {
+    "destino": "Rosana",
+    "posicoes_ganhas_media": -5.287037037037037,
+    "delta_score_medio": -1.7327391545938877,
+    "confianca_media": 0.5272321428571429
+   },
+   {
+    "destino": "Alegrete",
+    "posicoes_ganhas_media": -5.583333333333333,
+    "delta_score_medio": -1.1000463379004626,
+    "confianca_media": 0.45516424162257496
+   },
+   {
+    "destino": "Paraty",
+    "posicoes_ganhas_media": -5.611111111111111,
+    "delta_score_medio": -3.463664625361283,
+    "confianca_media": 0.6160163139329806
+   },
+   {
+    "destino": "Pato Branco",
+    "posicoes_ganhas_media": -5.62962962962963,
+    "delta_score_medio": -1.0690912392982188,
+    "confianca_media": 0.4530753968253968
+   },
+   {
+    "destino": "Cubatão",
+    "posicoes_ganhas_media": -5.768518518518518,
+    "delta_score_medio": -0.9259387111075836,
+    "confianca_media": 0.5662502449539486
+   },
+   {
+    "destino": "Caicó",
+    "posicoes_ganhas_media": -6.0092592592592595,
+    "delta_score_medio": -1.9167540633065845,
+    "confianca_media": 0.467526455026455
+   },
+   {
+    "destino": "Garopaba",
+    "posicoes_ganhas_media": -6.101851851851852,
+    "delta_score_medio": -1.506548262085329,
+    "confianca_media": 0.5120425485008818
+   },
+   {
+    "destino": "Caeté",
+    "posicoes_ganhas_media": -6.111111111111111,
+    "delta_score_medio": -1.5280229020067968,
+    "confianca_media": 0.608135547848139
+   },
+   {
+    "destino": "João Pessoa",
+    "posicoes_ganhas_media": -6.277777777777778,
+    "delta_score_medio": -2.1988785105020634,
+    "confianca_media": 0.5603620224862739
+   },
+   {
+    "destino": "Araguaína",
+    "posicoes_ganhas_media": -6.666666666666667,
+    "delta_score_medio": -1.8277289867804807,
+    "confianca_media": 0.4866635899373994
+   },
+   {
+    "destino": "Teófilo Otoni",
+    "posicoes_ganhas_media": -6.712962962962963,
+    "delta_score_medio": -1.8316440034352224,
+    "confianca_media": 0.5266622574955909
+   },
+   {
+    "destino": "Boa Esperança",
+    "posicoes_ganhas_media": -6.731481481481482,
+    "delta_score_medio": -1.344333106807162,
+    "confianca_media": 0.5470734126984126
+   },
+   {
+    "destino": "Torres",
+    "posicoes_ganhas_media": -6.9907407407407405,
+    "delta_score_medio": -0.7472129476149746,
+    "confianca_media": 0.6215700619552822
+   },
+   {
+    "destino": "Teresina",
+    "posicoes_ganhas_media": -7.0,
+    "delta_score_medio": -1.1039996452048308,
+    "confianca_media": 0.5035429432753011
+   },
+   {
+    "destino": "Santa Fé do Sul",
+    "posicoes_ganhas_media": -7.018518518518518,
+    "delta_score_medio": -1.5688905756680613,
+    "confianca_media": 0.5174492945326278
+   },
+   {
+    "destino": "Venda Nova do Imigrante",
+    "posicoes_ganhas_media": -7.157407407407407,
+    "delta_score_medio": -0.5575542602161762,
+    "confianca_media": 0.6106236069156822
+   },
+   {
+    "destino": "Teresópolis",
+    "posicoes_ganhas_media": -7.157407407407407,
+    "delta_score_medio": -1.5820900116447165,
+    "confianca_media": 0.5384534832451499
+   },
+   {
+    "destino": "São José dos Pinhais",
+    "posicoes_ganhas_media": -7.185185185185185,
+    "delta_score_medio": -0.8000534370125091,
+    "confianca_media": 0.45310295414462076
+   },
+   {
+    "destino": "Bonito",
+    "posicoes_ganhas_media": -7.212962962962963,
+    "delta_score_medio": -0.31928946100804606,
+    "confianca_media": 0.5891236215930156
+   },
+   {
+    "destino": "Amargosa",
+    "posicoes_ganhas_media": -7.2407407407407405,
+    "delta_score_medio": -1.0418516470790242,
+    "confianca_media": 0.4802910052910051
+   },
+   {
+    "destino": "Bueno Brandão",
+    "posicoes_ganhas_media": -7.472222222222222,
+    "delta_score_medio": -1.1602775695769871,
+    "confianca_media": 0.5501340672841535
+   },
+   {
+    "destino": "Mata de São João",
+    "posicoes_ganhas_media": -7.981481481481482,
+    "delta_score_medio": -1.6100895431452014,
+    "confianca_media": 0.5874548739586393
+   },
+   {
+    "destino": "Santa Cruz do Capibaribe",
+    "posicoes_ganhas_media": -7.981481481481482,
+    "delta_score_medio": -1.1123075990532694,
+    "confianca_media": 0.4997134038800706
+   },
+   {
+    "destino": "Angra dos Reis",
+    "posicoes_ganhas_media": -8.12037037037037,
+    "delta_score_medio": -1.8774548288059505,
+    "confianca_media": 0.5622511093735608
+   },
+   {
+    "destino": "Guarujá",
+    "posicoes_ganhas_media": -8.12962962962963,
+    "delta_score_medio": -2.0490622888237637,
+    "confianca_media": 0.5617792985186241
+   },
+   {
+    "destino": "Nova Odessa",
+    "posicoes_ganhas_media": -8.12962962962963,
+    "delta_score_medio": -0.7266647269457842,
+    "confianca_media": 0.5334126136209469
+   },
+   {
+    "destino": "Batatais",
+    "posicoes_ganhas_media": -8.157407407407407,
+    "delta_score_medio": -0.7201522922512881,
+    "confianca_media": 0.5365961199294533
+   },
+   {
+    "destino": "Barra Mansa",
+    "posicoes_ganhas_media": -8.277777777777779,
+    "delta_score_medio": -1.2760018321310933,
+    "confianca_media": 0.46408730158730155
+   },
+   {
+    "destino": "Joaçaba",
+    "posicoes_ganhas_media": -8.481481481481481,
+    "delta_score_medio": -0.7127333137343497,
+    "confianca_media": 0.5332561728395063
+   },
+   {
+    "destino": "Socorro",
+    "posicoes_ganhas_media": -8.481481481481481,
+    "delta_score_medio": -0.7387115185343361,
+    "confianca_media": 0.628947331354194
+   },
+   {
+    "destino": "Crato",
+    "posicoes_ganhas_media": -8.75,
+    "delta_score_medio": -1.172224881753059,
+    "confianca_media": 0.6121472663139329
+   },
+   {
+    "destino": "Paranaíba",
+    "posicoes_ganhas_media": -8.796296296296296,
+    "delta_score_medio": -0.9932901636881639,
+    "confianca_media": 0.5039285357267813
+   },
+   {
+    "destino": "Confresa",
+    "posicoes_ganhas_media": -8.824074074074074,
+    "delta_score_medio": -1.123572235808135,
+    "confianca_media": 0.5053406084656084
+   },
+   {
+    "destino": "Gaspar",
+    "posicoes_ganhas_media": -9.0,
+    "delta_score_medio": -2.1636444516848674,
+    "confianca_media": 0.4714947089947089
+   },
+   {
+    "destino": "Guaramiranga",
+    "posicoes_ganhas_media": -9.185185185185185,
+    "delta_score_medio": -1.4875692909206264,
+    "confianca_media": 0.6174025215691882
+   },
+   {
+    "destino": "Tubarão",
+    "posicoes_ganhas_media": -9.185185185185185,
+    "delta_score_medio": -0.8877924533433142,
+    "confianca_media": 0.5369764109347442
+   },
+   {
+    "destino": "Entre Rios",
+    "posicoes_ganhas_media": -9.212962962962964,
+    "delta_score_medio": -1.002595239924038,
+    "confianca_media": 0.5659336419753087
+   },
+   {
+    "destino": "Cairu",
+    "posicoes_ganhas_media": -9.222222222222221,
+    "delta_score_medio": -2.178498638143424,
+    "confianca_media": 0.5960677345431123
+   },
+   {
+    "destino": "Mogi Guaçu",
+    "posicoes_ganhas_media": -9.296296296296296,
+    "delta_score_medio": -1.1346644720096697,
+    "confianca_media": 0.4989197530864197
+   },
+   {
+    "destino": "Serra Talhada",
+    "posicoes_ganhas_media": -9.555555555555555,
+    "delta_score_medio": -2.121563711293611,
+    "confianca_media": 0.48313492063492053
+   },
+   {
+    "destino": "Palmas",
+    "posicoes_ganhas_media": -9.796296296296296,
+    "delta_score_medio": -2.4298990490168357,
+    "confianca_media": 0.554555205885244
+   },
+   {
+    "destino": "Gravatal",
+    "posicoes_ganhas_media": -10.25925925925926,
+    "delta_score_medio": -0.8311414566216649,
+    "confianca_media": 0.4583994708994708
+   },
+   {
+    "destino": "Santo Antônio do Pinhal",
+    "posicoes_ganhas_media": -10.462962962962964,
+    "delta_score_medio": -0.8888449691277793,
+    "confianca_media": 0.6079989458206172
+   },
+   {
+    "destino": "Toledo",
+    "posicoes_ganhas_media": -10.694444444444445,
+    "delta_score_medio": -1.2650131306429826,
+    "confianca_media": 0.45572089947089944
+   },
+   {
+    "destino": "São Bento do Sapucaí",
+    "posicoes_ganhas_media": -11.083333333333334,
+    "delta_score_medio": -0.8558153177058259,
+    "confianca_media": 0.6265198029590692
+   },
+   {
+    "destino": "Rio Quente",
+    "posicoes_ganhas_media": -11.407407407407407,
+    "delta_score_medio": -0.5574546193271489,
+    "confianca_media": 0.540326899411191
+   },
+   {
+    "destino": "Três Marias",
+    "posicoes_ganhas_media": -11.675925925925926,
+    "delta_score_medio": -1.5681151637759976,
+    "confianca_media": 0.5378196649029983
+   },
+   {
+    "destino": "Itacaré",
+    "posicoes_ganhas_media": -11.685185185185185,
+    "delta_score_medio": -1.7535457749353967,
+    "confianca_media": 0.5926551395432844
+   },
+   {
+    "destino": "Florianópolis",
+    "posicoes_ganhas_media": -11.898148148148149,
+    "delta_score_medio": -3.203083866679858,
+    "confianca_media": 0.6141203703703704
+   },
+   {
+    "destino": "Porto Feliz",
+    "posicoes_ganhas_media": -11.898148148148149,
+    "delta_score_medio": -1.4652848792705504,
+    "confianca_media": 0.5213073192239859
+   },
+   {
+    "destino": "Correntina",
+    "posicoes_ganhas_media": -11.944444444444445,
+    "delta_score_medio": -0.6233150629950897,
+    "confianca_media": 0.5857859347442681
+   },
+   {
+    "destino": "Sorocaba",
+    "posicoes_ganhas_media": -12.175925925925926,
+    "delta_score_medio": -0.8328392737100805,
+    "confianca_media": 0.5535320004070003
+   },
+   {
+    "destino": "Ponte Nova",
+    "posicoes_ganhas_media": -12.36111111111111,
+    "delta_score_medio": -1.2166140751067305,
+    "confianca_media": 0.5054910505470208
+   },
+   {
+    "destino": "Canguçu",
+    "posicoes_ganhas_media": -12.527777777777779,
+    "delta_score_medio": -1.0778942692529296,
+    "confianca_media": 0.5688816766359822
+   },
+   {
+    "destino": "Chuí",
+    "posicoes_ganhas_media": -12.87037037037037,
+    "delta_score_medio": -1.827868071647801,
+    "confianca_media": 0.544433421516755
+   },
+   {
+    "destino": "Santarém",
+    "posicoes_ganhas_media": -13.101851851851851,
+    "delta_score_medio": -1.2625056555348295,
+    "confianca_media": 0.5888626279609609
+   },
+   {
+    "destino": "Rio Branco",
+    "posicoes_ganhas_media": -13.305555555555555,
+    "delta_score_medio": -1.1880789256606599,
+    "confianca_media": 0.5082111824479237
+   },
+   {
+    "destino": "Maricá",
+    "posicoes_ganhas_media": -13.333333333333334,
+    "delta_score_medio": -2.1248453285023734,
+    "confianca_media": 0.5706349206349207
+   },
+   {
+    "destino": "Corumbá",
+    "posicoes_ganhas_media": -13.546296296296296,
+    "delta_score_medio": -1.641535037562794,
+    "confianca_media": 0.6009219551555539
+   },
+   {
+    "destino": "Presidente Epitácio",
+    "posicoes_ganhas_media": -13.731481481481481,
+    "delta_score_medio": -1.4312077978330544,
+    "confianca_media": 0.5593671139322052
+   },
+   {
+    "destino": "Peruíbe",
+    "posicoes_ganhas_media": -14.0,
+    "delta_score_medio": -0.99238864434251,
+    "confianca_media": 0.5701636317153677
+   },
+   {
+    "destino": "Várzea Grande",
+    "posicoes_ganhas_media": -14.324074074074074,
+    "delta_score_medio": -1.2226835982096569,
+    "confianca_media": 0.4894675925925925
+   },
+   {
+    "destino": "Caruaru",
+    "posicoes_ganhas_media": -14.398148148148149,
+    "delta_score_medio": -1.7921536969591867,
+    "confianca_media": 0.5343282528597568
+   },
+   {
+    "destino": "Rio de Janeiro",
+    "posicoes_ganhas_media": -14.398148148148149,
+    "delta_score_medio": -2.474030922763638,
+    "confianca_media": 0.6604291583829626
+   },
+   {
+    "destino": "Vila Velha",
+    "posicoes_ganhas_media": -14.472222222222221,
+    "delta_score_medio": -1.1241556373119168,
+    "confianca_media": 0.5379084267622316
+   },
+   {
+    "destino": "Brusque",
+    "posicoes_ganhas_media": -14.527777777777779,
+    "delta_score_medio": -1.3358413436134982,
+    "confianca_media": 0.46745480599647266
+   },
+   {
+    "destino": "Extrema",
+    "posicoes_ganhas_media": -14.63888888888889,
+    "delta_score_medio": -0.8715210250626981,
+    "confianca_media": 0.6402183205581925
+   },
+   {
+    "destino": "Passo Fundo",
+    "posicoes_ganhas_media": -14.944444444444445,
+    "delta_score_medio": -1.3336440887732384,
+    "confianca_media": 0.5204683850517186
+   },
+   {
+    "destino": "Massaranduba",
+    "posicoes_ganhas_media": -15.24074074074074,
+    "delta_score_medio": -1.2946830920193437,
+    "confianca_media": 0.4912587564155917
+   },
+   {
+    "destino": "Colatina",
+    "posicoes_ganhas_media": -15.333333333333334,
+    "delta_score_medio": -1.320923229017109,
+    "confianca_media": 0.4922178130511463
+   },
+   {
+    "destino": "Chapada dos Guimarães",
+    "posicoes_ganhas_media": -15.342592592592593,
+    "delta_score_medio": -1.460928656451895,
+    "confianca_media": 0.6491699792604196
+   },
+   {
+    "destino": "Mairiporã",
+    "posicoes_ganhas_media": -15.472222222222221,
+    "delta_score_medio": -1.9533621352258967,
+    "confianca_media": 0.5843269488638939
+   },
+   {
+    "destino": "Nova Andradina",
+    "posicoes_ganhas_media": -15.648148148148149,
+    "delta_score_medio": -1.3681551103362055,
+    "confianca_media": 0.49414682539682536
+   },
+   {
+    "destino": "Lençóis Maranhenses",
+    "posicoes_ganhas_media": -15.842592592592593,
+    "delta_score_medio": -0.7512721219091804,
+    "confianca_media": 0.6226344688893404
+   },
+   {
+    "destino": "Iguaba Grande",
+    "posicoes_ganhas_media": -15.842592592592593,
+    "delta_score_medio": -1.6146366812680826,
+    "confianca_media": 0.5486055996472664
+   },
+   {
+    "destino": "Miranda",
+    "posicoes_ganhas_media": -15.944444444444445,
+    "delta_score_medio": -1.3229446645827525,
+    "confianca_media": 0.5885803524159576
+   },
+   {
+    "destino": "Taubaté",
+    "posicoes_ganhas_media": -16.00925925925926,
+    "delta_score_medio": -1.3814760911277644,
+    "confianca_media": 0.4818397266313933
+   },
+   {
+    "destino": "Santa Bárbara dOeste",
+    "posicoes_ganhas_media": -16.416666666666668,
+    "delta_score_medio": -1.32025876316731,
+    "confianca_media": 0.4915950176366843
+   },
+   {
+    "destino": "Paulínia",
+    "posicoes_ganhas_media": -16.435185185185187,
+    "delta_score_medio": -1.4087640254753628,
+    "confianca_media": 0.48153659611992944
+   },
+   {
+    "destino": "Arcoverde",
+    "posicoes_ganhas_media": -16.61111111111111,
+    "delta_score_medio": -1.0992267681237475,
+    "confianca_media": 0.5238161711457084
+   },
+   {
+    "destino": "Três Corações",
+    "posicoes_ganhas_media": -16.675925925925927,
+    "delta_score_medio": -1.3764282339144633,
+    "confianca_media": 0.49754188712522046
+   },
+   {
+    "destino": "Cajazeiras",
+    "posicoes_ganhas_media": -16.694444444444443,
+    "delta_score_medio": -1.41850484329876,
+    "confianca_media": 0.46064814814814814
+   },
+   {
+    "destino": "Itajaí",
+    "posicoes_ganhas_media": -16.75,
+    "delta_score_medio": -2.035298054983333,
+    "confianca_media": 0.48124448853615526
+   },
+   {
+    "destino": "Nerópolis",
+    "posicoes_ganhas_media": -16.787037037037038,
+    "delta_score_medio": -1.2011298855626606,
+    "confianca_media": 0.531141607877719
+   },
+   {
+    "destino": "Fortim",
+    "posicoes_ganhas_media": -17.15740740740741,
+    "delta_score_medio": -0.9907462387579095,
+    "confianca_media": 0.575027557319224
+   },
+   {
+    "destino": "Paranavaí",
+    "posicoes_ganhas_media": -17.40740740740741,
+    "delta_score_medio": -1.2643030608461048,
+    "confianca_media": 0.5260526895943562
+   },
+   {
+    "destino": "Cachoeira do Sul",
+    "posicoes_ganhas_media": -17.49074074074074,
+    "delta_score_medio": -1.4597375103368095,
+    "confianca_media": 0.450595238095238
+   },
+   {
+    "destino": "São Vicente",
+    "posicoes_ganhas_media": -17.833333333333332,
+    "delta_score_medio": -1.5212456061187876,
+    "confianca_media": 0.5061783509700176
+   },
+   {
+    "destino": "Londrina",
+    "posicoes_ganhas_media": -17.98148148148148,
+    "delta_score_medio": -1.3111714402840962,
+    "confianca_media": 0.5089698348881463
+   },
+   {
+    "destino": "Olímpia",
+    "posicoes_ganhas_media": -18.34259259259259,
+    "delta_score_medio": -1.3226386177946465,
+    "confianca_media": 0.56073082010582
+   },
+   {
+    "destino": "São Carlos",
+    "posicoes_ganhas_media": -18.39814814814815,
+    "delta_score_medio": -1.422510991803785,
+    "confianca_media": 0.4711640211640212
+   },
+   {
+    "destino": "Não-Me-Toque",
+    "posicoes_ganhas_media": -18.75,
+    "delta_score_medio": -1.3226297991945928,
+    "confianca_media": 0.5126929012345679
+   },
+   {
+    "destino": "Barra do Garças",
+    "posicoes_ganhas_media": -19.10185185185185,
+    "delta_score_medio": -2.395988295878369,
+    "confianca_media": 0.6286345327604727
+   },
+   {
+    "destino": "Caldas Novas",
+    "posicoes_ganhas_media": -19.61111111111111,
+    "delta_score_medio": -3.072736148534282,
+    "confianca_media": 0.5474375211511459
+   },
+   {
+    "destino": "Moji Mirim",
+    "posicoes_ganhas_media": -19.74074074074074,
+    "delta_score_medio": -1.284179625649737,
+    "confianca_media": 0.5178939523898524
+   },
+   {
+    "destino": "Limeira",
+    "posicoes_ganhas_media": -20.064814814814813,
+    "delta_score_medio": -1.3379945766928272,
+    "confianca_media": 0.5212585694373328
+   },
+   {
+    "destino": "Dourados",
+    "posicoes_ganhas_media": -20.185185185185187,
+    "delta_score_medio": -1.3835097310203779,
+    "confianca_media": 0.5031253801009548
+   },
+   {
+    "destino": "Guarapari",
+    "posicoes_ganhas_media": -20.25,
+    "delta_score_medio": -1.3625422833807745,
+    "confianca_media": 0.5708596566003288
+   },
+   {
+    "destino": "São Leopoldo",
+    "posicoes_ganhas_media": -20.305555555555557,
+    "delta_score_medio": -1.324970236125435,
+    "confianca_media": 0.5393437438016974
+   },
+   {
+    "destino": "Tatuí",
+    "posicoes_ganhas_media": -22.212962962962962,
+    "delta_score_medio": -1.3953995205759724,
+    "confianca_media": 0.5271329365079365
+   },
+   {
+    "destino": "Indaiatuba",
+    "posicoes_ganhas_media": -22.324074074074073,
+    "delta_score_medio": -1.489051985441262,
+    "confianca_media": 0.48551036155202815
+   },
+   {
+    "destino": "Balneário Camboriú",
+    "posicoes_ganhas_media": -22.39814814814815,
+    "delta_score_medio": -1.4111309429002585,
+    "confianca_media": 0.5865498977368725
+   },
+   {
+    "destino": "Ubatuba",
+    "posicoes_ganhas_media": -22.60185185185185,
+    "delta_score_medio": -2.9101430193170152,
+    "confianca_media": 0.5788894437024228
+   },
+   {
+    "destino": "Uberlândia",
+    "posicoes_ganhas_media": -22.796296296296298,
+    "delta_score_medio": -1.5968082901840128,
+    "confianca_media": 0.4928089175485008
+   },
+   {
+    "destino": "Bauru",
+    "posicoes_ganhas_media": -22.99074074074074,
+    "delta_score_medio": -1.5859530674921847,
+    "confianca_media": 0.48068231922398585
+   },
+   {
+    "destino": "Chapada Diamantina",
+    "posicoes_ganhas_media": -23.37962962962963,
+    "delta_score_medio": -2.0039679980865492,
+    "confianca_media": 0.6066557921987703
+   },
+   {
+    "destino": "Navegantes",
+    "posicoes_ganhas_media": -23.5,
+    "delta_score_medio": -1.955698423584151,
+    "confianca_media": 0.4787057322502307
+   },
+   {
+    "destino": "Santos",
+    "posicoes_ganhas_media": -23.51851851851852,
+    "delta_score_medio": -1.726983875087069,
+    "confianca_media": 0.5452970114439218
+   },
+   {
+    "destino": "Juiz de Fora",
+    "posicoes_ganhas_media": -23.583333333333332,
+    "delta_score_medio": -1.7653104240269175,
+    "confianca_media": 0.5909952701619369
+   },
+   {
+    "destino": "Petrolina",
+    "posicoes_ganhas_media": -23.60185185185185,
+    "delta_score_medio": -1.7827694061932529,
+    "confianca_media": 0.5349867724867725
+   },
+   {
+    "destino": "Ipatinga",
+    "posicoes_ganhas_media": -23.64814814814815,
+    "delta_score_medio": -1.4377421301564208,
+    "confianca_media": 0.5362382756132756
+   },
+   {
+    "destino": "Itu",
+    "posicoes_ganhas_media": -24.00925925925926,
+    "delta_score_medio": -2.1665185768588566,
+    "confianca_media": 0.48361647669404634
+   },
+   {
+    "destino": "Lins",
+    "posicoes_ganhas_media": -24.203703703703702,
+    "delta_score_medio": -1.3259093515868288,
+    "confianca_media": 0.5238423488423489
+   },
+   {
+    "destino": "Contagem",
+    "posicoes_ganhas_media": -24.416666666666668,
+    "delta_score_medio": -1.1581917575505303,
+    "confianca_media": 0.5542746208625569
+   },
+   {
+    "destino": "Goiás",
+    "posicoes_ganhas_media": -24.462962962962962,
+    "delta_score_medio": -2.0274850895704284,
+    "confianca_media": 0.5438320281786375
+   },
+   {
+    "destino": "Imperatriz",
+    "posicoes_ganhas_media": -25.39814814814815,
+    "delta_score_medio": -2.118032609020791,
+    "confianca_media": 0.5175485008818344
+   },
+   {
+    "destino": "Porto de Galinhas",
+    "posicoes_ganhas_media": -25.62037037037037,
+    "delta_score_medio": -1.9145546159888196,
+    "confianca_media": 0.6158477698128233
+   },
+   {
+    "destino": "Brasília",
+    "posicoes_ganhas_media": -25.833333333333332,
+    "delta_score_medio": -0.9349245716514281,
+    "confianca_media": 0.5720407674265418
+   },
+   {
+    "destino": "Vitória da Conquista",
+    "posicoes_ganhas_media": -26.02777777777778,
+    "delta_score_medio": -2.128907112668505,
+    "confianca_media": 0.5176036155202822
+   },
+   {
+    "destino": "Marília",
+    "posicoes_ganhas_media": -26.23148148148148,
+    "delta_score_medio": -1.3971133398422142,
+    "confianca_media": 0.5096625947126818
+   },
+   {
+    "destino": "Amparo",
+    "posicoes_ganhas_media": -26.324074074074073,
+    "delta_score_medio": -2.6657147975838544,
+    "confianca_media": 0.47307649911816574
+   },
+   {
+    "destino": "Varginha",
+    "posicoes_ganhas_media": -27.296296296296298,
+    "delta_score_medio": -1.4176486544219256,
+    "confianca_media": 0.5198813600782779
+   },
+   {
+    "destino": "São Sebastião",
+    "posicoes_ganhas_media": -27.36111111111111,
+    "delta_score_medio": -4.909906491529973,
+    "confianca_media": 0.5645032788275451
+   },
+   {
+    "destino": "Presidente Prudente",
+    "posicoes_ganhas_media": -27.814814814814813,
+    "delta_score_medio": -1.4058538123327207,
+    "confianca_media": 0.5124041005291007
+   },
+   {
+    "destino": "Porto Alegre",
+    "posicoes_ganhas_media": -28.13888888888889,
+    "delta_score_medio": -1.7828932309550267,
+    "confianca_media": 0.5452541285874621
+   },
+   {
+    "destino": "Recife",
+    "posicoes_ganhas_media": -28.40740740740741,
+    "delta_score_medio": -2.3744651924678326,
+    "confianca_media": 0.5749368274892683
+   },
+   {
+    "destino": "Barbacena",
+    "posicoes_ganhas_media": -28.65740740740741,
+    "delta_score_medio": -1.7200032779318581,
+    "confianca_media": 0.5480301002830072
+   },
+   {
+    "destino": "Goiânia",
+    "posicoes_ganhas_media": -29.23148148148148,
+    "delta_score_medio": -1.5260582200703778,
+    "confianca_media": 0.5346766434994795
+   },
+   {
+    "destino": "Passos",
+    "posicoes_ganhas_media": -29.425925925925927,
+    "delta_score_medio": -2.3992680401827724,
+    "confianca_media": 0.5487251659923229
+   },
+   {
+    "destino": "Bom Jesus da Lapa",
+    "posicoes_ganhas_media": -29.555555555555557,
+    "delta_score_medio": -2.2924929372896083,
+    "confianca_media": 0.5074819279563676
+   },
+   {
+    "destino": "Uruguaiana",
+    "posicoes_ganhas_media": -30.583333333333332,
+    "delta_score_medio": -1.2594119976926648,
+    "confianca_media": 0.5579640652557318
+   },
+   {
+    "destino": "Vinhedo",
+    "posicoes_ganhas_media": -31.60185185185185,
+    "delta_score_medio": -1.3384106742930029,
+    "confianca_media": 0.5441759804631958
+   },
+   {
+    "destino": "Patos de Minas",
+    "posicoes_ganhas_media": -31.99074074074074,
+    "delta_score_medio": -1.334523105580615,
+    "confianca_media": 0.5511905366821527
+   },
+   {
+    "destino": "Divinópolis",
+    "posicoes_ganhas_media": -32.092592592592595,
+    "delta_score_medio": -1.4191004896511126,
+    "confianca_media": 0.5646217392323368
+   },
+   {
+    "destino": "Campinas",
+    "posicoes_ganhas_media": -32.675925925925924,
+    "delta_score_medio": -3.4621194602441823,
+    "confianca_media": 0.5321919592752927
+   },
+   {
+    "destino": "São Paulo",
+    "posicoes_ganhas_media": -32.898148148148145,
+    "delta_score_medio": -2.999623170372907,
+    "confianca_media": 0.5653120535848399
+   },
+   {
+    "destino": "Juazeiro do Norte",
+    "posicoes_ganhas_media": -32.94444444444444,
+    "delta_score_medio": -2.5363502081773173,
+    "confianca_media": 0.5168871252204587
+   },
+   {
+    "destino": "Ilhabela",
+    "posicoes_ganhas_media": -35.425925925925924,
+    "delta_score_medio": -4.625145449470395,
+    "confianca_media": 0.6207817581670793
+   },
+   {
+    "destino": "Itapema",
+    "posicoes_ganhas_media": -37.111111111111114,
+    "delta_score_medio": -2.0658859787647934,
+    "confianca_media": 0.5319058641975309
+   },
+   {
+    "destino": "Capão da Canoa",
+    "posicoes_ganhas_media": -37.28703703703704,
+    "delta_score_medio": -1.5922513063613914,
+    "confianca_media": 0.5746968694885362
+   },
+   {
+    "destino": "Conselheiro Lafaiete",
+    "posicoes_ganhas_media": -38.324074074074076,
+    "delta_score_medio": -2.3550117716108163,
+    "confianca_media": 0.5693042957923911
+   },
+   {
+    "destino": "Salvador",
+    "posicoes_ganhas_media": -38.407407407407405,
+    "delta_score_medio": -2.3897003989863213,
+    "confianca_media": 0.6078072847644397
+   },
+   {
+    "destino": "Blumenau",
+    "posicoes_ganhas_media": -44.28703703703704,
+    "delta_score_medio": -3.1126745029954805,
+    "confianca_media": 0.6074636159241756
+   },
+   {
+    "destino": "Fortaleza",
+    "posicoes_ganhas_media": -45.24074074074074,
+    "delta_score_medio": -2.743315653227399,
+    "confianca_media": 0.5750468908220564
+   },
+   {
+    "destino": "Pelotas",
+    "posicoes_ganhas_media": -46.425925925925924,
+    "delta_score_medio": -2.554183811815042,
+    "confianca_media": 0.5748217716966852
+   },
+   {
+    "destino": "Belo Horizonte",
+    "posicoes_ganhas_media": -46.55555555555556,
+    "delta_score_medio": -3.450921781262318,
+    "confianca_media": 0.5770843398589607
+   },
+   {
+    "destino": "Sabará",
+    "posicoes_ganhas_media": -48.05555555555556,
+    "delta_score_medio": -2.655649714160725,
+    "confianca_media": 0.5572641227453777
+   }
+  ],
+  "corr": -0.16184287031017408,
+  "dscore_abs": 1.0049849596916445,
+  "dscore_medio": -0.9611103483463416,
+  "pct_acima_meio": 31.69317428760769
+ },
+ "e5": {
+  "n_snapshots": 4,
+  "antes": "2026-11-28",
+  "depois": "2026-11-28b",
+  "novos": 0,
+  "removidos": 0,
+  "comuns": 422,
+  "atributos_mudados": 49,
+  "mesmo_1o_pct": 93.51851851851852,
+  "top3_pct": 92.28395061728394,
+  "tau_medio": 0.9948122464755172
+ },
+ "e6": {
+  "notas": true,
+  "n_personas": 8,
+  "n_itens": 108,
+  "medias": [
+   {
+    "avaliador": "haiku",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.95,
+    "desvio": 0.9857965671450026
+   },
+   {
+    "avaliador": "haiku",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.525,
+    "desvio": 1.0124228365658292
+   },
+   {
+    "avaliador": "haiku",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.65,
+    "desvio": 0.8638019716079873
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.6,
+    "desvio": 1.1502508087703842
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.0,
+    "desvio": 1.0127393670836666
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.425,
+    "desvio": 0.7472170590486632
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.775,
+    "desvio": 0.9736924170788859
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.2625,
+    "desvio": 0.9267222359283837
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.5375,
+    "desvio": 0.7543676244514427
+   }
+  ],
+  "comparacoes": [
+   {
+    "avaliador": "haiku",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 2.3,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "haiku",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.875,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "haiku",
+    "comparacao": "ajustado − artigo",
+    "dif_media": 0.425,
+    "personas_a_favor": 5,
+    "personas_contra": 1,
+    "n_personas": 8,
+    "p_permutacao": 0.125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 2.175,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.575,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "ajustado − artigo",
+    "dif_media": 0.5999999999999999,
+    "personas_a_favor": 7,
+    "personas_contra": 1,
+    "n_personas": 8,
+    "p_permutacao": 0.03125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 2.2375000000000003,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.725,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "ajustado − artigo",
+    "dif_media": 0.5125000000000001,
+    "personas_a_favor": 6,
+    "personas_contra": 1,
+    "n_personas": 8,
+    "p_permutacao": 0.046875
+   }
+  ],
+  "ordem": [
+   {
+    "avaliador": "haiku",
+    "variante": "ajustado",
+    "tau_medio": 0.6050619349075308
+   },
+   {
+    "avaliador": "haiku",
+    "variante": "artigo",
+    "tau_medio": 0.44861976046599145
+   },
+   {
+    "avaliador": "sonnet",
+    "variante": "ajustado",
+    "tau_medio": 0.6446529479323126
+   },
+   {
+    "avaliador": "sonnet",
+    "variante": "artigo",
+    "tau_medio": 0.43819701278056306
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "variante": "ajustado",
+    "tau_medio": 0.6090513064222354
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "variante": "artigo",
+    "tau_medio": 0.42876183558174646
+   }
+  ],
+  "concordancia": [
+   {
+    "avaliadores": "haiku × sonnet",
+    "n": 108,
+    "kappa_quadratico": 0.8181063122923589,
+    "iguais_pct": 54.629629629629626,
+    "ate_1_ponto_pct": 92.5925925925926
+   }
+  ],
+  "conhece": [
+   {
+    "avaliador": "haiku",
+    "conhece": "bem",
+    "n": 39
+   },
+   {
+    "avaliador": "haiku",
+    "conhece": "pouco",
+    "n": 56
+   },
+   {
+    "avaliador": "haiku",
+    "conhece": "nao",
+    "n": 13
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "bem",
+    "n": 50
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "pouco",
+    "n": 47
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "nao",
+    "n": 11
+   }
+  ]
+ },
+ "e6v": {
+  "notas": true,
+  "n_personas": 8,
+  "n_itens": 112,
+  "medias": [
+   {
+    "avaliador": "haiku",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.35,
+    "desvio": 1.0265700920278915
+   },
+   {
+    "avaliador": "haiku",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.4,
+    "desvio": 1.0327955589886444
+   },
+   {
+    "avaliador": "haiku",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 2.05,
+    "desvio": 0.9857965671450026
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.4,
+    "desvio": 1.10476822026741
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.225,
+    "desvio": 1.1206110970221697
+   },
+   {
+    "avaliador": "sonnet",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.675,
+    "desvio": 0.9167249398727055
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "top-5 do ajustado",
+    "n": 40,
+    "nota_media": 3.375,
+    "desvio": 1.0047961905856255
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "top-5 do artigo",
+    "n": 40,
+    "nota_media": 3.3125,
+    "desvio": 1.0043973827943313
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "grupo": "sorteados",
+    "n": 40,
+    "nota_media": 1.8625,
+    "desvio": 0.9127831489039863
+   }
+  ],
+  "comparacoes": [
+   {
+    "avaliador": "haiku",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 1.3,
+    "personas_a_favor": 7,
+    "personas_contra": 1,
+    "n_personas": 8,
+    "p_permutacao": 0.0234375
+   },
+   {
+    "avaliador": "haiku",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.35,
+    "personas_a_favor": 7,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.015625
+   },
+   {
+    "avaliador": "haiku",
+    "comparacao": "ajustado − artigo",
+    "dif_media": -0.050000000000000044,
+    "personas_a_favor": 3,
+    "personas_contra": 4,
+    "n_personas": 8,
+    "p_permutacao": 0.90625
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 1.725,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.55,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "sonnet",
+    "comparacao": "ajustado − artigo",
+    "dif_media": 0.175,
+    "personas_a_favor": 4,
+    "personas_contra": 3,
+    "n_personas": 8,
+    "p_permutacao": 0.703125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "ajustado − sorteado",
+    "dif_media": 1.5125,
+    "personas_a_favor": 7,
+    "personas_contra": 1,
+    "n_personas": 8,
+    "p_permutacao": 0.015625
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "artigo − sorteado",
+    "dif_media": 1.4500000000000002,
+    "personas_a_favor": 8,
+    "personas_contra": 0,
+    "n_personas": 8,
+    "p_permutacao": 0.0078125
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "comparacao": "ajustado − artigo",
+    "dif_media": 0.06249999999999989,
+    "personas_a_favor": 4,
+    "personas_contra": 4,
+    "n_personas": 8,
+    "p_permutacao": 0.8828125
+   }
+  ],
+  "ordem": [
+   {
+    "avaliador": "haiku",
+    "variante": "ajustado",
+    "tau_medio": 0.371674413968216
+   },
+   {
+    "avaliador": "haiku",
+    "variante": "artigo",
+    "tau_medio": 0.41767109240443795
+   },
+   {
+    "avaliador": "sonnet",
+    "variante": "ajustado",
+    "tau_medio": 0.4395190116713281
+   },
+   {
+    "avaliador": "sonnet",
+    "variante": "artigo",
+    "tau_medio": 0.4025083426907424
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "variante": "ajustado",
+    "tau_medio": 0.39889065834336596
+   },
+   {
+    "avaliador": "média dos avaliadores",
+    "variante": "artigo",
+    "tau_medio": 0.3995559744676328
+   }
+  ],
+  "concordancia": [
+   {
+    "avaliadores": "haiku × sonnet",
+    "n": 112,
+    "kappa_quadratico": 0.8327583543586838,
+    "iguais_pct": 58.92857142857143,
+    "ate_1_ponto_pct": 96.42857142857143
+   }
+  ],
+  "conhece": [
+   {
+    "avaliador": "haiku",
+    "conhece": "bem",
+    "n": 55
+   },
+   {
+    "avaliador": "haiku",
+    "conhece": "pouco",
+    "n": 49
+   },
+   {
+    "avaliador": "haiku",
+    "conhece": "nao",
+    "n": 8
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "bem",
+    "n": 61
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "pouco",
+    "n": 44
+   },
+   {
+    "avaliador": "sonnet",
+    "conhece": "nao",
+    "n": 7
+   }
+  ]
+ },
+ "e7": {
+  "linhas": [
+   {
+    "sistema": "único (hierarquia desligada)",
+    "n_regras": 3647,
+    "ms_por_destino_enumerando": 10.6585456250059,
+    "ms_por_destino_convolucao": 1.2385833977615632
+   },
+   {
+    "sistema": "hierárquico (ligada)",
+    "n_regras": 80,
+    "ms_por_destino_enumerando": 1.3682187500080545,
+    "ms_por_destino_convolucao": 1.373212769678273
+   }
+  ],
+  "mesmo_1o_pct": 52.77777777777778,
+  "top3_pct": 62.96296296296296,
+  "tau_medio": 0.965912507836264,
+  "corr": 0.9968955666655419,
+  "pct_vetado": 65.4830277593697,
+  "corr_sem_veto": 0.9803446851042728,
+  "dif_media": 0.12967601580861454,
+  "media_unico": 6.846669913744436,
+  "media_hier": 6.804334006478707,
+  "n_perfis": 108,
+  "n_destinos": 503,
+  "n_amostra_tempo": 160
+ }
+}

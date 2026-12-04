@@ -1,0 +1,798 @@
+{
+  "id": "MT-cuiaba",
+  "nome": "Cuiabá",
+  "uf": "MT",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5103403",
+  "municipios_ibge": [
+    "5103403"
+  ],
+  "coordenadas": {
+    "lat": -15.59583,
+    "lon": -56.09694
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 698917,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5103403.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 5103403 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Metropolitana.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        205.1,
+        209.0,
+        212.6,
+        107.0,
+        26.3,
+        8.3,
+        2.8,
+        12.3,
+        26.0,
+        99.0,
+        141.3,
+        178.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.59583&longitude=-56.09694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.59583, -56.09694 (célula com elevação 193.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.9,
+        26.7,
+        26.6,
+        26.3,
+        24.8,
+        24.2,
+        24.5,
+        27.0,
+        29.3,
+        28.9,
+        27.8,
+        27.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.59583&longitude=-56.09694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.59583, -56.09694 (célula com elevação 193.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 6.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Marechal Rondon (SBCY, Cuiabá-Mato Grosso), 9513 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.59583, -56.09694.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 13.83,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 90 homicídios registrados (SIM) / 650877 hab. (IBGE) = 13.83 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 15.43,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 292 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 52,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5103403. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 255,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5103403. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade do interior, sem praias; guias não citam praias de rio no município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Município sem serra turística; a Chapada dos Guimarães (outro município, ~65-70 km) é passeio de 1 dia a partir de Cuiabá.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "No município: Parque Mãe Bonifácia (trilhas, animais) e Rio Cuiabá. Pantanal (Transpantaneira a ~100 km, Poconé), Chapada e Nobres são passeios a partir da capital, em outros municípios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital com Centro Histórico tombado pelo IPHAN, Museu do Rio, Palácio da Instrução, Arsenal de Guerra, Centro Geodésico e culinária cuiabana.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "A cidade em si é de interesse local/regional (centro histórico, orla do Rio Cuiabá); paisagens de destaque nacional (Chapada, Pantanal) ficam fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guia: 'segura na maioria das regiões', com cuidados básicos (app à noite, pertences); Wikivoyage: zona hoteleira central segura, evitar beira-rio. Calor acima de 40 °C em ago-out.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boa oferta executiva (Deville Prime, Intercity, ibis, Amazon Aeroporto) de R$ 290 a R$ 670; Wikivoyage cita o Deville como único hotel de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto Marechal Rondon (CGB), em Várzea Grande a ~8 km do centro, voos domésticos frequentes; rodovias BR-163, 364, 070 e ônibus para várias capitais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "No município, trilhas curtas no Parque Mãe Bonifácia; trilhas de destaque são na Chapada dos Guimarães (outro município, passeio de 1 dia).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nota vem de flutuação: passeio de 1 dia a Nobres (Recanto Ecológico, Rio Salobra) vendido a partir de Cuiabá (R$ 420); não há flutuação no município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Canoagem e passeios de barco ocorrem no Pantanal Norte (fora do município); no Rio Cuiabá urbano os guias não citam passeios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias da cidade não citam esportes radicais; rapel e cachoeirismo ficam na Chapada dos Guimarães, a ~65 km.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praça Popular com muitos bares, casas noturnas (Garage Club, Zumzum, Lotus, Getulio Loft); vida noturna de capital.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Funciona como base para passeios em grupo ao Pantanal/Nobres; poucos hostels citados e atrações urbanas modestas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis executivos e gastronomia regional; o programa romântico típico é a Chapada ou lodges no Pantanal, fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Mãe Bonifácia, Museu do Rio/Aquário, atrações gratuitas e hotéis voltados a famílias (Paiaguás); calor intenso exige cuidado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares da Praça Popular e baladas, mais passeios em grupo a Nobres/Pantanal a partir da cidade.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba/quando-ir",
+          "titulo": "Quando ir para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-e-o-coracao-da-america-do-sul/",
+          "titulo": "Essa cidade é o coração da América do Sul - Correio Braziliense (14/04/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Turismo regional (Pantanal jul-nov, Chapada jul-ago) concentra-se na seca; QCV diz que hotéis da capital variam pouco nas férias por serem de negócios (dias úteis mais caros).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 220,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2026, Centro Norte/Boa Esperança: Getúllio/Delcas R$ 290 p/2 (R$ 145) + comida R$ 75 + passeio Nobres/Pantanal R$ 420-460 rateado em 4 dias (R$ 110). Sem o passeio (issue #67): 330 − 110 = 220.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba/quando-ir",
+          "titulo": "Quando ir para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2026, Centro Norte: hotel econômico R$ 320 p/2 (R$ 160; pouca variação sazonal segundo QCV) + comida R$ 80 + passeio rateado R$ 115. Sem o passeio (issue #67): 355 − 115 = 240.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 355,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2026, Duque de Caxias/Centro Norte: Intercity/D'Luca R$ 380-450 p/2 (R$ 215) + comida R$ 140 + 1 dia no Pantanal R$ 460 rateado em 2 dias (R$ 230). Sem o passeio (issue #67): 585 − 230 = 355.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 390,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2026, Centro Norte: hotel intermediário R$ 480 p/2 (R$ 240) + comida R$ 150 + passeio rateado R$ 230. Sem o passeio (issue #67): 620 − 230 = 390.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 585,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2026, Av. Isaac Póvoas/aeroporto: Deville Prime ou Amazon Aeroporto R$ 640-675 p/2 (R$ 335) + comida R$ 250 + 1 dia no Pantanal R$ 460. Sem o passeio (issue #67): 1045 − 460 = 585.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 650,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Cuiab%C3%A1",
+          "titulo": "Cuiabá - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços ~2026, Av. Isaac Póvoas: Deville Prime ~R$ 750 p/2 (R$ 375) + comida R$ 270 + passeio R$ 500 (estimado sobre o de R$ 460). Sem o passeio (issue #67): 1150 − 500 = 650.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        238.3,
+        261.9,
+        232.9,
+        112.8,
+        53.4,
+        19.7,
+        10.2,
+        13.2,
+        50.5,
+        128.6,
+        194.6,
+        200.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83361 CUIABÁ-MT (alt. 157.7 m), a 3.0 km das coordenadas do destino. Anual 1516 mm; Open-Meteo 2015–2024 = 1228 mm (-19%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-cuiaba.html",
+          "titulo": "Os 16 melhores hotéis em Cuiabá - Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/cuiaba",
+          "titulo": "Quanto custa viajar para Cuiabá - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Um dia no Pantanal, R$ 460 rateado em 2 dias, R$ 230 por pessoa (~2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q170762 (P625)."
+}

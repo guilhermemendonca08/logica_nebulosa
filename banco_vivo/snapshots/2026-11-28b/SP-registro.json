@@ -1,0 +1,725 @@
+{
+  "id": "SP-registro",
+  "nome": "Registro",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3542602",
+  "municipios_ibge": [
+    "3542602"
+  ],
+  "coordenadas": {
+    "lat": -24.48778,
+    "lon": -47.84389
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 62101,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3542602.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3542602 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos da Mata Atlântica.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        272.3,
+        202.7,
+        232.1,
+        114.5,
+        100.2,
+        81.2,
+        57.8,
+        78.0,
+        89.1,
+        146.7,
+        156.6,
+        180.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.48778&longitude=-47.84389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.48778, -47.84389 (célula com elevação 13.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.3,
+        24.7,
+        24.2,
+        22.3,
+        20.0,
+        18.5,
+        17.8,
+        18.4,
+        20.4,
+        21.6,
+        22.4,
+        24.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.48778&longitude=-47.84389&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.48778, -47.84389 (célula com elevação 13.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 117.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sorocaba (SDCO, Sorocaba-São Paulo), 56 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -24.48778, -47.84389.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 11 homicídios registrados (SIM) / 59947 hab. (IBGE) = 18.35 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 9.84,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 17 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3542602. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 126,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3542602. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município no Médio Vale do Ribeira sem litoral; as praias ficam em municípios vizinhos (Iguape, Ilha Comprida).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sede entre 0 e 25 m de altitude na província costeira do Médio Ribeira; sem relevo serrano turístico no município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Ribeira de Iguape, Bosque Municipal Torazo Okamoto (60 mil m²) e zona rural do chá; sem Unidade de Conservação no município (Wikipédia).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Marco oficial da Colonização Japonesa em SP: Conjunto KKKK, 5 residências rurais tombadas pelo IPHAN (2013), Templo Budista, Torii e Praça Nakatsugawa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Interesse cultural regional: patrimônio nipo-brasileiro (KKKK e casas IPHAN), Praça Beira Rio com escultura de Tomie Ohtake e plantações de chá.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://registro.sp.gov.br/turismo/",
+          "titulo": "Turismo – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alertas específicos contra turistas nas fontes lidas; cuidados comuns de polo regional e entroncamento rodoviário na BR-116.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "11 hotéis no momondo, com boas opções urbanas e de rodovia (Smart Hotel 8,8, Laf Hotel 8,2, Estoril Palace 8,0); nenhum hotel de luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Acesso rodoviário direto pela duplicada BR-116 (187 km de SP e 221 km de Curitiba) e SP-139, mas distante de aeroportos comerciais (~118 km de Sorocaba).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Trilhas curtas no Bosque Municipal Torazo Okamoto e caminhada na plantação de chá (Sítio Shimada); grandes trilhas do Vale ficam fora do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município sem litoral nem pontos de mergulho ou flutuação citados nas fontes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Ribeira de Iguape corta a cidade com pesca amadora citada na Wikipédia, mas sem operadoras regulares de passeio de barco confirmadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical operada no município citada nas fontes lidas; cavernas e aventura do Vale ficam em outros municípios.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://registro.sp.gov.br/turismo/",
+          "titulo": "Turismo – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Perfil tranquilo de polo regional e parada rodoviária; eventos culturais pontuais (Bon Odori, Festa das Nações), sem vida noturna turística forte.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Funciona para parada cultural de 1 noite na BR-116 (estadia média no momondo é 1 noite), com hotéis práticos e atrativos urbanos gratuitos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://registro.sp.gov.br/turismo/rota-do-cha/",
+          "titulo": "Rota do Chá – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Roteiro cultural diferenciado (Rota do Chá, KKKK), mas hotelaria funcional/rodoviária sem pousadas de charme ou luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praça Beira Rio com recreação infantil, Bosque Municipal, KKKK e visita guiada ao Sítio Shimada (até 5 anos grátis, 6–12 meia).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Roteiro focado em história da imigração e chá; poucas opções de aventura ou vida noturna para grupos de amigos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Registro_(S%C3%A3o_Paulo)",
+          "titulo": "Registro (São Paulo) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://registro.sp.gov.br/turismo/pontos-turisticos/",
+          "titulo": "Pontos Turísticos – Prefeitura de Registro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida; predomina turismo de passagem na BR-116 (momondo aponta pico em dezembro por fluxo rodoviário) e eventos culturais pontuais (Bon Odori em agosto, Tōrō Nagashi em novem",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 171,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Estoril Garden R$ 235/2 (R$ 118; momondo, descartando motel) + comida baixo custo R$ 53 (QCV Campinas, proxy) + visita guiada Sítio Shimada R$ 105; 2026. Sem o passeio (issue #67): 276 − 105 = 171.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 171,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 171 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Smart Hotel R$ 291/2 (R$ 146; momondo, Laf Hotel R$ 364) + comida econômica R$ 90 (QCV Campinas, proxy) + visita guiada Sítio Shimada R$ 105; 2026. Sem o passeio (issue #67): 341 − 105 = 236.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 236 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (236).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (236).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 105,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/registro",
+          "titulo": "Hotéis em Registro – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+          "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sitioshimada.com.br/visita-agendada/",
+          "titulo": "Visita Guiada à Plantação de Chá – Sítio Shimada",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Visita guiada ao Sítio Shimada, R$ 105 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-39"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1798084 (P625)."
+}

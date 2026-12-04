@@ -1,0 +1,495 @@
+{
+ "id": "SP-sao-vicente",
+ "sessao": "lote-16",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Vicente_(São_Paulo)",
+     "titulo": "São Vicente (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Orla urbana de Itararé (~2,5 km), Gonzaguinha, Milionários, com quiosques e calçadão; balneabilidade ruim (só Itararé própria em set/2025, Cetesb) limita a nota.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Vicente_(São_Paulo)",
+     "titulo": "São Vicente (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só o Morro do Voturuá/Itararé (cerca de 170 m, voo livre) como relevo; nenhuma fonte trata o município como destino de serra.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Estadual Xixová-Japuí (901 ha, trilhas) e Itaquitanduva preservada (~300 m, acesso por trilha); natureza é secundária frente à orla urbana.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Vicente_(São_Paulo)",
+     "titulo": "São Vicente (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Primeira vila do Brasil: Casa de Taipa (séc. XVI), Biquinha de Anchieta, Ponte Pênsil (1914), Matriz, Engenho dos Erasmos, Parque Cultural Vila de São Vicente.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Baía calma de Gonzaguinha, pôr do sol e mirantes (Ilha Porchat, teleférico); praias poluídas e Memorial dos 500 Anos degradado. Interesse entre local e regional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://sbtnews.sbt.com.br/noticia/sbt-news/265668-apos-arrastao-prefeito-de-sao-vicente-sp-pede-aumento-de-efetivo-policial",
+     "titulo": "Após arrastão, prefeito de São Vicente pede mais efetivo – SBT News (14/11/2023)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia recomenda atenção a furtos e assaltos na orla (há câmeras); arrastão em Itararé/Gonzaguinha em nov/2023 com 8 BOs. Sem alertas graves em guias lidos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-vicente",
+     "titulo": "Hotéis em São Vicente (SP) – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem concentrada entre Itararé e Gonzaguinha, com apartamentos de temporada; hotéis com nota Booking 7,6–8,9; sem hotel de luxo nomeado nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "~70 km de São Paulo por Imigrantes/Anchieta, 60 km de Congonhas; ônibus Cometa do Jabaquara; carro recomendado para circular. Aeroporto de Congonhas fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Xixová-Japuí tem trilhas autoguiadas e com monitor obrigatório; trilha de ~40 min até Itaquitanduva. Oferta existe, mas é pequena.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte lida cita mergulho ou snorkel; praias urbanas com problema de balneabilidade. Nota por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Píer dos Pescadores (700 m) e esportes náuticos (windsurf, jet-ski) em Gonzaguinha; passeios de barco turísticos não encontrados nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.radical": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Vicente_(São_Paulo)",
+     "titulo": "São Vicente (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Voo livre e parapente no Morro do Voturuá/Itararé (decolagem acessível por teleférico), surf em Itararé e Itaquitanduva, windsurf e jet-ski.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia diz que no verão há vida noturna intensa, sem detalhes; Gonzaguinha com bares e restaurantes e Itararé com muitos jovens. Dados pouco específicos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Muitos passeios autônomos (píeres, Biquinha, Parque Cultural, Ilha Porchat) e hostel a R$ 136 (momondo); alerta de furtos na orla.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Píer dos Apaixonados, almoço com vista na Ilha Porchat, pôr do sol; praias poluídas e ausência de hotel de alto padrão limitam.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/São_Vicente_(São_Paulo)",
+     "titulo": "São Vicente (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Teleférico (criança até 6 anos grátis), Parque Cultural, calçadão e baía calma de Gonzaguinha; água imprópria em várias praias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Itararé com muitos jovens no verão, surf, voo livre, bares em Gonzaguinha; guia cita vida noturna intensa na alta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/sao-vicente-sp/",
+     "titulo": "São Vicente SP: melhores praias e pontos turísticos – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-vicente",
+     "titulo": "Hotéis em São Vicente (SP) – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guias: verão (dez–mar) é a época mais movimentada para praia; momondo: dezembro é o mês mais caro (média R$ 838) e julho o mais barato (R$ 180).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 197,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-vicente",
+     "titulo": "Hotéis em São Vicente (SP) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+     "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Orla: hostel R$ 136/2 (R$ 68; momondo nov/2026) + comida baixo custo R$ 58,80 (QCV Santos, proxy) + teleférico R$ 70 (MD, set/2025) = R$ 197.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem tarifa de temporada nem preço do mês de alta observados para este tipo de hospedagem; não estimar por acréscimo percentual. O derivar_custos.py completa. Só há a média mensal agregada de dezembro (momondo R$ 838), incoerente com as categorias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 310,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/sao-vicente",
+     "titulo": "Hotéis em São Vicente (SP) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/santos/alimentacao",
+     "titulo": "Alimentação em Santos – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/sao-vicente-santos.html",
+     "titulo": "São Vicente – Guia Melhores Destinos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ilha Porchat Hotel (melhor nota Booking 8,9) R$ 295/2 (R$ 147,50; momondo nov/2026) + comida econômica R$ 92,40 (QCV Santos, proxy) + teleférico R$ 70 = R$ 310.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem tarifa de temporada nem preço do mês de alta observados para este tipo de hospedagem; não estimar por acréscimo percentual. O derivar_custos.py completa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado: os hotéis mais bem avaliados (Ilha Porchat, Mont Rey, Palais) são de padrão médio; a média de 5 estrelas do momondo (R$ 646) não corresponde a hotel nomeado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-16"
+  }
+ },
+ "notas": "Localidade representada: a orla urbana da ilha de São Vicente (Itararé, Gonzaguinha, Milionários, Ilha Porchat, centro histórico). Fora do município: Santos (conurbado), Praia Grande, Guarujá. Estância balneária confirmada pela Wikipédia (que cita mais de 2 milhões de turistas por ano); tombamento não confirmado (a Wikipédia não informa tombamento formal; só um blog chama a Ponte Pênsil de patrimônio histórico). Fatos vistos só em resumo de busca (não usados como fonte de nota): roubo por dupla de jet-ski na Praia dos Milionários em dez/2025, tentativa de assalto em mai/2026, Operação Verão 2026 com drones, 250 câmeras com IA; o arrastão de 2023 foi lido (SBT). Teleférico: R$ 70 em set/2025 (MD) e R$ 60 em mar/2024 (Viagens e Caminhos). Comida: QCV Santos como proxy (não há página de São Vicente), dito na evidência. Momondo: médias por estrela incoerentes (1 estrela R$ 187, 2 estrelas R$ 407), usadas só como apoio; os exemplos de hotéis foram os usados. Custos de alta: nenhum preço de temporada observado, deixados null para o script. O Povo (aparece em resultado de busca) não foi acessado. gazetasp.com.br não foi acessado (bloqueio conhecido). Nenhuma instrução embutida encontrada."
+}

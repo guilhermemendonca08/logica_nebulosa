@@ -1,0 +1,470 @@
+{
+ "id": "RS-arroio-do-sal",
+ "sessao": "lote-18",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cerca de 27 km de costa e ~60 balneários (Rondinha, Areias Brancas, Atlântico); verão é a estação principal, com praias menos lotadas que o litoral mais procurado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município litorâneo plano; a Cascata da Pedra Branca (Três Forquilhas, 52 km) e a Serra Gaúcha ficam fora do município, só passeio de um dia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Tupancy (21 ha, dunas, lagoas, capivaras), dunas do Balneário Atlântico (~1 km) e Lagoa Itapeva (~32 km) para pesca e esportes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praça beira-mar, farol de 1993 fechado à visita e carnaval de rua; sem centro histórico ou museus citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praias extensas e tranquilas, dunas e lagoa, sem reconhecimento de destaque nacional nas fontes lidas; Rondinha descrita como rústica; entre regional (6) e local (4).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.estado.rs.gov.br/governo-do-estado-reforca-seguranca-de-mulheres-no-litoral-com-acolhimento-em-guaritas-de-guarda-vidas-nas-praias",
+     "titulo": "Governo do RS – acolhimento em guaritas de guarda-vidas (inclui Arroio do Sal)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Veranistas relatam tranquilidade; guaritas de guarda-vidas na praia; riscos naturais: águas-vivas queimaram banhistas em jan/2025; sem alertas de crime a turistas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/arroio-do-sal",
+     "titulo": "Hotéis em Arroio do Sal – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Poucos hotéis, alguns só no verão; predominam casas de temporada; momondo R$ 229–464/noite com pousadas e residenciais; sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "transporte.acesso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A 175 km de Porto Alegre pela BR-101 (aeroporto mais próximo com voos de capital, SBPA); aeroporto de Jaguaruna-SC a 126 km (medido) com poucos voos; ônibus de Caxias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Tupancy (aberto em dias úteis) e trilha junto à Lagoa Itapeva; trilhas de cachoeira (Terra de Areia, Itati) ficam fora, a ~36 km.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita mergulho ou snorkel no mar ou nas lagoas; costa de ondas e dunas. Nota por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikipédia lista vela, pesca e jet ski; Lagoa Itapeva para esportes náuticos; sem passeios de barco turísticos citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikipédia cita surfe, windsurfe, jet ski e paddle; nenhuma operadora de aventura citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.noturna": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Maior carnaval de rua do Litoral Norte e shows na praça; fora do verão a vida local é lenta, mesmo no verão a semana pode ser calma.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Predominam famílias e veranistas; poucos atrativos urbanos e vida noturna só na alta temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praias tranquilas e Parque Tupancy, mas hotelaria limitada e sem opções de charme citadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viagensecaminhos.com/arroio-do-sal-rs/",
+     "titulo": "Arroio do Sal – RS – Viagens e Caminhos",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Famílias com crianças predominam; praias pouco aglomeradas, praça, guarda-vidas e muitas casas de temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Carnaval de rua e esportes de praia; vida noturna restrita à temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Arroio_do_Sal",
+     "titulo": "Arroio do Sal – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.brasildefato.com.br/2025/01/28/arroio-do-sal-e-rondinha-tem-sons-sotaques-e-vida-de-gente-do-interior/",
+     "titulo": "Arroio do Sal e Rondinha no verão – Brasil de Fato (28/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/arroio-do-sal",
+     "titulo": "Hotéis em Arroio do Sal – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Verão é a alta estação (população até ~90 mil, contra 11 mil); momondo: janeiro é o mês mais caro (média R$ 1.136, +171%); maio o mais barato.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 259,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/arroio-do-sal",
+     "titulo": "Hotéis em Arroio do Sal – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+     "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada Areias Brancas R$ 253/2 = R$ 127 (momondo, 2026) + alimentação econômica R$ 132 (QCV Porto Alegre, proxy); sem passeio pago; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem preço de alta no padrão econômico (o momondo só publica a média mensal de todos os padrões); derivar_custos completa",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 353,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/arroio-do-sal",
+     "titulo": "Hotéis em Arroio do Sal – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+     "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Litoral Hotel R$ 370/2 = R$ 185 (momondo, 2026) + alimentação conforto R$ 168 (QCV Porto Alegre, proxy); sem passeio pago; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 736,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/arroio-do-sal",
+     "titulo": "Hotéis em Arroio do Sal – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+     "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Média de janeiro no momondo R$ 1.136/2 = R$ 568 (média de todos os padrões, 2026) + alimentação conforto R$ 168 (QCV Porto Alegre, proxy); sem passeio pago.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  }
+ },
+ "notas": "Notas representam o município como um todo, com foco nos balneários da sede, Areias Brancas e Rondinha. Atrativos de Torres, Capão da Canoa, Três Forquilhas, Terra de Areia (Barra dos Quirinos, trilha das 10 cachoeiras) e Serra Gaúcha são de outros municípios e contam como fora. Alimentação: sem preço local; proxy QCV Porto Alegre (provavelmente superestima uma cidade de praia pequena); QCV Torres deu 404. Tentativa de ler o momondo de um hotel específico deu 404. Diária de alta: só a média mensal de janeiro (todos os padrões); econômico alta fica null. Segurança: a página do governo RS sobre criminalidade no Litoral Norte não cita Arroio do Sal (só Capão, Tramandaí, Torres); a taxa de homicídios do município (36,2/100 mil) entra à parte e não rebaixou a percepção. Wikipédia diz 11.057 hab. (2022). Diferença: Wikipédia/blogs dão 27 km de praia; página do governo estadual, segundo resumo de busca, fala em 9 km (não lida). Nenhuma instrução embutida encontrada; nenhuma fonte bloqueou."
+}

@@ -1,0 +1,738 @@
+{
+  "id": "SE-propria",
+  "nome": "Propriá",
+  "uf": "SE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2805703",
+  "municipios_ibge": [
+    "2805703"
+  ],
+  "coordenadas": {
+    "lat": -10.21111,
+    "lon": -36.84028
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 27157,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2805703.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 2805703 na categorização vigente (classes nominais adotadas em 2025); região turística: Polo Velho Chico.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        52.8,
+        45.7,
+        84.4,
+        78.5,
+        120.5,
+        107.5,
+        84.0,
+        45.3,
+        35.9,
+        24.7,
+        34.6,
+        34.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.21111&longitude=-36.84028&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -10.21111, -36.84028 (célula com elevação 13.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.7,
+        28.0,
+        27.8,
+        27.1,
+        25.7,
+        24.3,
+        23.6,
+        23.8,
+        24.8,
+        26.6,
+        27.6,
+        27.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.21111&longitude=-36.84028&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -10.21111, -36.84028 (célula com elevação 13.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 89.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Santa Maria (SBAR, Aracaju-Sergipe), 5041 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -10.21111, -36.84028.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 56.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 15 homicídios registrados (SIM) / 26618 hab. (IBGE) = 56.35 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 70.88,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 61 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        53.0,
+        32.3,
+        57.8,
+        102.9,
+        166.5,
+        153.3,
+        141.6,
+        83.8,
+        54.4,
+        38.1,
+        19.8,
+        20.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83097 PROPRIÁ-SE (alt. 18.46 m), a 0.4 km das coordenadas do destino. Anual 924 mm; Open-Meteo 2015–2024 = 748 mm (-19%).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2805703. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2805703. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município ribeirinho sem litoral marinho; possui apenas prainhas fluviais de água doce no Rio São Francisco (nota fluvial em extra.praia_fluvial).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Prainhas de água doce no Rio São Francisco e Orla Ribeirinha estruturada com bares, restaurantes e calçadão, frequentadas para banho de rio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Propri%C3%A1",
+          "titulo": "Propriá – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cidade ribeirinha do Baixo São Francisco a 14 m de altitude e clima quente (mínima mensal 23,6 °C), sem serra nem clima de montanha.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Paisagem do Rio São Francisco (Velho Chico) com prainhas fluviais, mirante e pôr do sol na margem sergipana, sem unidades de conservação destacadas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Centro histórico (Catedral Diocesana, Igreja N. Sra. do Rosário, casarões, casa de azulejos portugueses), feira livre e grande turismo religioso em janeiro.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.tipo_religioso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Festa centenária de Bom Jesus dos Navegantes (último domingo de janeiro) com grande cortejo fluvial que atrai milhares de romeiros de SE, AL e outros estados.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Interesse regional no Baixo São Francisco: Orla Ribeirinha, pôr do sol sobre a ponte SE/AL, Catedral Diocesana e casarões antigos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://cbm.se.gov.br/corpo-de-bombeiros-realiza-buscas-por-homem-que-se-afogou-no-rio-sao-francisco/",
+          "titulo": "Corpo de Bombeiros realiza buscas por homem que se afogou no rio São Francisco – CBMSE",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem alertas generalizados sobre violência contra turistas em guias, mas CBMSE registra ocorrências de afogamento na prainha do Rio São Francisco; pede cuidados comuns.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta restrita em quantidade, porém com boas opções 3 estrelas (DM Hotel nota 9,4 e Pousada e Restaurante Manah nota 8,7 com piscina); sem luxo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso rodoviário direto pela BR-101 a cerca de 98 km de Aracaju (aeroporto a 89,8 km em linha reta), na divisa com Alagoas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a trilhas ecológicas estruturadas nas fontes consultadas; passeios limitados à orla e centro urbano.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Apenas banho recreativo em prainhas do Rio São Francisco; sem atividade estruturada de mergulho ou flutuação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Embarcações fazem travessias entre SE e AL e participam do tradicional cortejo fluvial de Bom Jesus dos Navegantes, mas há trechos com navegabilidade limitada.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de menção a esportes radicais nas fontes consultadas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bares e restaurantes na Orla Ribeirinha movimentam o fim de tarde e noite, além de shows na festa de janeiro; oferta modesta no resto do ano.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Fácil acesso pela BR-101 e hotéis centrais para parada curta ou visita à festa, mas pouca programação turística estruturada.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona para escapada tranquila: pôr do sol na Orla Ribeirinha e ponte sobre o Velho Chico, caminhada histórica e hotéis bem avaliados.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Orla Ribeirinha com parque infantil e restaurantes, banho de rio (com cautela), feira típica e grande tradição familiar na Festa de Bom Jesus dos Navegantes.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bares na Orla Ribeirinha, banho de rio e festividades em janeiro; fora do período festivo, poucas opções de lazer para grupos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Festa de Bom Jesus dos Navegantes no último domingo de janeiro atrai milhares de romeiros e turistas (Infonet); KAYAK confirma janeiro como alta temporada do DM Hotel.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 159,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Preços 2026: Pousada e Restaurante Manah (mais barata em Propriá no KAYAK) R$ 167/noite ÷2 (R$ 84) + alimentação R$ 75 (aprox. Aracaju); sem passeio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 216,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 159 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Preços 2026: DM Hotel (3 estrelas) R$ 270/noite no KAYAK (R$ 267 em 7–8 dez; média R$ 272 em out) ÷2 (R$ 135) + alimentação R$ 125 (aprox. Aracaju); sem passeio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 353,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 260 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (260).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 353,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Dm-Hotel-Propria.7931468.ksp",
+          "titulo": "Dm Hotel – Hotéis em Propriá – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (353).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://sergipeturismo.com/propria-sergipe/",
+          "titulo": "Propriá Sergipe – Sergipe Turismo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://infonet.com.br/blogs/propria-se-historia-cortejo-fluvial-e-banho-de-rio/",
+          "titulo": "Propriá (SE): história, cortejo fluvial e banho de rio – Infonet",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Principais atrativos (Orla Ribeirinha, prainhas fluviais, centro histórico, Catedral, feira livre e cortejo de Bom Jesus dos Navegantes) são gratuitos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1807371 (P625)."
+}

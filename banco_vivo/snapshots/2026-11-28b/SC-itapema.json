@@ -1,0 +1,845 @@
+{
+  "id": "SC-itapema",
+  "nome": "Itapema",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4208302",
+  "municipios_ibge": [
+    "4208302"
+  ],
+  "coordenadas": {
+    "lat": -27.09,
+    "lon": -48.61083
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 88842,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4208302.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 4208302 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa Verde & Mar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        203.2,
+        193.2,
+        174.9,
+        102.9,
+        131.6,
+        105.5,
+        72.3,
+        85.6,
+        122.3,
+        180.6,
+        149.4,
+        198.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.09&longitude=-48.61083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.09, -48.61083 (célula com elevação 4.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.2,
+        25.0,
+        24.3,
+        22.4,
+        19.6,
+        17.7,
+        16.9,
+        17.4,
+        19.1,
+        20.5,
+        21.8,
+        23.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-27.09&longitude=-48.61083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -27.09, -48.61083 (célula com elevação 4.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 23.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ministro Victor Konder (SBNF, Navegantes-Santa Catarina), 8232 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -27.09, -48.61083.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 10.53,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 8 homicídios registrados (SIM) / 75940 hab. (IBGE) = 10.53 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 10.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 22 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4208302. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 46,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4208302. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itapema",
+          "titulo": "Itapema – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itapema",
+          "titulo": "Itapema – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Meia Praia (~5 km, calçadão, salva-vidas) é o principal atrativo; ~7 km de litoral com Central, Morretes, Ilhota e Praia Grossa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itapema",
+          "titulo": "Itapema – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita serra ou turismo de montanha; só morros costeiros na trilha da Praia Grossa. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itapema",
+          "titulo": "Itapema – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praia Grossa preservada com acesso por trilha e Parque das Capivaras; restante da orla urbanizada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/o-que-fazer-a-noite-itapema-sc",
+          "titulo": "O que fazer em Itapema à noite – MySide (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itapema",
+          "titulo": "Itapema – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade de praia verticalizada (~76 mil hab.) com shoppings, Píer Oporto (2025) com roda-gigante de 60 m e Hard Rock Café.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itapema",
+          "titulo": "Itapema – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destaque regional: praia bem avaliada em infraestrutura (2ª do estado segundo jornal citado na Wikipédia); Praia Grossa preservada; sem projeção nacional de paisagem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itapema",
+          "titulo": "Itapema – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias sem alertas de crime; Meia Praia citada como região 'mais estruturada e segura', com salva-vidas; ondas fortes na Ilhota/Praia Grossa e trilha a evitar com chuva.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itapema",
+          "titulo": "Itapema – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boa oferta de hotéis e apart-hotéis (pousada a partir de R$ 130 no Centro, 4 estrelas ~R$ 250–380); luxo restrito (Sofistic ~R$ 820, resort na Ilhota).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cortada pela BR-101 com rodoviária; aeroporto de Navegantes a ~49 km e Florianópolis a ~78 km; trânsito intenso no verão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só a trilha de ~900 m do Canto da Praia à Praia Grossa e mirantes curtos; calçadão para caminhada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itapema",
+          "titulo": "Itapema – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita mergulho ou snorkel em Itapema; Praia Central de mar calmo e claro. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco pirata do Molhe da Praia Central à Ilha de Porto Belo e Caixa d'Aço (ambos em Porto Belo, fora do município); passeios de pesca no trapiche do Canto.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itapema",
+          "titulo": "Itapema – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Surf na Praia Grossa e Ilhota, banana boat no verão; encontro anual de ultraleves ('Capital dos Ultraleves'); sem parapente ou tirolesa citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://myside.com.br/guia-itapema/o-que-fazer-a-noite-itapema-sc",
+          "titulo": "O que fazer em Itapema à noite – MySide (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares na Av. Nereu Ramos (Meia Praia), pubs até 4h (Authentic Lounge, Última Hora), Hard Rock Café com bandas; Balneário Camboriú (vizinha) concentra mais baladas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Rodoviária na BR-101 e Centro prático sem carro; quarto compartilhado a partir de ~R$ 92 indica alguma oferta tipo hostel; destino de veraneio familiar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guia indica Canto da Praia (vila de pescadores) e Meia Praia para casais; Sofistic com spa; poucas opções de charme.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itapema",
+          "titulo": "Itapema – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Meia Praia com calçadão acessível, mar calmo, salva-vidas, banheiros públicos e parques infantis; cidade cheia de famílias no verão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://myside.com.br/guia-itapema/o-que-fazer-a-noite-itapema-sc",
+          "titulo": "O que fazer em Itapema à noite – MySide (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares e pubs na Meia Praia, surf na Praia Grossa e acesso rápido às baladas de Balneário Camboriú (~15 km, fora do município).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/itapema-sc/",
+          "titulo": "Itapema SC: 5 praias e 12 pontos turísticos – Viagens e Caminhos (out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta de dezembro (2ª quinzena) a março, com preços e trânsito em alta; Mundi: dezembro é o mês mais caro (média R$ 772) e setembro o mais barato.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 165,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: pousada R$ 150/noite p/ 2 (R$ 75; Wall Paraíso a partir de R$ 130, 2026) + comida R$ 90 (buffet ~R$ 49 + lanche, preços 2022 da vizinha Bombinhas) + barco à Ilha de Porto Belo R$ 20 Sem o passeio (issue #67): 185 − 20 = 165.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro/Meia Praia, verão: R$ 300/noite p/ 2 (R$ 150) + comida R$ 100 + barco R$ 20; ajuste de alta estimado (dezembro é o mês mais caro); preços 2022–2026 Sem o passeio (issue #67): 270 − 20 = 250.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 330,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Meia Praia: hotel 4 estrelas R$ 380/noite p/ 2 (R$ 190; Nobile Grand ~R$ 374, 4★ a partir de R$ 248–284, 2026) + comida R$ 140 + barco R$ 20 Sem o passeio (issue #67): 350 − 20 = 330.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 535,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Meia Praia, dezembro: R$ 772/noite p/ 2 (R$ 386; média Mundi para dezembro, 2026) + comida R$ 150 + barco R$ 20 Sem o passeio (issue #67): 555 − 20 = 535.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 660,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Meia Praia: Sofistic Hotel a partir de R$ 820/noite p/ 2 (R$ 410; 2026) + comida R$ 250 (estimada) + barco R$ 20; sem fonte de passeio premium Sem o passeio (issue #67): 680 − 20 = 660.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 880,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Meia Praia, verão: R$ 1.200/noite p/ 2 (R$ 600; estimativa a partir do Sofistic e da alta de dezembro) + comida R$ 280 (estimada) + barco R$ 20 Sem o passeio (issue #67): 900 − 20 = 880.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 20,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-itapema-sc/",
+          "titulo": "Onde ficar em Itapema – Quero Viajar Mais (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/itapema-44463.ksp",
+          "titulo": "Hotéis em Itapema – Mundi (nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://myside.com.br/guia-itapema/ilha-de-porto-belo-sc",
+          "titulo": "Como chegar à Ilha de Porto Belo – MySide (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/bombinhas-sc",
+          "titulo": "Bombinhas, SC: guia completo – Esse Mundo É Nosso (preços de restaurantes mai/2022, município vizinho)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco à Ilha de Porto Belo, R$ 20 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1750776 (P625)."
+}

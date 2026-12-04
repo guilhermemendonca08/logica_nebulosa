@@ -1,0 +1,763 @@
+{
+  "id": "MG-serro",
+  "nome": "Serro",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3167103",
+  "municipios_ibge": [
+    "3167103"
+  ],
+  "coordenadas": {
+    "lat": -18.60444,
+    "lon": -43.37944
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 22695,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3167103.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3167103 na categorização vigente (classes nominais adotadas em 2025); região turística: Diamantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        178.2,
+        214.0,
+        93.0,
+        71.2,
+        34.1,
+        15.6,
+        14.9,
+        22.2,
+        33.8,
+        141.9,
+        223.6,
+        228.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.60444&longitude=-43.37944&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.60444, -43.37944 (célula com elevação 811.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.5,
+        22.0,
+        22.0,
+        20.7,
+        18.8,
+        17.5,
+        17.1,
+        18.1,
+        20.6,
+        21.8,
+        21.3,
+        21.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.60444&longitude=-43.37944&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.60444, -43.37944 (célula com elevação 811.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 129.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tancredo Neves (SBCF, Confins-Minas Gerais), 55815 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -18.60444, -43.37944.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 13.67,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 21952 hab. (IBGE) = 13.67 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 7.84,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 5 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 19,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3167103. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 9,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3167103. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município na região central da Serra do Espinhaço, interior de Minas Gerais, sem litoral.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.serra": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gon%C3%A7alo_do_Rio_das_Pedras",
+          "titulo": "São Gonçalo do Rio das Pedras – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Situado na região central da Serra do Espinhaço, rodeado por serras e morros, abrangendo parte do Parque Estadual do Pico do Itambé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mais de 100 cachoeiras (Moinho, Lajeado, Carijó, Tempo Perdido, Malheiros, Cascatinha) concentradas em Milho Verde e São Gonçalo, além do Parque Estadual do Pico do Itambé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.cidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "1ª cidade brasileira com conjunto arquitetônico e paisagístico tombado pelo IPHAN (1938), igrejas do séc. XVIII, Estrada Real e Queijo do Serro (patrimônio imaterial de MG).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Conjunto colonial tombado pelo IPHAN (1938) somado às paisagens da Serra do Espinhaço, mais de 100 cachoeiras e vilarejos de Milho Verde e São Gonçalo; destaque nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gon%C3%A7alo_do_Rio_das_Pedras",
+          "titulo": "São Gonçalo do Rio das Pedras – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta criminal contra turistas nas fontes lidas; vilarejos voltados ao descanso e contemplação (nota por ausência de alertas, limite 7).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pousadasaogoncalo.com.br/",
+          "titulo": "Pousada São Gonçalo – site oficial",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Boa variedade de pousadas e chalés bem avaliados na sede, Milho Verde e São Gonçalo (R$ 106–370/noite no momondo; destaque Pousada Refazenda); sem luxo internacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A 255–325 km de BH por rodovias (129,4 km em linha reta de Confins) ou 88 km de Diamantina; deslocamento longo e acessos rurais aos distritos e cachoeiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas para mais de 100 cachoeiras em Milho Verde e São Gonçalo (Moinho, Lajeado, Tempo Perdido, Pedra Redonda) e acesso ao Pico do Itambé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem mergulho ou flutuação estruturada; apenas banhos em poços de cachoeiras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco citado nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo escarpado e cachoeiras altas na Serra do Espinhaço permitem atividades como rapel (citado apenas em resumos de busca, sem operadora lida).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gon%C3%A7alo_do_Rio_das_Pedras",
+          "titulo": "São Gonçalo do Rio das Pedras – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ambiente pacato voltado ao descanso e contemplação; restaurantes locais simples sem vida noturna agitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Serro",
+          "titulo": "Serro – Wikivoyage (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Conta com hostel em Milho Verde (Bituca Hostel a partir de R$ 106), centro histórico compacto e rota tradicional de viajantes na Estrada Real.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Gon%C3%A7alo_do_Rio_das_Pedras",
+          "titulo": "São Gonçalo do Rio das Pedras – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vilarejos bucólicos (Milho Verde e São Gonçalo), chalés e pousadas charmosas bem avaliadas (Refazenda, Chalé Mágico, Pequi) e clima de serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Turismo histórico, tradição do queijo artesanal, quartos família em Milho Verde e cachoeiras acessíveis; requer atenção em estradas rurais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Serro",
+          "titulo": "Serro – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cachoeiras, trilhas, casas de temporada e chalés na Estrada Real; funciona bem para grupos focados em natureza.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo: junho é o mês mais caro na sede (R$ 413, +53%) e julho em Milho Verde (R$ 465, +75%); abril é o mais barato em ambos (R$ 158 e R$ 139).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 144,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede/Milho Verde: hospedagem econômica R$ 168/2 (R$ 84; Casa Encantada R$ 168, Bituca Hostel R$ 106, momondo 2026) + comida R$ 60 (proxy QCV BH) + cachoeiras/museus R$ 20. Sem o passeio (issue #67): 164 − 20 = 144.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 189,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 144 × fator 1.31 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 225,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada/chalé R$ 300/2 (R$ 150; Refazenda R$ 274, Vila Verde R$ 302, Vale do Queijo R$ 358, momondo 2026) + comida R$ 75 (proxy QCV BH) + passeio/cachoeiras R$ 20. Sem o passeio (issue #67): 245 − 20 = 225.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 295,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média de alta no momondo R$ 440/2 (R$ 220; jun sede R$ 413, jul Milho Verde R$ 465, 2026) + comida R$ 75 (proxy QCV BH) + passeio/cachoeiras R$ 20. Sem o passeio (issue #67): 315 − 20 = 295.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 225,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (225).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 295,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (295).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/serro",
+          "titulo": "Hotéis em Serro – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/milho-verde",
+          "titulo": "Hotéis em Milho Verde – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/cachoeiras R$ 20 genérico; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q919904 (P625)."
+}

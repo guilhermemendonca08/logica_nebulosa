@@ -1,0 +1,680 @@
+{
+  "id": "MG-sao-joao-nepomuceno",
+  "nome": "São João Nepomuceno",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3162906",
+  "municipios_ibge": [
+    "3162906"
+  ],
+  "coordenadas": {
+    "lat": -21.54,
+    "lon": -43.01083
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 26577,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3162906.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3162906 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos Verdes de Minas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        211.7,
+        240.8,
+        125.9,
+        62.6,
+        32.5,
+        15.6,
+        11.9,
+        25.3,
+        52.5,
+        134.1,
+        224.9,
+        257.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.54&longitude=-43.01083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.54, -43.01083 (célula com elevação 365.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.8,
+        24.4,
+        24.1,
+        22.4,
+        20.2,
+        18.9,
+        18.6,
+        19.5,
+        22.1,
+        22.9,
+        22.8,
+        23.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.54&longitude=-43.01083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.54, -43.01083 (célula com elevação 365.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 17.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Presidente Itamar Franco (SBZM, Goianá-Minas Gerais), 819 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -21.54, -43.01083.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 27.38,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 7 homicídios registrados (SIM) / 25565 hab. (IBGE) = 27.38 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 14.01,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 11 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3162906. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3162906. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município no interior da Zona da Mata mineira; sem praias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_Serra_Negra_da_Mantiqueira",
+          "titulo": "Parque Estadual Serra Negra da Mantiqueira – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Serras locais de 650–950 m (Serra dos Núcleos, Pedra Bonita) sem turismo serrano estruturado; o PE Serra Negra da Mantiqueira fica fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Estadual_Serra_Negra_da_Mantiqueira",
+          "titulo": "Parque Estadual Serra Negra da Mantiqueira – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagem rural da Zona da Mata com morros e riachos nos distritos; o PE Serra Negra da Mantiqueira fica fora (Lima Duarte, Olaria, Rio Preto e Santa Bárbara do Monte Verde).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Polo estadual de vestuário/confecções (Fábrica de Tecidos Sarmento), Igreja Matriz, sede da ARTECA (artesanato e doces) e memória de Heleno de Freitas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local: cidade interiorana típica da Zona da Mata com mares de morros e patrimônio modesto, sem destaque paisagístico regional ou nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2016/05/homicidios-deixam-populacao-de-sao-joao-nepomuceno-preocupada.html",
+          "titulo": "Homicídios deixam população de São João Nepomuceno preocupada – g1 Zona da Mata",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem alertas direcionados a turistas em guias lidos; reportagem do g1 (2016) cita preocupação de moradores com homicídios ligados a tráfico e grupos rivais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Oferta hoteleira restrita e simples na cidade (KAYAK lista hospedagem simples a partir de R$ 73/noite na sede e pousadas maiores só em Goianá).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Acesso rodoviário asfaltado pela BR-267 e MG-126 (322 km de BH), muito próximo ao Aeroporto Regional da Zona da Mata em Goianá (SBZM, ~17 km).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem trilhas turísticas estruturadas citadas nas fontes lidas; grandes parques estaduais da região ficam em outros municípios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem pontos de mergulho ou flutuação citados nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem rios navegáveis turísticos, lagos ou passeios de barco citados nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma oferta de esportes radicais citada nas fontes lidas; nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de interior sem circuito noturno turístico destacado nas fontes lidas; movimentação restrita a bares locais e eventos pontuais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Viável para visitas rápidas de compras de vestuário ou negócios, mas com poucos atrativos turísticos estruturados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pouca estrutura de hospedagem de charme ou roteiros românticos no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio simples de interior (compras de confecções, artesanato e doces na ARTECA), com poucas atrações familiares estruturadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Perfil mais voltado a compras de confecções e negócios do que a viagens de lazer em grupo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.caminhosverdesdeminas.com.br/municipio/sao-joao-nepomuceno/",
+          "titulo": "São João Nepomuceno – Circuito Turístico Caminhos Verdes de Minas",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Jo%C3%A3o_Nepomuceno_%28Minas_Gerais%29",
+          "titulo": "São João Nepomuceno (Minas Gerais) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer consolidada nas fontes; destino focado em compras de confecções e negócios",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 95,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede: acomodação econômica R$ 75/2 (~R$ 38; KAYAK Unit 9 - Suite Imai R$ 73+, média terça R$ 97) + comida R$ 56 (proxy QCV BH baixo custo) + passeio gratuito; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 95,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 95 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede: hospedagem média semana R$ 165/2 (~R$ 83; KAYAK média semana R$ 165) + comida R$ 70 (proxy QCV BH econômico) + passeio gratuito; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 155 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (155).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (155).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Sao-Joao-Nepomuceno-Hoteis.119692.hotel.ksp",
+          "titulo": "Hotéis em São João Nepomuceno – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/belo-horizonte/alimentacao",
+          "titulo": "Alimentação em Belo Horizonte – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio gratuito; sem custo de atrativos (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q919616 (P625)."
+}

@@ -1,0 +1,506 @@
+{
+ "id": "SP-olimpia",
+ "sessao": "lote-15",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interior sem litoral; conta com praias artificiais de águas termais com ondas e areia nos parques Thermas dos Laranjais e Hot Beach.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ol%C3%ADmpia_(S%C3%A3o_Paulo)",
+     "titulo": "Olímpia (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Relevo plano do noroeste paulista (~506 m de altitude); sem serras.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Fontes naturais de águas quentes termais (Aquífero Guarani) em parques arborizados; experiência fortemente urbanizada em parques aquáticos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.cidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Estância Turística com grande polo de parques aquáticos e temáticos (Thermas, Hot Beach, Vale dos Dinossauros, Museu de Cera, Ice Bar) e Capital Nacional do Folclore.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ol%C3%ADmpia_(S%C3%A3o_Paulo)",
+     "titulo": "Olímpia (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Destaque nacional em entretenimento aquático, mas sem paisagem natural ou conjunto arquitetônico excepcional (R2 separa beleza de infraestrutura).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Citada como cidade segura para turistas (GCM, Sistema Detecta e operações de temporada); cuidados comuns em parques lotados (teto 7 sem pesquisa específica).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ampla e moderna rede turística com resorts de alto padrão (Hot Beach Resort, Wyndham, Enjoy Olímpia Park, Celebration) além de pousadas e casas de temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Ol%C3%ADmpia_(S%C3%A3o_Paulo)",
+     "titulo": "Olímpia (São Paulo) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Acesso rodoviário fácil a partir do Aeroporto de São José do Rio Preto (SJP, ~50–55 km / ~50 min), principal porta aérea com voos comerciais; Barretos a ~37 km em linha reta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma trilha de ecoturismo relevante citada nas fontes; foco em parques aquáticos e temáticos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte consultada cita mergulho ou flutuação em ambientes naturais (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte consultada cita passeios de barco (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.radical": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Toboáguas radicais de alta velocidade (Lendário), montanha-russa aquática no Thermas dos Laranjais e circuito aéreo Viiixi na Vila Guarani; sem esportes radicais de natureza.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vila Guarani (música ao vivo diária, choperia, gastronomia), bares e restaurantes na Av. Aurora Forti Neves, Dreams Ice Bar e programação nos resorts.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Seguro e bem estruturado, mas fortemente orientado a famílias, casais e grupos em parques aquáticos e resorts.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Resorts com piscinas termais, clima praiano do Hot Beach, Vila Guarani, Ice Bar e restaurantes funcionam bem para casais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.familia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.olimpia.sp.gov.br/",
+     "titulo": "Prefeitura da Estância Turística de Olímpia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Um dos destinos familiares mais procurados e estruturados do país: Thermas dos Laranjais, Hot Beach, Vale dos Dinossauros, Museu de Cera e resorts com cortesia infantil.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Toboáguas radicais do Thermas, bares da Av. Aurora Forti Neves, Vila Guarani, Ice Bar e casas de temporada funcionam bem para grupos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    1,
+    7,
+    8,
+    12
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Férias escolares (jan, jul, dez) e agosto (Festival Nacional do Folclore; momondo aponta agosto como mês mais caro, média R$ 1.545/noite, +80%).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 315,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada simples R$ 180/2 (R$ 90; momondo a partir de R$ 118) + comida R$ 85 + ingresso parque aquático dia útil R$ 140 (faixa R$ 130–170); 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 465,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada simples alta R$ 360/2 (R$ 180; faixa R$ 300–550) + comida R$ 95 + ingresso parque aquático alta R$ 190 (Thermas inteira ~R$ 199); 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 540,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Resort/hotel intermediário R$ 480/2 (R$ 240; faixa R$ 350–600) + comida R$ 130 + ingresso parque R$ 170 (Hot Beach/Thermas); 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 830,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.termas.com.br/",
+     "titulo": "Thermas dos Laranjais – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Resort intermediário alta R$ 940/2 (R$ 470; faixa R$ 750–1.300) + comida R$ 160 + ingresso parque alta R$ 200; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 760,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Resort alto padrão (Hot Beach/Wyndham/Enjoy superior, acesso parque incluso em parte dos pacotes) R$ 900/2 (R$ 450) + comida R$ 210 + atração temática R$ 100; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1220,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/olimpia",
+     "titulo": "Hotéis em Olímpia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://hotbeach.com.br/",
+     "titulo": "Hot Beach Olímpia – site oficial",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Resort alto padrão alta (jan/jul/ago; momondo ago média R$ 1.545) R$ 1.700/2 (R$ 850) + comida R$ 250 + atração temática R$ 120; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  }
+ },
+ "notas": "Estância Turística de Olímpia, um dos maiores polos de parques aquáticos termais da América Latina (Thermas dos Laranjais, Hot Beach) e Capital Nacional do Folclore (Festival em agosto). Barretos (~50 km) é passeio externo frequente e não entrou nas notas. Acesso aéreo principal via Aeroporto de São José do Rio Preto (SJP, ~50–55 km). pt.wikivoyage não tem verbete para Olímpia (404); Quanto Custa Viajar redirecionou para página genérica do Brasil. Nenhuma taxa obrigatória municipal encontrada. Nenhuma instrução embutida encontrada."
+}

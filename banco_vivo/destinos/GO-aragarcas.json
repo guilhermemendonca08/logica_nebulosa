@@ -1,0 +1,842 @@
+{
+  "id": "GO-aragarcas",
+  "nome": "Aragarças",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5201702",
+  "municipios_ibge": [
+    "5201702"
+  ],
+  "coordenadas": {
+    "lat": -15.89778,
+    "lon": -52.25083
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 18599,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5201702.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 5201702 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Vale do Araguaia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        213.4,
+        186.3,
+        140.8,
+        52.0,
+        9.6,
+        0.5,
+        0.2,
+        1.2,
+        11.4,
+        82.3,
+        170.4,
+        198.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.89778&longitude=-52.25083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.89778, -52.25083 (célula com elevação 304.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.0,
+        25.9,
+        25.8,
+        25.9,
+        24.8,
+        24.1,
+        24.0,
+        26.4,
+        28.9,
+        28.5,
+        26.6,
+        26.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.89778&longitude=-52.25083&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.89778, -52.25083 (célula com elevação 304.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 15.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Barra do Garças (SBBW, Barra Do Garças-Mato Grosso), 146 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -15.89778, -52.25083.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 38.06,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 7 homicídios registrados (SIM) / 18390 hab. (IBGE) = 38.06 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 47.4,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 28 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        298.7,
+        213.2,
+        207.4,
+        88.5,
+        21.4,
+        10.7,
+        5.5,
+        6.9,
+        32.8,
+        118.1,
+        198.4,
+        249.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83368 ARAGARÇAS-GO (alt. 327.03 m), a 0.8 km das coordenadas do destino. Anual 1451 mm; Open-Meteo 2015–2024 = 1067 mm (-26%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 14,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5201702. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5201702. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias fluviais de areia no Araguaia (Quarto Crescente na Beira-Rio, Cipó, Orlei) e praia das Thermas; auge em julho. Rio, sem mar nem ondas. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Serras citadas (Roncador, Serra Azul, Taquaral) ficam no lado de Mato Grosso (Barra do Garças e região), fora do município; nada de serra em Aragarças.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Araguaia com botos, reserva e passarelas das Thermas Água Santa, encontro dos rios Garças e Araguaia; pesca esportiva.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2022/02/InventAragarcas-511.pdf",
+          "titulo": "Inventário da oferta turística de Aragarças – Goiás Turismo (visita de ago/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade pequena de apoio ao turismo de rio; só o antigo Grande Hotel Getúlio Vargas como patrimônio no inventário; sem centro histórico atrativo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Araguaia é apontado como um dos principais cartões-postais de Goiás (destaque regional); termas e praias de areia clara.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2022/02/InventAragarcas-511.pdf",
+          "titulo": "Inventário da oferta turística de Aragarças – Goiás Turismo (visita de ago/2022)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem alertas de segurança nas fontes lidas (nota por ausência, confiança 0,3); taxa de homicídios medida é alta, mas sozinha não baixa a percepção de 6; risco natural de rio e barco.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2022/02/InventAragarcas-511.pdf",
+          "titulo": "Inventário da oferta turística de Aragarças – Goiás Turismo (visita de ago/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Inventário 2022: 20 meios de hospedagem, 393 UHs; hotéis e pousadas simples (R$ 153-182 no momondo) e o resort termal Thermas Água Santa com suítes de jacuzzi; sem luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2022/02/InventAragarcas-511.pdf",
+          "titulo": "Inventário da oferta turística de Aragarças – Goiás Turismo (visita de ago/2022)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Fica a 345 km de Goiânia pela GO-070 (ônibus diários); aeroporto de Barra do Garças (MT), a ~15 km, com poucos voos; ponte para MT; sem malha aérea própria.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Trilhas na mata das Thermas e passarela suspensa; o Parque Estadual Serra Azul e a Serra do Roncador ficam em Mato Grosso (fora).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Banho de rio e de piscina termal; nenhuma flutuação ou snorkel citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeios de barco para ver botos, pesca esportiva, rampa para barcos e caiaque por cerca de 30 km a partir da praia das Thermas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rafting fica em Baliza (outro município); em Aragarças só caiaque e barco.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2022/02/InventAragarcas-511.pdf",
+          "titulo": "Inventário da oferta turística de Aragarças – Goiás Turismo (visita de ago/2022)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Inventário lista pubs, choperia e casas de forró; shows na temporada de julho, mas vida noturna sazonal e pequena.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade pequena de turismo de rio, com hospedagem barata; programação sazonal e voltada a grupos.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Suítes com jacuzzi, águas termais a 39 °C e passarela até o mirante do rio nas Thermas Água Santa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/aragarcas-atrai-por-suas-aguas-termais-com-propriedades-medicinais/",
+          "titulo": "Aragarças atrai por suas águas termais – Catraca Livre (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque aquático com piscinas adulto e infantil, cascata e praia do rio com infraestrutura na Beira-Rio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Temporada de julho com acampamentos e shows na praia, pesca, barco e caiaque; bares na Beira-Rio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Goiás Turismo: julho é o auge da Temporada Araguaia (fonte textual lida, pesquisa de 18 a 22/jul); momondo confirma julho como mês mais caro em Aragarças (R$ 356, +82%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 167,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Pousada Kolosso R$ 153/2 (R$ 77; momondo, 2026) + comida R$ 90 (2 refeições a R$ 35 e lanche; Numbeo nacional, sem preço local) + day-use das Thermas R$ 30 (2019, sem almoço). Sem o passeio (issue #67): 197 − 30 = 167.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 233,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 167 × fator 1.39 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 221,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada Familiar Recanto das Orquídeas R$ 182/2 (R$ 91; nota 9,7; momondo, 2026) + comida R$ 130 (almoço R$ 35 e jantar R$ 85 de restaurante médio, Numbeo nacional) + passeio R$ 30 (2019). Sem o passeio (issue #67): 251 − 30 = 221.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 308,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média de julho no momondo R$ 356/2 = R$ 178, dentro da faixa de preços individuais lidos (R$ 153 a R$ 590; Thermas 2019) + comida R$ 130 + passeio R$ 30. Média mistura padrões. Sem o passeio (issue #67): 338 − 30 = 308.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 428,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Melhor hotel local, não é luxo pleno: Thermas Água Santa, jacuzzi premium com café R$ 446 (2019, preço desatualizado)/2 = R$ 223 + comida R$ 205 (3 refeições, Numbeo médio) + passeio R$ 30. Sem o passeio (issue #67): 458 − 30 = 428.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 596,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 428 × fator 1.39 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/aragarcas",
+          "titulo": "Hotéis em Aragarças – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Day-use das Thermas, R$ 30 por pessoa, sem almoço (2019). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/brasilia/2023/07/17/cidade-goiana-na-divisa-com-o-mato-grosso-tem-belissimas-praias-aguas-termais-e-muita-aventura/",
+          "titulo": "Cidade goiana na divisa com o Mato Grosso tem belíssimas praias, águas termais e aventura – Curta Mais (jul/2023)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/temporada-no-rio-araguaia-ganha-mais-conforto-e-atracoes/",
+          "titulo": "Temporada no Rio Araguaia ganha mais conforto e atrações – Diário do Turismo (jul/2019)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://goias.gov.br/observatoriodoturismo/wp-content/uploads/sites/64/2026/01/Aragarcas-Pesquisa-Demanda-Temporada-Araguaia-2013.pdf",
+          "titulo": "Pesquisa de demanda, Temporada Araguaia – Aragarças – Goiás Turismo (2013)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias fluviais de areia no Araguaia (Quarto Crescente na Beira-Rio, Cipó, Orlei) e praia das Thermas; auge em julho. Rio, sem mar nem ondas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q22067256 (P625)."
+}

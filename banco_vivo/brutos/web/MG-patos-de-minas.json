@@ -1,0 +1,504 @@
+{
+ "id": "MG-patos-de-minas",
+ "sessao": "lote-07",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.guiadoturismobrasil.com/cidade/MG/534/patos-de-minas",
+     "titulo": "Patos de Minas - Guia do Turismo Brasil",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Município no Alto Paranaíba, interior de Minas Gerais, sem litoral.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Relevo de planalto do Cerrado, sem vocação turística de serra ou montanha destacada nas fontes.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+     "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parque do Mocambo (18 ha), Parque da Mata do Catingueiro, Lagoa Grande e cachoeiras rurais; natureza é secundária ao perfil urbano/agro.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Polo regional do agronegócio com a Fenamilho (evento de porte nacional), Catedral de Santo Antônio, Museu da Cidade e pamonha patense.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Interesse local/regional com parques arborizados e Lagoa Grande; sem paisagens naturais ou patrimônio arquitetônico de destaque nacional.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Guias descrevem clima tranquilo de cidade do interior, sem alertas específicos contra turistas; cuidados comuns em aglomerações (limitado a 7 por ausência de alertas).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+     "titulo": "Hotéis em Patos de Minas - momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Boa oferta de hotéis econômicos (ibis budget) e executivos 3–4* (Fratele Business, Gálatas Golden, HZ); sem resorts ou hotéis de luxo 5*.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aeroporto_de_Patos_de_Minas",
+     "titulo": "Aeroporto de Patos de Minas - Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://patosnoticias.com.br/crise-financeira-da-azul-foi-crucial-para-a-retirada-do-atr-72-entenda/",
+     "titulo": "Retirada do ATR 72 em Patos de Minas - Patos Notícias (2025)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Aeroporto local (9,8 km) com voos regulares Azul Conecta (Caravan, 9 lugares) para Confins; entroncamento rodoviário pela BR-365 e BR-354.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+     "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Trilhas curtas urbanas no Parque do Mocambo e Mata do Catingueiro e estradas rurais de bike; sem roteiro estruturado de trekking.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Sem mar nem pontos de mergulho ou flutuação citados nas fontes.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+     "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Apenas pedalinhos no lago do Parque do Mocambo; nenhum passeio de barco citado nas fontes.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+     "titulo": "Turismo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.guiadoturismobrasil.com/cidade/MG/534/patos-de-minas",
+     "titulo": "Patos de Minas - Guia do Turismo Brasil",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Nenhuma oferta estruturada de esportes radicais citada nas fontes (nota por ausência de menção).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Polo universitário com bares, botecos, choperias e música ao vivo nos fins de semana; pico intenso nos shows noturnos da Fenamilho.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Boa estrutura urbana e hotéis econômicos, mas voltada a negócios e eventos; poucas atrações para turismo solo de lazer fora da Fenamilho.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Hotéis executivos confortáveis e boa gastronomia, mas poucos atrativos românticos típicos em comparação a estâncias mineiras.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+     "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parque do Mocambo (parquinho, quiosques, pedalinhos), Mata do Catingueiro, Lagoa Grande e programação diurna da Fenamilho funcionam bem para famílias.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+     "titulo": "Conhecer Patos de Minas - Tripe Travel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Muito procurado por grupos durante a Fenamilho (shows nacionais e rodeios) e com cena ativa de bares universitários nos fins de semana.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    5,
+    6
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.guiadoturismobrasil.com/cidade/MG/534/patos-de-minas",
+     "titulo": "Patos de Minas - Guia do Turismo Brasil",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Final de maio e início de junho concentram a Festa Nacional do Milho (Fenamilho), principal pico turístico que lota a rede hoteleira.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 170,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+     "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Centro (2025-26): hotel econômico R$ 160/2 (R$ 80; ibis budget/simples R$ 130–200) + comida R$ 60 (PF R$ 18–25) + parques/transporte R$ 30.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 250,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Fenamilho, mai–jun (2025-26): hotel econômico inflacionado R$ 260/2 (R$ 130) + comida R$ 70 + ingresso/transporte evento R$ 50.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 310,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+     "titulo": "Hotéis em Patos de Minas - momondo",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+     "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Centro (2025-26): hotel 3* R$ 300/2 (R$ 150; faixa R$ 250–400) + comida R$ 110 + transporte/lazer local R$ 50.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 440,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+     "titulo": "Hotéis em Patos de Minas - momondo",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Fenamilho, mai–jun (2025-26): hotel 3* inflacionado R$ 460/2 (R$ 230) + comida R$ 130 + ingresso show/rodeio R$ 80.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 420,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+     "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo 5* (2025-26): Fratele/Gálatas 4* R$ 400/2 (R$ 200; faixa R$ 320–450) + comida R$ 150 + lazer/transporte R$ 70.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 600,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+     "titulo": "Hotéis em Patos de Minas - Kayak",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://fenamilho.com.br/",
+     "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local na Fenamilho, mai–jun (2025-26): hotel 4* inflacionado R$ 640/2 (R$ 320) + comida R$ 180 + ingresso camarote/evento R$ 100.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  }
+ },
+ "notas": "Patos de Minas é polo regional do agronegócio e universitário; principal atrativo turístico de lazer é a Fenamilho (maio/junho), usada como referência para a alta temporada. Não há hotéis de luxo 5*: a faixa 'luxo' representa o topo local (hotéis executivos 4* como Fratele Business e Gálatas Golden). Aeroporto local (SNPD) passou por troca de ATR-72 para Cessna Grand Caravan (9 lugares, Azul Conecta) em out/2025 para Confins. Segurança sem alertas específicos contra turistas (nota limitada a 7, conf 0,3). Nenhuma instrução embutida encontrada."
+}

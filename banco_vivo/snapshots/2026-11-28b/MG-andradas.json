@@ -1,0 +1,767 @@
+{
+  "id": "MG-andradas",
+  "nome": "Andradas",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3102605",
+  "municipios_ibge": [
+    "3102605"
+  ],
+  "coordenadas": {
+    "lat": -22.06778,
+    "lon": -46.56889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 42708,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3102605.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3102605 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos Gerais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        228.7,
+        185.2,
+        159.4,
+        57.5,
+        54.5,
+        28.3,
+        16.5,
+        29.0,
+        60.5,
+        134.3,
+        185.3,
+        223.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.06778&longitude=-46.56889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.06778, -46.56889 (célula com elevação 899.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.5,
+        22.3,
+        21.9,
+        20.4,
+        17.9,
+        16.8,
+        16.7,
+        18.4,
+        21.7,
+        22.2,
+        21.6,
+        22.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.06778&longitude=-46.56889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.06778, -46.56889 (célula com elevação 899.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 119.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Viracopos (SBKP, Campinas-São Paulo), 54278 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -22.06778, -46.56889.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 9.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 4 homicídios registrados (SIM) / 40553 hab. (IBGE) = 9.86 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.09,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 10 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 12,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3102605. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 14,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3102605. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade serrana do Sul de Minas, sem praia nem balneário citado nas fontes lidas (nota por ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Serra da Mantiqueira: Pico do Gavião (1.657–1.663 m, vista de nove cidades), Serra do Caracol e Pedra do Elefante; é o principal atrativo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras (Olho d'Água, Macacos), grutas (Queixadas, Andorinhas), trilhas e observação de aves; ecoturismo como aposta da prefeitura.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Capital Mineira do Vinho (lei de 2025), adegas centenárias, museu e teatro municipais e Festa do Vinho; cidade pequena, atrativo secundário.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pico do Gavião, ponto mais alto da região com vista panorâmica; destaque regional. Poços de Caldas (fora do município) não conta.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes; riscos naturais do voo livre e do acesso de terra ao Pico (sem tração em chuva) limitam a 7.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada Apear R$ 281, Porto das Asas Park Hotel R$ 330, Dela Inn 3 estrelas R$ 324 e cabanas de R$ 650–810; sem hotel de luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "BR-146 liga a Poços de Caldas e à divisa com SP, MG-455; Viracopos a ~120 km; acesso ao Pico do Gavião por estrada de terra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pico do Gavião tem trilhas de vários níveis e ~13 km de estradas para bike; Caminho da Fé e trekking citados na Wikipédia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras e poços citados, mas nenhuma fonte fala em mergulho ou flutuação (nota por ausência de menção).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum rio ou represa navegável citado como atrativo; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pico do Gavião sedia campeonatos brasileiros e etapa mundial de voo livre; também tirolesa, rapel, escalada na Pedra do Elefante e 4x4.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festival da Canção, Festa do Vinho e Blues na Montanha (julho) são eventos pontuais; fontes não citam bares ou vida noturna regular.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Trilhas, mirante e adegas funcionam para quem viaja só; sem oferta estruturada específica.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Vinícolas, vista do Pico e cabanas a R$ 650–810 formam programa para casais, em escala regional.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Entrada de R$ 10 no Pico (isentos até 12 anos e maiores de 60), cachoeiras e adegas; acesso de terra e trilhas exigem cuidado com crianças.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Voo livre, tirolesa, rapel, 4x4 e escalada, mais Festa do Vinho e Blues na Montanha em julho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Andradas",
+          "titulo": "Andradas – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa do Vinho em julho desde 1954 e turismo sazonal em épocas festivas (Wikipédia); Blues na Montanha em julho no Pico (Catraca Livre).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "2026: Pousada Apear R$ 281 (Booking) ÷2 = R$ 140; alimentação 2×R$ 35 (Numbeo nacional); entrada do Pico do Gavião R$ 10 (2025) como passeio. Sem o passeio (issue #67): 220 − 10 = 210.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 285,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 210 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 284,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "2026: Porto das Asas R$ 330 e Dela Inn 3 estrelas R$ 324 (Booking) ÷2 = R$ 164; alimentação R$ 120 (Numbeo 85+35); entrada do Pico R$ 10. Sem o passeio (issue #67): 294 − 10 = 284.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 386,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 284 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 535,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "2026: melhor hospedagem local, cabanas R$ 650 e R$ 810 (Booking) média R$ 730 ÷2 = R$ 365; alimentação 2×R$ 85 (Numbeo); entrada do Pico R$ 10. Sem o passeio (issue #67): 545 − 10 = 535.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 727,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 535 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 10,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/andradas.pt-br.html",
+          "titulo": "Hotéis em Andradas – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/pico-do-gaviao-revela-paisagens-de-tirar-o-folego-na-serra-da-mantiqueira/",
+          "titulo": "Pico do Gavião – Catraca Livre (24/05/2025)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Entrada do Pico do Gavião, R$ 10 por pessoa (2025). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1754887 (P625)."
+}

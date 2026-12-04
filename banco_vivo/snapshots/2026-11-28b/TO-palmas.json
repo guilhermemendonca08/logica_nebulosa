@@ -1,0 +1,929 @@
+{
+  "id": "TO-palmas",
+  "nome": "Palmas",
+  "uf": "TO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1721000",
+  "municipios_ibge": [
+    "1721000"
+  ],
+  "coordenadas": {
+    "lat": -10.18444,
+    "lon": -48.33361
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 333154,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1721000.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 1721000 na categorização vigente (classes nominais adotadas em 2025); região turística: Serras e Lago.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        275.3,
+        260.9,
+        273.8,
+        161.5,
+        24.5,
+        3.1,
+        0.3,
+        4.5,
+        23.2,
+        103.7,
+        203.2,
+        212.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.18444&longitude=-48.33361&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -10.18444, -48.33361 (célula com elevação 266.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        25.9,
+        25.9,
+        26.3,
+        26.9,
+        26.7,
+        27.1,
+        28.9,
+        30.1,
+        28.4,
+        26.7,
+        26.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-10.18444&longitude=-48.33361&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -10.18444, -48.33361 (célula com elevação 266.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 12.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Brigadeiro Lysias Rodrigues (SBPJ, Palmas-Tocantins), 3010 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -10.18444, -48.33361.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 31.05,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 94 homicídios registrados (SIM) / 302692 hab. (IBGE) = 31.05 por 100 mil. A taxa publicada no Ipeadata (194.83) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 29.92,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 276 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        298.6,
+        260.0,
+        264.0,
+        179.8,
+        60.5,
+        6.3,
+        0.9,
+        1.3,
+        46.2,
+        143.9,
+        223.6,
+        264.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83033 PALMAS-TO (alt. 267 m), a 4.6 km das coordenadas do destino. Anual 1750 mm; Open-Meteo 2015–2024 = 1547 mm (-12%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 20,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1721000. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 71,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1721000. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/tchibum-conheca-seis-praias-de-palmas-para-espantar-o-calor/",
+          "titulo": "Tchibum: conheça seis praias de Palmas - Portal Amazônia (07/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://conexaoto.com.br/2025/08/14/temporada-de-praia-2025-injeta-quase-r-1-bilhao-na-economia-tocantinense",
+          "titulo": "Temporada de Praia 2025 injeta quase R$ 1 bilhão na economia tocantinense - Conexão Tocantins (14/08/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Seis praias de água doce no lago da UHE Lajeado (Graciosa, Prata, Arnos, Buritis...) com estrutura, abertas o ano todo; doce, não mar: âncora 7, não 10. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (7) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-13",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Distrito de Taquaruçu (~30 km do centro, no município) tem serras, paredões e mirantes; atrativo relevante, mas complementar às praias. Sem clima de serra (mês mais frio com média de 25,8 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (5) está em extra.serra_relevo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "migrar_serra_clima"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/tchibum-conheca-seis-praias-de-palmas-para-espantar-o-calor/",
+          "titulo": "Tchibum: conheça seis praias de Palmas - Portal Amazônia (07/11/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lago de 170 km, cerca de 80 cachoeiras em Taquaruçu e Parque Cesamar; natureza é atrativo central. Jalapão fica fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/o-que-fazer",
+          "titulo": "O que fazer em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital planejada: Praça dos Girassóis, Memorial Coluna Prestes (Niemeyer), Palacinho e feiras; turismo urbano presente, mas modesto.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/tchibum-conheca-seis-praias-de-palmas-para-espantar-o-calor/",
+          "titulo": "Tchibum: conheça seis praias de Palmas - Portal Amazônia (07/11/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destaque regional: pôr do sol no lago e cachoeiras de até 70 m em Taquaruçu; Jalapão (destaque nacional) fica fora do município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://conexaoto.com.br/2026/06/30/temporada-de-praias-exige-atencao-redobrada-com-criancas",
+          "titulo": "Temporada de praias exige atenção redobrada com crianças - Conexão Tocantins (30/06/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://conexaoto.com.br/2020/01/07/corpo-de-bombeiros-militar-orienta-sobre-cuidados-com-cabeca-d-agua-nas-cachoeiras-da-regiao",
+          "titulo": "Corpo de Bombeiros orienta sobre cuidados com cabeça d'água nas cachoeiras da região - Conexão Tocantins (07/01/2020)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não relatam crimes contra turistas; alertas são naturais: afogamento nas praias de rio e cabeça d'água/pedras escorregadias nas cachoeiras.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/palmas",
+          "titulo": "Hotéis em Palmas - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis executivos 3–4* perto da Praça dos Girassóis, 2 hostels e pousadas; sem 5* nem resorts citados (o 'luxo' do guia parte de R$ 351).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto PMW a ~20 km com voos só nacionais; cidade isolada (973 km de Brasília), BR-153 e rodoviária; Taquaruçu exige carro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas curtas até cachoeiras em Taquaruçu (Roncadeira, Evilson, Escorrega Macaco) e Vale do Vai Quem Quer com guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/o-que-fazer",
+          "titulo": "O que fazer em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não citam mergulho, snorkel ou flutuação no município (nota por ausência de menção); fervedouros ficam no Jalapão, fora e distante.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/o-que-fazer-palmas-tocantins/",
+          "titulo": "O que fazer em Palmas, Tocantins - Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Travessia de barco à Ilha do Canela, lanchas e flutuantes para alugar no lago, barco pelo Rio Tocantins; caiaque e SUP nas praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/o-que-fazer-palmas-tocantins/",
+          "titulo": "O que fazer em Palmas, Tocantins - Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Tirolesa Voo do Pontal (~1.300 m, entre as maiores do país), rapel na Roncadeira (70 m), kitesurf e windsurf no lago.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não destacam vida noturna: palmenses vão às praias à noite, bares e shows na Graciosa; seção 'Beba e saia' vazia no guia pt.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há 2 hostels, mas transporte público a Taquaruçu é limitado e as cachoeiras pedem carro ou transporte particular.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pôr do sol na Graciosa, day use na Ilha do Canela e cachoeiras de Taquaruçu; hotelaria sem opções românticas de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/tchibum-conheca-seis-praias-de-palmas-para-espantar-o-calor/",
+          "titulo": "Tchibum: conheça seis praias de Palmas - Portal Amazônia (07/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praia do Prata com águas rasas e sombra para crianças, praias com playground e quadras, Ilha do Canela com área protegida por redes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/o-que-fazer-palmas-tocantins/",
+          "titulo": "O que fazer em Palmas, Tocantins - Quero Viajar Mais",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://conexaoto.com.br/2025/08/14/temporada-de-praia-2025-injeta-quase-r-1-bilhao-na-economia-tocantinense",
+          "titulo": "Temporada de Praia 2025 injeta quase R$ 1 bilhão na economia tocantinense - Conexão Tocantins (14/08/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barcos flutuantes alugados para festas, shows na temporada de praia, tirolesa; vida noturna limitada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://conexaoto.com.br/2025/08/14/temporada-de-praia-2025-injeta-quase-r-1-bilhao-na-economia-tocantinense",
+          "titulo": "Temporada de Praia 2025 injeta quase R$ 1 bilhão na economia tocantinense - Conexão Tocantins (14/08/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiodamanha.com.br/nacional/norte/2025/05/200872-temporada-de-praia-2025-lancada-em-to.html",
+          "titulo": "Temporada de Praia 2025 lançada em TO - Correio da Manhã (05/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Palmas-Hoteis.30355.hotel.ksp",
+          "titulo": "Hotéis em Palmas - KAYAK",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Temporada de Praia oficial do TO em julho–agosto (estação seca); KAYAK aponta agosto como mês mais caro; blog estende alta a maio–agosto.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/alimentacao",
+          "titulo": "Alimentação em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2022–26, Plano Diretor Sul/Centro: hostel/pousada R$ 180/2 (R$ 90) + comida R$ 65 (QCV baixo custo/econômico) + passeio R$ 40 (cachoeira R$ 20 + deslocamento). Sem o passeio (issue #67): 195 − 40 = 155.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 215,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Palmas-Hoteis.30355.hotel.ksp",
+          "titulo": "Hotéis em Palmas - KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/alimentacao",
+          "titulo": "Alimentação em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Julho/agosto, Plano Diretor Sul: quarto simples R$ 280/2 (R$ 140) + comida R$ 75 + passeio R$ 40; KAYAK: agosto é o mês mais caro. Sem o passeio (issue #67): 255 − 40 = 215.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/palmas",
+          "titulo": "Hotéis em Palmas - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/alimentacao",
+          "titulo": "Alimentação em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2022–26, entorno da Praça dos Girassóis: hotel 3* R$ 300/2 (R$ 150) + comida R$ 140 (QCV conforto) + Ilha do Canela R$ 50 + cachoeira R$ 25. Sem o passeio (issue #67): 365 − 75 = 290.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 425,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Palmas-Hoteis.30355.hotel.ksp",
+          "titulo": "Hotéis em Palmas - KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/palmas",
+          "titulo": "Hotéis em Palmas - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/alimentacao",
+          "titulo": "Alimentação em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Agosto (KAYAK: média R$ 704, dez R$ 252), Praça dos Girassóis: hotel R$ 550/2 (R$ 275) + comida R$ 150 + passeio R$ 80. Sem o passeio (issue #67): 505 − 80 = 425.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 545,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/palmas",
+          "titulo": "Hotéis em Palmas - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/o-que-fazer",
+          "titulo": "O que fazer em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2024–26, melhor hotel 4* (momondo 4* ~R$ 611) R$ 650/2 (R$ 325) + comida R$ 220 + tirolesa R$ 150 e Ilha do Canela R$ 100. Sem o passeio (issue #67): 795 − 250 = 545.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 740,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Palmas-Hoteis.30355.hotel.ksp",
+          "titulo": "Hotéis em Palmas - KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/palmas",
+          "titulo": "Hotéis em Palmas - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32041",
+          "titulo": "O que fazer em Taquaruçu em 1 dia - Fui Ser Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Julho/agosto, 4* perto da Praça dos Girassóis: R$ 1.000/2 (R$ 500) + comida R$ 240 + tirolesa e Ilha do Canela R$ 250. Sem o passeio (issue #67): 990 − 250 = 740.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 75,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-palmas/",
+          "titulo": "Hotéis em Palmas - Quero Viajar Mais (preços de jul/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/palmas",
+          "titulo": "Hotéis em Palmas - momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/palmas/alimentacao",
+          "titulo": "Alimentação em Palmas - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilha do Canela R$ 50 mais cachoeira R$ 25 por pessoa (2022–26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.praia_fluvial": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/tchibum-conheca-seis-praias-de-palmas-para-espantar-o-calor/",
+          "titulo": "Tchibum: conheça seis praias de Palmas - Portal Amazônia (07/11/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://conexaoto.com.br/2025/08/14/temporada-de-praia-2025-injeta-quase-r-1-bilhao-na-economia-tocantinense",
+          "titulo": "Temporada de Praia 2025 injeta quase R$ 1 bilhão na economia tocantinense - Conexão Tocantins (14/08/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.fuiserviajante.com/?p=32031",
+          "titulo": "O que fazer em Palmas TO - Fui Ser Viajante (atualizado 12/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Seis praias de água doce no lago da UHE Lajeado (Graciosa, Prata, Arnos, Buritis...) com estrutura, abertas o ano todo; doce, não mar: âncora 7, não 10.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.serra_relevo": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Palmas",
+          "titulo": "Palmas - Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/taquarucu/",
+          "titulo": "Taquaruçu, Tocantins: cachoeiras e atrações - Viagens e Caminhos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Distrito de Taquaruçu (~30 km do centro, no município) tem serras, paredões e mirantes; atrativo relevante, mas complementar às praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q178993 (P625)."
+}

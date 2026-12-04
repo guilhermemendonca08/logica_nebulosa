@@ -1,0 +1,772 @@
+{
+  "id": "MG-patos-de-minas",
+  "nome": "Patos de Minas",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3148004",
+  "municipios_ibge": [
+    "3148004"
+  ],
+  "coordenadas": {
+    "lat": -18.58694,
+    "lon": -46.51472
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 170404,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3148004.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 3148004 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos do Cerrado.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        204.9,
+        176.4,
+        104.9,
+        52.5,
+        24.2,
+        2.7,
+        0.6,
+        5.9,
+        20.0,
+        114.1,
+        175.9,
+        210.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.58694&longitude=-46.51472&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.58694, -46.51472 (célula com elevação 835.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.3,
+        22.9,
+        23.0,
+        22.2,
+        20.2,
+        19.5,
+        19.6,
+        21.5,
+        24.5,
+        24.6,
+        22.9,
+        23.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.58694&longitude=-46.51472&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.58694, -46.51472 (célula com elevação 835.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 9.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Patos de Minas (SNPD, Patos De Minas-Minas Gerais), 144 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -18.58694, -46.51472.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 13.82,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 22 homicídios registrados (SIM) / 159235 hab. (IBGE) = 13.82 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 8.13,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 38 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        275.5,
+        177.3,
+        206.9,
+        70.5,
+        33.2,
+        11.8,
+        3.8,
+        7.3,
+        43.3,
+        93.8,
+        207.6,
+        302.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83531 PATOS DE MINAS-MG (alt. 947.68 m), a 10.9 km das coordenadas do destino. Anual 1433 mm; Open-Meteo 2015–2024 = 1092 mm (-24%).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/534/patos-de-minas",
+          "titulo": "Patos de Minas - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Município no Alto Paranaíba, interior de Minas Gerais, sem litoral.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Relevo de planalto do Cerrado, sem vocação turística de serra ou montanha destacada nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+          "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque do Mocambo (18 ha), Parque da Mata do Catingueiro, Lagoa Grande e cachoeiras rurais; natureza é secundária ao perfil urbano/agro.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Polo regional do agronegócio com a Fenamilho (evento de porte nacional), Catedral de Santo Antônio, Museu da Cidade e pamonha patense.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Interesse local/regional com parques arborizados e Lagoa Grande; sem paisagens naturais ou patrimônio arquitetônico de destaque nacional.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Guias descrevem clima tranquilo de cidade do interior, sem alertas específicos contra turistas; cuidados comuns em aglomerações (limitado a 7 por ausência de alertas).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+          "titulo": "Hotéis em Patos de Minas - momondo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa oferta de hotéis econômicos (ibis budget) e executivos 3–4* (Fratele Business, Gálatas Golden, HZ); sem resorts ou hotéis de luxo 5*.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Aeroporto_de_Patos_de_Minas",
+          "titulo": "Aeroporto de Patos de Minas - Wikipédia",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://patosnoticias.com.br/crise-financeira-da-azul-foi-crucial-para-a-retirada-do-atr-72-entenda/",
+          "titulo": "Retirada do ATR 72 em Patos de Minas - Patos Notícias (2025)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Aeroporto local (9,8 km) com voos regulares Azul Conecta (Caravan, 9 lugares) para Confins; entroncamento rodoviário pela BR-365 e BR-354.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+          "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Trilhas curtas urbanas no Parque do Mocambo e Mata do Catingueiro e estradas rurais de bike; sem roteiro estruturado de trekking.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem mar nem pontos de mergulho ou flutuação citados nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+          "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Apenas pedalinhos no lago do Parque do Mocambo; nenhum passeio de barco citado nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo",
+          "titulo": "Turismo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/534/patos-de-minas",
+          "titulo": "Patos de Minas - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Nenhuma oferta estruturada de esportes radicais citada nas fontes (nota por ausência de menção).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Polo universitário com bares, botecos, choperias e música ao vivo nos fins de semana; pico intenso nos shows noturnos da Fenamilho.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa estrutura urbana e hotéis econômicos, mas voltada a negócios e eventos; poucas atrações para turismo solo de lazer fora da Fenamilho.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Hotéis executivos confortáveis e boa gastronomia, mas poucos atrativos românticos típicos em comparação a estâncias mineiras.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.patosdeminas.mg.gov.br/portal/turismo/0/9/723/parque-do-mocambo",
+          "titulo": "Parque do Mocambo - Prefeitura de Patos de Minas",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parque do Mocambo (parquinho, quiosques, pedalinhos), Mata do Catingueiro, Lagoa Grande e programação diurna da Fenamilho funcionam bem para famílias.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://tripetravel.com.br/conhecer-patos-de-minas/",
+          "titulo": "Conhecer Patos de Minas - Tripe Travel",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Muito procurado por grupos durante a Fenamilho (shows nacionais e rodeios) e com cena ativa de bares universitários nos fins de semana.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/534/patos-de-minas",
+          "titulo": "Patos de Minas - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Final de maio e início de junho concentram a Festa Nacional do Milho (Fenamilho), principal pico turístico que lota a rede hoteleira.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+          "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro (2025-26): hotel econômico R$ 160/2 (R$ 80; ibis budget/simples R$ 130–200) + comida R$ 60 (PF R$ 18–25) + parques/transporte R$ 30. Sem o passeio (issue #67): 170 − 30 = 140.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Fenamilho, mai–jun (2025-26): hotel econômico inflacionado R$ 260/2 (R$ 130) + comida R$ 70 + ingresso/transporte evento R$ 50. Sem o passeio (issue #67): 250 − 50 = 200.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+          "titulo": "Hotéis em Patos de Minas - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+          "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro (2025-26): hotel 3* R$ 300/2 (R$ 150; faixa R$ 250–400) + comida R$ 110 + transporte/lazer local R$ 50. Sem o passeio (issue #67): 310 − 50 = 260.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 360,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+          "titulo": "Hotéis em Patos de Minas - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Fenamilho, mai–jun (2025-26): hotel 3* inflacionado R$ 460/2 (R$ 230) + comida R$ 130 + ingresso show/rodeio R$ 80. Sem o passeio (issue #67): 440 − 80 = 360.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 350,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+          "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo 5* (2025-26): Fratele/Gálatas 4* R$ 400/2 (R$ 200; faixa R$ 320–450) + comida R$ 150 + lazer/transporte R$ 70. Sem o passeio (issue #67): 420 − 70 = 350.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 500,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Patos-de-Minas-Hoteis.54021.hotel.ksp",
+          "titulo": "Hotéis em Patos de Minas - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo local na Fenamilho, mai–jun (2025-26): hotel 4* inflacionado R$ 640/2 (R$ 320) + comida R$ 180 + ingresso camarote/evento R$ 100. Sem o passeio (issue #67): 600 − 100 = 500.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 13,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3148004. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 92,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3148004. Dados OSM de 2026-11-26. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/patos-de-minas",
+          "titulo": "Hotéis em Patos de Minas - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.custodevida.com.br/comparar/mg-patos-de-minas/mg-uberlandia/",
+          "titulo": "Custo de vida em Patos de Minas - Custo de Vida",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://fenamilho.com.br/",
+          "titulo": "Fenamilho - Festa Nacional do Milho (site oficial)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Transporte/lazer local R$ 50 genérico; não é preço observado (2025-26).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q984571 (P625)."
+}

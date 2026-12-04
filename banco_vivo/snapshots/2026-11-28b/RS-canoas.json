@@ -1,0 +1,749 @@
+{
+  "id": "RS-canoas",
+  "nome": "Canoas",
+  "uf": "RS",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4304606",
+  "municipios_ibge": [
+    "4304606"
+  ],
+  "coordenadas": {
+    "lat": -29.92,
+    "lon": -51.18
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 359845,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4304606.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 4304606 na categorização vigente (classes nominais adotadas em 2025); região turística: Delta do Jacuí.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        122.0,
+        99.7,
+        134.4,
+        91.8,
+        173.1,
+        142.7,
+        133.5,
+        98.4,
+        180.6,
+        157.7,
+        127.3,
+        116.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.92&longitude=-51.18&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -29.92, -51.18 (célula com elevação 22.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.2,
+        24.6,
+        23.1,
+        20.8,
+        16.7,
+        14.8,
+        14.4,
+        15.7,
+        17.5,
+        19.2,
+        21.1,
+        23.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-29.92&longitude=-51.18&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -29.92, -51.18 (célula com elevação 22.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 8.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Salgado Filho (SBPA, Porto Alegre-Rio Grande do Sul), 29529 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -29.92, -51.18.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 26.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 92 homicídios registrados (SIM) / 347657 hab. (IBGE) = 26.46 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 21.14,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 221 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        120.7,
+        110.8,
+        103.3,
+        114.4,
+        112.8,
+        130.4,
+        163.5,
+        120.1,
+        147.8,
+        153.2,
+        105.5,
+        112.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83967 PORTO ALEGRE-RS (alt. 41.18 m), a 14.9 km das coordenadas do destino. Anual 1495 mm; Open-Meteo 2015–2024 = 1578 mm (+6%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikipédia cita a Praia da Paquetá como ponto natural, mas é praia fluvial e não aparece em guias de viagem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município de planície na região metropolitana de Porto Alegre; nenhuma serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Getúlio Vargas (Capão do Corvo) com trilhas e mini zoo gratuito, Ilha das Garças e Praia da Paquetá; atrativos locais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Museu Ulbra, Museu Histórico, Base Aérea, sambódromo, shoppings e Brique do Corvo; atrativos urbanos secundários frente a Porto Alegre (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parques urbanos e praças (113); fontes destacam qualidade de vida e não paisagem; interesse local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://canoas.rs.gov.br/indicadores-da-seguranca-publica-em-canoas-2019",
+          "titulo": "Indicadores da segurança pública em Canoas – Prefeitura (trecho de busca: homicídios 2024 -25,9%)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas encontrado; homicídios de 2024 caíram 25,9% frente a 2023 segundo o observatório municipal; taxa oficial 26,5/100 mil é contexto.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Redes (Intercity, Ibis, Canoas Parque Hotel), resort Morada del Este e pousadas a R$ 92–317; sem hotel de luxo distinto.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto Salgado Filho (Porto Alegre) a ~8–10 km, com milhares de voos; Trensurb e BR-116 ligam a Porto Alegre (14 km).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Getúlio Vargas com trilhas urbanas curtas; nenhuma trilha de natureza citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade de mergulho ou snorkel citada (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco citado; só a Praia da Paquetá e a Ilha das Garças como pontos naturais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum esporte de aventura citado (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sambódromo, shoppings e bares de cidade grande; a vida noturna turística está em Porto Alegre (fora do município).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis de rede acessíveis e Trensurb a Porto Alegre; poucos atrativos próprios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem hospedagem de charme nem atrativo romântico citado; os programas estão em Porto Alegre (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Getúlio Vargas com mini zoo gratuito, Brique do Corvo e museus; estrutura simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sambódromo, carnaval, shoppings e parques; sem roteiro de grupos além de Porto Alegre.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Canoas",
+          "titulo": "Canoas – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.quintoandar.com.br/guias/?p=447832",
+          "titulo": "O que fazer em Canoas – QuintoAndar Guias (trecho de resultado de busca)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade de negócios e passagem (aeroporto Salgado Filho); nenhuma temporada de lazer citada (momondo: agosto mais caro, só apoio)",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 180 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 390,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 390 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.35,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ville House Hotel R$ 156 / pousadas R$ 92–167 (~R$ 156 ÷2 = R$ 78) + comida R$ 100 (perfil mochileiro, proxy Porto Alegre) + passeio R$ 0 (parque e mini zoo gratuitos); 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.35,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ibis Canoas Shopping R$ 266/Intercity R$ 317 (~R$ 290 ÷2 = R$ 145) + comida R$ 132 (perfil econômico, proxy Porto Alegre) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 390,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: hotel 4 estrelas média R$ 444 (÷2 = R$ 222) + comida R$ 168 (perfil conforto, proxy Porto Alegre) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 14,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4304606. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 65,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4304606. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.35,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/canoas",
+          "titulo": "Hotéis em Canoas (RS) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/porto-alegre/alimentacao",
+          "titulo": "Alimentação em Porto Alegre – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque e mini zoo gratuitos; nenhum passeio pago na conta (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-11"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q194325 (P625)."
+}

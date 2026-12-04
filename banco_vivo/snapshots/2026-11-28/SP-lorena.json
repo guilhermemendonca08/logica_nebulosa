@@ -1,0 +1,665 @@
+{
+  "id": "SP-lorena",
+  "nome": "Lorena",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3527207",
+  "municipios_ibge": [
+    "3527207"
+  ],
+  "coordenadas": {
+    "lat": -22.73083,
+    "lon": -45.12472
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 87551,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3527207.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3527207 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística da Fé.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        177.1,
+        150.9,
+        117.8,
+        52.3,
+        39.2,
+        19.1,
+        14.5,
+        34.4,
+        47.9,
+        99.3,
+        143.7,
+        151.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.73083&longitude=-45.12472&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.73083, -45.12472 (célula com elevação 525.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.6,
+        24.2,
+        23.8,
+        22.3,
+        19.7,
+        18.6,
+        18.3,
+        19.3,
+        22.4,
+        23.0,
+        22.9,
+        23.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.73083&longitude=-45.12472&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.73083, -45.12472 (célula com elevação 525.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 94.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Professor Urbano Ernesto Stumpf (SBSJ, São José Dos Campos-São Paulo), 292 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.73083, -45.12472.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 33.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 28 homicídios registrados (SIM) / 84855 hab. (IBGE) = 33.00 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 16.7,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 44 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3527207. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 24,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3527207. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município interiorano no Vale do Paraíba paulista, sem litoral nem praias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede a 524 m de altitude em planície do rio Paraíba do Sul cercada pela Serra da Mantiqueira, mas não é destino serrano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.netcampos.com/lorena/passeios/floresta-nacional-de-lorena.html",
+          "titulo": "Floresta Nacional de Lorena – NetCampos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Floresta Nacional de Lorena (unidade de conservação de Mata Atlântica aberta de ter–dom) é a principal referência natural local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade histórica do Vale do Paraíba (vila desde 1788, ~87 mil hab.), polo de serviços e passagem próximo a Aparecida e Cachoeira Paulista.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.netcampos.com/lorena/passeios/floresta-nacional-de-lorena.html",
+          "titulo": "Floresta Nacional de Lorena – NetCampos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Paisagem de planície do Vale do Paraíba com remanescente de Mata Atlântica na Floresta Nacional de Lorena; interesse local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma página lida traz alerta específico a turistas (nota por ausência, teto 7); taxa oficial alta (33,00/100 mil em 2022) não baixa abaixo de 6 sem alerta turístico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "9 hotéis no momondo com redes econômicas/corporativas (ibis budget R$ 196, ibis R$ 252, O Paturi R$ 269, Pousada Vista Alegre R$ 280); sem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Acesso rodoviário direto pela Via Dutra (BR-116), BR-459 e SP-062, no eixo São Paulo–Rio e a 94,4 km do aeroporto de São José dos Campos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.netcampos.com/lorena/passeios/floresta-nacional-de-lorena.html",
+          "titulo": "Floresta Nacional de Lorena – NetCampos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas autorizadas e educação ambiental na Floresta Nacional de Lorena (ter–dom, 6h–18h); oferta secundária restrita a uma unidade.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral nem pontos de mergulho ou flutuação citados nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cortada pelo rio Paraíba do Sul, mas sem passeios turísticos de barco citados nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.netcampos.com/lorena/passeios/floresta-nacional-de-lorena.html",
+          "titulo": "Floresta Nacional de Lorena – NetCampos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade ou operadora de esporte radical citada nas páginas lidas (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade média do Vale do Paraíba com bares e comércio local, sem vida noturna turística destacada nas fontes (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Base prática na Via Dutra com hotéis econômicos de rede (ibis budget R$ 196) para trabalho ou passagem; poucos atrativos próprios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotelaria corporativa e de passagem, sem pousadas de charme ou roteiros românticos citados nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.netcampos.com/lorena/passeios/floresta-nacional-de-lorena.html",
+          "titulo": "Floresta Nacional de Lorena – NetCampos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Floresta Nacional de Lorena é recomendada para famílias e a cidade serve de apoio próximo a Aparecida/Guaratinguetá, mas com oferta própria limitada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de serviços e passagem sem roteiros de aventura ou vida noturna turística voltados a grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Lorena_(S%C3%A3o_Paulo)",
+          "titulo": "Lorena (São Paulo) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.netcampos.com/lorena/passeios/floresta-nacional-de-lorena.html",
+          "titulo": "Floresta Nacional de Lorena – NetCampos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: cidade de serviços, ensino e passagem no Vale do Paraíba (momondo aponta outubro mais caro por fluxo regional, sem alta temporada de lazer própria)",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 207,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "ibis budget Lorena R$ 196/2 (R$ 98; momondo 2026) + alimentação baixo custo R$ 109 (QCV São Paulo, mai/2025, proxy superestima interior) + Flona gratuita R$ 0 = R$ 207.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 207,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 207 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 276,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "O Paturi Hotel R$ 269/2 (R$ 135; momondo 2026; ibis Lorena R$ 252) + alimentação econômica R$ 141 (QCV São Paulo, mai/2025, proxy) + Flona gratuita R$ 0 = R$ 276.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 276,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 276 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 276,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (276).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 276,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (276).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/lorena",
+          "titulo": "Hotéis em Lorena – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Flona gratuita. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-38"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1948966 (P625)."
+}

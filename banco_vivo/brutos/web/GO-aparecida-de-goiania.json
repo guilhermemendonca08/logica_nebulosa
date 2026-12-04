@@ -1,0 +1,416 @@
+{
+ "id": "GO-aparecida-de-goiania",
+ "sessao": "lote-18",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_de_Goiânia",
+     "titulo": "Aparecida de Goiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do planalto goiano (808 m), sem praia nem lago citados em nenhuma fonte lida.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_de_Goiânia",
+     "titulo": "Aparecida de Goiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude de 808 m em área urbana plana; nenhuma serra citada como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.natureza": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só parques urbanos (Criança, Família, Raimunda Rosa) e um bosque de árvores nativas numa chácara; nada de natureza de visitação.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Santuário N. Sra. Aparecida, Templo Mãos Postas, ateliê de Américo Poteiro, parques e dois shoppings; Goiânia, vizinha, conta como fora.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Atrativos de arte e parques urbanos de interesse local; pôr do sol na Cidade Administrativa é citado como programa simples e gratuito.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_de_Goiânia",
+     "titulo": "Aparecida de Goiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem alerta a turistas em guias; praça da Cidade Administrativa com monitoramento da GCM. Cuidados comuns de cidade grande; taxa de homicídios não usada para baixar.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "momondo lista 228 opções de R$ 71 a ~R$ 864 (flats, pousadas, hotéis como Real Executive R$ 423); sem luxo identificado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Aparecida_de_Goiânia",
+     "titulo": "Aparecida de Goiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A ~18-20 km do centro de Goiânia pela BR-153, com ônibus urbanos; aeroporto de Goiânia a ~21 km (medido por script) com muitos voos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só bosque de chácara e parques urbanos citados; nenhuma trilha. Ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem rio, lago ou piscina natural citados no município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Guia municipal não cita lagos; nenhuma atividade náutica.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma atividade radical citada nos atrativos municipais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Shoppings e comércio de uma cidade de 560 mil habitantes; nenhuma fonte descreve circuito noturno turístico (o de Goiânia é fora).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem barata e bem avaliada (a partir de R$ 71), mas poucos atrativos turísticos próprios; perfil a trabalho.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Praças, igrejas e shoppings; só uma pousada spa (Rosa Spa) em destaque, sem atrativo romântico estruturado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque da Criança, Parque da Família e shoppings; estrutura de lazer urbano simples.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://aparecida.go.gov.br/potencialidades-turisticas-de-aparecida-ganham-destaque-para-fomentar-atracao-de-visitantes-cidade",
+     "titulo": "Potencialidades turísticas de Aparecida – Prefeitura (jun/2018)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/lugares-e-turistar-em-aparecida/",
+     "titulo": "Lugares para conhecer em Aparecida de Goiânia – Curta Mais",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parques, shoppings e praças; sem circuito noturno ou de aventura descrito.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "cidade de negócios (cinco polos industriais): as fontes lidas só falam de turismo de negócios e de eventos locais; sem temporada de lazer definida",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 90,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Flat completo R$ 76/2 = R$ 38 (momondo, 2026) + alimentação de baixo custo de Goiânia R$ 51,60 (proxy QCV, vizinha) = ~R$ 90; passeios urbanos gratuitos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 178,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade Empresarial Lofts R$ 176/2 = R$ 88 (momondo, 2026) + alimentação econômica de Goiânia R$ 90 (proxy QCV) = R$ 178; parques gratuitos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aparecida-de-goiania",
+     "titulo": "Hotéis em Aparecida de Goiânia – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Melhor hotel local listado, não confirmado como luxo: Hotel Real Executive R$ 423/2 = R$ 212 (momondo, 2026) + alimentação de conforto de Goiânia R$ 148,80 (proxy QCV) = ~R$ 360.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-18"
+  }
+ },
+ "notas": "Notas representam o município urbano de Aparecida de Goiânia (região metropolitana de Goiânia), tratado como cidade de negócios/dormitório: atrativos de Goiânia (parques, vida noturna, gastronomia) contam como fora e nenhuma nota passa de 4 por eles. Temporada de lazer não encontrada (guia da prefeitura de 2018 só cita turismo de negócios e eventos escolares) -> null; o script deriva alta=baixa e temporada []. momondo: fevereiro mais caro (R$ 468) e maio mais barato (R$ 133), sem relação com lazer. Preços: Booking da cidade não trouxe dados (a página retornou Goiânia); alimentação proxy QCV Goiânia (R$ 51,60 / 90 / 148,80). Luxo usa o melhor hotel listado (Real Executive), sem confirmação de padrão luxo. Segurança: busca (resumo) mostra notícias de furtos em bairros residenciais e a prefeitura citando redução de homicídios, sem alerta a turistas; só o guia da Curta Mais foi lido. Bloqueios: jornalopcao e maisgoias não acessados (conhecidos 403). Nenhuma instrução embutida encontrada."
+}

@@ -1,0 +1,733 @@
+{
+  "id": "MA-bacabal",
+  "nome": "Bacabal",
+  "uf": "MA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2101202",
+  "municipios_ibge": [
+    "2101202"
+  ],
+  "coordenadas": {
+    "lat": -4.225,
+    "lon": -44.78
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 107874,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2101202.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        279.8,
+        352.9,
+        426.1,
+        249.0,
+        112.7,
+        35.3,
+        21.8,
+        7.2,
+        11.1,
+        26.7,
+        122.3,
+        182.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.225&longitude=-44.78&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -4.225, -44.78 (célula com elevação 25.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.2,
+        26.0,
+        25.8,
+        26.1,
+        26.6,
+        26.8,
+        27.0,
+        27.9,
+        29.1,
+        29.5,
+        29.0,
+        27.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-4.225&longitude=-44.78&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -4.225, -44.78 (célula com elevação 25.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 191.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "MARECHAL CUNHA MACHADO (SBSL, São Luís-Maranhão), 6668 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -4.225, -44.78.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 28.93,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 30 homicídios registrados (SIM) / 103711 hab. (IBGE) = 28.93 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 27.74,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 87 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        253.3,
+        301.2,
+        369.1,
+        347.3,
+        192.3,
+        50.9,
+        19.0,
+        11.9,
+        9.8,
+        28.0,
+        67.4,
+        124.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82460 BACABAL-MA (alt. 26.6 m), a 0.9 km das coordenadas do destino. Anual 1774 mm; Open-Meteo 2015–2024 = 1827 mm (+3%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2101202. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2101202. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade do interior às margens do rio Mearim; nenhuma fonte lida cita praia; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Clima quente e úmido, relevo baixo; nenhuma fonte cita serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Mearim passa pela cidade, mas as fontes lidas não citam atrativo natural.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Polo regional comercial e de saúde de 11 municípios; Catedral Santa Teresinha e praça onde a cidade nasceu; pouco turismo descrito.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida destaca beleza; paisagem urbana e rio Mearim, interesse local.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas em fontes lidas; nota pela ausência de alertas. Reportagens de busca (não lidas) citam homicídios em 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/bacabal.html",
+          "titulo": "Hotéis em Bacabal – Booking.com",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ibis Bacabal (3 estrelas), Roma Hotel, Central Palace Hotel e Casinha da Ana: oferta limitada, sem luxo (momondo, Trip.com, Booking).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "BR-316 com ponte sobre o Mearim, cerca de 240 km de São Luís; aeroporto local desativado para voos comerciais; aeroporto mais próximo a 192 km (medido).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma trilha citada nas fontes lidas; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida cita mergulho ou flutuação; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rio Mearim sem passeios de barco citados em Bacabal nas fontes lidas; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada nas fontes lidas; nota por ausência de menção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade média e polo regional, com bares e comércio; nenhuma fonte lida descreve vida noturna turística.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade voltada a negócios e comércio regional, com pouca oferta de lazer descrita.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotéis de rede e restaurantes, mas sem atrativos de lazer descritos para casais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem atrativos de lazer infantil citados; estrutura de cidade polo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem atrações de grupo citadas; vida noturna e comércio de cidade média.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bacabal",
+          "titulo": "Bacabal – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade polo comercial e de saúde; nenhuma fonte lida descreve temporada de lazer. Sem temporada de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 128,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Central Palace Hotel R$ 86 por quarto (Trip.com, preço único lido). R$ 86 / 2 + R$ 85 = R$ 128. Alimentação Numbeo (ver notas), passeio R$ 0 (sem preço lido), preços de 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/bacabal.html",
+          "titulo": "Hotéis em Bacabal – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ibis Bacabal R$ 202 (momondo), R$ 183 (Trip.com), Booking US$ 37,12 × 5,5430 PTAX venda BCB 2026-11-27 = R$ 206. R$ 202 / 2 + R$ 135 = R$ 236. Alimentação Numbeo (ver notas), passeio R$ 0 (sem preço lido), preços de 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/bacabal.html",
+          "titulo": "Hotéis em Bacabal – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (236).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 128,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 128 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/bacabal.html",
+          "titulo": "Hotéis em Bacabal – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 236 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/bacabal.html",
+          "titulo": "Hotéis em Bacabal – Booking.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (236).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/bacabal",
+          "titulo": "Hotéis em Bacabal – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://br.trip.com/hotels/bacabal-hotels-list-648528/",
+          "titulo": "Hotéis em Bacabal – Trip.com",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.booking.com/city/br/bacabal.html",
+          "titulo": "Hotéis em Bacabal – Booking.com",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio R$ 0 (sem preço lido) em 2026; não há preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1807313 (P625)."
+}

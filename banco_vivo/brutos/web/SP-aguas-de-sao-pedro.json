@@ -1,0 +1,441 @@
+{
+ "id": "SP-aguas-de-sao-pedro",
+ "sessao": "lote-40",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Município interiorano de 3,61 km² sem litoral nem praia fluvial; o Thermas Water Park fica fora do município, em São Pedro.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Integra a Região Turística Serra do Itaqueri, mas o território (470 m de altitude) tem colinas suaves; a encosta alta da serra fica em São Pedro.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Estância hidromineral conhecida pelas fontes de águas medicinais sulfurosas, Parque Municipal Dr. Octávio Moura Andrade, Parque das Águas e área muito arborizada.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://grandehotelsenac.com.br/",
+     "titulo": "Grande Hotel Senac – Site oficial",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Estância hidromineral planejada (100% urbana, menor município de SP), com Balneário/Spa Thermal, Fontanário e o Grande Hotel São Pedro em estilo Art Déco.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://grandehotelsenac.com.br/",
+     "titulo": "Grande Hotel Senac – Site oficial",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Estância hidromineral charmosa com parques arborizados, fontes e arquitetura Art Déco do Grande Hotel: destaque regional no interior de SP.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Ausência de alertas de segurança para turistas nas fontes lidas; pequena estância hidromineral tranquila com alto IDH (IFDM 2025 mais alto do Brasil).",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://grandehotelsenac.com.br/ghp_hotel/grande-hotel-sao-pedro/",
+     "titulo": "Grande Hotel São Pedro – Grande Hotel Senac",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Ampla variedade para o porte da cidade, do econômico (R$ 129) a pousadas e hotéis-spa (Ls Villas, Avenida Charme) até o 5* Grande Hotel Senac.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Acesso asfaltado pela Rodovia Geraldo de Barros (SP-304), a 29 km de Piracicaba e 187 km de São Paulo; aeroporto comercial mais próximo a 80,4 km.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "atividade.trilha": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Caminhadas leves nos parques municipais (Dr. Octávio Moura Andrade e Parque das Águas); trilhas de serra e cachoeiras ficam fora, em São Pedro.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Sem mar nem rios de mergulho ou flutuação; águas do município são de balneário termal e fontes minerais.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Município de 3,61 km² sem rios navegáveis ou passeios de barco citados nas fontes.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Perfil voltado a descanso e termalismo; ausência de esportes radicais no município (voo livre e trilhas da serra ficam na vizinha São Pedro).",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://grandehotelsenac.com.br/ghp_hotel/grande-hotel-sao-pedro/",
+     "titulo": "Grande Hotel São Pedro – Grande Hotel Senac",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Estância tranquila voltada a bem-estar; vida noturna limitada a restaurantes, bares de hotel e passeio noturno no centro.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "passeio.sozinho": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Cidade compacta, caminhável e tranquila para viagens solo de descanso e banhos termais, com pouca vida social noturna.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "passeio.casal": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://grandehotelsenac.com.br/ghp_hotel/grande-hotel-sao-pedro/",
+     "titulo": "Grande Hotel São Pedro – Grande Hotel Senac",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Muito adequado para casais em busca de relaxamento, spas, banhos sulfurosos, hotéis de charme (Avenida Charme, Ls Villas) e o Grande Hotel Senac.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "passeio.familia": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://grandehotelsenac.com.br/ghp_hotel/grande-hotel-sao-pedro/",
+     "titulo": "Grande Hotel São Pedro – Grande Hotel Senac",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Destino familiar consolidado: Grande Hotel Senac com estrutura infantil (Copa do Bebê, restaurante infantil), parques arborizados e proximidade do Thermas Water Park (São Pedro).",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/%C3%81guas_de_S%C3%A3o_Pedro",
+     "titulo": "Águas de São Pedro – Wikipédia",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Possível para grupos tranquilos em busca de descanso e parques, mas sem baladas ou esportes radicais no município.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    1,
+    2,
+    7,
+    12
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://grandehotelsenac.com.br/ghp_hotel/grande-hotel-sao-pedro/",
+     "titulo": "Grande Hotel São Pedro – Grande Hotel Senac",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "momondo: julho é o mês mais caro (R$ 1.774/noite, +220%), seguido de fev (R$ 637), jan (R$ 512) e dez (R$ 486); Grande Hotel Senac destaca pacotes de Natal e Férias de Janeiro.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 140,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hospedagem simples R$ 176/2 (R$ 88; momondo a partir de R$ 129–194) + comida R$ 53 (QCV Campinas econômico, proxy) + Fontanário e parques municipais gratuitos; 2026.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem tarifa observada de hospedagem econômica na alta temporada",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 260,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hotel moderado R$ 340/2 (R$ 170; Hotel Imigrantes R$ 306, Pousada Casablanca R$ 370; média de maio R$ 298 na momondo) + comida R$ 90 (QCV Campinas médio, proxy) + parques/fontes gratuitos; 2026.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 345,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hotel em janeiro R$ 512/2 (R$ 256; média mensal observada em jan na momondo; fev R$ 637) + comida R$ 90 (QCV Campinas médio, proxy) + parques/fontes gratuitos; 2026.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 530,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/aguas-de-sao-pedro",
+     "titulo": "Hotéis em Águas de São Pedro – momondo",
+     "acesso": "2026-11-28"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/campinas/alimentacao",
+     "titulo": "Alimentação em Campinas – Quanto Custa Viajar",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Hotel de padrão superior R$ 750/2 (R$ 375; Ls Villas Hotel & Spa R$ 664, Avenida Charme Hotel R$ 828 na momondo) + comida R$ 154 (QCV Campinas luxo, proxy) + parques/fontes gratuitos; 2026.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1320,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://grandehotelsenac.com.br/ghp_hotel/grande-hotel-sao-pedro/",
+     "titulo": "Grande Hotel São Pedro – Grande Hotel Senac",
+     "acesso": "2026-11-28"
+    }
+   ],
+   "evidencia": "Grande Hotel São Pedro Senac 5*, pacote Férias de Janeiro (2 diárias, pensão completa e lazer): 6x R$ 881 = R$ 5.286 (R$ 2.643/noite casal ÷ 2 = R$ 1.322/pessoa/dia); 2026/2027.",
+   "coletado_em": "2026-11-28",
+   "sessao": "lote-40"
+  }
+ },
+ "notas": "Águas de São Pedro é enclave cercado por São Pedro (SP); o Thermas Water Park e a encosta alta da Serra do Itaqueri ficam em São Pedro (fora do município). Taxa oficial de homicídios de 2022 (35,97/100 mil) corresponde a 1 único caso em 2.933 hab. e não reflete insegurança turística; mantida percepção 7 por ausência de alertas. Alimentação aproximada por QCV Campinas (QCV local e Piracicaba deram 404). Resumo de busca citou banho sulfuroso no Spa Thermal a R$ 40 para turista, mas a página da prefeitura não exibiu a tabela no HTML lido; adotadas atrações públicas gratuitas (Fontanário e parques) na cesta de custos. Nenhuma fonte bloqueou. Nenhuma instrução embutida encontrada."
+}

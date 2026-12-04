@@ -1,0 +1,701 @@
+{
+  "id": "BA-alcobaca",
+  "nome": "Alcobaça",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2900801",
+  "municipios_ibge": [
+    "2900801"
+  ],
+  "coordenadas": {
+    "lat": -17.51889,
+    "lon": -39.19583
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 25769,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2900801.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        86.7,
+        67.8,
+        81.9,
+        106.7,
+        81.2,
+        59.0,
+        51.2,
+        55.9,
+        50.9,
+        98.3,
+        155.1,
+        157.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-17.51889&longitude=-39.19583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -17.51889, -39.19583 (célula com elevação 5.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.3,
+        26.7,
+        26.6,
+        25.8,
+        24.5,
+        23.4,
+        22.7,
+        22.9,
+        23.9,
+        24.9,
+        25.2,
+        25.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-17.51889&longitude=-39.19583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -17.51889, -39.19583 (célula com elevação 5.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 120.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Porto Seguro (SBPS, Porto Seguro-Bahia), 9392 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -17.51889, -39.19583.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 93.76,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 23 homicídios registrados (SIM) / 24530 hab. (IBGE) = 93.76 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 84.86,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 59 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Alcobaça_(Bahia)",
+          "titulo": "Alcobaça (Bahia) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia do Centro longa e dourada, Praia da Barra com mangue e Praia do Farol mais calma; a Costa das Baleias é o principal atrativo local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Alcobaça_(Bahia)",
+          "titulo": "Alcobaça (Bahia) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município litoral plano; nenhuma fonte lida cita serra (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mangue da Barra, recifes das Timbebas e Parcel das Paredes e temporada de baleias; Abrolhos fica fora (saídas de Caravelas).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Alcobaça_(Bahia)",
+          "titulo": "Alcobaça (Bahia) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Matriz de São Bernardo (1887), casarão de 1892, Cacimba do Conselho e festas (Mouros e Cristãos); acervo pequeno.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias tranquilas e mangue de alcance regional; as paisagens de maior fama (Abrolhos, Corumbau) ficam fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.correio24horas.com.br/bahia/por-que-os-turistas-nao-se-sentem-seguros-na-bahia-0825",
+          "titulo": "Por que os turistas não se sentem seguros na Bahia – Correio (ago/2025)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guias lidos não alertam para Alcobaça; reportagens do Correio (fora do município: Corumbau/Prado, Caraíva) citam turistas baleadas e facções; taxa oficial alta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.mundi.com.br/hoteis/alcoba%C3%A7a-64448.ksp",
+          "titulo": "Hotéis em Alcobaça, Brasil – Mundi",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=71822",
+          "titulo": "Guia de Pousada em Alcobaça – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 60 hospedagens (Mundi); pousadas de 2–3 estrelas com piscina, topo ~R$ 366 na momondo; nenhum hotel de luxo citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Alcobaça_(Bahia)",
+          "titulo": "Alcobaça (Bahia) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=71822",
+          "titulo": "Guia de Pousada em Alcobaça – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem aeroporto com voos regulares: Porto Seguro a ~121 km em linha reta; acesso por BR-101 e BA-290, ~813 km de Salvador; transporte por estrada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida cita trilhas; só caminhadas urbanas e de praia (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Recifes das Timbebas e Parcel das Paredes são populares para snorkel e mergulho (barco); Abrolhos, fora do município, sai de Caravelas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de barco aos recifes e pelo rio Itanhém; observação de baleias sai sobretudo de Caravelas (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia da Barra serve a pesca e esportes aquáticos, sem operadores de aventura citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares e lanchonetes no Calçadão Central e na Praça da Caixa d'Água; festas de lua no Farol; cena pequena.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=71822",
+          "titulo": "Guia de Pousada em Alcobaça – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade pequena e tranquila, com oferta limitada para quem viaja só; possível, com restrições.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=71822",
+          "titulo": "Guia de Pousada em Alcobaça – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias calmas, pousadas simples com piscina e passeio de barco aos recifes; funciona bem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia do Centro junto à cidade e pousadas com piscina; infraestrutura simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias, barzinhos no calçadão e festas; cena noturna modesta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Verão (dez–fev; fevereiro é o mês mais caro na momondo, só apoio) e baleias jul–nov, pico ago–set; janeiro tem festas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 144,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada do Deck R$ 148/2 = R$ 74 (momondo, 2026) + comida R$ 70 (2 refeições baratas a R$ 35, Numbeo Brasil, média nacional) + passeio R$ 0 (praia gratuita; preço de barco não encontrado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 196,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 144 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 254,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas Verdes Mares e Paraiso Tropical R$ 272 e Pé de Caju R$ 260 (média R$ 268/2 = R$ 134; momondo, 2026) + comida R$ 120 (refeição média R$ 85 por pessoa + 1 barata R$ 35, Numbeo Brasil, média nacional) + passeio R$ 0.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 254 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 254,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (254).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (345).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2900801. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 16,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2900801. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/alcobaca-city",
+          "titulo": "Hotéis em Alcobaça (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.bahia.ws/en/alcobaca-tourism-guide/",
+          "titulo": "Alcobaça tourism guide – bahia.ws",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio R$ 0 sem motivo no registro moderado; preço de barco não encontrado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q22063205 (P625)."
+}

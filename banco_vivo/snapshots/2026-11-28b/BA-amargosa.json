@@ -1,0 +1,747 @@
+{
+  "id": "BA-amargosa",
+  "nome": "Amargosa",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2901007",
+  "municipios_ibge": [
+    "2901007"
+  ],
+  "coordenadas": {
+    "lat": -13.03,
+    "lon": -39.605
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 38656,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2901007.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2901007 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos do Jiquiriçá.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        91.8,
+        80.2,
+        75.5,
+        88.6,
+        72.7,
+        69.7,
+        77.2,
+        82.8,
+        67.2,
+        73.5,
+        115.6,
+        91.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.03&longitude=-39.605&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -13.03, -39.605 (célula com elevação 413.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.7,
+        24.1,
+        24.0,
+        23.4,
+        22.1,
+        20.9,
+        20.0,
+        20.1,
+        21.0,
+        22.5,
+        23.1,
+        23.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-13.03&longitude=-39.605&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -13.03, -39.605 (célula com elevação 413.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 139.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "DEPUTADO LUÍS EDUARDO MAGALHÃES (SBSV, Salvador-Bahia), 30002 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -13.03, -39.605.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 21.91,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 8 homicídios registrados (SIM) / 36521 hab. (IBGE) = 21.91 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 31.36,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 35 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior do Vale do Jiquiriçá, a ~400 m de altitude; nenhuma fonte cita praia; o litoral (Valença, Cairu) é a dezenas de km, fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.ba.gov.br/turismo/noticia/2024-07/3359/amargosa-sedia-acoes-para-incremento-do-turismo-nos-caminhos-do-jiquirica",
+          "titulo": "Amargosa sedia ações para incremento do turismo nos Caminhos do Jiquiriçá – Setur-BA (jul/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Setur-BA cita serras, rios, cachoeiras e mata nativa no circuito Caminhos do Jiquiriçá (14 municípios), sem nomear serra de Amargosa; sede a ~400 m.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.ba.gov.br/turismo/noticia/2024-07/3359/amargosa-sedia-acoes-para-incremento-do-turismo-nos-caminhos-do-jiquirica",
+          "titulo": "Amargosa sedia ações para incremento do turismo nos Caminhos do Jiquiriçá – Setur-BA (jul/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Lagoa das Aves com trilhas e observação de aves e Fazenda Colibri com atividades de aventura; natureza é atrativo secundário ao São João.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "São João com mais de 200 mil visitantes (Wikipédia) e 90 mil por dia projetados em 2026; Cidade Jardim, matriz do séc. XIX e seminário; motivo principal de visita é a festa.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.ba.gov.br/turismo/noticia/2024-07/3359/amargosa-sedia-acoes-para-incremento-do-turismo-nos-caminhos-do-jiquirica",
+          "titulo": "Amargosa sedia ações para incremento do turismo nos Caminhos do Jiquiriçá – Setur-BA (jul/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Conhecida como Cidade Jardim por praças e jardins, com mata e cachoeiras no entorno; interesse local a regional, sem destaque nacional de paisagem nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/45789-policia-civil-realiza-vistoria-no-circuito-em-amargosa-e-destaca-clima-de-tranquilidade",
+          "titulo": "Polícia Civil realiza vistoria no circuito em Amargosa e destaca clima de tranquilidade – Bahia Notícias (21/06/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Polícia Civil informou sem ocorrências graves no circuito do São João 2025 e há policiamento e portais de abordagem em 2026; sem alertas a turistas; nota por ausência de alertas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo lista pousadas e hotel-fazenda de R$ 142 a R$ 632, sem estrelas informadas; no São João a demanda vai para casas de aluguel e a ocupação chegou a 100% em 2025.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 235-269 km de Salvador por estrada (167 km via ferry, segundo a Wikipédia); aeroporto de Salvador a ~140 km em linha reta; sem voos locais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Lagoa das Aves oferece trilhas e observação de aves; nenhum roteiro maior citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.ba.gov.br/turismo/noticia/2024-07/3359/amargosa-sedia-acoes-para-incremento-do-turismo-nos-caminhos-do-jiquirica",
+          "titulo": "Amargosa sedia ações para incremento do turismo nos Caminhos do Jiquiriçá – Setur-BA (jul/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita mergulho, snorkel ou poços de banho adequados; cachoeiras só citadas no circuito regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.ba.gov.br/turismo/noticia/2024-07/3359/amargosa-sedia-acoes-para-incremento-do-turismo-nos-caminhos-do-jiquirica",
+          "titulo": "Amargosa sedia ações para incremento do turismo nos Caminhos do Jiquiriçá – Setur-BA (jul/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeio de barco; Lagoa das Aves é atrativo de observação de aves.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fazenda Colibri citada com atividades de aventura, sem detalhar quais; nenhuma operadora de esportes radicais citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Programação de shows noturnos no São João, com três palcos e camarotes; fora de junho as fontes só citam um shopping com cinema.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Poucos atrativos fora do São João; oferta de hospedagem pequena; roteiro de bate-volta ou de eventos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel-fazenda e pousadas com pontos acima de 8 no momondo e praças, mas sem roteiro romântico citado nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://curtamais.com.br/goiania/amargosa-destino-natureza-goianos/",
+          "titulo": "Cidade Jardim no Nordeste conquista turistas que querem apreciar a natureza – Curta Mais (mar/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praça do Bosque com praça de alimentação e vila temática no São João; Fazenda Colibri e Lagoa das Aves; estrutura modesta o ano todo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "São João atrai grupos (90 mil por dia projetados) com camarotes e casas temáticas; fora da festa, poucas atividades.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://muitainformacao.com.br/cultura/sao-joao-de-amargosa-2026-projeta-movimentar-r-50-milhoes-e-atrair-90-mil-pessoas-por-dia/",
+          "titulo": "São João de Amargosa 2026 projeta movimentar R$ 50 milhões e atrair 90 mil pessoas por dia – Muita Informação (21/06/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "São João (junho) é a principal festa: mais de 200 mil visitantes e ocupação de 100% em 2025; momondo: junho o mês mais caro (R$ 802 de média), maio o mais barato (R$ 159).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 147,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hospedagem R$ 142 (Kayc pousada, momondo nov/2026)/2 = R$ 71 + comida baixo custo Salvador R$ 76 (proxy); sem passeio pago; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 147 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hospedagem R$ 313 (Recanto do Matuto, momondo nov/2026)/2 = R$ 157 + comida econômica Salvador R$ 118 (proxy); sem passeio pago; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 373,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 473,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo confirmado: Hotel Fazenda Colibri R$ 632 (momondo nov/2026)/2 = R$ 316 + comida conforto Salvador R$ 157 (proxy); sem passeio pago; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 642,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 473 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2901007. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2901007. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/amargosa",
+          "titulo": "Hotéis em Amargosa (BA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Amargosa",
+          "titulo": "Amargosa – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta (2026); nenhum preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1648060 (P625)."
+}

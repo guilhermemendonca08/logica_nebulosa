@@ -1,0 +1,735 @@
+{
+  "id": "SP-jacarei",
+  "nome": "Jacareí",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3524402",
+  "municipios_ibge": [
+    "3524402"
+  ],
+  "coordenadas": {
+    "lat": -23.305,
+    "lon": -45.96583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 251848,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3524402.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3524402 na categorização vigente (classes nominais adotadas em 2025); região turística: Rios do Vale.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        224.4,
+        201.1,
+        154.1,
+        52.9,
+        45.6,
+        34.4,
+        20.6,
+        43.2,
+        60.2,
+        111.3,
+        149.2,
+        177.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.305&longitude=-45.96583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.305, -45.96583 (célula com elevação 570.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.5,
+        23.0,
+        22.5,
+        20.8,
+        18.4,
+        17.0,
+        16.8,
+        17.7,
+        20.6,
+        21.4,
+        21.4,
+        22.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.305&longitude=-45.96583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.305, -45.96583 (célula com elevação 570.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 12.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Professor Urbano Ernesto Stumpf (SBSJ, São José Dos Campos-São Paulo), 292 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.305, -45.96583.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 9.16,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 22 homicídios registrados (SIM) / 240275 hab. (IBGE) = 9.16 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 7.01,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 50 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3524402. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 24,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3524402. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade do Vale do Paraíba, nas margens do rio Paraíba do Sul; nenhuma fonte cita praia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo de colinas (altitude média ~644 m), sem serra como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque da Cidade com bosque e nascentes, viveiro municipal com trilhas e Represa do Jaguari para esportes náuticos; atrativos urbanos e modestos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Igreja do Avareí (1745), Matriz, Pátio dos Trilhos (1873), tour da cervejaria Heineken (R$ 50) e Mercado Municipal; Município de Interesse Turístico desde 2018.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativos urbanos e históricos modestos; sem paisagem de destaque nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Taxa de homicídios medida (9,2/100 mil) não baixa a nota abaixo de 6; nenhuma página lida traz alertas a turistas, nota só pela ausência (máx. 7).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo: 68 hotéis, em geral econômicos e de rede (ibis, Transamerica Fit, Hotel Brisa Rio R$ 307); sem hotel de alto padrão.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Dutra (BR-116) e SP-70, a 82 km de São Paulo; aeroporto de São José dos Campos a 12,9 km (medido), Guarulhos a ~80 km.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só trilhas curtas no viveiro municipal para pequenos grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita mergulho ou flutuação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Represa do Jaguari tem esportes náuticos e provas de canoagem, sem passeios turísticos de barco descritos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festival da Cerveja e feiras de cerveja artesanal; vida noturna turística regular não descrita (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de passagem ou negócios, com hotéis baratos (a partir de R$ 118) e roteiro curto de museu, igrejas e tour cervejeiro.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem atrativos românticos nem hotéis de charme citados; vizinhança de São José dos Campos fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque da Cidade com lazer para crianças, jardim japonês, Parques Educamais e city tour municipal gratuito; estrutura simples.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tour cervejeiro (maiores de 18), festivais de cerveja e feiras; funciona para grupos de amigos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Jacareí",
+          "titulo": "Jacareí – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: cidade industrial e de passagem; momondo mostra maio como mês mais caro (R$ 376) e março o mais barato (R$ 215), sem relação com turismo de lazer, e nenhuma fonte descreve alta",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Central R$ 142/2 = 71 + alimentação baixo custo R$ 109 (QCV São Paulo, 2025, proxy superestima o interior) + tour Heineken R$ 50 (sem data) = 230; 2026. Sem o passeio (issue #67): 230 − 50 = 180.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 180 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "ibis Jacareí R$ 189/2 = 95 + alimentação econômica R$ 141 (QCV São Paulo, 2025, proxy) + tour Heineken R$ 50 = 286; 2026. Sem o passeio (issue #67): 286 − 50 = 236.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 236 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (236).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 236,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (236).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 50,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/jacarei",
+          "titulo": "Hotéis em Jacareí – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-paulo/alimentacao",
+          "titulo": "Alimentação em São Paulo – Quanto Custa Viajar (2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://saopaulosecreto.com/jacarei-terra-da-cerveja-uma-hora-de-sp/",
+          "titulo": "Jacareí, terra da cerveja – São Paulo Secreto",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Tour Heineken, R$ 50 por pessoa, sem data. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q655363 (P625)."
+}

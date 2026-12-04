@@ -1,0 +1,391 @@
+{
+ "id": "SP-jau",
+ "sessao": "lote-14",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do interior paulista banhada pelo Tietê, sem praia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Clima tropical de altitude; nenhuma serra citada como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque do Rio Jahu, Lago do Silvério, Jardim Botânico e Reserva Ecológica Amadeu Botelho; áreas urbanas ou pequenas, sem destaque, texto sem detalhes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Mais de 400 prédios históricos no centro, catedral neogótica (1901), rodoviária de Vilanova Artigas, museu e teatro; Capital do Calçado Feminino.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Interesse local: centro histórico, arquitetura modernista e parques urbanos; nenhum destaque nacional ou regional citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta a turistas nas fontes lidas; nota só pela ausência de menção, no teto de 7.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "~12 hotéis e pousadas (R$ 153–405): simples, de rede (Transamerica Fit) e Gaben/Vila Real (~R$ 400); oferta intermediária, sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "~296 km de São Paulo por rodovia (SP-225 segundo resumo de busca); aeroporto regular em Bauru/Arealva a ~55 km (medido pelo banco), cidade vizinha.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parques e reserva ecológica urbanos sem trilha detalhada nas fontes; por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem ponto de mergulho ou snorkel citado; por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município banhado pelo Tietê (hidrovia Tietê-Paraná), mas nenhum passeio de barco citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma atividade radical citada nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cinema, teatro e estádio citados; bares e vida noturna não descritos, por ausência de menção.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Poucos atrativos, centro histórico visitável em um dia; hotéis a partir de R$ 153.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem roteiro romântico nem hotel de charme citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.familia": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parques urbanos, Lago do Silvério e museu; sem atração infantil específica citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.amigos": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Jaú",
+     "titulo": "Jaú – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Compras de calçado e eventos locais (ExpoJaú); vida noturna não descrita.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer: cidade industrial (calçados); o mês mais caro do momondo (fevereiro, +66%) serve só de apoio",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 191,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+     "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel Jaú R$ 182/2 (91; momondo, 2026) + alimentação R$ 100 (2 refeições a R$ 45 + cappuccino; Numbeo Ribeirão Preto, proxy regional) + passeio R$ 0 (sem ingresso observado).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 296,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+     "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Realce Hotel R$ 282/2 (141; momondo, 2026) + alimentação R$ 155 (almoço R$ 45 + jantar médio R$ 102,50 + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 0.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 414,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/jau",
+     "titulo": "Hotéis em Jaú – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+     "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não luxo: Gaben Hotel R$ 400/2 (200; momondo, 2026) + alimentação R$ 214 (2 refeições médias + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 0.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  }
+ },
+ "notas": "Município único; notas representam a sede. Aeroporto: o banco mediu Bauru a 54,7 km; a Wikipédia cita um Aeroporto Camargo Corrêa sem detalhes. Cidade industrial: sem temporada de lazer. momondo (nov/2026): média R$ 301; mais caro fevereiro R$ 412, mais barato junho R$ 173 (apoio). A página cita R$ 548 por pessoa para luxo, ambíguo, não usado. Hotéis mais caros (Gaben R$ 400, Vila Real R$ 405) tratados como topo local. Alimentação: proxy Numbeo Ribeirão Preto. Passeio: sem ingresso observado, R$ 0. Fatos só de resumo de busca (não lidos, não usados como fonte de nota): Frei Galvão em Potunduva, Fazenda Mandaguahy, Shopping Território do Calçado (mais de 180 lojas). guiadasemana (403 conhecido) não usado. A Wikipédia sobre Jaú não trata de segurança, hotéis nem vida noturna. Nenhuma instrução embutida encontrada."
+}

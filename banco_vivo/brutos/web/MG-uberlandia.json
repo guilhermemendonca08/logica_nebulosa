@@ -1,0 +1,519 @@
+{
+ "id": "MG-uberlandia",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem litoral; só uma praia artificial de 300 m no lago do Parque do Sabiá.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade no planalto do Triângulo Mineiro (cerrado), sem serra citada como atrativo pelos guias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=467801",
+     "titulo": "Cachoeira do Sucupira: conheça uma das atrações turísticas de Uberlândia - QuintoAndar Guias",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Natureza secundária: Parque do Sabiá (1,8 mi m², zoo), Cachoeira do Sucupira (15 m, 17 km do centro), parque de cerrado Victório Siquierolli.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://viva.com.br/estilo-de-vida/uberlandia-o-que-fazer-na-cidade-que-e-polo-tecnologico-do-triangulo-mineiro.html",
+     "titulo": "Uberlândia: o que fazer na cidade que é polo tecnológico do Triângulo Mineiro - Viva",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Polo urbano e de negócios/eventos: compras, corredor gastronômico da Av. Rondon Pacheco, Mercado Municipal, teatro de Niemeyer; poucos atrativos de destaque.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Interesse local: parques urbanos e pequena cachoeira; guias não destacam paisagens de alcance regional ou nacional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não trazem alertas para visitantes; ranking Melhores Cidades 2022 destacou segurança. Assumidos cuidados comuns de cidade grande (fonte fraca).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Boa oferta voltada a negócios (redes Ibis, Mercure, Nobile, hotéis executivos, hostels); 4* ~R$ 695; sem hotéis de luxo de referência nacional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto UDI (2º de MG em passageiros) com voos diretos Azul, Gol e LATAM de SP e BH; BR-050 e BR-452; rodoviária grande.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=467801",
+     "titulo": "Cachoeira do Sucupira: conheça uma das atrações turísticas de Uberlândia - QuintoAndar Guias",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Só caminhadas curtas (Sucupira, parques urbanos); guias não citam trilhas de interesse turístico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem mar, grutas ou rios de flutuação citados; natação só em clubes e no Parque do Sabiá.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias citam represas (Miranda, Parque do Sabiá) só como pontos de visita, sem passeios de barco.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não citam rapel, tirolesa, parapente ou similares; só pista de corrida e quadras esportivas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Corredor gastronômico com 60+ bares e restaurantes, Boulevard Fundinho, pubs e casas de show (sertanejo, eletrônica, samba).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels a partir de ~R$ 40 e bares; atende quem vem a trabalho, mas oferta de lazer turístico é limitada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Gastronomia e pôr do sol no Teatro Municipal; guias não posicionam a cidade como destino para casais.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Parque do Sabiá com zoológico gratuito, playground de 100+ brinquedos e praia artificial; poucos outros atrativos para família.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.quintoandar.com.br/guias/?p=454480",
+     "titulo": "O que fazer em Uberlândia: guia completo - QuintoAndar Guias (atualizado 02/10/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Vida noturna ativa (cidade universitária, bares e shows), mas não é destino de viagem de grupos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem alta de lazer definida; momondo aponta julho como mês mais caro (R$ 455 vs. R$ 326 em dezembro). Demanda principal é de negócios, ano todo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 135,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+     "titulo": "Cost of Living in Uberlândia - Numbeo (atualizado 12/11/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro/Av. João Naves: quarto em hostel/pousada R$ 110/2 (R$ 55) + comida R$ 70 (refeição barata R$ 30, Numbeo) + passeio R$ 10 (zoo e Sabiá grátis, ônibus R$ 4,50).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 150,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+     "titulo": "Cost of Living in Uberlândia - Numbeo (atualizado 12/11/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro em julho: quarto simples R$ 130/2 (R$ 65) + comida R$ 75 + passeio R$ 10.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 300,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+     "titulo": "Cost of Living in Uberlândia - Numbeo (atualizado 12/11/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Av. Rondon Pacheco/Centro: hotel 3* R$ 260/noite (momondo 3* R$ 240; Executive Inn R$ 277) /2 (R$ 130) + comida R$ 130 (jantar médio R$ 100) + táxi à Sucupira R$ 40.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 330,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+     "titulo": "Cost of Living in Uberlândia - Numbeo (atualizado 12/11/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Rondon Pacheco/Centro em julho (+~15%): hotel 3* R$ 320/noite /2 (R$ 160) + comida R$ 130 + passeio R$ 40.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 675,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Uberl%C3%A2ndia",
+     "titulo": "Uberlândia - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+     "titulo": "Cost of Living in Uberlândia - Numbeo (atualizado 12/11/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro/Shopping: hotel 4* topo (Mercure, Nobile) R$ 650/noite (momondo 4* R$ 695) /2 (R$ 325) + comida R$ 250 + passeio/transfer R$ 100.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 735,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/uberlandia",
+     "titulo": "Hotéis em Uberlândia - momondo (preços médios por categoria e mês)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+     "titulo": "Cost of Living in Uberlândia - Numbeo (atualizado 12/11/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Centro/Shopping em julho: hotel 4* R$ 750/noite /2 (R$ 375) + comida R$ 260 + passeio R$ 100.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa obrigatória de visitação encontrada para Uberlândia; não há fonte afirmando explicitamente a ausência.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Uberlândia é cidade de negócios, eventos e serviços (polo do Triângulo Mineiro); o turismo de lazer é secundário e as notas de tipo, beleza e passeio refletem isso. Os principais atrativos são o Parque do Sabiá, a gastronomia/vida noturna e a Cachoeira do Sucupira (zona rural do município, 17 km). Fontes fracas: não achei guia de viagem com avaliação de segurança, de esportes de aventura ou de temporada; várias notas (segurança 7, trilha, barco, radical, passeios) vêm de ausência de menções, com confiança 0,3. Não achei dados de ocupação/diária média municipal (ABIH/prefeitura); Airbnb (airbtics) dá ADR de R$ 153 e 53% de ocupação (nov/2024–out/2025), não usado. momondo: média R$ 423, 1* R$ 218, 3* R$ 240, 4* R$ 695 (incoerência 1* vs 3*); julho mais caro (R$ 455), dezembro mais barato (R$ 326) — usado como diferença alta/baixa (~15%). Temporada [7] é inferida só de preço (pode refletir eventos/negócios), não de fluxo de lazer. Refeições via Numbeo (nov/2026, 12 contribuintes). Hotéis de luxo da Wikivoyage (Mercure, Nobile) sem preços. QCV não tem página útil de Uberlândia (retornou tabela geral). revistaoeste.com e mercadoeeventos.com.br apareceram nas buscas e não foram acessados. Nenhuma instrução embutida encontrada."
+}

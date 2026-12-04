@@ -1,0 +1,694 @@
+{
+  "id": "AM-iranduba",
+  "nome": "Iranduba",
+  "uf": "AM",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1301852",
+  "municipios_ibge": [
+    "1301852"
+  ],
+  "coordenadas": {
+    "lat": -3.285,
+    "lon": -60.18861
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 70248,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1301852.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 1301852 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Amazonas das Praias e Tradições.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        251.3,
+        253.3,
+        306.8,
+        272.9,
+        239.7,
+        136.7,
+        69.4,
+        45.2,
+        64.2,
+        93.1,
+        144.8,
+        272.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.285&longitude=-60.18861&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -3.285, -60.18861 (célula com elevação 55.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.5,
+        26.5,
+        26.5,
+        26.4,
+        26.5,
+        26.6,
+        27.3,
+        28.2,
+        28.6,
+        28.5,
+        27.7,
+        26.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.285&longitude=-60.18861&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -3.285, -60.18861 (célula com elevação 55.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 31.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Eduardo Gomes (SBEG, Manaus-Amazonas), 12906 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -3.285, -60.18861.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 96.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 59 homicídios registrados (SIM) / 61163 hab. (IBGE) = 96.46 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 86.93,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 139 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias de rio na AM-070: Açutuba (areia branca na seca, ago-out), do Japonês, Paricatuba; sazonais, formadas na vazante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma serra citada; atrativos são rio, igapó e cachoeira do Castanho (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Ecológico Janauari (9 mil ha de terra firme, várzea e igapó), cachoeira do Castanho e hotéis de selva com passeios de canoa e observação de jacaré.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ruínas do prédio de 1898 em Paricatuba (ex-leprosário) e mais de 100 sítios arqueológicos; a sede não é atrativo urbano.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rio Negro, praias de areia branca, Janauari e ponte estaiada de 3.595 m, de destaque regional; Encontro das Águas costuma entrar nos pacotes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida traz alertas a turistas (nota por ausência, teto 7); taxa oficial alta (96,46/100 mil) sozinha não rebaixa abaixo de 6; cuidado com água e acesso na cheia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iranduba/Pousada-Potiguara-Irapuan.mhd6000139.ksp",
+          "titulo": "Pousada Potiguara Irapuan, Iranduba - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis de selva (lodges) e pousadas simples a partir de ~R$ 139; poucos itens de topo, ainda sem preços em R$ confiáveis para luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A 23 km de Manaus pela Ponte Rio Negro (2011) e AM-070; aeroporto de Manaus a 31 km; Janauari a 17,5 km da sede.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passarela até o Lago das Vitórias-Régias no Janauari e trilhas de lodges; cachoeira do Castanho a 8 km de ramal; nenhum roteiro de trilha detalhado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Banho em praias de rio e cachoeira; nenhum snorkel ou mergulho citado (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de canoa e barco no Janauari, igarapés dos lodges e pacotes que incluem o Encontro das Águas; acesso ao parque depende do nível da água.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só pesca de piranha e observação de jacaré citadas; nada de esporte radical (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte descreve vida noturna; a de Manaus fica fora do município (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Funciona com passeios organizados a partir de Manaus; lodges e pousadas aceitam solitários, mas a infraestrutura é voltada a grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lodges de selva e ponte ao pôr do sol; opções românticas, porém caras.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias de rio, balneários com restaurante (3 Irmãos) e passeios de canoa; praias só na seca.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Balneários, praias e cachoeira acessíveis de carro (R$ 10-15 de entrada) e pesca; fim de semana concorrido.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        8,
+        9,
+        10
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Açutuba tem melhor época de agosto a outubro (seca, bancos de areia); resumos de busca citam ago, set e nov para o Janauari; fontes divergem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 175,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iranduba/Pousada-Potiguara-Irapuan.mhd6000139.ksp",
+          "titulo": "Pousada Potiguara Irapuan, Iranduba - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026 (momondo): Pousada Potiguara Irapuan R$ 137-149 p/2 (R$ 70) + comida R$ 105 + entrada de balneário R$ 15 por carro (2017, usada como piso do passeio). Alimentação aproximada pela média nacional do Numbeo (nov/2026): refeição barata R$ 35 (3x = R$ 105/dia); refeição média R$ 170 p/2 (R$ 85 p/pessoa); moderado = café R$ 30 + almoço R$ 35 + jantar R$ 85 = R$ 150. Sem o passeio (issue #67): 190 − 15 = 175.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 238,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/iranduba/Pousada-Potiguara-Irapuan.mhd6000139.ksp",
+          "titulo": "Pousada Potiguara Irapuan, Iranduba - momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil - Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 175 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "sem preço em R$ de hospedagem de padrão intermediário (só US$ 135-157 em agregadores estrangeiros para Pousada Iuna Amazon); sem conversão confiável",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem tarifa do mês de alta observada; não estimar com acréscimo (o derivar_custos completa)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado em R$ (Amazonia Jungle Hotel aparece só em US$ ~434-472)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "sem tarifa do mês de alta observada; não estimar com acréscimo (o derivar_custos completa)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1301852. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 11,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1301852. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/turismo/conheca-a-historia-e-as-belezas-de-iranduba/",
+          "titulo": "Conheça a história e as belezas de Iranduba - Portal Amazônia (10/04/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Iranduba",
+          "titulo": "Iranduba - Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Entrada de balneário de R$ 15 por carro (2017) usada como piso; balneário não nomeado, não é preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1761947 (P625)."
+}

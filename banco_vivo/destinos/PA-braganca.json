@@ -1,0 +1,866 @@
+{
+  "id": "PA-braganca",
+  "nome": "Bragança",
+  "uf": "PA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1501709",
+  "municipios_ibge": [
+    "1501709"
+  ],
+  "coordenadas": {
+    "lat": -1.06278,
+    "lon": -46.77278
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 133268,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1501709.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 1501709 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Amazônia Atlântica Caeté.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        311.9,
+        439.6,
+        544.9,
+        507.0,
+        316.3,
+        162.6,
+        109.8,
+        57.5,
+        33.6,
+        31.0,
+        55.0,
+        123.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-1.06278&longitude=-46.77278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -1.06278, -46.77278 (célula com elevação 17.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        25.4,
+        25.1,
+        25.3,
+        25.7,
+        25.7,
+        25.8,
+        26.3,
+        26.9,
+        27.3,
+        27.4,
+        26.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-1.06278&longitude=-46.77278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -1.06278, -46.77278 (célula com elevação 17.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 74.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Salinópolis (SNSM, Salinópolis-Pará), 75 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -1.06278, -46.77278.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 27.62,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 34 homicídios registrados (SIM) / 123082 hab. (IBGE) = 27.62 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 22.51,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 86 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        271.2,
+        385.3,
+        449.5,
+        409.6,
+        341.8,
+        209.2,
+        191.9,
+        76.2,
+        16.7,
+        10.3,
+        12.4,
+        56.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82145 TRACUATEUA-PA (alt. 24.68 m), a 10.3 km das coordenadas do destino. Anual 2430 mm; Open-Meteo 2015–2024 = 2692 mm (+11%).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.praia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/estudio/verao-com-organizacao-seguranca-e-respeito-a-natureza-e-em-ajuruteua-1.1145814",
+          "titulo": "Verão com organização, segurança e respeito à natureza em Ajuruteua – O Liberal (conteúdo da Prefeitura, 21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ajuruteua, a 36-39 km da sede, é a praia mais procurada em julho (milhares de visitantes), com orla nova, quiosques e vila de pescadores; proibidos veículos na areia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município de planície costeira amazônica; nenhuma serra citada nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Manguezais com revoada de guarás, passeio de caiaque e SUP no mangue, Lagoa Azul nos Campos Naturais Bragantinos e igarapés; sem parque ou unidade de conservação confirmados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Casarões coloniais, Igreja de São Benedito (1720), catedral, orla histórica, Marujada de São Benedito em dezembro (turismo religioso), CarnaBragança e farinha com IG.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ajuruteua com areia branca, mangue, salinas e navio naufragado, e orla histórica sobre o rio Caeté: destaque regional, sem reconhecimento nacional nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/estudio/verao-com-organizacao-seguranca-e-respeito-a-natureza-e-em-ajuruteua-1.1145814",
+          "titulo": "Verão com organização, segurança e respeito à natureza em Ajuruteua – O Liberal (conteúdo da Prefeitura, 21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma fonte independente lida cita alertas a turistas (nota só por ausência, teto 7); só texto da Prefeitura sobre ações de segurança na temporada; taxa oficial 27,62/100 mil não rebaixa a nota.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/braganca",
+          "titulo": "Hotéis em Bragança (PA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Braganca-Hoteis.95917.hotel.ksp",
+          "titulo": "Hotéis em Bragança, Pará – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-braganca-no-para/",
+          "titulo": "Hotéis em Bragança no Pará – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis e pousadas na sede (R$ 184-340), apart-hotel, hostel e casas de praia em Ajuruteua (R$ 514-703); boa variedade simples a média, sem hotel de luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 210-220 km de Belém pela BR-316 (3h30-4h), ônibus direto da Boa Esperança; Ajuruteua a 36 km por estrada com ponte no mangue; aeroporto regular mais próximo, Salinópolis (75 km).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma trilha citada; só visitas guiadas ao mangue e Lagoa Azul (nota por ausência).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Banho em praia, Lagoa Azul e igarapé de água escura (Toca do Urubu); nenhum snorkel ou mergulho citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios ecológicos de caiaque e SUP no mangue; o Portal Amazônia não cita passeio de barco; navio naufragado visível na maré baixa em Ajuruteua.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Caiaque e SUP guiados no mangue; nenhuma atividade radical (rapel, kitesurf etc.) citada nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "CarnaBragança, micareta com 25 anos de tradição (julho), Marujada em dezembro, bares e restaurantes em Ajuruteua; noite regular fora das festas não descrita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hostel a ~R$ 50-65 (2022) e atrativos urbanos (mirante, orla), mas passeios dependem de carro; possível, com restrições.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Braganca-Hoteis.95917.hotel.ksp",
+          "titulo": "Hotéis em Bragança, Pará – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousadas à beira-mar na vila de pescadores, mirante de São Benedito ao pôr do sol e casas de praia bem avaliadas; sem hotéis de charme citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/estudio/verao-com-organizacao-seguranca-e-respeito-a-natureza-e-em-ajuruteua-1.1145814",
+          "titulo": "Verão com organização, segurança e respeito à natureza em Ajuruteua – O Liberal (conteúdo da Prefeitura, 21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Orla nova de Ajuruteua com ciclovia e quiosques, Lagoa Azul para banho e ações de zeladoria na temporada de julho; estrutura funciona bem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/estudio/verao-com-organizacao-seguranca-e-respeito-a-natureza-e-em-ajuruteua-1.1145814",
+          "titulo": "Verão com organização, segurança e respeito à natureza em Ajuruteua – O Liberal (conteúdo da Prefeitura, 21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia lotada em julho, CarnaBragança, bares na orla de Ajuruteua e casas de praia para grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bragança_(Pará)",
+          "titulo": "Bragança (Pará) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/encartes/na-estrada-com-o-diario/braganca-tem-historia-religiosidade-praia-e-folia/",
+          "titulo": "Bragança tem história, religiosidade, praia e folia – Diário do Pará (30/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/estudio/verao-com-organizacao-seguranca-e-respeito-a-natureza-e-em-ajuruteua-1.1145814",
+          "titulo": "Verão com organização, segurança e respeito à natureza em Ajuruteua – O Liberal (conteúdo da Prefeitura, 21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikipédia: visitantes vêm sobretudo nas férias de julho; Diário do Pará: Ajuruteua mais procurada em julho; O Liberal (conteúdo da Prefeitura): julho é a alta temporada. Agregadores mostram janeiro como mês mais caro, sem fonte de lazer.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 197,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/braganca",
+          "titulo": "Hotéis em Bragança (PA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada da Vovó R$ 184 p/ quarto (momondo, 2026; outubro, mês mais barato, média R$ 200) = R$ 92 por pessoa + comida R$ 105 (3 refeições baratas de R$ 35) + passeio R$ 5. Alimentação: média nacional Numbeo (27/11/2026), proxy; passeio Lagoa Azul R$ 10 por carro (2022) ÷ 2 = R$ 5. Sem o passeio (issue #67): 202 − 5 = 197.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 214,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/braganca",
+          "titulo": "Hotéis em Bragança (PA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 197 × fator 1.09 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-braganca-no-para/",
+          "titulo": "Hotéis em Bragança no Pará – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Asas da Maré Pousada R$ 340 p/ quarto (Quero Viajar Mais, preço de abr/2024, piscina e buffet de café) = R$ 170 por pessoa + comida R$ 150 (café R$ 30 + almoço R$ 35 + jantar R$ 85) + passeio R$ 5; preço de 2024. Alimentação: média nacional Numbeo (27/11/2026), proxy; passeio Lagoa Azul R$ 10 por carro (2022) ÷ 2 = R$ 5. Sem o passeio (issue #67): 325 − 5 = 320.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 348,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-braganca-no-para/",
+          "titulo": "Hotéis em Bragança no Pará – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 320 × fator 1.09 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 552,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Braganca-Hoteis.95917.hotel.ksp",
+          "titulo": "Hotéis em Bragança, Pará – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não hotel de luxo: Casa de Praia Dunnas em Ajuruteua a partir de R$ 703 (KAYAK, 2026; nota 10) = R$ 352 por pessoa + comida R$ 200 (café R$ 30 + almoço R$ 85 + jantar R$ 85) + passeio R$ 5. Alimentação: média nacional Numbeo (27/11/2026), proxy; passeio Lagoa Azul R$ 10 por carro (2022) ÷ 2 = R$ 5. Sem o passeio (issue #67): 557 − 5 = 552.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 600,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://casaspenaareia.com.br/blog/quanto-custa-casa-frente-mar-ajuruteua",
+          "titulo": "Quanto custa alugar casa frente-mar em Ajuruteua (temporada 2027) – Casas Pena Areia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Braganca-Hoteis.95917.hotel.ksp",
+          "titulo": "Hotéis em Bragança, Pará – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Casa frente-mar em Ajuruteua, alta temporada (julho e veraneio, temporada 2027): R$ 800 a R$ 1.200 por diária (blog de locadora; usei o piso R$ 800) = R$ 400 por pessoa + comida R$ 200 + passeio R$ 5. Topo local, não é hotel de luxo; faixa de referência de uma imobiliária, não preço de reserva. Sem o passeio (issue #67): 605 − 5 = 600.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 16,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1501709. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1501709. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    },
+    "custo.passeio": {
+      "valor": 5,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-braganca-no-para/",
+          "titulo": "Hotéis em Bragança no Pará – Quero Viajar Mais (preços de abr/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (27/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/bora-de-trip/o-que-fazer-em-braganca-no-para/",
+          "titulo": "O que fazer em Bragança, no Pará? – Portal Amazônia (mar/2022)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio à Lagoa Azul, R$ 10 por carro (2022), R$ 5 por pessoa. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-18"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q320487 (P625)."
+}

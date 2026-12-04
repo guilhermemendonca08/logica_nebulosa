@@ -1,0 +1,684 @@
+{
+  "id": "MG-baependi",
+  "nome": "Baependi",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3104908",
+  "municipios_ibge": [
+    "3104908"
+  ],
+  "coordenadas": {
+    "lat": -21.95889,
+    "lon": -44.89
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 18796,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3104908.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 3104908 na categorização vigente (classes nominais adotadas em 2025); região turística: Águas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        218.2,
+        161.8,
+        114.5,
+        39.6,
+        36.5,
+        19.2,
+        7.3,
+        24.4,
+        50.6,
+        104.1,
+        168.1,
+        217.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.95889&longitude=-44.89&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.95889, -44.89 (célula com elevação 893.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        21.9,
+        21.5,
+        21.2,
+        19.8,
+        17.4,
+        16.3,
+        16.1,
+        17.3,
+        20.4,
+        21.0,
+        20.6,
+        21.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-21.95889&longitude=-44.89&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -21.95889, -44.89 (célula com elevação 893.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 72.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Major Brigadeiro Trompowsky (SBVG, Varginha-Minas Gerais), 137 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -21.95889, -44.89.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 18366 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 3.52,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 2 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3104908. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3104908. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do Sul de Minas Gerais (UF sem litoral); banhos ocorrem apenas em cachoeiras e poços de água doce (Espraiado do Gamarra, Moinho).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.serra": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nos contrafortes da Serra da Mantiqueira com clima de montanha (mês mais frio 16,1 °C), Serra do Canjica (2.300 m) e PESP (altitude média 1.744 m).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Abriga parte do Parque Estadual da Serra do Papagaio (Mata Atlântica e araucárias, >50 trilhas), Cânion do Cavalo Baio e cachoeiras (Juju 130 m, Coimbra, Canudo, Liberdade).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Polo de turismo religioso (Santuário, Memorial e Casinha de Nhá Chica), Semana Santa tradicional, Casa da Cultura, Capela dos Passos e gastronomia mineira.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.tipo_religioso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrai milhares de romeiros ao Santuário, Memorial e Casinha de Nhá Chica (beata), além de celebrar uma das Semanas Santas mais tradicionais da região.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Paisagens serranas de destaque regional a nacional na Mantiqueira: Cânion do Cavalo Baio, Cachoeira do Juju (130 m), Chapadão, Pico da Careta e florestas de araucária.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas de violência contra turistas nas fontes consultadas; recomenda-se guia profissional em trilhas remotas do PESP e cautela em poços fundos (Caldeirão).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta moderada (23 propriedades no momondo) com pousadas rurais, chalés, hostels/campings e hotéis-fazenda (Fazenda da Roseta, Topada, Chalés de Minas); sem resorts 5 estrelas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso rodoviário asfaltado pela BR-267 junto a Caxambu (5 km) e aeroporto de Varginha a 72,9 km; cachoeiras e PESP exigem estradas rurais de terra (até 40 km).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.trilha": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Mais de 50 trilhas mapeadas no Parque Estadual da Serra do Papagaio (Pico da Careta, Chapadão, Vale do Charco, Cachoeira do Juju) e trilhas para dezenas de cachoeiras.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem atividade de mergulho ou flutuação estruturada; o lazer aquático restringe-se a banhos em poços de cachoeiras.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Não há passeios de barco ou navegação turística citados nas fontes oficiais do município.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Rapel e escalada nas cachoeiras do Bugio e do Coimbra (queda de 130 m) e montanhismo na Serra do Canjica/PESP com guias credenciados.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cidade pequena voltada a ecoturismo diurno e romarias; oferta noturna limita-se a restaurantes tranquilos (Bistrô Chiquita Banana) e fogueira em pousadas rurais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona para turismo religioso a pé no centro e conta com hostels/campings; porém, cachoeiras distantes e o PESP recomendam guia local.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Chalés privativos na serra (Pousada Portela, Cachoeirinha, Bangalôs Serra do Juju), noites frias com fogueira, cachoeiras e gastronomia mineira.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://fazendadaroseta.com.br/",
+          "titulo": "Fazenda da Roseta – Baependi/MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotéis-fazenda com parquinho e cavalgadas (Fazenda da Roseta, Topada), Santuário de Nhá Chica e poços rasos com estrutura (Espraiado do Gamarra, Moinho).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bom destino para grupos voltados a trilhas no PESP, circuito de cachoeiras, rapel (Bugio/Coimbra) e hospedagem em hostels e campings (Minerin, Jacaré).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        4,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Semana Santa (mês 4) destacada como grande atrativo no portal do Circuito das Águas; dezembro é o mês de pico de preços no momondo (férias de fim de ano).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sede/rural (nov/2026): hospedagem econômica R$ 140/2 (R$ 70; Hospedagem Central R$ 139, Loft R$ 156) + alimentação R$ 70 (aproximada pela vizinha Caxambu, 5 km).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 140 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 220,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sede/rural (nov/2026): pousada/hotel moderado R$ 220/2 (R$ 110; Pousada Portela R$ 217, Hotel Real R$ 228) + alimentação R$ 110 (aproximada pela vizinha Caxambu, 5 km).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 299,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/baependi",
+          "titulo": "Hotéis em Baependi – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 220 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://circuitodasaguasmg.com.br/baependi/",
+          "titulo": "Baependi – Circuito das Águas MG",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativos principais gratuitos: Santuário/Memorial de Nhá Chica, centro histórico e Parque Estadual da Serra do Papagaio (algumas cachoeiras particulares como Moinho cobram taxa não publicada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q947342 (P625)."
+}

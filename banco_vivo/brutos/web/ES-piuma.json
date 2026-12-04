@@ -1,0 +1,580 @@
+{
+ "id": "ES-piuma",
+ "sessao": "lote-06",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/turismo/praias",
+     "titulo": "Praias – Turismo – Governo do ES",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikipédia: as praias são o principal atrativo; ~8 km de orla e população que chega a quintuplicar no verão.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/conheca-o-vale-do-orobo-um-cenario-de-tirar-o-folego-em-piuma-1221",
+     "titulo": "Conheça o Vale do Orobó, em Piúma – A Gazeta (04/12/2021)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Piúma",
+     "titulo": "Piúma – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só o Monte Aghá (~340 m), morro isolado na divisa com Itapemirim, procurado pelo pôr do sol; sem região serrana.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/ilha-dos-cabritos-um-paraiso-escondido-no-litoral-sul-do-espirito-santo-0125",
+     "titulo": "Ilha dos Cabritos, um paraíso escondido no litoral sul do ES – A Gazeta (25/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/conheca-o-vale-do-orobo-um-cenario-de-tirar-o-folego-em-piuma-1221",
+     "titulo": "Conheça o Vale do Orobó, em Piúma – A Gazeta (04/12/2021)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ilhas do Gambá, do Meio e dos Cabritos (refúgio de aves), piscinas naturais de maré e Monte Aghá; atrativos pequenos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.cidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade das Conchas: artesanato de conchas, Feira do Sol no verão e festas de São Pedro e da Conceição; patrimônio urbano modesto.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/conheca-o-vale-do-orobo-um-cenario-de-tirar-o-folego-em-piuma-1221",
+     "titulo": "Conheça o Vale do Orobó, em Piúma – A Gazeta (04/12/2021)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/turismo/praias",
+     "titulo": "Praias – Turismo – Governo do ES",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Ilhas próximas da orla e pôr do sol do Monte Aghá, citado entre os melhores do ES; ressacas vêm danificando a orla.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://ijsn.es.gov.br/Media/IJSN/PublicacoesAnexos/IJSN_Especial/IJSN%20Especial%20-%20Vitimas%20Afogamento.pdf",
+     "titulo": "Pesquisa de Prevenção Aquática e Vítimas por Afogamento – IJSN (jul/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/agora/mulher-e-encontrada-morta-com-queimaduras-na-cabeca-em-piuma-0826",
+     "titulo": "Mulher é encontrada morta em Piúma – A Gazeta (08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem alertas a turistas em guias; homicídios em bairros (2021–2026); só guarda-vidas temporários; Operação Verão 2026: 46 resgates, 0 óbitos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis e pousadas simples na Beira Mar (Polonini, Dom Manuel, Piúma Palace nota 6,9) e muitos apartamentos de temporada; sem luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Piúma",
+     "titulo": "Piúma – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "~90 km de Vitória pela Rodovia do Sol (ES-060) ou BR-101; rodoviária com saídas diárias para Vitória, BH, Rio e SP.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/conheca-o-vale-do-orobo-um-cenario-de-tirar-o-folego-em-piuma-1221",
+     "titulo": "Conheça o Vale do Orobó, em Piúma – A Gazeta (04/12/2021)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.es.gov.br/Noticia/caminhada-litoranea-em-piuma-marca-integracao-a-rede-capixaba-de-trilhas",
+     "titulo": "Caminhada litorânea em Piúma marca integração à Rede Capixaba de Trilhas – Governo do ES",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Subida ao Monte Aghá (~1 h, divisa com Itapemirim), trilha curta na Ilha do Gambá e caminhada litorânea Aghá–Gambá.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.mergulho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/ilha-dos-cabritos-um-paraiso-escondido-no-litoral-sul-do-espirito-santo-0125",
+     "titulo": "Ilha dos Cabritos, um paraíso escondido no litoral sul do ES – A Gazeta (25/01/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Flutuação nas piscinas naturais de maré da Ilha do Gambá; reportagem cita mergulho em alguns passeios às ilhas; sem operadoras.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/ilha-dos-cabritos-um-paraiso-escondido-no-litoral-sul-do-espirito-santo-0125",
+     "titulo": "Ilha dos Cabritos, um paraíso escondido no litoral sul do ES – A Gazeta (25/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/ilha-dos-franceses-em-terras-capixabas-ja-ouviu-falar-1218",
+     "titulo": "Ilha dos Franceses em terras capixabas – A Gazeta (12/2018)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Barco de ~15 min da Ilha do Gambá à Ilha dos Cabritos (Capitão Grilo); escunas à Ilha dos Franceses saem de Itaoca, fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só a menção a esportes radicais em arenas de praia da prefeitura no verão; nenhuma fonte cita surfe, voo livre ou kite.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.noturna": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Carnaval com trios na Beira Mar e shows de verão; no resto, bares com música ao vivo e quiosques, sem casas noturnas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum hostel listado; oferta dominada por apartamentos e casas de temporada para grupos e famílias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/conheca-o-vale-do-orobo-um-cenario-de-tirar-o-folego-em-piuma-1221",
+     "titulo": "Conheça o Vale do Orobó, em Piúma – A Gazeta (04/12/2021)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/ilha-dos-cabritos-um-paraiso-escondido-no-litoral-sul-do-espirito-santo-0125",
+     "titulo": "Ilha dos Cabritos, um paraíso escondido no litoral sul do ES – A Gazeta (25/01/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pôr do sol no Monte Aghá e ilhas tranquilas (Cabritos), mas sem hotelaria de charme; pousadas simples.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://ijsn.es.gov.br/Media/IJSN/PublicacoesAnexos/IJSN_Especial/IJSN%20Especial%20-%20Vitimas%20Afogamento.pdf",
+     "titulo": "Pesquisa de Prevenção Aquática e Vítimas por Afogamento – IJSN (jul/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/es/sul/com-piscinas-naturais-e-trilha-conheca-a-ilha-do-gamba-em-piuma-0120",
+     "titulo": "Com piscinas naturais e trilha, conheça a Ilha do Gambá – A Gazeta (07/01/2020)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Piscinas naturais calmas e piquenique na Ilha do Gambá, casas de temporada; Operação Verão 2026 sem óbitos (46 resgates).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Carnaval e shows de verão na orla, casas de temporada para grupos; vida noturna calma fora do verão.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Piúma",
+     "titulo": "Piúma – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Wikipédia: alta de novembro a janeiro, estendendo-se até o Carnaval; momondo: fevereiro mais caro (R$ 884), maio mais barato (R$ 210).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 215,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+     "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+     "titulo": "Dicas de passeios para aproveitar Guarapari – A Gazeta (01/2025; proxy do passeio)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: orla central (Av. Beira Mar). apto/sobrado simples R$ 160/2 (R$ 80; momondo R$ 129–176) + comida R$ 56 (QCV Guarapari, proxy) + passeio R$ 80 (escuna Guarapari, proxy); 2025–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+     "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+     "titulo": "Dicas de passeios para aproveitar Guarapari – A Gazeta (01/2025; proxy do passeio)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: orla central (Av. Beira Mar). apto simples ~R$ 300/2 (R$ 150; fevereiro média R$ 884) + comida R$ 60 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 300,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+     "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+     "titulo": "Dicas de passeios para aproveitar Guarapari – A Gazeta (01/2025; proxy do passeio)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: orla central (Av. Beira Mar). pousada/hotel R$ 260/2 (R$ 130; Polonini R$ 235, Canto do Sabiá R$ 247, Piúma Palace R$ 285) + comida R$ 88 (proxy) + passeio R$ 80; 2025–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 425,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+     "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+     "titulo": "Dicas de passeios para aproveitar Guarapari – A Gazeta (01/2025; proxy do passeio)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Localidade: orla central (Av. Beira Mar). pousada/hotel ~R$ 500/2 (R$ 250; alta estimada) + comida R$ 95 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 440,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+     "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+     "titulo": "Dicas de passeios para aproveitar Guarapari – A Gazeta (01/2025; proxy do passeio)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: Dom Manuel R$ 376 / cobertura vista mar R$ 535 → R$ 450/2 (R$ 225) + comida R$ 134 (proxy) + passeio R$ 80; 2025–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 675,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piuma",
+     "titulo": "Hotéis em Piúma – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/guarapari/alimentacao",
+     "titulo": "Alimentação em Guarapari – Quanto Custa Viajar (proxy)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-dicas-de-passeios-para-aproveitar-ao-maximo-guarapari-0125",
+     "titulo": "Dicas de passeios para aproveitar Guarapari – A Gazeta (01/2025; proxy do passeio)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: ~R$ 900/2 (R$ 450; fevereiro média R$ 884) + comida R$ 145 (proxy) + passeio R$ 80 (proxy); 2025–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  }
+ },
+ "notas": "Localidade representada: orla central de Piúma (Av. Beira Mar, Praia Central, Ilha do Gambá). Fora do município: Ilha dos Franceses e as escunas de Itaoca (Itapemirim); Iriri (Anchieta). O Monte Aghá fica na divisa Piúma–Itapemirim (Wikivoyage o põe em Itapemirim; Wikipédia, como ponto mais alto de Piúma): contado com nota baixa em serra/trilha. Preços: momondo Piúma (média R$ 432; 3* R$ 349, 4* R$ 496, 1* R$ 524 — médias incoerentes; maio R$ 210, fevereiro R$ 884, provavelmente inflado por casas de temporada); resumo da busca citou Pousada Canto do Sabiá R$ 247 e Piúma Palace R$ 285 (momondo). Sem preço local de passeio de barco (Ilha dos Cabritos sem preço) nem de alimentação (QCV Piúma não testado; proxy QCV Guarapari e escuna de Guarapari, como em ES-anchieta), confiança 0,3. Temporada: Wikipédia inclui novembro; mantive [12,1,2] (preço de fevereiro e Feira do Sol dez–fev). Segurança: reportagens de homicídios em bairros residenciais e de um afogamento na travessia aos bancos de areia da Ilha do Gambá (Folha Vitória, data não confirmada; só pelo resumo da busca, pois o site está na lista de bloqueio); o Corpo de Bombeiros lista Piúma entre 25 pontos de risco por caminhadas longas em águas rasas (resumo da busca). Vida noturna calma e sem boates segundo Folha Vitória (resumo da busca, não acessado). Nenhuma instrução embutida encontrada."
+}

@@ -1,0 +1,802 @@
+{
+  "id": "CE-barbalha",
+  "nome": "Barbalha",
+  "uf": "CE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2301901",
+  "municipios_ibge": [
+    "2301901"
+  ],
+  "coordenadas": {
+    "lat": -7.305,
+    "lon": -39.30194
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 82602,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2301901.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 2301901 na categorização vigente (classes nominais adotadas em 2025); região turística: Cariri.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        105.7,
+        120.1,
+        180.2,
+        96.5,
+        34.0,
+        27.0,
+        11.1,
+        1.9,
+        1.2,
+        17.7,
+        38.3,
+        56.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.305&longitude=-39.30194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.305, -39.30194 (célula com elevação 397.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        25.8,
+        25.4,
+        25.3,
+        25.3,
+        24.6,
+        24.3,
+        25.5,
+        27.1,
+        28.5,
+        28.0,
+        27.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.305&longitude=-39.30194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.305, -39.30194 (célula com elevação 397.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 10.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Orlando Bezerra de Menezes (SBJU, Juazeiro Do Norte-Ceará), 2359 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -7.305, -39.30194.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 18.66,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 14 homicídios registrados (SIM) / 75033 hab. (IBGE) = 18.66 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 25.77,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 51 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        180.9,
+        197.4,
+        251.7,
+        151.0,
+        69.8,
+        18.2,
+        13.9,
+        2.4,
+        4.2,
+        20.2,
+        36.3,
+        76.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82784 BARBALHA-CE (alt. 409.41 m), a 3.4 km das coordenadas do destino. Anual 1022 mm; Open-Meteo 2015–2024 = 690 mm (-32%).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2301901. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2301901. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem litoral; só balneários de água mineral e piscinas (Caldas, Arajara) no pé da chapada, que não são praia.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade na encosta da Chapada do Araripe, com FLONA Araripe, mata nativa, Caldas a mais de 700 m e Arajara a ~920 m, dentro do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/o-que-fazer-no-cariri-em-tres-dias-1.2119626",
+          "titulo": "O que fazer no Cariri em três dias – Diário do Nordeste",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Geossítio Riacho do Meio (7,6 km do centro, nascentes e trilhas), FLONA Araripe, Arajara com reserva privada e soldadinho-do-araripe, fontes termais em Caldas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/geoparque-padre-cicero-e-casa-do-patativa-rota-cariri-tera-projecao-internacional-para-turismo-1.3155918",
+          "titulo": "Rota Cariri terá projeção internacional para turismo – Diário do Nordeste",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Centro histórico com ~40 prédios dos séc. XVIII-XIX, Matriz de Santo Antônio, engenhos e a Festa de Santo Antônio; destaque regional, em tempo de romaria do Cariri.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.tipo_religioso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa de Santo Antônio de ~15 dias com Pau da Bandeira e penitentes; romeiros de Juazeiro do Norte (fora) passam por engenhos, mas o motivo principal de visita não é só religioso.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/regiao/geoparque-padre-cicero-e-casa-do-patativa-rota-cariri-tera-projecao-internacional-para-turismo-1.3155918",
+          "titulo": "Rota Cariri terá projeção internacional para turismo – Diário do Nordeste",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Chapada do Araripe com fontes e mirantes, centro histórico com casarões bem preservados; destaque regional, sem reconhecimento nacional lido (o Geopark tem sede em Crato, fora).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/o-que-fazer-no-cariri-em-tres-dias-1.2119626",
+          "titulo": "O que fazer no Cariri em três dias – Diário do Nordeste",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes lidas; nota por ausência de menção, limitada a 7. Trilhas do Riacho do Meio com guia recomendado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/o-que-fazer-no-cariri-em-tres-dias-1.2119626",
+          "titulo": "O que fazer no Cariri em três dias – Diário do Nordeste",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas, casas de temporada e hotel das Fontes em Caldas, mas sem luxo claro; hotelaria mais ampla fica em Juazeiro do Norte (fora), a 10 km.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Aeroporto de Juazeiro do Norte a ~10 km, com voo direto de Fortaleza de cerca de 1 h; por estrada 6-7 h de Fortaleza. Aeroporto fica em município vizinho.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Trilhas demarcadas no Riacho do Meio, trilha ecológica de Arajara até a Gruta do Farias, trilhas na FLONA; relevantes, mas sem escala de grande destino.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Apenas piscinas e cascatas dos balneários (Caldas, Arajara), sem flutuação em rios ou piscinas naturais citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco citado nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Toboáguas do Arajara Park (parque aquático); nenhuma atividade de aventura (rapel, tirolesa, parapente) citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Shows de grande porte no Parque da Cidade e quermesses só durante a Festa de Santo Antônio, em junho; fora disso, cine-teatro e cidade pequena.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/o-que-fazer-no-cariri-em-tres-dias-1.2119626",
+          "titulo": "O que fazer no Cariri em três dias – Diário do Nordeste",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Roteiro de centro histórico, engenhos e trilhas guiadas funciona, com opções limitadas fora das festas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Caldas com águas termais, chalés e Hotel das Fontes; casas de temporada e pousadas; ambiente de serra tranquilo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Arajara Park (piscinas, toboáguas, restaurantes) e Balneário do Caldas com piscinas e quadras, ambos no município, estruturados para família.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa de Santo Antônio com shows, balneários e trilhas; sem polo boêmio permanente citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barbalha",
+          "titulo": "Barbalha – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://bahia.ws/en/cariri-e-chapada-do-araripe-ceara/",
+          "titulo": "Cariri in Ceará: A Comprehensive Guide to Tourism and Culture – bahia.ws",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festa de Santo Antônio em junho, ~15 dias, com pico em 13 de junho, descrita como uma das maiores festas juninas do Brasil; duas fontes consistentes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 182,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada Rodrigues R$ 153 (momondo, 2026, nota 8,4) ÷ 2 = R$ 76,50 + alimentação 3 refeições baratas × R$ 35 = R$ 105 (Numbeo, média nacional, 27/11/2026) + passeio R$ 0 (nenhum ingresso lido, trilhas e centro livres) = R$ 182. Preço sem mês definido, tratado como baixa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 226,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Casa Dete Caldas-Barbalha R$ 212 (momondo, 2026, nota 9,1) ÷ 2 = R$ 106 + alimentação (almoço R$ 35 + jantar médio R$ 170 ÷ 2 = R$ 85, Numbeo média nacional) = R$ 120 + passeio R$ 0 = R$ 226. Hotel moderado não publicado: usei a casa de padrão superior.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 226,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (226).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 247,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 182 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 307,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 226 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 307,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (307).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barbalha",
+          "titulo": "Hotéis em Barbalha – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Trilhas e centro livres, sem ingresso lido (2026). (Separado de custo.diaria.economico.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q602143 (P625)."
+}

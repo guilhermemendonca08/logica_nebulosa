@@ -1,0 +1,685 @@
+{
+  "id": "AL-piranhas",
+  "nome": "Piranhas",
+  "uf": "AL",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2707107",
+  "municipios_ibge": [
+    "2707107"
+  ],
+  "coordenadas": {
+    "lat": -9.62389,
+    "lon": -37.75694
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 23053,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2707107.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 2707107 na categorização vigente (classes nominais adotadas em 2025); região turística: REGIÃO CÂNIONS DO SÃO FRANCISCO.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        39.9,
+        44.2,
+        64.2,
+        61.6,
+        81.4,
+        72.4,
+        64.1,
+        35.2,
+        24.3,
+        12.8,
+        28.2,
+        28.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.62389&longitude=-37.75694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.62389, -37.75694 (célula com elevação 74.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        28.8,
+        28.9,
+        28.7,
+        27.9,
+        26.3,
+        24.6,
+        23.8,
+        24.4,
+        25.9,
+        27.9,
+        28.9,
+        28.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.62389&longitude=-37.75694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.62389, -37.75694 (célula com elevação 74.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 166.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Garanhuns (SNGN, Garanhuns-Pernambuco), 105 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -9.62389, -37.75694.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 26.54,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 22609 hab. (IBGE) = 26.54 por 100 mil. A taxa publicada no Ipeadata (51.23) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 27.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 20 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 13,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2707107. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 24,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2707107. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Piranhas_(Alagoas)",
+          "titulo": "Piranhas (Alagoas) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município sertanejo sem litoral marinho; possui apenas praia fluvial de água doce no Rio São Francisco (Prainha de Piranhas; nota em extra.praia_fluvial).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.praia_fluvial": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Prainha de Piranhas na Orla Fluvial Altemar Dutra oferece banho nas águas doces do Rio São Francisco, barzinhos, restaurantes e embarque de barcos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Piranhas_(Alagoas)",
+          "titulo": "Piranhas (Alagoas) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cidade no vale do Rio São Francisco com clima quente o ano todo (menor média mensal 23,8 °C), sem clima nem destino de serra.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Piranhas_(Alagoas)",
+          "titulo": "Piranhas (Alagoas) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trecho de 13 km do Rio São Francisco tombado pelo IPHAN e paisagem de caatinga/mirantes; Cânion do Xingó e Grota do Angico ficam fora do município.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.cidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Piranhas_(Alagoas)",
+          "titulo": "Piranhas (Alagoas) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Centro Histórico e povoado de Entremontes tombados pelo IPHAN (2004), casario colorido, Museu do Sertão, história do cangaço e bares/restaurantes no centrinho.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Piranhas_(Alagoas)",
+          "titulo": "Piranhas (Alagoas) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaque nacional: sítio histórico e paisagístico tombado pelo IPHAN ('Lapinha do Sertão'), com casario colorido em ladeiras debruçadas sobre o Rio São Francisco.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas de violência contra turistas nos guias consultados; recomenda-se atenção usual em ruas estreitas/ladeiras do centro histórico e passeios fluviais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa variedade de pousadas no centro histórico e hotéis 3–4 estrelas bem avaliados (Cânions Hotel 9,5; Hotel Aconchego do Velho Chico 9,0 com spa), sem resorts de luxo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estradas em boas condições e sem pedágio desde Aracaju (~210 km) ou Maceió (~280 km), mas distante de aeroportos com boa malha aérea (166,2 km de Garanhuns).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilha principal (Grota do Angico, 1,6 km na caatinga) fica fora do município, em Poço Redondo-SE; dentro de Piranhas há caminhadas curtas/escadarias aos mirantes.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.mergulho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Banho recreativo na Prainha de Piranhas; o ponto principal de banho/flutuação nos Cânions (Gruta do Talhado) fica fora do município.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://xn--lampiotur-p2a.com.br/passeio-rota-do-cangaco/",
+          "titulo": "Passeios em Piranhas – Lampião Tur",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Catamarãs e lanchas saem diariamente da Prainha de Piranhas pelo trecho tombado do São Francisco até Entremontes e Rota do Cangaço (Cânion do Xingó embarca fora).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://xn--lampiotur-p2a.com.br/passeio-rota-do-cangaco/",
+          "titulo": "Passeios em Piranhas – Lampião Tur",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Esportes de aventura (canoagem no Lago de Xingó, esquibunda nos eco parques) concentram-se fora do limite municipal; dentro da cidade o foco é histórico e fluvial.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Noite animada no Centro Histórico, com concentração de bares na Cachaçaria Altemar Dutra, música ao vivo e restaurantes de destaque como Nalva Cozinha Autoral.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona bem: centro histórico compacto feito a pé, pousadas centrais e passeios compartilhados de catamarã e agências receptivas locais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Muito procurado por casais: centro histórico colorido, mirantes, boa gastronomia (Nalva, Flor de Cactus), pousadas charmosas/spa e passeios no Velho Chico.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://xn--lampiotur-p2a.com.br/passeio-rota-do-cangaco/",
+          "titulo": "Passeios em Piranhas – Lampião Tur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Catamarãs estruturados para todas as idades, Museu do Sertão educativo, Prainha de Piranhas e hotéis com piscina.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona bem para grupos: bares animados na Cachaçaria à noite, passeios de lancha/catamarã e roteiro histórico-cultural.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "KAYAK indica fevereiro (Carnaval/verão) como mês mais caro e setembro como mais barato; Vida Sem Paredes confirma verão mais cheio que setembro–outubro.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Preços 2026: pousada econômica no centro R$ 150/noite (KAYAK: Portal dos Leões R$ 156, menor R$ 133, média set R$ 175) ÷2 (R$ 75) + alimentação R$ 80 (aprox. região AL); sem passeio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 211,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 155 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Preços 2026: hotel moderado R$ 280/noite (KAYAK: Xique Xique R$ 256, Hotel São Francisco R$ 317, Cânions Hotel R$ 333) ÷2 (R$ 140) + alimentação R$ 120 (aprox. região AL); sem passeio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 353,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 260 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 438,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Preços 2026: sem resort de rede; melhor hotel local, Hotel Aconchego do Velho Chico (piscina/spa), R$ 556/noite no KAYAK ÷2 (R$ 278) + alimentação R$ 160 (aprox. região AL); sem passeio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 595,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Piranhas-Hoteis.75085.hotel.ksp",
+          "titulo": "Hotéis em Piranhas – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 438 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 135,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://xn--lampiotur-p2a.com.br/passeio-rota-do-cangaco/",
+          "titulo": "Passeios em Piranhas – Lampião Tur",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vidasemparedes.com.br/piranhas-alagoas/",
+          "titulo": "Piranhas, Alagoas: como ir, o que fazer e dicas de passeios – Vida Sem Paredes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Passeio de catamarã pela Rota do Cangaço saindo de Piranhas a R$ 135/pessoa inteira (Lampião Tur, 2026); Museu do Sertão R$ 3 e city tour R$ 50.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1998967 (P625)."
+}

@@ -1,0 +1,662 @@
+{
+  "id": "MG-bonfinopolis-de-minas",
+  "nome": "Bonfinópolis de Minas",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3108206",
+  "municipios_ibge": [
+    "3108206"
+  ],
+  "coordenadas": {
+    "lat": -16.56694,
+    "lon": -45.99
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 5585,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3108206.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município de apoio ao turismo",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 3108206 na categorização vigente (classes nominais adotadas em 2025); região turística: Urucuia Grande Sertão.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        194.4,
+        147.2,
+        98.4,
+        57.1,
+        13.9,
+        0.7,
+        0.2,
+        5.2,
+        10.0,
+        75.6,
+        166.1,
+        191.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.56694&longitude=-45.99&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.56694, -45.99 (célula com elevação 652.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.9,
+        24.6,
+        24.7,
+        24.2,
+        22.6,
+        21.9,
+        21.7,
+        23.6,
+        26.3,
+        26.9,
+        24.7,
+        24.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.56694&longitude=-45.99&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.56694, -45.99 (célula com elevação 652.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 121.1,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pedro Rabelo de Souza (SNZR, Paracatu-Minas Gerais), 122 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -16.56694, -45.99.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 5528 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 0 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3108206. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3108206. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.praia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bonfin%C3%B3polis_de_Minas",
+          "titulo": "Bonfinópolis de Minas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem litoral. A Praia de Santa Cruz é de água doce, no Ribeirão Santa Cruz; a nota desse banho está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.praia_fluvial": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia de Santa Cruz citada como potencial de ecoturismo no Ribeirão Santa Cruz, sem estrutura de banho descrita; água doce, não praia de mar.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bonfin%C3%B3polis_de_Minas",
+          "titulo": "Bonfinópolis de Minas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Topografia plana com algumas elevações; a Serra Geral do Rio Preto é só o ponto de altitude. Mês mais frio 21,7 °C, sem turismo de serra. Relevo em extra.serra_relevo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "extra.serra_relevo": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bonfin%C3%B3polis_de_Minas",
+          "titulo": "Bonfinópolis de Minas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Relevo de cerrado quase plano, com elevações e o topônimo Serra Geral do Rio Preto no ponto altimétrico; não há destino de montanha.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeira da Fumaça (queda de cerca de 50 m), outras cachoeiras e paredões com pintura rupestre no Cerrado; a prefeitura diz que o turismo ainda começa a ganhar atenção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/eventos/",
+          "titulo": "Eventos – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Igreja das Lages e praça tombadas pelo município, festas religiosas e o Carnabom; patrimônio local, sem centro histórico de projeção.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras e cerrado de interesse local; a Cachoeira da Fumaça é descrita como ainda pouco explorada pelo turismo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alertas a visitantes nas fontes lidas; a nota não passa de 7 por se apoiar só nessa ausência.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bonfin%C3%B3polis_de_Minas",
+          "titulo": "Bonfinópolis de Minas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município de cerca de 5,5 mil habitantes; as fontes lidas não descrevem hotéis nem pousadas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bonfin%C3%B3polis_de_Minas",
+          "titulo": "Bonfinópolis de Minas – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "MG-181 e BR-251 (cerca de 532 km de BH e 325 km de Brasília). Aeroporto regional Pedro Rabelo de Souza (SNZR, Paracatu) a 121 km.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeiras citadas, sem roteiro estruturado de trilha nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sem litoral e sem flutuação ou mergulho descritos nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Rios e cachoeiras citados, sem passeio de barco nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.radical": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/eventos/",
+          "titulo": "Eventos – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cavalgadas e feiras, sem rapel, tirolesa ou outro esporte radical nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/eventos/",
+          "titulo": "Eventos – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O Carnabom (13–16/02/2026) tem shows à noite; fora desse feriado, sem vida noturna turística citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Possível, com restrições: cidade pequena, atrativos naturais pouco explorados e sem rede de hospedagem descrita.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeira e praia fluvial permitem um passeio, sem pousada de charme ou roteiro a dois nas fontes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/eventos/",
+          "titulo": "Eventos – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Festas religiosas, Festa das Lages e banho de rio servem à família; a estrutura turística segue limitada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/eventos/",
+          "titulo": "Eventos – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O Carnabom atrai foliões da região por quatro dias; no resto do ano a oferta para grupos é restrita.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/eventos/",
+          "titulo": "Eventos – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer: o Carnabom (13–16/02/2026) e as feiras agropecuárias não são descritos como temporada de hospedagem",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hospedagem lido",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "sem preço de hospedagem lido",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://cidadesdeminas.com.br/cidade/bonfinopolis-de-minas",
+          "titulo": "Bonfinópolis de Minas (MG): o que fazer – Cidades de Minas",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bonfinopolis.mg.gov.br/aspectos-gerais/",
+          "titulo": "Aspectos gerais – Prefeitura de Bonfinópolis de Minas",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeira da Fumaça, Igreja das Lages e praças são visita sem ingresso citado; não li passeio pago. 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-26"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1792291 (P625)."
+}

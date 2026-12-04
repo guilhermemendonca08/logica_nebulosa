@@ -1,0 +1,814 @@
+{
+  "id": "RJ-armacao-dos-buzios",
+  "nome": "Armação dos Búzios",
+  "uf": "RJ",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3300233",
+  "municipios_ibge": [
+    "3300233"
+  ],
+  "coordenadas": {
+    "lat": -22.74694,
+    "lon": -41.88194
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 44365,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3300233.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 3300233 na categorização vigente (classes nominais adotadas em 2025); região turística: COSTA DO SOL.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        106.4,
+        108.7,
+        106.8,
+        58.0,
+        76.8,
+        28.6,
+        20.2,
+        47.1,
+        55.6,
+        80.2,
+        144.0,
+        121.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.74694&longitude=-41.88194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.74694, -41.88194 (célula com elevação 0.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        26.3,
+        26.1,
+        24.7,
+        22.9,
+        22.0,
+        21.5,
+        21.5,
+        22.7,
+        23.5,
+        23.9,
+        25.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.74694&longitude=-41.88194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.74694, -41.88194 (célula com elevação 0.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 27.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cabo Frio (SBCB, Cabo Frio-Rio de Janeiro), 77 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -22.74694, -41.88194.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 47.49,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 19 homicídios registrados (SIM) / 40006 hab. (IBGE) = 47.49 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 43.82,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 48 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 136,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3300233. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 116,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3300233. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mais de 20 praias (Geribá, Ferradura, João Fernandes, Azeda, Tartaruga, Brava) são o atrativo principal da península.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Península litorânea da Região dos Lagos; só morros costeiros baixos (mirante Olho de Boi ~30 min de subida); sem serra.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Natureza ligada ao mar: enseadas, costões, piscinas naturais e Ponta do Pai Vitório; paisagem muito urbanizada, sem parques de destaque nas fontes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro charmoso com Rua das Pedras, Orla Bardot, Porto da Barra, lojas e restaurantes sofisticados; atrativo urbano relevante, mas sem patrimônio histórico de peso.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destaque nacional: península de enseadas e praias de água clara, destino famoso também entre estrangeiros; sem reconhecimento internacional formal.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Rua das Pedras citada como geralmente segura à noite; blog alerta para aumento de furtos na Região dos Lagos e relatos de assédio na trilha do Olho de Boi.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-buzios/",
+          "titulo": "Pousadas em Búzios – Quero Viajar Mais (atualizado set/2026; preços de abr/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centenas de pousadas de todos os padrões, hostel, resorts (Ferradura, Búzios Beach) e boutique de luxo (Casas Brancas, Insólito, Vila da Santa).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "~180 km do Rio (2h30 sem trânsito, pedágios), ônibus 1001 ~3h30; aeroporto de Cabo Frio a ~35 km; trânsito de 3–4 h em sextas de verão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas curtas: Ponta do Pai Vitório (~5 km), Olho de Boi, Ferradurinha e trilha guiada pelas piscinas naturais (~R$ 120).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Batismo de cilindro entre João Fernandes e João Fernandinho (~R$ 250), escolas de mergulho no centro e snorkel em várias praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna (2h30, três paradas) é o mais vendido; também catamarã (~R$ 140) e táxi-boat; escuna ~R$ 65–95.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.fodors.com/world/south-america/brazil/side-trips-from-rio/things-to-do/sports-activities/kite-surfing-302550610",
+          "titulo": "Kite Surfing (Búzios) – Fodor's",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.frommers.com/destinations/buzios/active-pursuits/",
+          "titulo": "Active Pursuits in Búzios – Frommer's",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praia Rasa e Manguinhos têm escolas de kitesurf e windsurf; surfe em Geribá e Brava; SUP e caiaque na Ferradura.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Rua das Pedras e Orla Bardot com bares, boates (Privilège) e música ao vivo, beach clubs em Geribá; a noite mais agitada da Região dos Lagos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostel (Che Lagarto), centro caminhável e passeios coletivos de escuna; fonte alerta para assédio a mulheres sozinhas no Olho de Boi.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias indicam pousadas e hotéis boutique para casal e lua de mel (Vila da Santa, Casas Brancas) e jantares na Orla Bardot.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias de mar calmo (Ferradura, Tartaruga, Ossos, João Fernandes), pousadas com recreação infantil e aulas de surfe para crianças.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/buzios-rj-quando-ir-onde-ficar-e-o-que-fazer",
+          "titulo": "Onde ficar em Búzios – Viciada em Viajar (atualizado set/2025; preços de 2020)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/o-que-fazer-em-buzios-rj/",
+          "titulo": "O que fazer em Búzios – Mala de Aventuras (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Geribá com público jovem e beach clubs, baladas no centro; blog indica Ossos e Centro como base barata para festas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/B%C3%BAzios",
+          "titulo": "Búzios – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta de novembro a fevereiro (dezembro o pico, com Réveillon); Wikivoyage estende até março e inclui jun–jul.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-buzios/",
+          "titulo": "Pousadas em Búzios – Quero Viajar Mais (atualizado set/2026; preços de abr/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada simples no Centro/Ossos (~R$ 200–250) R$ 250/noite p/ 2 (R$ 125) + alimentação R$ 100 (café ~R$ 18, almoço ~R$ 36, jantar ~R$ 48) + escuna R$ 95; preços 2022–2025",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 380,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-buzios/",
+          "titulo": "Pousadas em Búzios – Quero Viajar Mais (atualizado set/2026; preços de abr/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada simples (piso da faixa de hotéis R$ 350–900) R$ 350/noite p/ 2 (R$ 175) + alimentação R$ 110 + escuna R$ 95; preços ~2025; alta aproximada pela faixa",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 470,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada média em João Fernandes/Praia Brava (Experience R$ 490, Greco R$ 410) R$ 450/noite p/ 2 (R$ 225) + alimentação R$ 150 (refeições à la carte) + escuna R$ 95; preços 2025–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 685,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "pousada em Geribá (Maravista a partir de R$ 750) R$ 750/noite p/ 2 (R$ 375) + alimentação R$ 170 + catamarã R$ 140; preços 2023–2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1090,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/pousadas-em-buzios/",
+          "titulo": "Pousadas em Búzios – Quero Viajar Mais (atualizado set/2026; preços de abr/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "hotel boutique (Vila da Santa R$ 1.400; Insólito R$ 1.600, Azeda/Ferradura) R$ 1400/noite p/ 2 (R$ 700) + alimentação R$ 250 (restaurantes sofisticados, estimativa) + catamarã R$ 140; preços 2022–2025",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-buzios/",
+          "titulo": "Onde ficar em Búzios em 2026 – Quero Viajar Mais (abr/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/buzios",
+          "titulo": "Búzios – Quanto Custa Viajar (aparentemente 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-buzios/",
+          "titulo": "O que fazer em Búzios – 360meridianos (nov/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Casas Brancas Boutique Hotel (Orla Bardot, a partir de R$ 1.800) R$ 1800/noite p/ 2 (R$ 900) + alimentação R$ 250 (restaurantes sofisticados) + catamarã R$ 140; preços 2026",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q680119 (P625)."
+}

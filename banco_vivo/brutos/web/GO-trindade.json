@@ -1,0 +1,555 @@
+{
+ "id": "GO-trindade",
+ "sessao": "lote-06",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município do interior goiano vizinho de Goiânia, sem litoral nem praia fluvial citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Relevo suavemente ondulado (sede ~755 m); ponto mais alto, Serra da Taboca (910 m), não citado como atrativo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.natureza": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Fontes citam poucos atrativos naturais: Lago Municipal e Parque Lara Guimarães (quadras); nenhuma área natural turística.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.cidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Turismo religioso urbano: Santuário Basílica (1974), Matriz tombada pelo Iphan (2014), Sala dos Milagres, sino Vox Patris, Via Sacra e Portal da Fé.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "extra.tipo_religioso": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/turismo/romaria-de-trindade-amplia-participacao-de-turistas-que-pernoitam-na-cidade/",
+     "titulo": "Romaria de Trindade amplia participação de turistas que pernoitam na cidade – Goiás Turismo (08/10/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Romaria do Divino Pai Eterno é o principal motivo de visita: ~3,2 milhões (2019, Wikipédia), mais de 4 milhões esperados em 2026; 186ª edição.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Conjunto religioso (basílica neoclássica, matriz barroca tombada) de interesse regional; nenhuma paisagem natural de destaque nas fontes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://goias.gov.br/seguranca/governo-de-goias-reforca-seguranca-da-romaria-2026-com-videomonitoramento-e-delegacias-moveis/",
+     "titulo": "Governo de Goiás reforça segurança da Romaria 2026 com videomonitoramento e delegacias móveis – SSP-GO (23/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/seguranca/com-tecnologia-de-ponta-operacao-inedita-do-governo-de-goias-garante-seguranca-na-romaria-de-trindade/",
+     "titulo": "Com tecnologia de ponta, operação inédita garante segurança na Romaria de Trindade – SSP-GO (04/07/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Na Romaria há operação com PM, PC, Bombeiros e Força Nacional, câmeras e 3 delegacias do romeiro; município registrou 70 homicídios em 2017. Sem alertas de guias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/trindade",
+     "titulo": "Hotéis em Trindade (GO) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://br.trip.com/hotels/trindade-hotels-list-36614/",
+     "titulo": "Melhores hotéis em Trindade – Trip.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/turismo/romaria-de-trindade-amplia-participacao-de-turistas-que-pernoitam-na-cidade/",
+     "titulo": "Romaria de Trindade amplia participação de turistas que pernoitam na cidade – Goiás Turismo (08/10/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotéis e pousadas simples (R$ 120–300; topo Liguori/Santorini ~R$ 290); sem hotel de alto padrão; metade dos romeiros fica em casa de parentes.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "A ~16–18 km de Goiânia pela GO-060 (Rodovia dos Romeiros); usa o aeroporto Santa Genoveva, de município vizinho, com voos para várias capitais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só a caminhada de ~18 km dos romeiros pela GO-060 (rodovia) e a Via Sacra urbana; nenhuma trilha de natureza citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem litoral, rios ou grutas de flutuação citados nas fontes (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum rio ou lago navegável turístico citado nas fontes (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.radical": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita esporte de aventura no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/seguranca/governo-de-goias-reforca-seguranca-da-romaria-2026-com-videomonitoramento-e-delegacias-moveis/",
+     "titulo": "Governo de Goiás reforça segurança da Romaria 2026 com videomonitoramento e delegacias móveis – SSP-GO (23/06/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Vida noturna só na Romaria (shows gratuitos no Carreiródromo, procissão luminosa); nenhuma fonte cita bares ou noite turística fora dela.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/turismo/romaria-de-trindade-amplia-participacao-de-turistas-que-pernoitam-na-cidade/",
+     "titulo": "Romaria de Trindade amplia participação de turistas que pernoitam na cidade – Goiás Turismo (08/10/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Peregrinação individual a pé é comum e há pousadas baratas perto do santuário; atrativo quase só religioso, visitado em bate-volta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem pousadas de charme, gastronomia ou lazer romântico nas fontes; atrativo quase só religioso.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/turismo/romaria-de-trindade-amplia-participacao-de-turistas-que-pernoitam-na-cidade/",
+     "titulo": "Romaria de Trindade amplia participação de turistas que pernoitam na cidade – Goiás Turismo (08/10/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Romaria tem missa para crianças e espaço infantil; famílias de devotos voltam todo ano (75,5% dos visitantes); pouco lazer fora da festa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Grupos de carreiros, cavaleiros e ciclistas e shows gratuitos na Romaria; fora dela, pouca oferta de lazer em grupo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    6,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.itatiaia.com.br/turismo/romaria-do-divino-pai-eterno-atrai-milhoes-de-fieis-em-goias/",
+     "titulo": "Romaria do Divino Pai Eterno atrai milhões de fiéis em Goiás – Itatiaia (26/06/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://ohoje.com/2026/07/06/romaria-do-divino-pai-eterno-chega-ao-fim-apos-dez-dias-de-celebracoes/",
+     "titulo": "Romaria do Divino Pai Eterno chega ao fim após dez dias de celebrações – O Hoje (06/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://ohoje.com/2026/11/02/confira-as-datas-e-o-tema-da-romaria-de-trindade-em-2027/",
+     "titulo": "Confira as datas e o tema da Romaria de Trindade em 2027 – O Hoje (02/11/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Trindade_(Goiás)",
+     "titulo": "Trindade (Goiás) – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Romaria de 10 dias até o 1º domingo de julho: 26/06–05/07/2026; 2027 marcada para 25/06–04/07.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 110,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/trindade",
+     "titulo": "Hotéis em Trindade (GO) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada simples R$ 120/2 (R$ 60; momondo III Poderes/Santos Reis R$ 119) + comida R$ 52 (QCV Goiânia baixo custo, proxy) + santuários grátis; 2024–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 150,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/trindade",
+     "titulo": "Hotéis em Trindade (GO) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Romaria sem tarifa achada: topo da faixa econômica, pousada perto do santuário R$ 200/2 (R$ 100; QVM abr/2024) + comida R$ 52 (proxy) + R$ 0.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 205,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://br.trip.com/hotels/trindade-hotels-list-36614/",
+     "titulo": "Melhores hotéis em Trindade – Trip.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/trindade",
+     "titulo": "Hotéis em Trindade (GO) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trindade Plaza/Marina Torrano R$ 230/2 (R$ 115; Trip.com R$ 185–229, momondo R$ 238) + comida R$ 90 (QCV Goiânia, proxy) + R$ 0; 2024–26.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 240,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-em-trindade-em-goias/",
+     "titulo": "Hotéis em Trindade (GO) – Quero Viajar Mais (preços de abr/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/trindade",
+     "titulo": "Hotéis em Trindade (GO) – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://br.trip.com/hotels/trindade-hotels-list-36614/",
+     "titulo": "Melhores hotéis em Trindade – Trip.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Romaria sem tarifa achada: topo, Liguori/Recanto do Pai R$ 300/2 (R$ 150; QVM R$ 298–300, momondo R$ 291) + comida R$ 90 (proxy) + R$ 0.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "Não há hotel de luxo nem topo distinto do moderado: o mais caro listado (Liguori/Santorini, ~R$ 290–300) já entra na faixa moderada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Não há hotel de luxo nem topo distinto do moderado em Trindade nas fontes consultadas; tarifas da Romaria não encontradas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  }
+ },
+ "notas": "Turismo religioso (Romaria do Divino Pai Eterno): tipo.cidade = 8 e extra.tipo_religioso = 10, coerente com Canindé (8/10). Público diverge: Wikipédia ~3,2 milhões (2019); expectativa de 4–4,5 milhões em 2026 (Itatiaia, O Hoje); o balanço final de 2026 aparece só em maisgoias (bloqueio conhecido, não acessado): 4,2 milhões segundo a prefeitura e, em outra matéria, 2,9 milhões; números não usados nas notas. Atrativos de Goiânia (GO-goiania) contam como fora e não entraram nas notas. Segurança: taxa municipal de 34,4/100 mil (script) e operação policial reforçada na festa; percentuais de queda de furtos (54%, 60%, 70%) só em fontes não acessadas ou sem base de comparação, não usados. Custos: tarifas da Romaria não encontradas; 'alta' = topo das faixas observadas (sem pico de preço confirmado). momondo: fev mais caro (R$ 566) e dez mais barato (R$ 81), incoerente com a festa de junho–julho; não usado. Casa de temporada a R$ 904 (momondo) descartada como luxo (aluguel inteiro). Alimentação: proxy QCV Goiânia (sem data). Passeio = R$ 0 (santuários e Via Sacra gratuitos). Wikivoyage (pt) de Trindade: 404. jornalopcao e maisgoias não acessados (bloqueio conhecido). Nenhuma instrução embutida encontrada."
+}

@@ -1,0 +1,582 @@
+{
+ "id": "GO-caldas-novas",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem praia de mar; piscinas termais não contam como praia (R1). Lago Corumbá tem só esportes náuticos e pesca, sem praias destacadas nos guias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Serra de Caldas (parque estadual a ~3 km do centro) com mirantes e cachoeiras; é secundária às águas termais.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Fontes termais naturais (43–70 °C), Parque Estadual da Serra de Caldas e Lago Corumbá (~65 km²); natureza explorada sobretudo em clubes.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade-estância verticalizada (74 grandes hotéis em 2014), comércio, feiras e praças; pouco patrimônio histórico ou cultural para visitar.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Fama nacional vem das águas termais e da estrutura de parques, não da paisagem; cachoeiras e mirantes da Serra de Caldas têm interesse regional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://goias.gov.br/seguranca/governo-de-goias-cria-1o-batalhao-turistico-da-pm-em-caldas-novas/",
+     "titulo": "Governo de Goiás cria 1º Batalhão Turístico da PM em Caldas Novas – goias.gov.br",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.maisgoias.com.br/cidades/golpistas-criam-conta-falsa-de-chales-em-rede-social-para-enganar-turistas-de-caldas-novas/",
+     "titulo": "Golpistas criam conta falsa de chalés para enganar turistas de Caldas Novas – Mais Goiás",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia diz cidade segura, com cuidados com carro e caixas; 1º Batalhão Turístico da PM-GO; golpes de reservas falsas; água termal pode passar de 45 °C.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/resorts-em-caldas-novas/",
+     "titulo": "Resorts em Caldas Novas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centenas de hotéis, flats e resorts termais, de campings e SESC a resorts de R$ 600–1.000; o luxo de topo fica no vizinho Rio Quente.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto próprio (CLV) com poucos voos regulares (Azul, Gol); 165 km de Goiânia e ~290 km de Brasília por rodovia.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Só duas trilhas guiadas no Parque Estadual da Serra de Caldas (Cascatinha e Paredão, 1h30–2h30, com agendamento); mountain bike no parque.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não citam mergulho nem flutuação; piscinas termais não contam como mergulho (R1).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Lago Corumbá (~65 km²) indicado para pesca e esportes náuticos; guias não citam passeio de barco organizado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia cita esportes radicais nos parques e no lago sem detalhar; competição de mountain bike Desafio das Águas Quentes. Toboáguas não entram na definição.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Alguns bares e choperias, luaus em parques termais e eventos grandes (Caldas Country Show, ~150 mil pessoas; Carnaval e micaretas).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destino de clubes e resorts familiares com diárias por quarto; viável sozinho, mas pouco voltado a esse perfil.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/resorts-em-caldas-novas/",
+     "titulo": "Resorts em Caldas Novas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Relaxamento em piscinas termais; guias recomendam resorts para casal (DiRoma Exclusive, Ilhas do Lago).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Parques aquáticos termais (Lagoa Termas, diRoma Acqua Park, Hot Park a 31 km) e hotéis-clube; pico nas férias escolares. Contado em família, não em praia/mergulho.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caldas_Novas",
+     "titulo": "Caldas Novas – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Caldas Country Show e Verão Sertanejo, Carnaval e micaretas atraem grupos; parques e flats para dividir.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/resorts-em-caldas-novas/",
+     "titulo": "Resorts em Caldas Novas – Quero Viajar Mais (preços mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Alta: 2ª quinzena de dez. a fev. (inclui Carnaval) e julho (férias escolares), mais feriados; diárias sobem 30–60%.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 250,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Centro/Privê: hotel simples R$ 200/2 (R$ 100) + comida R$ 80 + parque termal R$ 130 rateado em 2 dias (R$ 65).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 330,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Centro/Privê: hotel simples R$ 300/2 (R$ 150; alta +30–60%) + comida R$ 100 + parque R$ 160 rateado em 2 dias (R$ 80).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 500,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Privê/Lagoa Termal: hotel-clube R$ 400/2 (R$ 200) + comida R$ 140 + ingresso Lagoa Termas Parque R$ 160.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 650,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Privê/Lagoa Termal: hotel-clube R$ 650/2 (R$ 325) + comida R$ 160 + parque R$ 165.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 750,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, resorts (Hot Springs, Encontro das Águas): R$ 600/2 (R$ 300) + comida R$ 250 + day-use Hot Park R$ 199.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 980,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://passageirodeprimeira.com/?p=494151",
+     "titulo": "Onde ficar em Caldas Novas: 10 melhores hotéis – Passageiro de Primeira",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/caldas-novas",
+     "titulo": "Caldas Novas – Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://curtamais.com.br/goiania/melhor-epoca-para-visitar-caldas-novas/",
+     "titulo": "Guia 2026: Melhor época para turistar em Caldas Novas – Curta Mais (24/02/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, resorts (Hot Springs, Encontro das Águas): R$ 1.000/2 (R$ 500) + comida R$ 280 + day-use Hot Park R$ 199.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Taxa de Preservação Ambiental por veículo (R$ 36,50 carro a R$ 183 ônibus), sancionada em dez/2024, foi anunciada como revogada em 01/01/2025 (travel.com.br). Buscas citam dúvida sobre a revogação formal (Jornal Opção, set/2025, 403); nenhuma notícia de cobrança em 2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Águas termais (R1): não contam como praia nem como mergulho; pesam em passeio.familia (parques aquáticos), passeio.casal (relaxamento) e um pouco em tipo.natureza (fontes naturais). Atividades do Hot Park (tirolesa, arvorismo) foram contadas em GO-rio-quente, onde ficam; para Caldas Novas só entram como 'perto' (31 km) no texto. Temporada: Curta Mais (fev/2026), QCV e Quero Viajar Mais concordam em dez–jan e julho; fevereiro entra por causa do Carnaval (2 de 3 fontes). Um 'Painel de Indicadores Águas Quentes 2025' da prefeitura (PDF, não lido, só snippet de busca) classificaria jan e jul como baixa; parece contraditório com as demais fontes e com reportagens de lotação de 100% em julho, então não foi usado. Custos: Passageiro de Primeira (faixas de diária, provavelmente 2025-26, cupom válido até 03/2026) é a base; QCV (sem ano) para comida (R$ 50–150/dia) e ingressos (Hot Park R$ 199; diRoma Acqua Park R$ 130; Lagoa Termas R$ 159,90). Quero Viajar Mais tem preços de mai/2022 (só referência). momondo dá médias incoerentes (5 estrelas mais barato que 2 estrelas; dezembro R$ 933 vs junho R$ 427) e não foi usado nos valores. Muitos hotéis incluem acesso a parque próprio, então o 'passeio' foi rateado nos níveis econômicos. 403: jornalopcao.com.br (matérias de custo e de taxa), maisgoias.com.br (matéria da taxa). Nenhuma instrução embutida encontrada."
+}

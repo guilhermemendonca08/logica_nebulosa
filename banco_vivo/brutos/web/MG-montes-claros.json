@@ -1,0 +1,499 @@
+{
+ "id": "MG-montes-claros",
+ "sessao": "lote-07",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Município no interior do Norte de Minas Gerais, sem litoral.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.serra": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parque da Serra de Sapucaia e relevo cárstico da Lapa Grande existem na periferia urbana, mas são secundários ao perfil urbano.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.agenciaminas.mg.gov.br/noticia/parque-estadual-lapa-grande-abriga-importante-complexo-de-grutas-e-cavernas-no-norte-de-minas-116935",
+     "titulo": "Parque Estadual Lapa Grande abriga importante complexo de grutas – Agência Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parque Estadual da Lapa Grande (>15 mil ha, grutas, rio subterrâneo, pinturas rupestres e birding), Parque Milton Prates e Serra de Sapucaia.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "tipo.cidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Principal polo urbano, universitário, industrial e de eventos do Norte de Minas (Expomontes, FENICS, Festas de Agosto, Mercado Municipal).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.agenciaminas.mg.gov.br/noticia/parque-estadual-lapa-grande-abriga-importante-complexo-de-grutas-e-cavernas-no-norte-de-minas-116935",
+     "titulo": "Parque Estadual Lapa Grande abriga importante complexo de grutas – Agência Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Destaque regional com o complexo cárstico da Gruta da Lapa Grande, Ponte de Pedra, Igrejinha dos Morrinhos e parques urbanos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Ausência de alertas específicos contra turistas nos guias; cuidados urbanos comuns em área comercial e deslocamentos noturnos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Boa oferta de hotéis executivos e redes (Ibis, Dubai Suites, Hotel Amsterdam, La Defense), mas sem hotéis de luxo 5 estrelas.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.aenabrasil.com.br/pt/aeroportos/aeroporto-mario-ribeiro/index.html",
+     "titulo": "Aeroporto Mário Ribeiro (Montes Claros) – Aena Brasil",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Aeroporto Mário Ribeiro (MOC/SBMK) a ~7 km do centro com voos regulares da Azul, Gol e LATAM para BH e São Paulo, além de rodovias federais.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.trilha": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.agenciaminas.mg.gov.br/noticia/parque-estadual-lapa-grande-abriga-importante-complexo-de-grutas-e-cavernas-no-norte-de-minas-116935",
+     "titulo": "Parque Estadual Lapa Grande abriga importante complexo de grutas – Agência Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Trilhas guiadas no Parque Estadual da Lapa Grande (Gruta da Lapa Grande, Ponte de Pedra e sítios rupestres) e Serra de Sapucaia.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Destino interiorano sem mar nem pontos de mergulho ou flutuação citados nas fontes.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.barco": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Sem mar, lagos ou rios navegáveis turísticos citados nas fontes.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.agenciaminas.mg.gov.br/noticia/parque-estadual-lapa-grande-abriga-importante-complexo-de-grutas-e-cavernas-no-norte-de-minas-116935",
+     "titulo": "Parque Estadual Lapa Grande abriga importante complexo de grutas – Agência Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Espeleoturismo em cavernas e rotas de mountain bike no Parque Estadual da Lapa Grande; atividade secundária.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "atividade.noturna": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://g1.globo.com/mg/grande-minas/especial-publicitario/pm-montes-claro/noticia/2026/09/01/festas-de-agosto-confirmam-montes-claros-como-importante-destino-turistico.ghtml",
+     "titulo": "Festas de Agosto confirmam Montes Claros como destino turístico – G1 Grande Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Polo universitário com bares, choperias, espetarias, música ao vivo e grandes shows na Expomontes e Festas de Agosto.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.aenabrasil.com.br/pt/aeroportos/aeroporto-mario-ribeiro/index.html",
+     "titulo": "Aeroporto Mário Ribeiro (Montes Claros) – Aena Brasil",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Aeroporto próximo, hotéis executivos, apps de transporte e gastronomia acessível no Mercado Municipal facilitam viagem solo.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Restaurantes, cultura regional e Lapa Grande permitem passeio, mas foco urbano/negócios não caracteriza destino romântico.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Montes_Claros",
+     "titulo": "Montes Claros – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.agenciaminas.mg.gov.br/noticia/parque-estadual-lapa-grande-abriga-importante-complexo-de-grutas-e-cavernas-no-norte-de-minas-116935",
+     "titulo": "Parque Estadual Lapa Grande abriga importante complexo de grutas – Agência Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parque Milton Prates (com lago e zoológico), Parque da Lapa Grande, museu e Festas de Agosto funcionam bem para famílias.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://g1.globo.com/mg/grande-minas/especial-publicitario/pm-montes-claro/noticia/2026/09/01/festas-de-agosto-confirmam-montes-claros-como-importante-destino-turistico.ghtml",
+     "titulo": "Festas de Agosto confirmam Montes Claros como destino turístico – G1 Grande Minas",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Bares universitários, botecos de culinária sertaneja, Expomontes e Festas de Agosto funcionam bem para grupos de amigos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    7,
+    8
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.montesclaros.mg.gov.br/cidade/turismo",
+     "titulo": "Turismo – Prefeitura de Montes Claros",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://g1.globo.com/mg/grande-minas/especial-publicitario/pm-montes-claro/noticia/2026/09/01/festas-de-agosto-confirmam-montes-claros-como-importante-destino-turistico.ghtml",
+     "titulo": "Festas de Agosto confirmam Montes Claros como destino turístico – G1 Grande Minas",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Lazer/cultura: picos de ocupação na Expomontes/férias (julho) e nas tradicionais Festas de Agosto (agosto); demanda de negócios ocorre o ano todo.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 170,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Montes Claros (2025–2026): hotel econômico R$ 160/2 (R$ 80; faixa R$ 140–200) + comida R$ 65 + Lapa Grande/transporte R$ 25.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 230,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Montes Claros em jul/ago (2025–2026): hotel econômico R$ 240/2 (R$ 120; faixa R$ 220–300) + comida R$ 75 + passeio/evento R$ 35.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 280,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Montes Claros (2025–2026): hotel 3* (Ibis/similar) R$ 260/2 (R$ 130; faixa R$ 220–330) + comida R$ 95 + passeio Lapa Grande R$ 55.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Montes Claros em jul/ago (2025–2026): hotel 3* R$ 360/2 (R$ 180) + comida R$ 110 + passeio/evento R$ 70.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 400,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local 4* executivo, não há luxo 5* (2025–2026): Dubai Suites/Hotel Amsterdam R$ 380/2 (R$ 190) + comida R$ 130 + passeio guiado R$ 80.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 510,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Montes-Claros-Hoteis.53668.hotel.ksp",
+     "titulo": "Hotéis em Montes Claros – KAYAK",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://quantocustaviajar.com/blog/pousadas-em-montes-claros/",
+     "titulo": "Hotéis e pousadas em Montes Claros – Quanto Custa Viajar",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local 4* executivo em jul/ago, não há luxo 5* (2025–2026): hotel superior R$ 540/2 (R$ 270; faixa R$ 350–600) + comida R$ 150 + passeio R$ 90.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-07"
+  }
+ },
+ "notas": "Montes Claros é o principal polo urbano, universitário e de negócios do Norte de Minas, mas possui picos culturais/lazer relevantes em julho (Expomontes) e agosto (Festas de Agosto), adotados em temporada.meses_alta. Parque Estadual da Lapa Grande fica dentro do município (taxa de entrada simbólica; visitas livres nos fins de semana e agendadas em dias úteis). Não há hotel 5* de luxo: faixa 'luxo' usa o topo executivo local (Dubai Suites, Hotel Amsterdam). Segurança: ausência de alertas específicos contra turistas nos guias (teto 7, confiança 0,3). Nenhuma fonte bloqueada tentada; nenhuma instrução embutida encontrada."
+}

@@ -1,0 +1,445 @@
+{
+ "id": "BA-mucuri",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mucuri_(Bahia)",
+     "titulo": "Mucuri (Bahia) – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias são o único atrativo turístico citado: 18 praias em 45 km, de urbanas (Mucuri, Barra) a selvagens (Costa Dourada, Riacho Doce), com estrutura básica.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mucuri_(Bahia)",
+     "titulo": "Mucuri (Bahia) – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Litoral de tabuleiros e falésias baixas; nenhuma serra citada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "APA municipal da Costa Dourada (falésias de 15 m, restinga), manguezal da Passarela do Gigica, trilhas no Parque Ecológico Rio Mucurizinho, desova de tartarugas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mucuri_(Bahia)",
+     "titulo": "Mucuri (Bahia) – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade pequena (~38 mil hab.) com economia baseada em celulose; guias não citam patrimônio, museus ou cultura urbana.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mucuri_(Bahia)",
+     "titulo": "Mucuri (Bahia) – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Falésias douradas da Costa Dourada e praias selvagens; interesse local a regional, sem presença em guias nacionais consultados.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nenhuma reportagem ou guia com alerta a turistas foi encontrada (nota por ausência de menção); guia alerta ondas e correntes na Praia da Barra.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cerca de 15 ofertas, todas pousadas simples ou apartamentos no centro (R$ 170–325/noite); nenhum hotel 4–5 estrelas ou resort nomeado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+     "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "BR-101 até Itabatã e 38 km pela BA-698; Costa Dourada por 40 km de terra ou barco; aeroporto de Teixeira de Freitas sem voos regulares (2026).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas de Mata Atlântica no Parque Ecológico Rio Mucurizinho e caminhada de ~3 h na praia da Costa Dourada ao Riacho Doce; secundário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nenhum guia consultado cita mergulho ou snorkel; mar aberto com ondas. Nota por ausência de menção.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Travessia de barco na foz do rio até a Costa Dourada e passeios de barco com guias locais; sem passeio estruturado com preço.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Windsurf e caiaque na Praia dos Lençóis e passeios de buggy citados; sem operadores ou polo esportivo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Mucuri_(Bahia)",
+     "titulo": "Mucuri (Bahia) – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nenhum guia ou artigo consultado cita vida noturna em Mucuri. Nota por ausência de menção.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pousadas baratas, mas poucos serviços, sem passeios em grupo organizados e praias distantes por estrada de terra.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias selvagens e tranquilas, pôr do sol nas falésias da Costa Dourada; hospedagem só simples.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias calmas (Pôr do Sol, Malvinas, Sossego) e praia de rio no Gigica, pousadas baratas; pouca estrutura de lazer.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Caiaque, windsurf e buggy possíveis; nenhuma fonte cita festas ou vida noturna.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://bahia.ws/en/mucuri-tourism-guide/",
+     "titulo": "Mucuri tourism guide – Bahia.ws",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Momondo: dezembro é o mês mais caro (média R$ 355, +33%) e agosto o mais barato; guia cita muitos veranistas no verão.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 170,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+     "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro: pousada R$ 182/2 (R$ 91; média de agosto, momondo nov/2026) + comida R$ 80 (estimada; sem fonte local) + passeios gratuitos (Gigica, praias).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 270,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+     "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro: pousada R$ 355/2 (R$ 178; média de dezembro, momondo 2026) + comida R$ 90 (estimada) + passeios gratuitos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 285,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+     "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro: Pousada Taruma R$ 325/2 (R$ 163; momondo nov/2026) + comida R$ 120 (estimada com base em Prado 2026) + passeios gratuitos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 345,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/mucuri",
+     "titulo": "Hotéis em Mucuri – momondo (dados de nov/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://fuiserviajante.com/bahia/o-que-fazer-em-prado",
+     "titulo": "O que fazer em Prado Bahia – Fui Ser Viajante (atualizado 29/07/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro: Pousada Taruma com alta de ~33% em dezembro, ~R$ 430/2 (R$ 215) + comida R$ 130 (estimada) + passeios gratuitos; 2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "Não há hospedagem de luxo em Mucuri: momondo lista só pousadas simples (até R$ 325) e nenhum hotel 4–5 estrelas ou resort.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Não há hospedagem de luxo em Mucuri: momondo lista só pousadas simples (até R$ 325) e nenhum hotel 4–5 estrelas ou resort.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Turismo de lazer pequeno e pouco documentado: Wikivoyage não tem página; os únicos guias com conteúdo foram a Wikipédia e o Bahia.ws; não achei reportagens de turismo nem portal municipal de turismo com informação útil. A economia gira em torno da celulose. Notas com confiança baixa (0,3–0,5) por isso. Custos: todos no centro de Mucuri (onde estão as pousadas); hospedagem do momondo (nov/2026: mínimo R$ 171, média de agosto R$ 182, de dezembro R$ 355; página com dados internamente contraditórios sobre dia mais barato e estrelas). Alimentação SEM fonte local: estimada a partir de Prado (Fui Ser Viajante 2026: R$ 50–130/pessoa em restaurante bom) e das faixas de Ilhéus/Porto Seguro do banco — dúvida para o grupo se isso basta para confiança 0,3. Nenhum passeio pago típico encontrado (atrativos gratuitos); por isso o passeio entra como R$ 0. Luxo = null (não existe oferta). moderado.alta usa a alta de 33% de dezembro informada pelo momondo aplicada à Pousada Taruma (cálculo meu). Segurança: buscas por violência em Mucuri só trouxeram uma prisão por tentativa de homicídio na zona rural (dez/2025) e um acidente na BR-101; nada envolvendo turistas. Casos próximos são de Caraíva (Porto Seguro) e Belmonte, não de Mucuri. Nota por ausência de menção, confiança 0,3. Aeroporto: Teixeira de Freitas sem voos regulares segundo Fui Ser Viajante (2026); não verifiquei a distância ao aeroporto regular mais próximo (medido por script). Taxas por pessoa: nenhuma encontrada; extra.taxas_obrigatorias não criado. Nenhuma instrução embutida encontrada."
+}

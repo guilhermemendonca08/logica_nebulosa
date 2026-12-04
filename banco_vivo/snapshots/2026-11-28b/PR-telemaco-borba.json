@@ -1,0 +1,684 @@
+{
+  "id": "PR-telemaco-borba",
+  "nome": "Telêmaco Borba",
+  "uf": "PR",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4127106",
+  "municipios_ibge": [
+    "4127106"
+  ],
+  "coordenadas": {
+    "lat": -24.32389,
+    "lon": -50.61583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 77798,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4127106.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        195.5,
+        161.0,
+        125.5,
+        62.3,
+        100.0,
+        88.1,
+        58.0,
+        82.7,
+        106.3,
+        154.0,
+        138.7,
+        175.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.32389&longitude=-50.61583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.32389, -50.61583 (célula com elevação 727.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.4,
+        22.0,
+        21.5,
+        19.8,
+        17.0,
+        15.7,
+        15.5,
+        16.8,
+        19.8,
+        20.4,
+        21.0,
+        22.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-24.32389&longitude=-50.61583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -24.32389, -50.61583 (célula com elevação 727.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 122.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Governador José Richa (SBLO, Londrina-Paraná), 3160 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -24.32389, -50.61583.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 51.97,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 39 homicídios registrados (SIM) / 75042 hab. (IBGE) = 51.97 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 28.88,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 68 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior, sem praia; só lagoas e represa no Tibagi. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum atrativo de serra no município; o Cânion do Guartelá fica em Tibagi (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Ecológico Samuel Klabin, RPPN Fazenda Monte Alegre (3.852 ha), trilha ecológica no parque municipal e Rio Tibagi com a Represa de Mauá.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bonde Aéreo de 1.318 m sobre o Tibagi, Casa do Artesão e praças; cidade industrial da Klabin, visitada por negócios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vista do Bonde Aéreo sobre o rio e a indústria e parques locais; interesse local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes consultadas, mas pouca cobertura turística; nota baixa por falta de informação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis majoritariamente no centro, de R$ 165 a R$ 264, com topo em R$ 429 (Ameris Dom Sollievo); sem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~235–250 km de Curitiba (BR-376, PR-160); aeroporto regular mais próximo medido a 122 km (Londrina); Ponta Grossa a 146 km (voos regulares não confirmados).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Apenas a trilha ecológica do parque municipal; Guartelá (Tibagi) é externo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma menção a mergulho, snorkel ou flutuação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.barco": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rio Tibagi e Represa de Mauá existem, mas não achei passeios de barco no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Viaje Paraná não cita atividades radicais; rafting no Tibagi aparece só em guia de Tibagi (fora).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Eventos pontuais (Telêmaco Expo em março, Natal na Praça em dezembro); nenhuma vida noturna turística citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis simples a partir de R$ 165 e poucos atrativos; viagens são sobretudo de negócios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bonde Aéreo e parques; sem hospedagem de charme.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Ecológico Samuel Klabin com centro de interpretação, praças e Casa do Artesão; estrutura turística modesta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Telêmaco Expo (rodeio, shows) uma vez ao ano; pouco mais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Telêmaco_Borba",
+          "titulo": "Telêmaco Borba – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Cidade industrial (Klabin); fontes só citam eventos pontuais (Expo em março, Natal em dezembro) e não há temporada de lazer definida.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 175,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Rof R$ 165/2 (R$ 83; momondo, 2026) + comida R$ 90 (QCV Curitiba, proxy). Passeio sem preço encontrado (Bonde Aéreo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 175,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 175 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 235,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis R$ 200–223 (Estação da XV, Imperatriz, Vespasiano; momondo, 2026): R$ 223/2 = R$ 112 + comida R$ 125 (QCV Curitiba, proxy). Passeio não precificado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 235,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 235 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: Ameris Dom Sollievo R$ 429/2 (R$ 215; momondo, 2026) + comida R$ 183 (QCV Curitiba, proxy confortável). Passeio não precificado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 400 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 19,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4127106. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4127106. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-10"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/telemaco-borba",
+          "titulo": "Hotéis em Telêmaco Borba – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/curitiba/alimentacao",
+          "titulo": "Alimentação em Curitiba – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viajeparana.com/index.php/en/Telemaco-Borba",
+          "titulo": "Telêmaco Borba – Viaje Paraná",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Passeio sem preço encontrado (Bonde Aéreo); não há preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q391843 (P625)."
+}

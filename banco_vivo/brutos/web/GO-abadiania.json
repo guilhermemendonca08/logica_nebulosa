@@ -1,0 +1,514 @@
+{
+ "id": "GO-abadiania",
+ "sessao": "lote-06",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem litoral; o Lago Corumbá IV banha o município, mas nenhuma fonte independente cita praia pública de lago.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Planalto a ~900 m de altitude; nenhuma serra citada como atrativo (a Serra dos Pireneus fica em Pirenópolis, vizinho).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/entorno/abadiania-retorna-ao-circuito-goiano-de-pesca-esportiva/",
+     "titulo": "Abadiânia retorna ao Circuito Goiano de Pesca Esportiva – Governo de Goiás (25/02/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago Corumbá IV (>100 km de margens no município) é o principal atrativo atual: pesca de tucunaré, passeios náuticos e casas de temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "tipo.cidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade pequena cortada pela BR-060; o turismo espiritual da Casa Dom Inácio encolheu após 2018; Santuário de N. Sra. da Abadia em Abadiânia Velha.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "extra.tipo_religioso": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.brasildefato.com.br/2019/05/16/cinco-meses-apos-prisao-de-joao-de-deus-silencio-e-abandono-imperam-em-abadiania/",
+     "titulo": "Cinco meses após prisão de João de Deus, silêncio e abandono imperam em Abadiânia – Brasil de Fato (16/05/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Casa Dom Inácio recebia ~5 mil visitantes/semana antes de 2018 e passou a poucos; Romaria de N. Sra. da Abadia (agosto, 154 anos) segue ativa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Reservatório de Corumbá IV e cerrado de interesse local; nenhuma fonte cita paisagem de destaque regional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Teixeira_de_Faria",
+     "titulo": "João Teixeira de Faria – Wikipedia (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum guia ou reportagem recente traz alerta a visitantes (nota por ausência); os crimes julgados (2019–2023) são do médium contra frequentadoras da Casa.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://melhorespousadas.tur.br/go/abadiania/pousadas",
+     "titulo": "Hotéis e pousadas em Abadiânia – Melhores Pousadas (sem data)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.booking.com/city/br/abadiania.pt-br.html",
+     "titulo": "Hotéis em Abadiânia – Booking.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "De 62 pousadas, só 5 operavam oficialmente em 2019 (Prefeitura); hoje há pousadas simples (R$ 70–140) e casas no lago; Sebrae cita falta de hotéis.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.brasildefato.com.br/2019/05/16/cinco-meses-apos-prisao-de-joao-de-deus-silencio-e-abandono-imperam-em-abadiania/",
+     "titulo": "Cinco meses após prisão de João de Deus, silêncio e abandono imperam em Abadiânia – Brasil de Fato (16/05/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Na BR-060, a ~80–90 km de Goiânia (aeroporto GYN) e ~120 km de Brasília; estradas ao lago quase todas asfaltadas; sem aeroporto.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Abadiânia",
+     "titulo": "Abadiânia – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita trilha no município (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/entorno/abadiania-retorna-ao-circuito-goiano-de-pesca-esportiva/",
+     "titulo": "Abadiânia retorna ao Circuito Goiano de Pesca Esportiva – Governo de Goiás (25/02/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago Corumbá IV usado para pesca e passeios náuticos; nenhuma fonte cita mergulho ou flutuação.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.barco": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/entorno/abadiania-retorna-ao-circuito-goiano-de-pesca-esportiva/",
+     "titulo": "Abadiânia retorna ao Circuito Goiano de Pesca Esportiva – Governo de Goiás (25/02/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aluguel de lancha, barco e jet ski, flutuantes, etapa do Circuito Goiano de Pesca (2025) e Romaria Náutica (~120 barcos em 2025).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só aluguel de jet ski no lago é citado; nenhuma operadora de rapel, tirolesa ou esporte de aventura.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "atividade.noturna": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.brasildefato.com.br/2019/05/16/cinco-meses-apos-prisao-de-joao-de-deus-silencio-e-abandono-imperam-em-abadiania/",
+     "titulo": "Cinco meses após prisão de João de Deus, silêncio e abandono imperam em Abadiânia – Brasil de Fato (16/05/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Comércio turístico encolheu após 2018; fontes citam só bares e restaurantes à beira do lago e da rota de acesso, sem noite turística.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.sozinho": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://jornaldebrasilia.com.br/blogs-e-colunas/coluna-esplanada/abadiania-perde-90-das-pousadas-com-prisao-de-joao-de-deus/",
+     "titulo": "Abadiânia perde 90% das pousadas com prisão de João de Deus – Jornal de Brasília, Coluna Esplanada (01/09/2019)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/entorno/abadiania-retorna-ao-circuito-goiano-de-pesca-esportiva/",
+     "titulo": "Abadiânia retorna ao Circuito Goiano de Pesca Esportiva – Governo de Goiás (25/02/2025)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://melhorespousadas.tur.br/go/abadiania/pousadas",
+     "titulo": "Hotéis e pousadas em Abadiânia – Melhores Pousadas (sem data)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Visitas à Casa e pesca esportiva podem ser feitas sozinho, com pousadas baratas; serviços turísticos escassos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.casal": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://melhorespousadas.tur.br/go/abadiania/pousadas",
+     "titulo": "Hotéis e pousadas em Abadiânia – Melhores Pousadas (sem data)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Casas de temporada no lago, mas nenhuma pousada de charme ou gastronomia de destaque citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.familia": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Casas no lago e passeios de barco; Sebrae aponta falta de parques aquáticos e lazer para estender estadias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://goias.gov.br/entorno/abadiania-retorna-ao-circuito-goiano-de-pesca-esportiva/",
+     "titulo": "Abadiânia retorna ao Circuito Goiano de Pesca Esportiva – Governo de Goiás (25/02/2025)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Grupos alugam casas no lago para pesca, lancha e jet ski; circuito de pesca esportiva atrai grupos de pescadores.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    8
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://go.agenciasebrae.com.br/cultura-empreendedora/muito-alem-do-salto-corumba-natureza-sabores-fe-e-historia-revelam-novos-destinos-em-goias/",
+     "titulo": "Muito além do Salto Corumbá: natureza, sabores, fé e história revelam novos destinos em Goiás – Agência Sebrae (23/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Único pico sazonal citado: Romaria de N. Sra. da Abadia em agosto, aberta pela Romaria Náutica no Lago Corumbá IV (2025–2026).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 115,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.booking.com/city/br/abadiania.pt-br.html",
+     "titulo": "Hotéis em Abadiânia – Booking.com",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://melhorespousadas.tur.br/go/abadiania/pousadas",
+     "titulo": "Hotéis e pousadas em Abadiânia – Melhores Pousadas (sem data)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada simples R$ 130/2 (R$ 65; Booking a partir de R$ 138, outras a partir de R$ 70–75 sem data) + comida R$ 52 (QCV Goiânia, proxy) + R$ 0; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem tarifa para a Romaria de agosto nem preços por temporada; poucas hospedagens nas páginas de preço.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 190,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.es.momondo.com/hoteles/abadiania",
+     "titulo": "Hoteles en Abadiânia – momondo (es)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.hotelscombined.com/Place/Abadiania.htm",
+     "titulo": "Hotels in Abadiânia – HotelsCombined",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://melhorespousadas.tur.br/go/abadiania/pousadas",
+     "titulo": "Hotéis e pousadas em Abadiânia – Melhores Pousadas (sem data)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/goiania/alimentacao",
+     "titulo": "Alimentação em Goiânia – Quanto Custa Viajar",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pousada Santa Rita (3 estrelas) US$ 37 ≈ R$ 200 (conversão aproximada; Villerejo a partir de R$ 140)/2 (R$ 100) + comida R$ 90 (proxy Goiânia) + R$ 0; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem tarifa para a Romaria de agosto nem preços por temporada; poucas hospedagens nas páginas de preço.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "Não há hotel de luxo nem topo distinto do moderado no município; o Tauá Resort listado fica em Alexânia (fora).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Não há hotel de luxo nem topo distinto do moderado no município nas fontes consultadas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-06"
+  }
+ },
+ "notas": "Representa a sede (na BR-060) e a margem do Lago Corumbá IV no município. Turismo espiritual: a Casa Dom Inácio de Loyola recebia ~5 mil visitantes/semana (Jornal de Brasília, 2019) ou 10–30 mil/mês (Brasil de Fato, 2019) antes da prisão do médium (dez/2018); depois, taxistas estimavam <100/semana (2019). Fatos judiciais registrados só de forma factual (Wikipedia en: condenações em 2019 e 2023; prisão domiciliar desde 2020). Não achei fonte recente acessível sobre o funcionamento atual da Casa (reportagens em maisgoias, bloqueio conhecido; goiasemdia deu 403). extra.tipo_religioso = 5 (já foi motivo principal; hoje secundário, mais a Romaria de N. Sra. da Abadia). Fontes divergem na distância a Goiânia (78,8; 80; 91 km) e o Jornal de Brasília (2021) cita 150 km até o aeroporto de Goiânia, incoerente com os 72,7 km em linha reta do script. Temporada [8] com confiança 0,3, só por evento. Custos de alta e luxo = null (sem tarifas por temporada; sem topo distinto). momondo (es) e HotelsCombined dão preço com '$' sem código de moeda; tratei como US$ e converti aproximadamente (conf 0,3). Tripadvisor não acessado (403 conhecido). momondo.com.br/hoteis/abadiania deu 404. Alimentação: proxy QCV Goiânia. Passeio = R$ 0 (aluguel de barco sem preço nas fontes). Nenhuma instrução embutida encontrada."
+}

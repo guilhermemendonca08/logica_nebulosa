@@ -1,0 +1,525 @@
+{
+  "id": "SP-campos-do-jordao",
+  "sessao": "coleta-01",
+  "atributos": {
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade serrana a ~1.628 m na Serra da Mantiqueira, no interior paulista; nenhuma praia nas fontes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Na Serra da Mantiqueira, chamada 'cidade mais alta do Brasil' e 'Suíça Brasileira'; turismo de inverno e montanha é o principal atrativo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Horto Florestal (parque estadual) com trilhas, Pico do Itapeva (1.975 m), araucárias no Bosque do Silêncio, cachoeiras.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bairro de Capivari com arquitetura de estilo europeu, lojas, cafés, cervejaria, bondinho e teleférico; vida urbana turística relevante.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Paisagens de montanha com vista do Vale do Paraíba e matas de araucária; destino de destaque nacional, sem título internacional (âncora 8).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.band.com.br/band-vale/noticias/serra-da-mantiqueira-recebe-reforco-de-500-policiais-durante-alta-temporada-202606250841",
+          "titulo": "Band Vale – Serra da Mantiqueira recebe reforço de 500 policiais durante alta temporada (25/06/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não relatam problemas para turistas; PM reforça policiamento com ~500 agentes na temporada de inverno. Julgamento por ausência de alertas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://passageirodeprimeira.com/?p=540537",
+          "titulo": "Passageiro de Primeira – Campos do Jordão oferece hospedagens para todos os perfis (12/06/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hoteis-inverno-campos-do-jordao-2025.html",
+          "titulo": "Melhores Destinos – Hotéis para o inverno em Campos do Jordão (diárias de casal, datas de 2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hospedagens 'desde econômicas até luxuosas': pousadas de 1 estrela a hotéis 5 estrelas (média ~R$ 2.100) e boutiques.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "A 167 km de São Paulo (~2 h) via Dutra e SP-123; seis ônibus diários de SP; trem turístico de Pindamonhangaba; sem aeroporto comercial próximo citado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas Celestina (~9 km) e Sapucaí no Horto Florestal, Morro do Camelo, trilhas a cachoeiras.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destino de montanha sem mar; nenhuma menção a mergulho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fontes só citam pesca como atividade aquática; não há passeios de barco relevantes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Chamada 'capital do arborismo no Brasil'; tirolesa, escalada, quadriciclo e mountain bike.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares e cervejaria Baden Baden em Capivari, muito cheios no inverno; vida noturna presente, mas não é o foco.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Possível (ônibus de SP, trilhas, bares), mas oferta pensada para casais e famílias; pouca hospedagem econômica para quem viaja só.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hoteis-inverno-campos-do-jordao-2025.html",
+          "titulo": "Melhores Destinos – Hotéis para o inverno em Campos do Jordão (diárias de casal, datas de 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://passageirodeprimeira.com/?p=540537",
+          "titulo": "Passageiro de Primeira – Campos do Jordão oferece hospedagens para todos os perfis (12/06/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas e hotéis boutique, clima frio, fondue e gastronomia; guias listam diárias para casal no inverno.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Horto Florestal, Amantikir, bondinho, teleférico e arvorismo atendem crianças; julho coincide com férias escolares.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares de Capivari, cervejaria e esportes de aventura funcionam bem para grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/hoteis-inverno-campos-do-jordao-2025.html",
+          "titulo": "Melhores Destinos – Hotéis para o inverno em Campos do Jordão (diárias de casal, datas de 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Campos_do_Jord%C3%A3o",
+          "titulo": "Campos do Jordão – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Inverno (junho–agosto) é a alta; julho é o ápice, com Festival de Inverno e férias escolares.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025–2026. Pousada simples ~R$ 170/noite p/ 2 (1 estrela R$ 344 com queda de ~51% no mês mais barato) (R$ 85) + alimentação R$ 85 + passeio R$ 60 (Amantikir).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hoteis-inverno-campos-do-jordao-2025.html",
+          "titulo": "Melhores Destinos – Hotéis para o inverno em Campos do Jordão (diárias de casal, datas de 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025. Pousada mais barata da lista de inverno R$ 360/noite p/ 2 (R$ 180) + alimentação R$ 100 + passeio R$ 60 (Amantikir).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 465,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025–2026. Hotel típico ~R$ 960 médio, ~R$ 470 no mês barato (R$ 235) + alimentação R$ 120 + passeio R$ 110 (entre Amantikir e tour de queijos e vinhos).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 605,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hoteis-inverno-campos-do-jordao-2025.html",
+          "titulo": "Melhores Destinos – Hotéis para o inverno em Campos do Jordão (diárias de casal, datas de 2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025. Pousadas de inverno R$ 640–816/noite p/ 2, usado R$ 700 (R$ 350) + alimentação R$ 145 + passeio R$ 110.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 870,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025–2026. Hotel de luxo ~R$ 2.000 médio, ~R$ 1.000 no mês barato p/ 2 (R$ 500) + alimentação R$ 200 + passeio R$ 170 (tour queijos e vinhos R$ 166).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1485,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/campos-do-jordao",
+          "titulo": "momondo – Hotéis em Campos do Jordão (médias dinâmicas)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/campos-do-jordao",
+          "titulo": "Quanto Custa Viajar – Campos do Jordão (preços de refeições e atrações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025–2026. Hotel 5 estrelas média R$ 2.130/noite p/ 2 (R$ 1.065) + alimentação R$ 250 + passeio R$ 170 (tour queijos e vinhos).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "notas": "Nenhuma fonte bloqueou; Wikivoyage en tinha texto injetado com instruções (ignorado) e muitos links mortos. Divergência: momondo aponta setembro como mês mais barato (R$ 389) e ABRIL como o mais caro (R$ 1.218), o que contradiz todas as outras fontes (julho = ápice); provável artefato das médias dinâmicas. momondo também mostra grande variação por dia da semana (seg. R$ 328 x sáb. R$ 1.247): destino de fim de semana. Preços de baixa foram derivados da queda de ~51% citada pelo momondo (confiança 0,3). Alimentação de luxo (R$ 200–250) é estimativa acima da faixa do guia (R$ 85–146 para 3 refeições); não achei preço de fondue em Campos do Jordão. Segurança: nenhuma fonte trata do tema; nota por ausência de alertas, confiança 0,3."
+}

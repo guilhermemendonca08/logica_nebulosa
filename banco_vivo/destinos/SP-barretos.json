@@ -1,0 +1,727 @@
+{
+  "id": "SP-barretos",
+  "nome": "Barretos",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3505500",
+  "municipios_ibge": [
+    "3505500"
+  ],
+  "coordenadas": {
+    "lat": -20.55694,
+    "lon": -48.56778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 127276,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3505500.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3505500 na categorização vigente (classes nominais adotadas em 2025); região turística: Águas Sertanejas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        208.7,
+        136.0,
+        123.7,
+        44.4,
+        30.5,
+        15.0,
+        5.6,
+        11.5,
+        35.1,
+        109.9,
+        159.6,
+        185.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.55694&longitude=-48.56778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.55694, -48.56778 (célula com elevação 540.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.1,
+        24.9,
+        24.8,
+        23.7,
+        21.2,
+        20.2,
+        20.3,
+        22.2,
+        25.6,
+        26.1,
+        25.2,
+        25.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.55694&longitude=-48.56778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.55694, -48.56778 (célula com elevação 540.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 4.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Chafei Amsei (SNBA, Barretos-São Paulo), 117 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.55694, -48.56778.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 13.06,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 16 homicídios registrados (SIM) / 122485 hab. (IBGE) = 13.06 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 7.59,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 28 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 7,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3505500. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3505500. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rios Pardo e Grande e lagos ornamentais urbanos; interior paulista sem praia no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município de relevo plano, altitude ~530–650 m; nenhuma serra citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Região dos Lagos (quatro lagos ornamentais) e Praça da Primavera; sem parque natural de destaque citado na fonte lida.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa do Peão (800 mil a 1,5 mi de visitantes), Parque do Peão com estádio de Niemeyer, Memorial do Peão, catedral; turismo de evento e cultura country.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Interesse local: lagos urbanos, praça, catedral e estádio de Niemeyer; sem paisagem de destaque regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota sem alerta a turistas em guia lido; resumo de busca (não lido) cita só furtos de celular na Festa do Peão, com policiamento reforçado. Taxa oficial não baixa abaixo de 6.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-barretos-em-sao-paulo/",
+          "titulo": "Hotéis em Barretos – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mais de 10 hotéis (ibis, ibis Styles, Dan Inn, Scala) de R$ 71 a ~R$ 310 e o Barretos Country Park & Resort (R$ 703); luxo restrito a um resort.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~430 km de São Paulo por rodovias (SP-326, SP-425), ônibus diários, aeroporto local (SNBA) e o de Rio Preto a ~90 km.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma trilha citada nas fontes; por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem rios ou lagos para mergulho ou snorkel citados; por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rios Pardo e Grande no município, sem passeio de barco turístico citado; por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rodeio e montaria na Festa do Peão (evento anual) e parque aquático; sem esporte radical regular citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Shows sertanejos e rodeio durante os 11 dias da Festa de agosto; vida noturna do resto do ano não detalhada nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativos (Memorial, catedral, Marco Histórico) visitáveis sozinho; hotéis simples desde R$ 71, mas oferta é voltada a eventos e grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotéis padrão ibis e um resort; sem roteiro romântico específico nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barretos Country Thermas Park (aquático) e hotel-resort; zoológico municipal citado em resumo de busca (não lido).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa do Peão e shows sertanejos atraem grupos; fora de agosto a procura é bem menor.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barretos",
+          "titulo": "Barretos – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://all.accor.com/a/pt-br/limitless/thematics/entertainment/barretos-como-chegar-e-o-que-fazer-cidade-do-rodeio.html",
+          "titulo": "O que fazer e como chegar em Barretos – Accor",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Festa do Peão na segunda quinzena de agosto (20 a 30/8 em 2026 segundo resumo de busca); Accor aponta agosto como o mais movimentado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 136,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel simples Cantinho da Flor R$ 71/2 (35,5; momondo, nov/2026) + alimentação R$ 100 (2 refeições a R$ 45 + cappuccino; Numbeo Ribeirão Preto, proxy regional, nov/2026) + passeio R$ 0 (Praça da Primavera, aberta e gratuita, sem ingresso). Preços de 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 273,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-barretos-em-sao-paulo/",
+          "titulo": "Hotéis em Barretos – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ibis Styles R$ 236/2 (118; momondo, 2026) + alimentação R$ 155 (almoço R$ 45 + jantar médio R$ 102,50 + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 150 (Barretos Country Thermas Park, inteira; preço de data não informada). Sem o passeio (issue #67): 423 − 150 = 273.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 566,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local, resort: Barretos Country Park & Resort R$ 703/2 (351,5; momondo, categoria não confirmada) + alimentação R$ 214 (2 refeições médias + cappuccino; Numbeo Ribeirão Preto) + passeio R$ 150 (Thermas Park). Preços de 2026. Sem o passeio (issue #67): 716 − 150 = 566.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 1660,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-barretos-em-sao-paulo/",
+          "titulo": "Hotéis em Barretos – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Moderado em agosto (Festa do Peão): média de diária momondo em agosto R$ 3.010 (+495%; pode estar inflada por poucas ofertas) /2 (1.505) + alimentação R$ 155 + passeio R$ 150 (Thermas Park, sem data). Preço de 2026. Sem o passeio (issue #67): 1810 − 150 = 1660.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 408,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 136 × fator 3.00 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1698,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 566 × fator 3.00 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barretos",
+          "titulo": "Hotéis em Barretos – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Ribeirao-Preto",
+          "titulo": "Custo de vida em Ribeirão Preto – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-barretos-em-sao-paulo/",
+          "titulo": "Hotéis em Barretos – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso inteira do Barretos Country Thermas Park, R$ 150 por pessoa (data não informada, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-14"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1637488 (P625)."
+}

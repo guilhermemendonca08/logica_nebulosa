@@ -1,0 +1,506 @@
+{
+ "id": "SP-piracicaba",
+ "sessao": "lote-15",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município do interior paulista, sem litoral nem praias fluviais balneáveis citadas nos guias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.serra": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Relevo de colinas; atrativos serranos da Serra do Itaqueri ficam em municípios vizinhos (como São Pedro), fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.turismopiracicaba.com.br/wp-content/uploads/2019/09/Mapa-com-hiperlinks.pdf",
+     "titulo": "Mapa Turístico de Piracicaba – Turismo Piracicaba",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rio Piracicaba com Salto e corredeiras, Parque da Rua do Porto, Parque do Mirante e extenso campus arborizado da ESALQ/USP.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "tipo.cidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://piracicaba.sp.gov.br/servicos/parque-do-engenho-central/",
+     "titulo": "Parque do Engenho Central – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Forte polo cultural e gastronômico: Rua do Porto, Engenho Central (1881), ESALQ/USP, Museu Prudente de Moraes, Festa das Nações e Salão de Humor.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://piracicaba.sp.gov.br/servicos/parque-do-engenho-central/",
+     "titulo": "Parque do Engenho Central – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Destaque regional: conjunto paisagístico do Rio Piracicaba, Salto Véu da Noiva, Passarela Pênsil, Engenho Central e campus histórico da ESALQ.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/08/05/parque-do-mirante-no-breu-sem-luz-frequentadores-do-ponto-turistico-de-piracicaba-apontam-falta-de-manutencao-e-inseguranca.ghtml",
+     "titulo": "Parque do Mirante no breu: frequentadores apontam falta de manutenção e insegurança – g1 (05/08/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cuidados comuns de cidade média; reportagem do g1 (ago/2026) relata falta de iluminação, vandalismo e insegurança à noite no Parque do Mirante.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piracicaba",
+     "titulo": "Hotéis em Piracicaba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.kayak.com.br/Piracicaba-Hoteis.31327.hotel.ksp",
+     "titulo": "Hotéis em Piracicaba – KAYAK",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Boa oferta urbana de redes 2* a 4* (Ibis, Nacional Inn, Cassino Tower, Class Hotel, New Life by Atlantica); sem hotéis 5* de luxo na sede.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "transporte.acesso": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Acesso fácil pelas rodovias SP-304, Bandeirantes e Anhanguera, a ~61,4 km do Aeroporto de Viracopos (Campinas); boa malha de ônibus.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.turismopiracicaba.com.br/wp-content/uploads/2019/09/Mapa-com-hiperlinks.pdf",
+     "titulo": "Mapa Turístico de Piracicaba – Turismo Piracicaba",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Caminhadas e trilhas leves arborizadas no Parque do Mirante, Engenho Central e campus da ESALQ; atividade secundária.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita mergulho ou flutuação no Rio Piracicaba (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.barco": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2021/08/15/prefeitura-anuncia-retorno-dos-passeios-de-barco-no-rio-piracicaba-no-dia-21-de-agosto.ghtml",
+     "titulo": "Prefeitura anuncia retorno dos passeios de barco no Rio Piracicaba – g1",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Tradicionais passeios de barco no Rio Piracicaba saindo da Rua do Porto/Largo dos Pescadores, além de pedalinhos no parque.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://piracicaba.sp.gov.br/eventos/vivencia-de-rafting-no-rio-piracicaba/",
+     "titulo": "Vivência de Rafting no Rio Piracicaba – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Prefeitura promove vivências de rafting e boia-cross nas corredeiras do Rio Piracicaba; oferta secundária/eventual.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "atividade.noturna": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Polo universitário (ESALQ) e orla da Rua do Porto com bares, botecos com música ao vivo, restaurantes e cervejarias artesanais.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://piracicaba.sp.gov.br/servicos/parque-do-engenho-central/",
+     "titulo": "Parque do Engenho Central – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Funciona bem para turismo cultural, universitário ou negócios, com fácil acesso e atrações gratuitas (Engenho Central, ESALQ, museus).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/piracicaba",
+     "titulo": "Hotéis em Piracicaba – momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Gastronomia ribeirinha na Rua do Porto, pôr do sol na Passarela Pênsil, caminhadas na ESALQ e bons hotéis 4*.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://piracicaba.sp.gov.br/servicos/parque-do-engenho-central/",
+     "titulo": "Parque do Engenho Central – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Piracicaba",
+     "titulo": "Piracicaba – Wikivoyage (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque da Rua do Porto, Engenho Central, passeios de barco, campus da ESALQ, Festa das Nações e vilas tirolesas de Santa Olímpia.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2023/05/17/38a-festa-das-nacoes-veja-o-que-voce-precisa-saber-sobre-o-evento-que-comeca-nesta-4a-em-piracicaba.ghtml",
+     "titulo": "Festa das Nações em Piracicaba – g1",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://piracicaba.sp.gov.br/eventos/vivencia-de-rafting-no-rio-piracicaba/",
+     "titulo": "Vivência de Rafting no Rio Piracicaba – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Bares e cervejarias na Rua do Porto, Festa das Nações, Salão de Humor e vivências de rafting no rio.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    5,
+    8,
+    9,
+    10
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2023/05/17/38a-festa-das-nacoes-veja-o-que-voce-precisa-saber-sobre-o-evento-que-comeca-nesta-4a-em-piracicaba.ghtml",
+     "titulo": "Festa das Nações em Piracicaba – g1",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://piracicaba.sp.gov.br/noticias/53o-salao-de-humor-de-piracicaba-e-aberto-com-premiacao-e-assinatura-de-termo-de-cooperacao-internacional/",
+     "titulo": "Salão Internacional de Humor de Piracicaba – Prefeitura de Piracicaba",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Maio concentra a Festa das Nações no Engenho Central; fim de agosto a outubro reúne o Salão Internacional de Humor.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 165,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piracicaba",
+     "titulo": "Hotéis em Piracicaba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+     "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 2* R$ 150/2 (R$ 75; momondo R$ 130–200) + alimentação R$ 70 (PF local R$ 30–45) + transporte/parques gratuitos R$ 20; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 195,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piracicaba",
+     "titulo": "Hotéis em Piracicaba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+     "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Meses de grandes eventos (Festa das Nações/Salão de Humor): hotel 2* R$ 190/2 (R$ 95) + alimentação R$ 80 + transporte/parques R$ 20; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 295,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Piracicaba-Hoteis.31327.hotel.ksp",
+     "titulo": "Hotéis em Piracicaba – KAYAK",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+     "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 3* (Nacional Inn/Class R$ 250/2 = R$ 125; KAYAK R$ 220–300) + alimentação R$ 130 (inclui Rua do Porto) + barco/transporte R$ 40; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 345,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Piracicaba-Hoteis.31327.hotel.ksp",
+     "titulo": "Hotéis em Piracicaba – KAYAK",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+     "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Alta de eventos: hotel 3* R$ 310/2 (R$ 155) + alimentação R$ 150 + barco/transporte R$ 40; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 410,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piracicaba",
+     "titulo": "Hotéis em Piracicaba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+     "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local 4*, não é luxo 5*: Cassino Tower/New Life R$ 360/2 (R$ 180; momondo R$ 320–450) + alimentação R$ 180 + passeio/transporte R$ 50; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 480,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/piracicaba",
+     "titulo": "Hotéis em Piracicaba – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.custodevida.com.br/comparar/sp-piracicaba/sp-sao-paulo/",
+     "titulo": "Custo de vida em Piracicaba – Custo de Vida Brasil",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local 4* em eventos, não é luxo 5*: Cassino Tower/New Life R$ 450/2 (R$ 225) + alimentação R$ 205 + passeio/transporte R$ 50; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-15"
+  }
+ },
+ "notas": "Piracicaba combina turismo cultural/gastronômico consolidado (Rua do Porto, Engenho Central, ESALQ/USP, Santa Olímpia) com perfil universitário e de negócios. Alta temporada definida pelos dois maiores eventos turísticos culturais no Engenho Central: Festa das Nações (maio) e Salão Internacional de Humor (fim de agosto a outubro). Não há hotéis 5* de luxo na sede (hotéis-fazenda ficam em municípios vizinhos como São Pedro); faixa 'luxo' representa o topo 4* urbano (Cassino Tower, New Life by Atlantica). Reportagem do g1 de ago/2026 aponta falta de iluminação e insegurança à noite no Parque do Mirante. Decolar apareceu nas buscas e não foi citada. Nenhuma instrução embutida encontrada."
+}

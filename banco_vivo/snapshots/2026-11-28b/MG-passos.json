@@ -1,0 +1,744 @@
+{
+  "id": "MG-passos",
+  "nome": "Passos",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3147907",
+  "municipios_ibge": [
+    "3147907"
+  ],
+  "coordenadas": {
+    "lat": -20.71889,
+    "lon": -46.61
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-26",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 117349,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3147907.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Categoria do município base 3147907 na categorização vigente (classes nominais adotadas em 2025); região turística: Nascentes das Gerais e Canastra.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        199.2,
+        170.6,
+        114.1,
+        40.5,
+        33.2,
+        11.0,
+        4.1,
+        12.5,
+        42.6,
+        111.7,
+        177.9,
+        213.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.71889&longitude=-46.61&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.71889, -46.61 (célula com elevação 744.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.6,
+        23.3,
+        23.2,
+        21.9,
+        19.4,
+        18.4,
+        18.2,
+        20.1,
+        23.3,
+        24.0,
+        23.0,
+        23.3
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.71889&longitude=-46.61&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.71889, -46.61 (célula com elevação 744.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 81.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Tenente Lund Pressoto (SIMK, Franca-São Paulo), 96 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -20.71889, -46.61.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 7.15,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Ano 2022: 8 homicídios registrados (SIM) / 111939 hab. (IBGE) = 7.15 por 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 4.08,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 14 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://passagenspromo.com.br/blog/o-que-fazer-em-passos-minas-gerais-como-chegar-turismo-e-mais/",
+          "titulo": "O que fazer em Passos (MG) - Passagens Promo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Município no Sudoeste de Minas Gerais, sem litoral; lazer aquático é na represa de Peixoto/Rio Grande e Lago de Furnas (fora).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/serra-da-canastra-243-6640-l.html",
+          "titulo": "Serra da Canastra - Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://partiucanastra.com.br/serra-da-canastra",
+          "titulo": "Serra da Canastra - Partiu Canastra",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Base urbana de apoio próxima à Serra da Canastra e Serra da Babilônia, mas os atrativos serranos ficam fora do município.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/serra-da-canastra-243-6640-l.html",
+          "titulo": "Serra da Canastra - Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Parques urbanos (Mata do Alvim) e Porto Passos-Glória; Serra da Canastra, Cânions de Furnas e cachoeiras famosas ficam fora do município.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://passagenspromo.com.br/blog/o-que-fazer-em-passos-minas-gerais-como-chegar-turismo-e-mais/",
+          "titulo": "O que fazer em Passos (MG) - Passagens Promo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Polo regional com turismo de compras (Avenida da Moda, 1,5 km), Santuário N. Sra. da Penha, Estação Cultura e gastronomia mineira.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/serra-da-canastra-243-6640-l.html",
+          "titulo": "Serra da Canastra - Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Interesse local/regional na sede e Porto Passos-Glória; paisagens de destaque nacional (Serra da Canastra e Cânions de Furnas) ficam fora do município.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.passos.mg.gov.br/portal/noticias/0/3/4636/passos-esta-entre-as-cinco-cidades-mais-seguras-de-minas-gerais-aponta-levantamento-nacional",
+          "titulo": "Passos entre as cinco cidades mais seguras de MG - Prefeitura de Passos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.passos.mg.gov.br/portal/noticias/0/3/4331/levantamento-aponta-reducao-nos-registros-de-roubos-e-furtos-em-passos",
+          "titulo": "Redução de roubos e furtos em Passos - Prefeitura de Passos",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.hospitaloswaldocruz.org.br/imprensa/releases/trilhas-e-cachoeiras-no-verao-cuidados-simples-ajudam-a-garantir-bem-estar-e-seguranca/",
+          "titulo": "Trilhas e cachoeiras no verão: cuidados com cabeça d'água",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Prefeitura destaca Passos entre as cidades mais seguras de MG e queda em furtos/roubos; atenção a cabeças d'água em cachoeiras da região no verão.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.classhotel.com.br/class-hotel-passos",
+          "titulo": "Class Hotel Passos - site oficial",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa oferta de hotéis urbanos 3–4* (Class Hotel Passos, Presidente, Hotel Cidade) para negócios e base regional; sem resorts de luxo 5*.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.rome2rio.com/pt/s/Aeroporto-Franca-FRC/Passos",
+          "titulo": "Aeroporto de Franca a Passos - Rome2Rio",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.rome2rio.com/pt/s/Passos/Aeroporto-Estadual-Dr-Leite-Lopes-RAO",
+          "titulo": "Passos a Aeroporto de Ribeirão Preto - Rome2Rio",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem voos comerciais locais; acesso rodoviário fácil pela MG-050 a partir de Franca (~100 km, 1h30) e Ribeirão Preto (~170 km, 2h15, voos regulares).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://passagenspromo.com.br/blog/o-que-fazer-em-passos-minas-gerais-como-chegar-turismo-e-mais/",
+          "titulo": "O que fazer em Passos (MG) - Passagens Promo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/serra-da-canastra-243-6640-l.html",
+          "titulo": "Serra da Canastra - Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Caminhadas em parques locais; trilhas de cachoeiras e Serra da Canastra ficam fora do município (São João Batista do Glória, Capitólio, São Roque).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Sem mar nem pontos de mergulho ou flutuação citados nas fontes.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://passagenspromo.com.br/blog/o-que-fazer-em-passos-minas-gerais-como-chegar-turismo-e-mais/",
+          "titulo": "O que fazer em Passos (MG) - Passagens Promo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Barcos e lazer náutico no Porto Passos-Glória (represa de Peixoto); passeios famosos de lancha nos Cânions de Furnas ficam fora (Capitólio).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://partiucanastra.com.br/serra-da-canastra",
+          "titulo": "Serra da Canastra - Partiu Canastra",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Esportes náuticos no Porto Passos-Glória e passeios off-road 4x4 para a Serra da Canastra, fora do município.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Maior cidade da microrregião, com ampla variedade de bares, choperias, pizzarias, botecos com música ao vivo e boates.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.rome2rio.com/pt/s/Passos/Aeroporto-Estadual-Dr-Leite-Lopes-RAO",
+          "titulo": "Passos a Aeroporto de Ribeirão Preto - Rome2Rio",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa estrutura urbana, segurança e ônibus frequentes de Ribeirão Preto; funciona bem como base econômica para compras ou Furnas.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.classhotel.com.br/class-hotel-passos",
+          "titulo": "Class Hotel Passos - site oficial",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/serra-da-canastra-243-6640-l.html",
+          "titulo": "Serra da Canastra - Guia Melhores Destinos",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Bons restaurantes e hotéis confortáveis (Class Hotel), mas pousadas de charme e atrativos românticos concentram-se em Capitólio e Canastra (fora).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://passagenspromo.com.br/blog/o-que-fazer-em-passos-minas-gerais-como-chegar-turismo-e-mais/",
+          "titulo": "O que fazer em Passos (MG) - Passagens Promo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Boa infraestrutura urbana, comércio (Avenida da Moda) e base prática para passeios familiares em Furnas e Canastra (fora).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://passagenspromo.com.br/blog/o-que-fazer-em-passos-minas-gerais-como-chegar-turismo-e-mais/",
+          "titulo": "O que fazer em Passos (MG) - Passagens Promo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Vida noturna movimentada (bares e choperias) e base de apoio para grupos que exploram Capitólio e Serra da Canastra.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        7,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/passos",
+          "titulo": "Hotéis em Passos - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Férias escolares (dezembro, janeiro e julho) e feriados prolongados registram maior procura e tarifas mais altas na região de Furnas/Canastra.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 165,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/passos",
+          "titulo": "Hotéis em Passos - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro (2025-26): hotel econômico R$ 190/2 (R$ 95; faixa R$ 170–250) + comida R$ 70 (PF R$ 25–45) + transporte/lazer local R$ 35. Sem o passeio (issue #67): 200 − 35 = 165.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/passos",
+          "titulo": "Hotéis em Passos - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro em férias/feriados (2025-26): hotel econômico R$ 240/2 (R$ 120) + comida R$ 80 + transporte/lazer R$ 45. Sem o passeio (issue #67): 245 − 45 = 200.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/passos",
+          "titulo": "Hotéis em Passos - momondo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro/Av. da Moda (2025-26): hotel 3* R$ 320/2 (R$ 160; faixa R$ 280–450) + comida R$ 120 + passeio regional rateado R$ 70. Sem o passeio (issue #67): 350 − 70 = 280.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/passos",
+          "titulo": "Hotéis em Passos - momondo",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Centro em férias/feriados (2025-26): hotel 3* R$ 420/2 (R$ 210) + comida R$ 135 + passeio regional R$ 85. Sem o passeio (issue #67): 430 − 85 = 345.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 390,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Class-Hotel-Passos-Passos.459510.ksp",
+          "titulo": "Class Hotel Passos - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.classhotel.com.br/class-hotel-passos",
+          "titulo": "Class Hotel Passos - site oficial",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo 5* (2025-26): Class Hotel Passos suíte master R$ 460/2 (R$ 230; faixa R$ 410–500) + comida R$ 160 + passeio 4x4/lancha R$ 90. Sem o passeio (issue #67): 480 − 90 = 390.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 470,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Hoteis-Class-Hotel-Passos-Passos.459510.ksp",
+          "titulo": "Class Hotel Passos - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.classhotel.com.br/class-hotel-passos",
+          "titulo": "Class Hotel Passos - site oficial",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Topo local em férias/feriados (2025-26): Class Hotel suíte master R$ 580/2 (R$ 290) + comida R$ 180 + passeio 4x4/lancha R$ 110. Sem o passeio (issue #67): 580 − 110 = 470.",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3147907. Dados OSM de 2026-07-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.private.coffee/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3147907. Dados OSM de 2026-07-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-26",
+      "sessao": "lote-07"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Passos-Hoteis.54017.hotel.ksp",
+          "titulo": "Hotéis em Passos - Kayak",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/passos",
+          "titulo": "Hotéis em Passos - momondo",
+          "acesso": "2026-11-26"
+        },
+        {
+          "url": "https://www.guiadoturismobrasil.com/cidade/MG/533/passos",
+          "titulo": "Passos - Guia do Turismo Brasil",
+          "acesso": "2026-11-26"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio regional rateado R$ 70 sem serviço nomeado; não é preço observado (2025-26).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q985579 (P625)."
+}

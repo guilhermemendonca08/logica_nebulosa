@@ -1,0 +1,856 @@
+{
+  "id": "GO-catalao",
+  "nome": "Catalão",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5205109",
+  "municipios_ibge": [
+    "5205109"
+  ],
+  "coordenadas": {
+    "lat": -18.17,
+    "lon": -47.94194
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 124683,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5205109.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5205109 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística da Estrada de Ferro Goyaz.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 84.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ten Cel Aviador César Bombonato (SBUL, Uberlândia-Minas Gerais), 5785 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -18.17, -47.94194.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 34.08,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 39 homicídios registrados (SIM) / 114427 hab. (IBGE) = 34.08 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 23.04,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 78 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        225.8,
+        194.6,
+        126.5,
+        61.1,
+        16.6,
+        2.0,
+        0.9,
+        2.5,
+        20.4,
+        133.3,
+        185.6,
+        201.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.17&longitude=-47.94194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.17, -47.94194 (célula com elevação 849.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.6,
+        23.3,
+        23.4,
+        22.8,
+        21.2,
+        20.5,
+        20.5,
+        22.6,
+        25.6,
+        25.4,
+        23.6,
+        23.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.17&longitude=-47.94194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.17, -47.94194 (célula com elevação 849.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        272.0,
+        217.9,
+        212.7,
+        77.6,
+        28.5,
+        11.2,
+        4.0,
+        8.5,
+        36.7,
+        99.7,
+        188.6,
+        250.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83526 CATALÃO-GO (alt. 857.98 m), a 1.7 km das coordenadas do destino. Anual 1408 mm; Open-Meteo 2015–2024 = 1171 mm (-17%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sem litoral; só lagos urbanos e chácaras com vista para o lago em Três Ranchos (município vizinho). Nenhuma praia fluvial estruturada nas fontes lidas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Relevo de 650 a 1.200 m: Chapadão acima de mil metros e morros urbanos (São João, ~1.100 m, com igreja e mirante); não é destino de serra.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cerrado, rios Paranaíba e São Marcos e lagos urbanos (Clube do Povo, Parque Calixto Abrão); inventário oficial não lista atrativo natural de visitação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/?p=606574",
+          "titulo": "Catalão se torna capital da Congada – Governo de Goiás (13/10/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Congada de Nossa Senhora do Rosário (desde 1876, ~7 mil dançarinos, 'capital goiana da Congada'), museu na estação de 1940, igrejas dos morros. Turismo religioso/cultural.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.tipo_religioso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/?p=606574",
+          "titulo": "Catalão se torna capital da Congada – Governo de Goiás (13/10/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Festa do Rosário com Congada em outubro (missas, procissões, 25 ternos), principal motivo de visita de lazer citado; dura cerca de 10 dias por ano.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Interesse local: mirante do Morro de São João, praças e parque urbano com lago; nenhuma fonte cita paisagem de destaque regional.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas encontrado (nota por ausência de menção); taxa de homicídios municipal acima da média estadual pesa para baixo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cerca de 10 hotéis executivos (ibis, Transamerica Fit, Mara Turismo com piscina e sauna, Lindoya); diárias R$ 160–390; sem luxo nem resorts.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.cidade-brasil.com.br/distancia-catalao.html",
+          "titulo": "Distância Catalão – Cidade-Brasil",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "BR-050 a ~110 km por estrada do aeroporto de Uberlândia (fora do município, voos regulares); Goiânia a 257 km; aeroporto local só voos particulares.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só subida aos morros urbanos (São João, Três Cruzes) e pista de caminhada no lago do Clube do Povo; nenhuma trilha de natureza citada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum ponto de mergulho ou flutuação citado; só piscinas de clubes. Nota por ausência de menção.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco ou operadora náutica nas fontes lidas; represas regionais ficam fora da área urbana. Nota por ausência de menção.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhuma atividade de aventura (rapel, tirolesa, rafting) citada no inventário oficial nem na Wikipédia. Nota por ausência de menção.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Bares e cafés na Av. Vinte de Agosto, casa noturna com shows (Lounge Club) e festa da Pecuária em julho; cidade universitária (UFCAT).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cidade industrial e de negócios; atrativos de um dia (museu, morros, cervejaria artesanal) e hotéis executivos.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Restaurantes como bistrô francês e hotéis executivos; nenhuma pousada de charme ou roteiro romântico citado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Clubes com piscinas e tobogãs (Recreio Colonial, Clube do Povo), Parque Calixto Abrão e festas populares; estrutura voltada a moradores.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/?p=606574",
+          "titulo": "Catalão se torna capital da Congada – Governo de Goiás (13/10/2025)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Festas com público grande (Congada em outubro, Pecuária com rodeio e shows em julho) e bares; fora delas, pouca oferta de lazer.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://goias.gov.br/?p=606574",
+          "titulo": "Catalão se torna capital da Congada – Governo de Goiás (13/10/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://goias.gov.br/turismo/wp-content/uploads/sites/4/2020/09/InventarioCatalao-e89.pdf",
+          "titulo": "Inventário da Oferta Turística de Catalão-GO – Goiás Turismo (2019/2020)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Catalão_(Goiás)",
+          "titulo": "Catalão (Goiás) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Fontes divergem: única festa de visitação (Congada, outubro) e Pecuária (julho) não coincidem com o pico de preço; momondo dá setembro mais caro e outubro mais barato. Demanda hoteleira é de negócios.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Preços 2024-26, Centro: hotel simples R$ 200/2 (R$ 100; QVM 2024 R$ 160–180, outubro momondo R$ 229) + comida R$ 70 (Numbeo Uberlândia, proxy) + passeio R$ 10 (museu e morros grátis). Sem o passeio (issue #67): 180 − 10 = 170.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (180). Valor anterior 215 (pesquisa_web, sessão coleta-04). Sem o passeio (issue #67): alta = baixa (170).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Preços 2026: ibis/Lindoya R$ 300/2 (R$ 150; momondo R$ 303–342) + comida R$ 120 (jantar médio R$ 100 p/2, Numbeo Uberlândia) + passeio/táxi R$ 30. Sem o passeio (issue #67): 300 − 30 = 270.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R4, issue #22): sem temporada de lazer, alta = baixa (300). Valor anterior 350 (pesquisa_web, sessão coleta-04). Sem o passeio (issue #67): alta = baixa (270).",
+      "coletado_em": "2026-11-27",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (270).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (270).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa de visitação por pessoa encontrada; não há fonte afirmando a ausência.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5205109. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 11,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5205109. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/catalao",
+          "titulo": "Hotéis em Catalão – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-catalao-em-goias/",
+          "titulo": "Hotéis em Catalão em Goiás – Quero Viajar Mais (atual. 18/05/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (12/11/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/táxi de ~R$ 30 sem atrativo nomeado; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q35135 (P625)."
+}

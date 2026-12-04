@@ -1,0 +1,411 @@
+{
+ "id": "PR-campo-mourao",
+ "sessao": "lote-10",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade do interior do Paraná; nenhuma fonte cita praia, só lagos e represa (Lago Azul, Represa Mourão).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita serra; clima subtropical em planalto.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Estadual Lago Azul (~12 km da cidade) com mata de Mata Atlântica/Cerrado, trilhas e cachoeiras Salto Belo e São João; visita agendada, sem destaque nacional.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Catedral São José, Parque do Lago, Rota da Fé e o Festival Nacional do Carneiro no Buraco (julho), evento principal; sem centro histórico.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago Azul com mata fechada e cachoeiras; atrativos de interesse regional, sem reconhecimento nacional citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nota só pela ausência de alertas a turistas nas fontes consultadas; sem guia ou reportagem de risco, taxa de homicídios moderada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+     "titulo": "Hotéis em Campo Mourão – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "18 hotéis ativos (Sebrae, 2025), com hotel 4 estrelas (Paraná Palace), Riva Apart Hotel (9,3) e pousada rural; oferta mediana, nenhum luxo.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Aeroporto regular mais próximo em Maringá, a ~73 km; ~452 km de Curitiba por várias rodovias; Lago Azul na BR-487.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque Estadual Lago Azul tem duas trilhas (Peroba e Aventura, esta com guia) e cicloturismo; visita agendada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só esportes náuticos e pesca na represa e no lago; nenhum snorkel ou flutuação citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.barco": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Barcos a pedal no Parque do Lago e turismo náutico e pesca na Represa Mourão; sem passeio de barco comercial detalhado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.radical": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Trilha de aventura e circuito de cicloturismo no Lago Azul; nenhuma operadora de rapel ou rafting encontrada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "atividade.noturna": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Pizzarias, churrascarias e restaurantes tradicionais; nenhuma fonte cita bares ou baladas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.sozinho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Campo_Mourão",
+     "titulo": "Campo Mourão – Wikipédia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Poucos atrativos próprios e visita ao parque agendada; oferta hoteleira simples.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Lago Azul e gastronomia (carneiro no buraco); sem pousadas de charme, só pousada rural.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Parque do Lago com trilhas, pedalinhos e áreas esportivas; entrada gratuita no Lago Azul.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "passeio.amigos": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.viajeparana.com/index.php/en/Campo-Mourao",
+     "titulo": "Campo Mourão – Viaje Paraná",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Festival do Carneiro no Buraco, pesca e esportes náuticos; sem vida noturna turística citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade regional de serviços e agronegócio: o único evento turístico é o Festival do Carneiro no Buraco (julho) e o momondo dá outubro como mês mais caro (R$ 493) e agosto como mais barato; sem temporada de lazer definida.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 180,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+     "titulo": "Hotéis em Campo Mourão – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maringa",
+     "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel/pousada simples ~R$ 150 (momondo: mínimo R$ 129, agosto R$ 135)/2=R$ 75 + comida R$ 95 (proxy QCV Maringá R$ 93–163, 2026) + passeio R$ 10 (entrada do Lago Azul é gratuita).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem temporada alta de lazer definida (ver temporada.meses_alta); não se estima valor de alta temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 295,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+     "titulo": "Hotéis em Campo Mourão – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maringa",
+     "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hotel 3 estrelas ~R$ 290 (momondo: média R$ 232; 3 estrelas R$ 343)/2=R$ 145 + comida R$ 130 (proxy QCV Maringá) + passeio R$ 20; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem temporada alta de lazer definida (ver temporada.meses_alta); não se estima valor de alta temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 405,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/campo-mourao",
+     "titulo": "Hotéis em Campo Mourão – momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maringa",
+     "titulo": "Quanto Custa Viajar a Maringá (alimentação e transporte)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo: Riva Apart Hotel R$ 447 (momondo; média de 4 estrelas R$ 478)/2=R$ 224 + comida R$ 160 (proxy QCV Maringá) + passeio R$ 20; 2026.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Sem temporada alta de lazer definida (ver temporada.meses_alta); não se estima valor de alta temporada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-10"
+  }
+ },
+ "notas": "Município urbano (sede); o Parque Estadual Lago Azul fica a ~12 km, entre Campo Mourão e Luiziana (BR-487) e é tratado como atrativo da cidade (limite municipal não confirmado). Detalhes de trilhas, cachoeiras e horário vêm de resumos de busca sobre material do IAT/Viaje Paraná (guia de 2018), não de leitura integral. Aeroporto regular: Maringá a ~73 km (dado do script). Alimentação sem preço local: proxy do Quanto Custa Viajar Maringá, confiança 0,3. Preços momondo de 2026 (média de 7 dias). Sem instruções embutidas."
+}

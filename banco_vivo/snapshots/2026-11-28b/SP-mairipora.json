@@ -1,0 +1,740 @@
+{
+  "id": "SP-mairipora",
+  "nome": "Mairiporã",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3528502",
+  "municipios_ibge": [
+    "3528502"
+  ],
+  "coordenadas": {
+    "lat": -23.31889,
+    "lon": -46.58694
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 98241,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3528502.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 3528502 na categorização vigente (classes nominais adotadas em 2025); região turística: Entre Serras e Águas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        225.7,
+        183.8,
+        146.9,
+        56.8,
+        55.6,
+        41.5,
+        28.4,
+        47.7,
+        66.1,
+        121.1,
+        155.8,
+        171.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.31889&longitude=-46.58694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.31889, -46.58694 (célula com elevação 749.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.8,
+        22.4,
+        22.1,
+        20.4,
+        18.3,
+        17.4,
+        17.1,
+        17.8,
+        20.4,
+        20.8,
+        20.8,
+        22.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.31889&longitude=-46.58694&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.31889, -46.58694 (célula com elevação 749.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 17.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guarulhos - Governador André Franco Montoro (SBGR, Guarulhos-São Paulo), 139722 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -23.31889, -46.58694.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 6.39,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 93853 hab. (IBGE) = 6.39 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 4.01,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 12 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3528502. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3528502. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município serrano na Região Metropolitana de São Paulo, sem litoral nem praias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.serra": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Inserida na Serra da Cantareira, com Pico do Olho d'Água (1.162–1.220 m), clima serrano e chalés/pousadas na montanha.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Estadual da Cantareira (Núcleo Águas Claras), Represa Paiva Castro, Cachoeira da Caceia e extensa Mata Atlântica preservada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Complexo cultural/gastronômico O Velhão, centro com restaurantes e roteiros gastronômicos na serra; turismo urbano secundário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vista 360° e mar de nuvens no Pico do Olho d'Água, espelho d'água da Represa Paiva Castro e Mata Atlântica; destaque regional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/06/27/morte-rope-jump-estado-inicia-fiscalizacao-locais-usados-saltos.ghtml",
+          "titulo": "Estado inicia fiscalização de locais usados para saltos como Pedreira do Dib – g1 (27/06/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem alertas relevantes de crimes contra turistas; riscos naturais em trilhas/estradas íngremes e esportes de altura na Pedreira do Dib (fiscalizada em 2026).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-fazenda-em-mairipora.html",
+          "titulo": "Hotéis e resorts em Mairiporã – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/mairipora",
+          "titulo": "Hotéis em Mairiporã – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Oferta completa: pousadas econômicas (R$ 170–320), chalés românticos, Eco Resort Refúgio Cheiro de Mato e luxo 5 estrelas (Hotel Unique Garden).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-fazenda-em-mairipora.html",
+          "titulo": "Hotéis e resorts em Mairiporã – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "A ~40 km de São Paulo (~45 min pela Rodovia Fernão Dias), 17,4 km de Guarulhos (SBGR) e ônibus diretos EMTU do Tietê.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas estruturadas no Núcleo Águas Claras (Águas, Samambaiaçu, Suçuarana), subida ao Pico do Olho d'Água e rotas de MTB.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destino serrano sem mar; nenhuma menção a mergulho ou flutuação nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de barco, lancha, veleiro, caiaque e stand up paddle na Represa Paulo de Paiva Castro (>10 km de extensão).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.radical": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/06/27/morte-rope-jump-estado-inicia-fiscalizacao-locais-usados-saltos.ghtml",
+          "titulo": "Estado inicia fiscalização de locais usados para saltos como Pedreira do Dib – g1 (27/06/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Escalada, rapel e slackline nos paredões da Pedreira do Dib, voo livre no Pico do Olho d'Água e trilhas de downhill/MTB.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Botecos no centro e restaurantes rústicos na Serra da Cantareira; poucas opções de balada, foco diurno e gastronômico.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/mairipora",
+          "titulo": "Hotéis em Mairiporã – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Muito próximo de SP com ônibus direto e bom para trilhas/MTB em bate-volta; pontos afastados na serra exigem carro ou app.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-fazenda-em-mairipora.html",
+          "titulo": "Hotéis e resorts em Mairiporã – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Chalés na serra com lareira, restaurantes aconchegantes, pôr do sol no Pico do Olho d'Água e Hotel Unique Garden de alto luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-fazenda-em-mairipora.html",
+          "titulo": "Hotéis e resorts em Mairiporã – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Eco Resort Refúgio Cheiro de Mato, restaurantes com day use na represa, Núcleo Águas Claras (Lago das Carpas) e áreas de piquenique.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://plataforma.turismo.sp.gov.br/conheca-a-regiao-turistica-entre-serras-e-aguas",
+          "titulo": "Região Turística Entre Serras e Águas – Secretaria de Turismo de SP",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Escalada/rapel na Pedreira do Dib, trilhas, SUP/caiaque na represa, MTB e restaurantes/bares rústicos funcionam bem para grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/lugares-na-serra-da-cantareira/",
+          "titulo": "Lugares na Serra da Cantareira – Quanto Custa Viajar",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Outono e inverno (maio–agosto) têm clima seco ideal para trilhas/mirantes e maior demanda por chalés com lareira; fevereiro é mais barato.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 180,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/mairipora",
+          "titulo": "Hotéis em Mairiporã – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel/pousada econômica R$ 200/2 (R$ 100; Spinn/Pousada Top R$ 190–220) + comida R$ 80 (proxy RMSP) + passeio R$ 30 (Pico grátis/meia Cantareira); 2025–2026. Sem o passeio (issue #67): 210 − 30 = 180.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 230,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada econômica em alta/fds R$ 280/2 (R$ 140) + comida R$ 90 (proxy RMSP) + passeio R$ 30; 2025–2026. Sem o passeio (issue #67): 260 − 30 = 230.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 300,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/mairipora",
+          "titulo": "Hotéis em Mairiporã – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada/chalé intermediário R$ 340/2 (R$ 170; R$ 280–400) + comida R$ 130 (proxy RMSP) + ingresso Núcleo Águas Claras R$ 60; 2025–2026. Sem o passeio (issue #67): 360 − 60 = 300.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 430,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Chalé/pousada em alta/fds R$ 580/2 (R$ 290; até R$ 600+) + comida R$ 140 (proxy RMSP) + ingresso Núcleo Águas Claras R$ 60; 2025–2026. Sem o passeio (issue #67): 490 − 60 = 430.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 2140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-fazenda-em-mairipora.html",
+          "titulo": "Hotéis e resorts em Mairiporã – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Unique Garden (5★ luxo) R$ 3.800/2 (R$ 1.900; KAYAK/MD R$ 3.800–4.500+) + alimentação/extras R$ 240 + ingresso Cantareira R$ 60; 2025–2026. Sem o passeio (issue #67): 2200 − 60 = 2140.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 2500,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/hotel-fazenda-em-mairipora.html",
+          "titulo": "Hotéis e resorts em Mairiporã – Melhores Destinos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Mairipora-Hoteis.74209.hotel.ksp",
+          "titulo": "Hotéis em Mairiporã – KAYAK",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Hotel Unique Garden em alta/fds R$ 4.500/2 (R$ 2.250; R$ 3.800–4.500+) + alimentação/extras R$ 250 + ingresso Cantareira R$ 60; 2025–2026. Sem o passeio (issue #67): 2560 − 60 = 2500.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/mairipora",
+          "titulo": "Hotéis em Mairiporã – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.urbiaparques.com.br/parques/sobre/area-de-visitacao/aguas-claras",
+          "titulo": "Parque Estadual da Cantareira – Núcleo Águas Claras – Urbia Parques",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ingresso do Núcleo Águas Claras, R$ 60 por pessoa (2025-2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-15"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q931560 (P625)."
+}

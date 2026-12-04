@@ -1,0 +1,586 @@
+{
+ "id": "RS-porto-alegre",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias de água doce no Guaíba (Zona Sul), mas guias dizem que o lago é poluído e só alguns pontos ficam temporariamente próprios para banho.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Só morros urbanos (Morro Santana, Pedra Redonda); a Serra Gaúcha (Gramado, ~105 km) é outro município.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Natureza secundária: parques urbanos (Redenção, Parcão, Jardim Botânico), orla do Guaíba e passeios ao Delta do Jacuí.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Atrativo principal é urbano: Centro Histórico, Usina do Gasômetro, Fundação Iberê Camargo, MARGS, Theatro São Pedro, Linha Turismo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destaque regional: pôr do sol no Guaíba (Gasômetro, Ipanema) e arquitetura do Centro Histórico; sem patrimônio natural nem fama nacional de paisagem.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/smseg/noticias/ocorrencias-de-furtos-e-roubos-caem-mais-de-50-no-centro-historico",
+     "titulo": "Ocorrências de furtos e roubos caem mais de 50% no Centro Histórico - Prefeitura de Porto Alegre (03/03/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.diariodepernambuco.com.br/noticia/brasil/2024/10/apos-5-meses-aeroporto-de-porto-alegre-reabre.html",
+     "titulo": "Após 5 meses, aeroporto de Porto Alegre reabre - Diario de Pernambuco (out/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias alertam para batedores de carteira no Centro Histórico e áreas escuras à noite; furtos ali caíram 53% (2024–26); enchente de maio/2024 alagou a cidade e o aeroporto.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Oferta ampla: hostels na Cidade Baixa (R$ 55–138), redes médias, 5 estrelas (Hilton, Deville Prime, Sheraton) em Moinhos de Vento e arredores.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.diariodepernambuco.com.br/noticia/brasil/2024/10/apos-5-meses-aeroporto-de-porto-alegre-reabre.html",
+     "titulo": "Após 5 meses, aeroporto de Porto Alegre reabre - Diario de Pernambuco (out/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto Salgado Filho a 7 km, com voos nacionais e a Lisboa e Panamá, ligado por Aeromóvel/Trensurb; ficou fechado ~5 meses na enchente de 2024.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota por ausência de menção: guias não citam trilhas; parques têm só pistas de caminhada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem mar; Guaíba descrito como poluído; guias não citam mergulho nem flutuação.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.360meridianos.com/barco-cisne-branco-porto-alegre/",
+     "titulo": "Como é o passeio de barco da Cisne Branco, em Porto Alegre - 360meridianos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Barco Cisne Branco no Guaíba (pôr do sol, música), passeios ao Delta do Jacuí e catamarã para Guaíba.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota por ausência de menção: guias não citam rapel, tirolesa, parapente ou similares na cidade.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade Baixa boêmia (Lima e Silva, República, João Alfredo), Bar Opinião, Moinhos de Vento, Bom Fim e cervejarias do 4º Distrito.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels na Cidade Baixa, Linha Turismo e museus gratuitos; guias pedem cuidado no Centro à noite.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.360meridianos.com/barco-cisne-branco-porto-alegre/",
+     "titulo": "Como é o passeio de barco da Cisne Branco, em Porto Alegre - 360meridianos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pôr do sol no Guaíba, barco Cisne Branco e restaurantes em Moinhos de Vento; funciona bem, sem ser destino romântico típico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Parques (Redenção), Museu de Ciências da PUCRS e tours de estádios; praias impróprias e calor forte no verão limitam.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Vida noturna da Cidade Baixa, casas de show (Opinião), cervejarias e tours de Grêmio e Internacional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Fontes de lazer só indicam meses de clima ameno (primavera/outono); picos hoteleiros citados vêm de eventos (dezembro/2023 com torneio de futebol, Expointer em agosto), não de temporada de lazer.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 200,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Cidade Baixa: quarto em hostel R$ 140 (POA Eco Hostel R$ 138) /2 = R$ 70 + comida R$ 100 (QCV R$ 100–168) + Linha Turismo R$ 30.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 230,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Cidade Baixa em dezembro/eventos: quarto simples R$ 180/2 = R$ 90 + comida R$ 110 + Linha Turismo R$ 30.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 420,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/smdete/noticias/hoteis-de-porto-alegre-registram-ocupacao-recorde-em-dezembro",
+     "titulo": "Hotéis de Porto Alegre registram ocupação recorde em dezembro - Prefeitura de Porto Alegre (25/01/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/sites/default/files/usu_doc/sites/smdet/MenuTURISTICO_POA_MAIO25.pdf%20(3)-compactado.pdf",
+     "titulo": "Menu Turístico POA (maio/2025) - Prefeitura de Porto Alegre/SMDET",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024-26, Moinhos de Vento/Centro: hotel 3–4* R$ 380 (Blue Tree Millenium R$ 375) /2 = R$ 190 + comida R$ 150 + combo Cisne Branco e Linha Turismo R$ 80.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 500,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/smdete/noticias/hoteis-de-porto-alegre-registram-ocupacao-recorde-em-dezembro",
+     "titulo": "Hotéis de Porto Alegre registram ocupação recorde em dezembro - Prefeitura de Porto Alegre (25/01/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/sites/default/files/usu_doc/sites/smdet/MenuTURISTICO_POA_MAIO25.pdf%20(3)-compactado.pdf",
+     "titulo": "Menu Turístico POA (maio/2025) - Prefeitura de Porto Alegre/SMDET",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2024-26, Moinhos de Vento em eventos/dezembro: hotel R$ 520/2 = R$ 260 + comida R$ 160 + combo barco e Linha Turismo R$ 80.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 930,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/porto-alegre",
+     "titulo": "Quanto custa viajar para Porto Alegre - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/sites/default/files/usu_doc/sites/smdet/MenuTURISTICO_POA_MAIO25.pdf%20(3)-compactado.pdf",
+     "titulo": "Menu Turístico POA (maio/2025) - Prefeitura de Porto Alegre/SMDET",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Moinhos de Vento: 5* R$ 1.000 (momondo luxo R$ 1.084; Hilton desde R$ 705) /2 = R$ 500 + comida R$ 300 + barco e tour de estádio R$ 130.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1130,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/porto-alegre",
+     "titulo": "Hotéis em Porto Alegre - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Porto_Alegre",
+     "titulo": "Porto Alegre - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/smdete/noticias/hoteis-de-porto-alegre-registram-ocupacao-recorde-em-dezembro",
+     "titulo": "Hotéis de Porto Alegre registram ocupação recorde em dezembro - Prefeitura de Porto Alegre (25/01/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.poa.br/sites/default/files/usu_doc/sites/smdet/MenuTURISTICO_POA_MAIO25.pdf%20(3)-compactado.pdf",
+     "titulo": "Menu Turístico POA (maio/2025) - Prefeitura de Porto Alegre/SMDET",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Moinhos de Vento em alta/eventos: 5* R$ 1.300/2 = R$ 650 + comida R$ 350 + barco e tour de estádio R$ 130.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Porto Alegre é capital com turismo sobretudo de negócios e eventos; o lazer gira em torno do Centro Histórico, orla do Guaíba (Gasômetro, Cisne Branco), museus e vida noturna. Serra Gaúcha (Gramado, Canela, Bento Gonçalves), Aparados da Serra e o litoral norte são outros municípios e não entraram nas notas. Enchentes: em maio/2024 o Guaíba alagou boa parte da cidade, o Aeroporto Salgado Filho ficou fechado ~5 meses (reabriu em out/2024) e a ocupação hoteleira caiu a 31% em maio/2024; foi considerado como risco natural em seguranca.percepcao_turista (nota 5) e citado em transporte, mas o aeroporto já operava ~90% dos voos um ano depois. As Wikivoyage (en/pt) não tratam da enchente. Não achei fonte atual sobre o risco de nova cheia nem sobre o estado dos diques. Segurança: a prefeitura (fonte interessada) diz que POA subiu de 24ª para 3ª capital mais segura (CLP 2025) e que furtos no Centro Histórico caíram 53% entre jan/2024 e jan/2026; guia francês (sacavoyage) diz o contrário (Numbeo 2024) – não usado. Preços: momondo (2025-26, sem data exata) dá hostel ~R$ 71/pessoa, 2* R$ 144, 5* R$ 509, luxo R$ 1.084, mês mais barato janeiro (R$ 326) e mais caro maio (R$ 785) – maio provavelmente reflete eventos/negócios; diária média de R$ 302,41 em dez/2023 (Sindha via prefeitura); Fohb registrou alta de 17,6% na diária de dez/2025. Nenhuma fonte separa alta x baixa para hostels; a alta foi aproximada. Cisne Branco avulso R$ 35 é de 2018 (360meridianos); usei o combo Cisne Branco + Linha Turismo R$ 80 do Menu Turístico (maio/2025, lido só no resumo da busca). Linha Turismo R$ 30 (Wikivoyage/QCV). temporada.meses_alta ficou null (convenção de cidade de negócios). Nenhuma taxa obrigatória de visitação encontrada (extra.taxas_obrigatorias não criado). Página da prefeitura sobre reabertura do aeroporto deu erro de conexão; fatos do fechamento vieram do Diario de Pernambuco (via resumo da busca). Nenhuma instrução embutida encontrada."
+}

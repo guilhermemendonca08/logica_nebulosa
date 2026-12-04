@@ -1,0 +1,736 @@
+{
+  "id": "AL-sao-miguel-dos-milagres",
+  "nome": "São Miguel dos Milagres",
+  "uf": "AL",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2708709",
+  "municipios_ibge": [
+    "2708709"
+  ],
+  "coordenadas": {
+    "lat": -9.26583,
+    "lon": -35.37278
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 8705,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2708709.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 2708709 na categorização vigente (classes nominais adotadas em 2025); região turística: REGIÃO COSTA DOS CORAIS.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        71.6,
+        78.4,
+        148.2,
+        120.6,
+        210.1,
+        218.5,
+        145.8,
+        101.0,
+        68.2,
+        47.2,
+        60.8,
+        65.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.26583&longitude=-35.37278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.26583, -35.37278 (célula com elevação 20.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        26.8,
+        26.8,
+        26.6,
+        25.9,
+        25.0,
+        24.4,
+        24.4,
+        24.8,
+        25.6,
+        26.3,
+        26.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.26583&longitude=-35.37278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.26583, -35.37278 (célula com elevação 20.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 53.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Zumbi dos Palmares (SBMO, Maceió-Alagoas), 10377 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -9.26583, -35.37278.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 129.69,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 11 homicídios registrados (SIM) / 8482 hab. (IBGE) = 129.69 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 52.91,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 13 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 15,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2708709. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 16,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2708709. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Miguel_dos_Milagres",
+          "titulo": "São Miguel dos Milagres – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praias do município (São Miguel, Riacho, Toque, Porto da Rua) são o produto da Rota Ecológica. Patacho e Lage ficam em Porto de Pedras, fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Miguel_dos_Milagres",
+          "titulo": "São Miguel dos Milagres – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Planície litorânea, altitude 5 m. Mês mais frio 24,4 °C: sem clima de serra.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.serra_relevo": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Só o Mirante Alto do Cruzeiro, vista de coqueiral; sem serra turística.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Coqueirais, recifes e piscinas naturais na APA Costa dos Corais (limite de maré e de visitantes). O peixe-boi de Tatuamunha é Porto de Pedras, fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Miguel_dos_Milagres",
+          "titulo": "São Miguel dos Milagres – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Vila pequena, capela e origem ligada a São Miguel; a vida do visitante fica nas pousadas, não num centro urbano.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Destaque nacional da Rota Ecológica: mar calmo, coqueiral e piscinas. Sem Patrimônio Natural da UNESCO.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alerta de violência ao turista. A restrição lida é a maré (piscinas só abaixo de 0,70 m).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas simples na vila e, no Toque e no Riacho, padrão alto: Toque, Haya e Mahré, este chamado de luxo contemporâneo. Sem grande rede.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Aeroporto de Maceió a cerca de 90–95 km pela AL-101, ~1h30. Sem ônibus regular nem locadora na Rota: transfer ou carro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Caminhada de praia até o Riacho e o mirante. A passarela do peixe-boi fica em Tatuamunha, Porto de Pedras, fora.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.mergulho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Flutuação nas piscinas naturais de jangada (cinco no município), só com baixa-mar abaixo de 0,70 m. Não é mergulho autônomo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Jangada até as piscinas é o passeio principal, saída no Toque e na vila, compartilhada ou privativa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mar calmo. As fontes não citam kitesurf, rapel ou surf; o buggy tabelado não é esporte radical.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Jantar na vila e nas pousadas; vários restaurantes fecham cedo. Fora do Réveillon não há balada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia e jangada compartilhada servem, mas não há ônibus na Rota e a noite é de pousada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Toque e Riacho são procurados por casais: pousada pé na areia, mar calmo e jantar na pousada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mar calmo, jangada e vila a pé funcionam com criança; parte das pousadas de padrão alto é voltada a casal.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Praia e jangada em grupo cabem; fora do Réveillon não há balada, e o buggy é por carro (até 4).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        2,
+        7,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Alta de dezembro a fevereiro (Réveillon e Carnaval) no guia e no Seu Dinheiro. Viaja na Milha soma as férias de julho. Semana Santa muda de mês.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Baixa: pousada simples no piso da faixa, R$ 300/2 (R$ 150; coleta jan/2026) + duas refeições simples a R$ 50 (café incluso). Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Don Robledo, na vila, R$ 320/2 (R$ 160; Google Hotels 01–04/12/2026) + duas refeições simples a R$ 50. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 500,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Baixa: intermediária no piso da faixa, R$ 600/2 (R$ 300; jan/2026) + duas refeições elaboradas a R$ 100 (café incluso). Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 521,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ocacocar, vila/Riacho, R$ 641/2 (R$ 321; 01–04/12/2026) + duas refeições elaboradas a R$ 100. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "há luxo, sem preço publicado",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1840,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.seudinheiro.com/2026/lifestyle/48-horas-em-sao-miguel-dos-milagres-e-por-que-esse-paraiso-cabe-ate-mesmo-em-um-roteiro-curto-edvl/",
+          "titulo": "48 horas em São Miguel dos Milagres – Seu Dinheiro",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Mahré, chamado de luxo contemporâneo, a partir de R$ 3.080/2 (R$ 1.540; matéria de 03/02/2026, mês de alta) + duas refeições a R$ 150. Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://viajanamilha.com.br/turistometro/sao-miguel-dos-milagres",
+          "titulo": "São Miguel dos Milagres: maré e quanto custa – Viaja na Milha",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://guiaviajarmelhor.com.br/o-que-fazer-em-sao-miguel-dos-milagres-praias-piscinas-naturais-e-mais/",
+          "titulo": "O que fazer em São Miguel dos Milagres – Guia Viajar Melhor",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Jangada compartilhada às piscinas naturais: R$ 100 por pessoa (operadoras, consulta 11/11/2026). O guia de jan/2026 traz a faixa R$ 80–120.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q740975 (P625)."
+}

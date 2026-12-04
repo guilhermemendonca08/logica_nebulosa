@@ -1,0 +1,782 @@
+{
+  "id": "RN-natal",
+  "nome": "Natal",
+  "uf": "RN",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2408102",
+  "municipios_ibge": [
+    "2408102"
+  ],
+  "coordenadas": {
+    "lat": -5.795,
+    "lon": -35.20889
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 783196,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2408102.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2408102 na categorização vigente (classes nominais adotadas em 2025); região turística: IGR Costa das Dunas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        90.0,
+        121.5,
+        195.4,
+        175.3,
+        147.6,
+        144.9,
+        170.7,
+        41.1,
+        37.2,
+        27.5,
+        27.3,
+        51.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.795&longitude=-35.20889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -5.795, -35.20889 (célula com elevação 28.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.9,
+        27.0,
+        26.7,
+        26.5,
+        26.1,
+        25.2,
+        24.6,
+        24.8,
+        25.4,
+        26.3,
+        26.9,
+        27.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.795&longitude=-35.20889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -5.795, -35.20889 (célula com elevação 28.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 17.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto Internacional do Rio Grande do Norte / São Gonçalo do Amarante - Governador Aluizio Alves (SBSG, São Gonçalo Do Amarante-Rio Grande do Norte), 9339 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -5.795, -35.20889.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 32.08,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 241 homicídios registrados (SIM) / 751300 hab. (IBGE) = 32.08 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 30.49,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 774 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 120,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2408102. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 482,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2408102. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ponta Negra com o Morro do Careca, Via Costeira, Praia do Meio e do Forte são o atrativo central; Genipabu (Extremoz) e Pipa (Tibau do Sul) ficam fora.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital litorânea de dunas; guias não citam serra.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque das Dunas (reserva costeira de 11,7 km² na cidade) e Morro do Careca; lagoas, parrachos e dunas de Genipabu ficam em outros municípios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Forte dos Reis Magos (séc. XVI), Ribeira, Centro de Turismo e Farol de Mãe Luíza; atrativos urbanos secundários às praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Entre regional e nacional: Ponta Negra com o Morro do Careca é cartão-postal conhecido e há dunas urbanas; sem reconhecimento internacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.travelsafe-abroad.com/br/brasil/natal/",
+          "titulo": "O Natal é seguro? Taxas de criminalidade e relatório de segurança - Travel Safe Abroad (atualizado jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agorarn.com.br/ultimas/homem-e-preso-apos-confessar-roubos-na-orla-de-ponta-negra/",
+          "titulo": "Homem é preso após confessar roubos na orla de Ponta Negra - Agora RN (2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Áreas turísticas (Ponta Negra, Via Costeira) tidas como relativamente seguras; roubos a turistas na orla em 2025, alerta para o trajeto ao Forte e bugueiros sem licença.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels a resorts na Via Costeira (Pestana, Imirá Plaza) e hotéis em Ponta Negra; 5 estrelas com média de R$ 1.310 no momondo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto internacional (NAT) em São Gonçalo do Amarante, a ~25 km do centro e ~40–50 min de Ponta Negra; transfer R$ 90–120.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque das Dunas (entrada a partir de R$ 2) oferece contato com mata e dunas; trilhas não aparecem como atrativo de destaque.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Snorkel em parrachos de Maracajaú, Perobas (Touros) e Pirangi, todos fora do município, como bate-volta (R$ 80–280).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barco com vista do Morro do Careca (R$ 85) e passeio ao pôr do sol no Rio Potengi; lanchas a parrachos saem de outros municípios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Buggy, sandboard e esquibunda nas dunas de Genipabu, em Extremoz (fora do município), a ~30 km; na cidade, não citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares em Ponta Negra (Rua Dr. Manoel Araújo), Ribeira (Buraco da Catita, música ao vivo) e Forró com Turista semanal.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.travelsafe-abroad.com/br/brasil/natal/",
+          "titulo": "O Natal é seguro? Taxas de criminalidade e relatório de segurança - Travel Safe Abroad (atualizado jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vários hostels em Ponta Negra, passeios em grupo com assento compartilhado no buggy; guias recomendam ruas iluminadas à noite.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Resorts na Via Costeira, restaurantes na orla de Ponta Negra e bate-voltas a Pipa e lagoas; funciona bem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guia lista praia do Forte de águas calmas, Aquário, Perobas rasa e lagoas como passeios com crianças; resorts na Via Costeira.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Natal",
+          "titulo": "Natal - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Buggy por veículo (até 4 pessoas) favorece grupos; vida noturna moderada em Ponta Negra e Ribeira.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jolrn.com.br/2025/02/09/natal-e-um-dos-destinos-mais-procurados-para-o-carnaval-2025-ocupacao-da-rede-hoteleira-deve-ser-de-85",
+          "titulo": "Natal é um dos destinos mais procurados para o Carnaval 2025; ocupação deve ser de 85% - JOL RN (09/02/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agorarn.com.br/natal/hoteis-de-natal-projetam-ocupacao-de-63-durante-ferias-de-julho/",
+          "titulo": "Hotéis de Natal projetam ocupação de 63% durante férias de julho - Agora RN (14/07/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Dez–fev é a época seca e mais procurada; dezembro é o mês mais caro (momondo); Carnaval 2025 com 85% previsto; julho é 'média temporada' (61%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 290,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Ponta Negra: hotel 2 estrelas R$ 187/noite (momondo) ÷2 (R$ 94) + comida R$ 85 + excursão a Genipabu R$ 110.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 350,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Ponta Negra: pousada ~R$ 290/noite em dezembro (+53%, momondo) ÷2 (R$ 145) + comida R$ 95 + passeio R$ 110.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 580,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/natal/",
+          "titulo": "Quanto custa viajar para Natal - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Ponta Negra: hotel médio ~R$ 530/noite (Majestic R$ 534) ÷2 (R$ 265) + comida R$ 150 + Maracajaú R$ 164.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 770,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Ponta Negra: hotel médio ~R$ 800/noite em dezembro ÷2 (R$ 400) + comida R$ 170 + Perobas R$ 200.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Via Costeira: 5 estrelas R$ 1.310/noite (momondo) ÷2 (R$ 655) + comida R$ 300 + passeio privado R$ 300.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1700,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/natal",
+          "titulo": "Hotéis em Natal - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/roteiro-natal-e-pipa-dia-1-conhecendo-natal/",
+          "titulo": "O que fazer em Natal 2026: roteiro de 3, 5 e 7 dias - Mala de Aventuras",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Via Costeira: resort ~R$ 2.000/noite em dezembro (+53%) ÷2 (R$ 1.000) + comida R$ 350 + passeio privado R$ 350.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        80.7,
+        99.8,
+        200.8,
+        240.5,
+        221.8,
+        348.8,
+        254.0,
+        118.7,
+        54.0,
+        20.6,
+        22.5,
+        29.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82598 NATAL-RN (alt. 47.68 m), a 4.7 km das coordenadas do destino. Anual 1691 mm; Open-Meteo 2015–2024 = 1230 mm (-27%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q131620 (P625)."
+}

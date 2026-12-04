@@ -1,0 +1,546 @@
+{
+ "id": "ES-vitoria",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias presentes (Camburi, Curva da Jurema, Ilha do Boi, Ilha do Frade), mas trechos de Camburi poluídos; praias mais procuradas ficam em Vila Velha e Guarapari.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morros urbanos (pico de 309 m no Parque da Fonte Grande); a região serrana (Pedra Azul, Domingos Martins) é bate-volta de ~10 h.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.agazeta.com.br/entretenimento/turismo/das-paneleiras-a-observacao-de-baleias-mais-de-50-atracoes-pela-cidade-de-vitoria-0921",
+     "titulo": "Das paneleiras à observação de baleias: mais de 50 atrações pela cidade de Vitória - A Gazeta",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Parque da Fonte Grande (Mata Atlântica), Pedra da Cebola, ilhas na baía e observação de baleias jubarte (jun–nov).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Capital com centro histórico (catedral, Palácio Anchieta, igrejas coloniais), museus, paneleiras de Goiabeiras; Convento da Penha em Vila Velha.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destaque regional: baía com ilhas e vista do Convento da Penha; praias da capital menos citadas que as de Vila Velha e Guarapari.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.folhavitoria.com.br/policia/casal-e-rendido-com-faca-e-assaltado-ao-passear-em-praca-na-enseada-do-sua/",
+     "titulo": "Casal é rendido com faca e assaltado ao passear em praça na Enseada do Suá - Folha Vitória",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia marca risco alto no centro (dia e noite) e na Curva da Jurema à noite; reportagens de assaltos na Enseada do Suá; trechos de praia impróprios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Boa oferta voltada a negócios (Ibis, Golden Tulip, Sheraton) em Praia do Canto, Camburi e Enseada do Suá; poucas opções de luxo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto Eurico Salles (VIX) a ~10 min de táxi dos hotéis; rodoviária 24 h, BR-101/BR-262 e trem diário para Belo Horizonte.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-passeios-ao-ar-livre-para-fazer-no-fim-de-semana-em-vitoria-0125",
+     "titulo": "Veja passeios ao ar livre para fazer no fim de semana em Vitória - A Gazeta",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas de Mata Atlântica no Parque da Fonte Grande até mirante de 309 m; trilhas maiores na região serrana, fora da cidade.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://tribunaonline.com.br/cidades/regional/navio-afundado-em-guarapari-atrai-turistas-do-mundo-todo-144188",
+     "titulo": "Navio afundado em Guarapari atrai turistas do mundo todo - Tribuna Online",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias de Vitória não citam mergulho; o naufrágio Victory 8B, ponto conhecido, fica ao largo de Guarapari (~50 km). Sem dado de snorkel.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/saiba-como-alugar-uma-lancha-e-ate-pernoitar-em-um-veleiro-em-vitoria-1223",
+     "titulo": "Saiba como alugar uma lancha e até pernoitar em um veleiro em Vitória - A Gazeta",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.agazeta.com.br/entretenimento/turismo/das-paneleiras-a-observacao-de-baleias-mais-de-50-atracoes-pela-cidade-de-vitoria-0921",
+     "titulo": "Das paneleiras à observação de baleias: mais de 50 atrações pela cidade de Vitória - A Gazeta",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Passeios de lancha e veleiro pela baía (R$ 250 por barco em 2023), escuna tradicional e observação de baleias (~R$ 300).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.agazeta.com.br/hz/turismo/veja-passeios-ao-ar-livre-para-fazer-no-fim-de-semana-em-vitoria-0125",
+     "titulo": "Veja passeios ao ar livre para fazer no fim de semana em Vitória - A Gazeta",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Rapel na Ilha do Boi, caiaque e stand up na Baía das Tartarugas; sem fonte confirmando kitesurf de destaque.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares no Triângulo das Bermudas (Praia do Canto) e na Rua da Lama, perto da universidade; blog achou a noite pouco animada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels e transporte por aplicativo; perfil de cidade de negócios e alertas de segurança à noite.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Restaurantes na Praia do Canto, praias calmas da Ilha do Boi e Pedra da Cebola; funciona, mas não é destino romântico típico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias de água calma (Curva da Jurema, Ilha do Boi), Espaço Baleia Jubarte e parques; poucas atrações voltadas a crianças.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares na Praia do Canto e Rua da Lama, passeios de lancha; sem grandes festas que atraiam grupos.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.es.gov.br/Noticia/reveillon-2026-impulsiona-turismo-no-espirito-santo-com-alta-no-gasto-medio-e-recorde-de-aprovacao",
+     "titulo": "Réveillon 2026 impulsiona turismo no Espírito Santo - Governo do ES",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://fecomercio-connecta.azurewebsites.net/wp-content/uploads/2025/12/IATUR-outubro-1.pdf",
+     "titulo": "IATUR outubro/2025 - Fecomércio-ES",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pico de lazer no verão e Réveillon (dezembro é o mês mais caro no momondo); a cidade é dominada por turismo de negócios o ano inteiro.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 240,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.decolar.com/atracoes-turisticas/vix/atracoes-vitoria",
+     "titulo": "Atrações turísticas em Vitória - Decolar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Camburi/Centro: hotel 2 estrelas ~R$ 200/noite p/2 (R$ 100; momondo R$ 222) + comida R$ 90 + passeio R$ 50 (city tour R$ 96).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 290,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.decolar.com/atracoes-turisticas/vix/atracoes-vitoria",
+     "titulo": "Atrações turísticas em Vitória - Decolar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Camburi: hotel simples ~R$ 260/noite p/2 (R$ 130) + comida R$ 100 + passeio R$ 60 (alta estimada).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Camburi: hotel 3–4 estrelas R$ 365/noite p/2 (R$ 183; Transamerica Fit) + comida R$ 160 + Buda Gigante R$ 130.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 580,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/o-que-fazer-em-vitoria-es/",
+     "titulo": "O que fazer em Vitória? Melhores praias e passeios - Viciada em Viajar (atualizado 01/10/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Camburi/Praia do Canto: hotel ~R$ 550/noite p/2 (R$ 275; dezembro 45% acima da média) + comida R$ 170 + passeio R$ 130.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 980,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.agazeta.com.br/entretenimento/turismo/das-paneleiras-a-observacao-de-baleias-mais-de-50-atracoes-pela-cidade-de-vitoria-0921",
+     "titulo": "Das paneleiras à observação de baleias: mais de 50 atrações pela cidade de Vitória - A Gazeta",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Praia do Canto/Enseada do Suá: Sheraton/Golden Tulip ~R$ 750/noite p/2 (R$ 375) + comida R$ 300 + observação de baleias R$ 300.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1200,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Vitória",
+     "titulo": "Vitória - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/vitoria",
+     "titulo": "Hotéis em Vitória (ES) - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Praia do Canto: hotel de topo ~R$ 1.100/noite em dezembro p/2 (R$ 550) + comida R$ 350 + passeio R$ 300.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa municipal de visitação encontrada para Vitória nas fontes consultadas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Vitória tem turismo dominado por negócios (A Gazeta/observatório citado em busca: ocupação ~70% em dias úteis e ~55% nos fins de semana). Isso pesa na temporada: Fecomércio-ES diz que outubro/2025 superou dezembro e janeiro em movimento; a lista [12,1,2] reflete o pico de lazer (verão/Réveillon), com confiança baixa. Preços: momondo (2*: R$ 222, 4*: R$ 646; março R$ 501 o mais barato, dezembro R$ 818 o mais caro; hotéis nomeados R$ 94–512) e Wikivoyage (Sheraton R$ 800, Golden Tulip R$ 566, Ibis R$ 345, sem data; listagens atualizadas em mar/2026). Comida: Viciada em Viajar (moqueca p/2 R$ 270, massa ~R$ 90/pessoa) e Wikivoyage (bares R$ 30–50/pessoa). Passeios: Viciada (Buda Gigante R$ 130, Pedra Azul R$ 150, Guarapari R$ 115), Decolar (city tour R$ 96), Wikivoyage (baleias ~R$ 300). Sem fonte de preço por temporada. Vila Velha (Praia da Costa, Convento da Penha), Guarapari (Victory 8B) e a região serrana são outros municípios: só como passeios. Segurança: reportagens de assaltos na Curva da Jurema/Enseada do Suá e em Camburi sem data clara nos resultados; a nota segue principalmente a Wikivoyage. Nenhum bloqueio; nenhuma instrução embutida encontrada (link-armadilha para robôs na Viciada em Viajar, não seguido)."
+}

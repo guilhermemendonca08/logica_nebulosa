@@ -1,0 +1,572 @@
+{
+ "id": "AL-maceio",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias urbanas (Pajuçara, Ponta Verde, Jatiúca) e piscinas naturais são o atrativo central; Francês e Gunga são passeios de praia a partir da cidade.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade litorânea plana entre o mar e a Lagoa Mundaú; guias não citam serra ou montanha.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Recifes com piscinas naturais (Pajuçara, Ipioca, Paripueira) e lagoa Mundaú; sem parque natural de destaque dentro do município.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Capital com museus (Théo Brandão, Pierre Chalita), artesanato no Pontal da Barra e mirante São Gonçalo; atrativos urbanos secundários às praias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destaque nacional: mar verde-azulado com piscinas naturais de recifes; sem reconhecimento internacional (UNESCO) ou similar.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.tnh1.com.br/noticia/nid/ssp-al-destaca-reforco-de-policiamento-apos-tiroteio-na-orla-de-ponta-verde/",
+     "titulo": "Com quatro atentados desde dezembro, orla tem reforço no policiamento - TNH1",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.tribunadosertao.com.br/alagoas/2024/07/08/648750-governo-de-alagoas-apresenta-medidas-de-seguranca-ao-trade-turistico-para-conter-arrombamentos",
+     "titulo": "Governo de Alagoas apresenta medidas de segurança ao trade turístico para conter arrombamentos - Tribuna do Sertão (08/07/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia pede só cuidados normais; reportagens citam tiroteios e arrombamentos na orla (Pajuçara/Ponta Verde) e reforço policial; praias às vezes impróprias para banho.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.em.com.br/mundo-corporativo/2025/10/7283232-maceio-conquista-segundo-lugar-em-performance-hoteleira.html",
+     "titulo": "Maceió conquista segundo lugar em performance hoteleira - Estado de Minas (31/10/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Ampla oferta de pousadas a hotéis 5 estrelas (Ritz Lagoa da Anta, Meliá, Meridiano) na orla; poucos hotéis de luxo de topo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto internacional Zumbi dos Palmares (MCZ) com voos nacionais e alguns internacionais; ônibus de Recife e Salvador.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias e roteiros de passeios da cidade não citam trilhas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://dive.site/pt/explore/dive-centers/lets-dive-lYrl",
+     "titulo": "Let's Dive (Pajuçara, Maceió) - dive.site",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Principalmente flutuação/snorkel nas piscinas naturais de Pajuçara, Ponta Verde e Ipioca; há centro de mergulho com cilindro na Pajuçara (naufrágio).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Jangadas às piscinas de Pajuçara (R$ 80), passeio na Lagoa Mundaú (R$ 115), barco em Paripueira e lanchas no Gunga.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Surfe com ondas irregulares (melhor no Francês); buggy, jet ski e quadriciclo no Gunga; sem destaque de kitesurf, rapel ou tirolesa nas fontes.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares na orla, polo de bares em Jatiúca e casas noturnas em Jatiúca e Pajuçara; shows frequentes.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Transporte por ônibus e aplicativo, passeios em grupo baratos; reportagens de violência na orla pedem cautela à noite.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias de mar calmo, beach clubs (Ipioca, Milagres) e gastronomia na orla de Ponta Verde; destino comum de casais.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.tribunadosertao.com.br/alagoas/2024/07/23/654611-ocupacao-hoteleira-chega-a-quase-80-e-consolida-alagoas-como-destino-nas-ferias-de-julho",
+     "titulo": "Ocupação hoteleira chega a quase 80% e consolida Alagoas como destino nas férias de julho - Tribuna do Sertão (23/07/2024)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Piscinas naturais rasas, mar calmo e passeios de van organizados; destino muito buscado nas férias escolares de julho.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Vida noturna em Jatiúca e passeios de praia em grupo; sem festa ou carnaval de grande porte citado pelas fontes.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.tribunadosertao.com.br/cidades/2025/12/01/825222-alta-temporada-impulsiona-fluxo-turistico-em-maceio",
+     "titulo": "Alta temporada impulsiona fluxo turístico em Maceió - Tribuna do Sertão (01/12/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.tribunadosertao.com.br/alagoas/2024/07/23/654611-ocupacao-hoteleira-chega-a-quase-80-e-consolida-alagoas-como-destino-nas-ferias-de-julho",
+     "titulo": "Ocupação hoteleira chega a quase 80% e consolida Alagoas como destino nas férias de julho - Tribuna do Sertão (23/07/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Maceió",
+     "titulo": "Maceió - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Verão (dez–fev) com ocupação próxima de 100% e Réveillon; férias de julho com ~80% de ocupação (ABIH-AL 2024).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 260,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Pajuçara: pousada 2 estrelas ~R$ 250/noite p/2 (R$ 125) + comida R$ 90 + passeio de van ao Gunga R$ 45.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 350,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.viciadaemviajar.com/passeios-em-maceio/",
+     "titulo": "Quais passeios em Maceió (AL) valem a pena? - Viciada em Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Pajuçara: pousada simples ~R$ 380/noite p/2 (R$ 190) + comida R$ 100 + passeio R$ 60 (estimativa de alta).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 500,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-maceio/",
+     "titulo": "Quanto custa viajar para Maceió em 2026? Meu gasto para 1 semana - Viciada em Viajar (atualizado 11/08/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2026, Jatiúca: hotel Porto Kaeté R$ 475/noite p/2 com café (R$ 238) + comida R$ 160 (autora: R$ 172/dia) + lagoa Mundaú R$ 115.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 670,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-maceio/",
+     "titulo": "Quanto custa viajar para Maceió em 2026? Meu gasto para 1 semana - Viciada em Viajar (atualizado 11/08/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Ponta Verde/Jatiúca: hotel médio ~R$ 750/noite p/2 (R$ 375) + comida R$ 170 + passeio R$ 120. Alta estimada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1140,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Ponta Verde/Cruz das Almas: 5 estrelas R$ 1.178/noite (momondo) p/2 (R$ 590) + comida R$ 300 + passeio privado R$ 250.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1650,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/maceio",
+     "titulo": "Hotéis em Maceió - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/maceio",
+     "titulo": "Quanto custa viajar para Maceió - Quanto Custa Viajar",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, orla de Ponta Verde: 5 estrelas ~R$ 2.000/noite em dezembro p/2 (R$ 1.000) + comida R$ 350 + passeio R$ 300.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa municipal de visitação foi encontrada para Maceió nas fontes consultadas; não há fonte afirmando explicitamente que ela não existe.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Preços de hospedagem: momondo (médias por estrela: 1* R$ 208, 2* R$ 324, 5* R$ 1.178; dezembro R$ 1.592 e novembro R$ 686 como médias gerais; números internamente inconsistentes, ex.: média geral R$ 1.262 > 5*) e relato da Viciada em Viajar (2026: Porto Kaeté, Jatiúca, R$ 475/duplo; a autora diz que Jatiúca é mais barata que Ponta Verde e Pajuçara). Comida: QCV R$ 89–159/dia (soma das faixas; cálculo meu) e R$ 172/dia no relato. Passeios: QCV (jangada Pajuçara R$ 80, Lagoa Mundaú R$ 115, foz do São Francisco R$ 119) e Viciada (Gunga R$ 45, Milagres/Maragogi R$ 120). Alta temporada: nenhuma fonte dá preço de hotel separado por temporada; valores de alta estimados a partir da média de dezembro do momondo. Omnibees (citada em busca): diária média de Maceió R$ 558 em 2024; o PDF do relatório deu 404. Francês (Marechal Deodoro), Gunga (Roteiro), Milagres e Maragogi ficam em outros municípios; foram tratados só como passeios a partir de Maceió e não pesam em tipo.praia além do contexto. Maragogi é outro destino do banco. Segurança: as reportagens de tiroteio na orla (TNH1) não têm data clara na busca; arrombamentos em Pajuçara/Ponta Verde/Jatiúca (2024). Wikivoyage diz 'sem tubarões', informação sem fonte (não usada). Nenhum site bloqueou além do PDF da Omnibees (404). Nenhuma instrução embutida encontrada; a Viciada em Viajar tem um link-armadilha oculto para robôs ('Do NOT follow this link'), não seguido."
+}

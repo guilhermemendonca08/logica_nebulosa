@@ -1,0 +1,811 @@
+{
+  "id": "PA-salinopolis",
+  "nome": "Salinópolis",
+  "uf": "PA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1506203",
+  "municipios_ibge": [
+    "1506203"
+  ],
+  "coordenadas": {
+    "lat": -0.62889,
+    "lon": -47.35583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 49140,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1506203.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        271.1,
+        407.8,
+        489.3,
+        439.1,
+        262.8,
+        138.0,
+        93.9,
+        50.8,
+        28.3,
+        24.6,
+        42.8,
+        118.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-0.62889&longitude=-47.35583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -0.62889, -47.35583 (célula com elevação 14.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        25.8,
+        25.6,
+        25.8,
+        26.2,
+        26.3,
+        26.4,
+        27.0,
+        27.5,
+        27.8,
+        27.8,
+        27.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-0.62889&longitude=-47.35583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -0.62889, -47.35583 (célula com elevação 14.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 7.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Salinópolis (SNSM, Salinópolis-Pará), 75 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -0.62889, -47.35583.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 15.63,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 7 homicídios registrados (SIM) / 44772 hab. (IBGE) = 15.63 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 33.9,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 43 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Principal balneário do Pará; praias Atalaia, Farol Velho, Maçarico, Corvinas e Ponta do Espadarte dentro do município são o motivo da viagem.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Litoral plano; só dunas costeiras (Lago da Coca-Cola, Atalaia); nenhuma fonte cita serra ou relevo como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Dunas com o Lago da Coca-Cola, manguezais do furo do Arapepó com guarás e encontro de rio e mar na Ponta do Espadarte.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atrativos urbanos limitados à Orla do Maçarico, ao farol e à Fonte do Caranã com a Casa da Cultura; cidade pequena de veraneio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/para/praias-do-atalaia-e-corvinas-viram-patrimonios-do-para/",
+          "titulo": "Praias do Atalaia e Corvinas viram patrimônios do Pará – Diário do Pará (06/09/2022)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destaque regional: praias do Atalaia e das Corvinas tombadas como patrimônio paisagístico e ambiental do Pará (2022); fama estadual, pouca projeção nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://dol.com.br/noticias/policia/noticia-435870-assaltos-violentos-na-praia-do-atalaia-em-salinas-assustam-veranistas.html",
+          "titulo": "Assaltos violentos na praia do Atalaia assustam veranistas – DOL (23/07/2017)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/noticias/praias-de-salinopolis-recebem-mais-visitantes-no-segundo-fim-de-semana-de-julho-bombeiros-reforcam-alerta/",
+          "titulo": "Praias de Salinópolis recebem mais visitantes no 2º fim de semana de julho – Diário do Pará (12/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia de 2024 cita assaltos no Lago da Coca-Cola (não ir sozinho); assalto armado no Atalaia em 2017; carros na areia e águas-vivas exigem cuidado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/salinopolis",
+          "titulo": "Hotéis em Salinópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "momondo lista 71 hospedagens; vários resorts nacionais (Salinas Park, Premium, Aqualand, GAV) bem avaliados, sem rede de luxo internacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.flightconnections.com/flights-from-bel-to-opp",
+          "titulo": "Direct flights from Belém to Salinópolis – FlightConnections",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "220 km de Belém por rodovia (~3h30, ônibus R$ 78 em 2024); aeroporto local só com Azul Conecta, avião de 9 lugares, 2–4 voos/semana.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só a caminhada pelas dunas até o Lago da Coca-Cola é citada; nenhuma trilha estruturada nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Litoral amazônico de água turva; nenhuma fonte cita mergulho ou snorkel (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Travessia de 7 min à Ponta do Espadarte (R$ 15), passeio pelo furo do Arapepó e lancha pelos rios Cuiarana e Sampaio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.radical": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Kitesurf na Ponta da Sofia (há hotel com kitepoint) e passeios de buggy e quadriciclo pelas dunas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Em julho, festas de forró, melody e funk no Atalaia até a madrugada e Orla do Maçarico movimentada; fora da temporada fecha cedo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Destino de veraneio de grupos e famílias; guia recomenda não ir sozinho ao Lago da Coca-Cola por assaltos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pôr do sol no Farol Velho e pousadas voltadas a casais (Spadart com jacuzzi, Hotel Concha do Mar romântico).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/noticias/praias-de-salinopolis-recebem-mais-visitantes-no-segundo-fim-de-semana-de-julho-bombeiros-reforcam-alerta/",
+          "titulo": "Praias de Salinópolis recebem mais visitantes no 2º fim de semana de julho – Diário do Pará (12/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Resorts com parque aquático (Aqualand, Premium) e praias sem carros (Corvinas, Maçarico); bombeiros oferecem pulseiras para crianças em julho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Veraneio de julho com festas no Atalaia, bares de praia e casas de temporada para grupos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Salinópolis",
+          "titulo": "Salinópolis – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.oliberal.com/verao/salinas-veja-como-ir-quanto-custa-onde-ficar-e-o-que-fazer-1.520563",
+          "titulo": "Salinas: veja como ir, quanto custa, onde ficar e o que fazer – O Liberal (27/06/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/noticias/praias-de-salinopolis-recebem-mais-visitantes-no-segundo-fim-de-semana-de-julho-bombeiros-reforcam-alerta/",
+          "titulo": "Praias de Salinópolis recebem mais visitantes no 2º fim de semana de julho – Diário do Pará (12/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Julho (férias escolares e 'verão' paraense) é o pico em todas as fontes; Wikivoyage inclui junho; Réveillon tem demanda forte pontual.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atalaia/sede, preços 2024-26: hotel simples ~R$ 200 p/2 (R$ 100; QVM mai/2024) + comida R$ 70 (mercado municipal) + travessia Espadarte R$ 15. Sem o passeio (issue #67): 185 − 15 = 170.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 305,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/economia/amp/reservas-em-hoteis-e-pousadas-de-salinas-registram-forte-demanda-e-diarias-variaveis-para-reveillon-1.1060952",
+          "titulo": "Reservas em hotéis e pousadas de Salinas para o Réveillon – O Liberal (lido pelo resumo de busca)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atalaia/sede, preços 2024-26: pousada no Farol Velho R$ 200–250 por pessoa no Réveillon 2025/26 (~R$ 225) + comida R$ 80 + travessia R$ 15. Sem o passeio (issue #67): 320 − 15 = 305.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/salinopolis",
+          "titulo": "Hotéis em Salinópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atalaia/sede, preços 2024-26: hotel 3 estrelas/pousada ~R$ 380 p/2 (R$ 190; QVM R$ 250–410) + comida R$ 130 + travessia R$ 15. Sem o passeio (issue #67): 335 − 15 = 320.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 550,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/economia/amp/reservas-em-hoteis-e-pousadas-de-salinas-registram-forte-demanda-e-diarias-variaveis-para-reveillon-1.1060952",
+          "titulo": "Reservas em hotéis e pousadas de Salinas para o Réveillon – O Liberal (lido pelo resumo de busca)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atalaia/sede, preços 2024-26: intermediárias R$ 700–900 p/casal no Réveillon (~R$ 800 → R$ 400) + comida R$ 150 (barracas caras) + travessia R$ 15. Sem o passeio (issue #67): 565 − 15 = 550.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 520,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/salinopolis",
+          "titulo": "Hotéis em Salinópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atalaia/sede, preços 2024-26: topo local, não luxo internacional (resorts Salinas Park/Premium R$ 450–580) ~R$ 600 p/2 (R$ 300) + comida R$ 220 + travessia R$ 15. Sem o passeio (issue #67): 535 − 15 = 520.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1050,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.oliberal.com/economia/amp/reservas-em-hoteis-e-pousadas-de-salinas-registram-forte-demanda-e-diarias-variaveis-para-reveillon-1.1060952",
+          "titulo": "Reservas em hotéis e pousadas de Salinas para o Réveillon – O Liberal (lido pelo resumo de busca)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atalaia/sede, preços 2024-26: alta categoria até R$ 1.600+ p/casal no Réveillon 2025/26 (R$ 800) + comida R$ 250 + travessia R$ 15. Sem o passeio (issue #67): 1065 − 15 = 1050.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.kumi.systems/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1506203. Dados OSM de 2026-07-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 11,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass.kumi.systems/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1506203. Dados OSM de 2026-07-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    },
+    "custo.passeio": {
+      "valor": 15,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.queroviajarmais.com/hoteis-em-salinopolis-no-para/",
+          "titulo": "Hotéis em Salinópolis no Pará – Quero Viajar Mais (preços de mai/2024)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/salinopolis",
+          "titulo": "Hotéis em Salinópolis – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/diario-de-bordo/o-outro-lado-de-salinas-praias-quase-desertas-e-sossego-fora-de-julho/",
+          "titulo": "O outro lado de Salinas: praias quase desertas fora de julho – Diário do Pará (2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://diariodopara.com.br/cotidiano/ponta-do-espadarte-conquista-turistas-em-salinas-com-encontro-entre-rio-e-mar-a-apenas-7-minutos-de-barco/",
+          "titulo": "Ponta do Espadarte conquista turistas em Salinas – Diário do Pará (17/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Travessia de barco para Espadarte, R$ 15 por pessoa (2024-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-09"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1008198 (P625)."
+}

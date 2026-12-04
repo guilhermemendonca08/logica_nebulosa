@@ -1,0 +1,630 @@
+{
+ "id": "MG-belo-horizonte",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Capital no interior de Minas, sem litoral; a Lagoa da Pampulha é cartão-postal, não balneário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.pbh.gov.br/fundacao-de-parques-e-zoobotanica/informacoes/parques/parque-da-serra-do-curral",
+     "titulo": "Parque da Serra do Curral - Prefeitura de Belo Horizonte",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cidade cercada pela Serra do Curral (mirantes, Praça do Papa), mas destinos de serra propriamente ditos ficam fora (Serra do Cipó, ~100 km).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/parque-da-serra-do-curral-203-5721-l.html",
+     "titulo": "Parque da Serra do Curral - Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Natureza secundária: Parque das Mangabeiras (330 ha) e Parque da Serra do Curral; parques nacionais e Inhotim ficam em outros municípios.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pampulha_Modern_Ensemble",
+     "titulo": "Pampulha Modern Ensemble - Wikipedia (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Capital com Conjunto Moderno da Pampulha (Patrimônio Mundial), Praça da Liberdade, museus, Mercado Central e gastronomia: atrativo principal.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pampulha_Modern_Ensemble",
+     "titulo": "Pampulha Modern Ensemble - Wikipedia (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Beleza urbana e arquitetônica (Pampulha, mirantes da Serra do Curral); UNESCO aqui é cultural, não natural; paisagem sem destaque nacional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.pbh.gov.br/noticias/bh-aposta-em-integracao-entre-turismo-e-seguranca-para-acolher-o-visitante",
+     "titulo": "BH aposta em integração entre turismo e segurança para acolher o visitante - PBH",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.pbh.gov.br/noticias/guarda-municipal-intensifica-operacoes-no-hipercentro-da-capital",
+     "titulo": "Guarda Municipal intensifica operações no hipercentro da capital - PBH",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias alertam para roubos em semáforos e furto de celular, sobretudo no Hipercentro/Rodoviária; Savassi e Lourdes indicadas como bases; 85% dos foliões relataram sensação de segurança.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+     "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-belo-horizonte/",
+     "titulo": "Lista dos melhores hotéis 5 estrelas em Belo Horizonte - Quero Viajar Mais",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guide.michelin.com/br/pt_BR/hotels-stays/belo-horizonte/fasano-belo-horizonte-11110",
+     "titulo": "Fasano Belo Horizonte - Guia Michelin",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Oferta ampla: hostels na Savassi, redes econômicas e médias no Centro e Lourdes, 5 estrelas (Fasano, no Guia Michelin; Ouro Minas).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto internacional de Confins a ~40 km (ônibus executivo), Aeroporto da Pampulha a 9 km e rodoviária 24 h ligada a SP, Rio e Brasília.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://guia.melhoresdestinos.com.br/parque-da-serra-do-curral-203-5721-l.html",
+     "titulo": "Parque da Serra do Curral - Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://prefeitura.pbh.gov.br/fundacao-de-parques-e-zoobotanica/informacoes/parques/parque-da-serra-do-curral",
+     "titulo": "Parque da Serra do Curral - Prefeitura de Belo Horizonte",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilhas curtas no Parque da Serra do Curral (até o Mirante 3; guiadas e ao luar) e Mangabeiras; trilhas longas ficam na Serra do Cipó.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem mar nem rios/grutas de flutuação no município; guias não citam mergulho ou snorkel.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias não citam passeios de barco; a Lagoa da Pampulha é visitada pela orla, a pé ou de bicicleta.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Esportes radicais (parapente, escalada, caving) só em outros municípios: Serra da Moeda e Serra do Cipó; nada relevante na cidade.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cultura de botecos (Savassi, Comida di Buteco), boates e casas de show; Carnaval de rua com ~6 milhões de participantes em 2025.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte/Savassi-Hostel-Loft.mhd1070731534.ksp",
+     "titulo": "Savassi Hostel Loft - momondo",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels na Savassi, museus gratuitos e bares facilitam viagem solo; guias recomendam evitar andar a pé à noite em áreas desconhecidas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guide.michelin.com/br/pt_BR/hotels-stays/belo-horizonte/fasano-belo-horizonte-11110",
+     "titulo": "Fasano Belo Horizonte - Guia Michelin",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Gastronomia, pôr do sol nas Mangabeiras e hotel de luxo (Fasano); funciona, mas não é destino romântico típico.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://guia.melhoresdestinos.com.br/parque-da-serra-do-curral-203-5721-l.html",
+     "titulo": "Parque da Serra do Curral - Guia Melhores Destinos",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Parque Municipal com parque de diversões, Mangabeiras, Mineirão, museus gratuitos; atrativo infantil limitado (Inhotim fica em Brumadinho).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Botecos e festivais (Comida di Buteco, Arraial de Belô) e Carnaval de rua que atrai visitantes de RJ, SP e GO.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    2,
+    7
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.kayak.com.br/Hoteis-Savassi-Hostel-Belo-Horizonte.1070731534.ksp",
+     "titulo": "Savassi Hostel Loft - KAYAK (sazonalidade)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Belo_Horizonte",
+     "titulo": "Belo Horizonte - Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+     "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Lazer: Carnaval (fev/mar, ocupação >87% em 2025) e julho (férias, Savassi Festival; KAYAK aponta julho como alta). Demanda de negócios é ano todo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 170,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Hoteis-Home-Center-Belo-Horizonte.2372199.ksp",
+     "titulo": "Home Center Hostel, Belo Horizonte - KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte/Savassi-Hostel-Loft.mhd1070731534.ksp",
+     "titulo": "Savassi Hostel Loft - momondo",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (~ago/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Centro/Savassi: quarto duplo em hostel R$ 130/2 (R$ 65) + comida R$ 80 (QCV R$ 56–94) + passeio R$ 25 (museus gratuitos, ônibus R$ 4,50).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 220,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Hoteis-Home-Center-Belo-Horizonte.2372199.ksp",
+     "titulo": "Home Center Hostel, Belo Horizonte - KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (~ago/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Centro/Savassi no Carnaval/julho: quarto duplo simples R$ 200/2 (R$ 100) + comida R$ 90 + passeio R$ 30; ocupação perto de 100% no Carnaval.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 430,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://diariodocomercio.com.br/negocios/bh-turismo-negocios-2026/",
+     "titulo": "BH turismo de negócios 2026 - Diário do Comércio (29/12/2025; Belotur: ocupação 63,2%, diária média R$ 407,21)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+     "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (~ago/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025, Savassi/Lourdes: hotel 3–4* R$ 380/noite (diária média Belotur R$ 407; Mercure Lourdes R$ 358) /2 (R$ 190) + comida R$ 140 + bike tour Pampulha R$ 100.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 530,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://diariodocomercio.com.br/negocios/bh-turismo-negocios-2026/",
+     "titulo": "BH turismo de negócios 2026 - Diário do Comércio (29/12/2025; Belotur: ocupação 63,2%, diária média R$ 407,21)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+     "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Savassi/Lourdes no Carnaval/eventos: hotel R$ 520/noite (momondo: mês mais caro +34%) /2 (R$ 260) + comida R$ 160 + passeio R$ 110.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1050,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+     "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-belo-horizonte/",
+     "titulo": "Lista dos melhores hotéis 5 estrelas em Belo Horizonte - Quero Viajar Mais",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://quantocustaviajar.com/brasil/belo-horizonte/",
+     "titulo": "Quanto custa viajar para Belo Horizonte - Quanto Custa Viajar (~ago/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Lourdes/Savassi: 5 estrelas R$ 1.000/noite (momondo 5* ~R$ 785; Fasano a partir de R$ 2.100) /2 (R$ 500) + comida R$ 300 + city tour privado R$ 250.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1400,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/belo-horizonte",
+     "titulo": "Hotéis em Belo Horizonte - momondo (preços médios por categoria)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/hoteis-5-estrelas-em-belo-horizonte/",
+     "titulo": "Lista dos melhores hotéis 5 estrelas em Belo Horizonte - Quero Viajar Mais",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://diariodocomercio.com.br/economia/carnaval-2026-ocupacao-hoteleira-bh/",
+     "titulo": "Carnaval 2026: ocupação hoteleira em BH - Diário do Comércio (08/01/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Preços 2025-26, Lourdes no Carnaval/alta: 5 estrelas R$ 1.600/noite /2 (R$ 800) + comida R$ 350 + passeio privado R$ 250.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": null,
+   "motivo": "Nenhuma taxa obrigatória de visitação encontrada nas fontes para Belo Horizonte; não há fonte afirmando explicitamente a ausência.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "BH é capital com forte turismo de negócios e eventos; o turismo de lazer gira em torno de Pampulha (Patrimônio Mundial cultural, 2016), gastronomia/botecos e Carnaval de rua. Inhotim (Brumadinho, ~50 km), Serra do Cipó, Serra da Moeda (parapente) e Ouro Preto são passeios a partir de BH, em outros municípios: NÃO entraram nas notas de natureza, trilha, radical nem família. Preços: hostels via KAYAK/momondo (sem data exata, 2025-26); diária média de hotéis R$ 407,21 em 2025 (Belotur via Diário do Comércio); momondo dá 5* ~R$ 785 e mês mais caro maio (+34%), o que reflete eventos/negócios, não só lazer; Fasano a partir de R$ 2.100 (Quero Viajar Mais, sem data) — faixa luxo usa 5* típico, não o topo. Nenhuma fonte separa baixa/alta em valores para hostels; a alta foi aproximada pelo Carnaval (ocupação >87% em 2025, expectativa perto de 100% em 2026). QCV soma do orçamento-exemplo tem erro (itens somam R$ 4.700 e total diz R$ 5.800); usei só os preços de refeição. Temporada: escolhi picos de lazer (Carnaval, julho); o Carnaval cai em fev ou mar conforme o ano (fev em 2026). Melhores Destinos diz que trilhas após o Mirante 3 da Serra do Curral estavam desativadas (sem data). Segurança: guia francês (sacavoyage) lista a Savassi como área a evitar, em contradição com as demais fontes; não usado. revistaoeste.com apareceu na busca e não foi acessado (bloqueio conhecido). Nenhuma instrução embutida encontrada."
+}

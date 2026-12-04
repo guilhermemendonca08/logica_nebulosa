@@ -1,0 +1,716 @@
+{
+  "id": "SP-cotia",
+  "nome": "Cotia",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3513009",
+  "municipios_ibge": [
+    "3513009"
+  ],
+  "coordenadas": {
+    "lat": -23.60389,
+    "lon": -46.91889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 291704,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3513009.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        205.8,
+        152.2,
+        138.1,
+        61.1,
+        53.0,
+        44.7,
+        32.6,
+        47.1,
+        69.5,
+        115.7,
+        140.0,
+        161.1
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.60389&longitude=-46.91889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.60389, -46.91889 (célula com elevação 787.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        21.8,
+        21.4,
+        21.1,
+        19.4,
+        17.3,
+        16.2,
+        15.9,
+        16.6,
+        19.0,
+        19.5,
+        19.6,
+        21.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-23.60389&longitude=-46.91889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -23.60389, -46.91889 (célula com elevação 787.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 26.9,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "São Paulo/Congonhas - Deputado Freitas Nobre (SBSP, São Paulo-São Paulo), 94090 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -23.60389, -46.91889.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 9.84,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 27 homicídios registrados (SIM) / 274413 hab. (IBGE) = 9.84 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 5.85,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 46 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3513009. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 49,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3513009. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do interior da Grande São Paulo, sem praia de mar; apenas piscinas do parque aquático Thermas da Mata e represas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Relevo acidentado com altitude máxima de 1.074 m na Serra de Itatuba e clima ameno, mas sem perfil de destino turístico de serra.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Reserva Florestal do Morro Grande (Mata Atlântica e represas), Parque Cemucam, Parque das Nascentes e cachoeiras Furquim e Rincão.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/animalia-park.html",
+          "titulo": "Animália Park! Tudo o que saber – Melhores Destinos (ago/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Templo Zu Lai (maior templo budista da América Latina), Animália Park, Thermas da Mata, sítios coloniais tombados pelo IPHAN e Granja Viana.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Templo Zu Lai e áreas verdes de Mata Atlântica destacam-se regionalmente, mas o município é fortemente urbanizado na RMSP (entre R2 4 e 6).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/animalia-park.html",
+          "titulo": "Animália Park! Tudo o que saber – Melhores Destinos (ago/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas específicos contra turistas nos guias lidos; cuidados comuns de cidade da Região Metropolitana de São Paulo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa oferta intermediária (Nobre Hotel nota 8,5, Hotel Thermas da Mata 8,3, Chalet Monet na Granja Viana), sem resorts de luxo 5 estrelas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "A ~30 min da capital e próxima a Congonhas (SP), com acesso direto pela Rodovia Raposo Tavares (SP-270), Rodoanel (SP-21) e SP-250.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilhas leves no Parque Cemucam e áreas de Mata Atlântica na Reserva do Morro Grande; secundário em relação aos parques temáticos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem menção a mergulho ou flutuação nas fontes lidas; município sem litoral e com represas de abastecimento.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem menção a passeios de barco turísticos nas fontes lidas; represas Pedro Beicht e da Graça são mananciais de abastecimento.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Kartódromo Internacional Granja Viana, toboáguas no Thermas da Mata e brinquedos no Animália Park; sem esportes radicais de natureza clássicos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bares e restaurantes concentrados na Granja Viana; destino predominantemente diurno de bate-volta, sem vida noturna destacada nos guias.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Bate-volta fácil da capital; Templo Zu Lai, Parque Cemucam e sítios históricos funcionam bem para viajante solo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/tudo-sobre/cotia/",
+          "titulo": "Dicas de Viagem para Cotia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Templo Zu Lai, águas quentes do Thermas da Mata e restaurantes/hotéis na Granja Viana funcionam bem para casais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/animalia-park.html",
+          "titulo": "Animália Park! Tudo o que saber – Melhores Destinos (ago/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Muito estruturado para famílias: Animália Park (350 mil m² com zoológico e brinquedos), parque aquático Thermas da Mata e Parque Cemucam.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Cotia",
+          "titulo": "Cotia – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Thermas da Mata, Animália Park, Kartódromo Granja Viana e gastronomia funcionam bem para grupos de amigos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Pico de preço do KAYAK em fevereiro (mês de férias de verão/Carnaval, +79% sobre a média); sem outra fonte textual de temporada.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 226,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Cost of Living in Sao Paulo – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nobre Hotel Cotia R$ 271/2 (R$ 136; KAYAK nov/2026) + 2 refeições econômicas R$ 45 x 2 = R$ 90 (Numbeo São Paulo, proxy RMSP, 2026).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 307,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Cost of Living in Sao Paulo – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 226 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 358,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Cost of Living in Sao Paulo – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotel Thermas da Mata R$ 375/2 (R$ 188; KAYAK nov/2026) + alimentação R$ 170 (1 intermediária R$ 125 + 1 barata R$ 45, Numbeo SP, proxy RMSP, 2026).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 486,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Cost of Living in Sao Paulo – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 358 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 553,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Cost of Living in Sao Paulo – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Melhor hotel local distinto do moderado: Hotel Chalet Monet (Granja Vianna) R$ 606/2 (R$ 303; KAYAK nov/2026) + 2 refeições intermediárias R$ 250 (Numbeo SP, proxy, 2026).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 751,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Cotia-Hoteis.307071.hotel.ksp",
+          "titulo": "Hotéis em Cotia – KAYAK",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Paulo?displayCurrency=BRL",
+          "titulo": "Cost of Living in Sao Paulo – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 553 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 90,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/animalia-park.html",
+          "titulo": "Animália Park! Tudo o que saber – Melhores Destinos (ago/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/thermas-da-mata.html",
+          "titulo": "Conheça o Thermas da Mata – Melhores Destinos (nov/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média entre ingresso antecipado do Animália Reserva (R$ 150, ago/2026) e ingresso inicial do Thermas da Mata (R$ 30, nov/2026); Templo Zu Lai e Cemucam são gratuitos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q669305 (P625)."
+}

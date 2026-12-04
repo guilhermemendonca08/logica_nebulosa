@@ -1,0 +1,700 @@
+{
+  "id": "SP-batatais",
+  "nome": "Batatais",
+  "uf": "SP",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3505906",
+  "municipios_ibge": [
+    "3505906"
+  ],
+  "coordenadas": {
+    "lat": -20.89111,
+    "lon": -47.585
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 59999,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3505906.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        215.8,
+        168.7,
+        144.7,
+        53.0,
+        36.4,
+        18.3,
+        7.1,
+        19.9,
+        48.3,
+        147.9,
+        170.0,
+        223.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.89111&longitude=-47.585&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.89111, -47.585 (célula com elevação 861.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        23.1,
+        22.9,
+        22.9,
+        21.8,
+        19.7,
+        18.9,
+        19.1,
+        20.7,
+        23.9,
+        23.9,
+        22.9,
+        23.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-20.89111&longitude=-47.585&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -20.89111, -47.585 (célula com elevação 861.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 33.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Leite Lopes (SBRP, Ribeirão Preto-São Paulo), 4206 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -20.89111, -47.585.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 1.71,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 1 homicídios registrados (SIM) / 58402 hab. (IBGE) = 1.71 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 3.25,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 6 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3505906. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3505906. Dados OSM de 2026-11-29. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Interior paulista, altitude 862 m, cerrado e cafeicultura; sem litoral nem praia fluvial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Planalto de interior (862 m), clima tropical de altitude; nenhuma fonte descreve serra turística ou clima de montanha.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque Náutico e Cachoeira dos Cayapós, bosque municipal, Parque das Nascentes e cerrado; natureza secundária ao santuário.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estância turística (Lei estadual 8.993/1994). Santuário do Bom Jesus da Cana Verde, com o maior acervo sacro de Portinari, e praça de topiaria.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "extra.tipo_religioso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/noticias/secretaria-de-cultura-e-turismo-de-batatais-organiza-agendamentos-para-visitas-ao-santuario-e-demais-pontos-turisticos",
+          "titulo": "Agendamento de visitas ao Santuário – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O Santuário do Senhor Bom Jesus da Cana Verde é o marco da visita, com romeiros, excursões e Via Sacra de Portinari tombada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Igreja neoclássica com pinturas de Portinari e jardim de topiaria são destaque regional; a paisagem é de planalto.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ausência de alerta a turistas nas fontes lidas; nota só por essa ausência, no teto permitido.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.candeiashotel.com.br/pousada-em-batatais",
+          "titulo": "Pousada em Batatais – Candeias Hotel",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/batatais",
+          "titulo": "Hotéis em Batatais – momondo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Oferta curta e simples: Candeias (duplo R$ 165 a R$ 210) e Castelo Palace (R$ 280, piscina). Sem hotel de luxo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.trivago.com.br/pt-BR/oar/castelo-palace-hotel-batatais?search=100-2891168",
+          "titulo": "Castelo Palace Hotel, Batatais – trivago",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Região Metropolitana de Ribeirão Preto, a 355 km da capital, pelas SP-330, SP-334 e SP-351. O trivago cita o Aeroporto de Ribeirão Preto, sem quilometragem confiável.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Trilhas ecológicas na Fazenda Morro Azul e caminhada no parque linear; sem roteiro de trekking.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Piscinas seminaturais no Parque Náutico e piscina natural na Fazenda Morro Azul; sem mergulho ou flutuação organizada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "O Parque Náutico é de cachoeiras e piscinas; nenhuma fonte descreve passeio de barco.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Toboáguas no Clube de Campo da ABR; sem rapel, voo livre ou rafting nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Teatro municipal e vida de cidade do interior; sem polo noturno turístico nas fontes lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Santuário, praça e lago no centro permitem visita a pé; fazendas e cachoeira pedem carro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.trivago.com.br/pt-BR/oar/castelo-palace-hotel-batatais?search=100-2891168",
+          "titulo": "Castelo Palace Hotel, Batatais – trivago",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Centro histórico e hotel com piscina servem um fim de semana; sem pousada de charme ou roteiro romântico.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Parque Náutico com playground, lago central, bosque e clube com toboáguas atendem família em passeio curto.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cachoeira, clube de campo e visita ao santuário funcionam em grupo; a noite turística é restrita.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Batatais",
+          "titulo": "Batatais – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 153,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.candeiashotel.com.br/pousada-em-batatais",
+          "titulo": "Pousada em Batatais – Candeias Hotel",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Candeias duplo econômico R$ 165/2 (R$ 83, site 2026, café incluso) + duas refeições baratas R$ 70 (2× R$ 35, Numbeo Brasil, nov/2026). Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 153,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.candeiashotel.com.br/pousada-em-batatais",
+          "titulo": "Pousada em Batatais – Candeias Hotel",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 153 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/batatais",
+          "titulo": "Hotéis em Batatais – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Castelo Palace R$ 280/2 (R$ 140, momondo 2026) + almoço R$ 35 e jantar R$ 85 (refeição para dois R$ 170 ÷ 2, Numbeo Brasil, nov/2026). Sem passeio.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/batatais",
+          "titulo": "Hotéis em Batatais – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 260 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/batatais",
+          "titulo": "Hotéis em Batatais – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (260).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/batatais",
+          "titulo": "Hotéis em Batatais – momondo",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (260).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.batatais.sp.gov.br/cidade/pontos-turisticos",
+          "titulo": "Pontos turísticos – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.batatais.sp.gov.br/noticias/secretaria-de-cultura-e-turismo-de-batatais-organiza-agendamentos-para-visitas-ao-santuario-e-demais-pontos-turisticos",
+          "titulo": "Agendamento de visitas ao Santuário – Prefeitura de Batatais",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Santuário, praça, lago e parques municipais não têm ingresso nas páginas da prefeitura. Visita em grupo é agendada, sem preço.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-25"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q650500 (P625)."
+}

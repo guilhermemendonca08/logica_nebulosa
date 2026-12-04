@@ -1,0 +1,675 @@
+{
+  "id": "TO-gurupi",
+  "nome": "Gurupi",
+  "uf": "TO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1709500",
+  "municipios_ibge": [
+    "1709500"
+  ],
+  "coordenadas": {
+    "lat": -11.72889,
+    "lon": -49.06889
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 90818,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1709500.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 1709500 na categorização vigente (classes nominais adotadas em 2025); região turística: Ilha do Bananal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        247.8,
+        231.3,
+        245.2,
+        117.7,
+        20.6,
+        1.1,
+        0.0,
+        1.6,
+        21.4,
+        103.0,
+        193.9,
+        235.9
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-11.72889&longitude=-49.06889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -11.72889, -49.06889 (célula com elevação 297.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.7,
+        25.8,
+        25.8,
+        26.2,
+        26.6,
+        26.3,
+        26.4,
+        28.4,
+        29.9,
+        28.5,
+        26.5,
+        26.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-11.72889&longitude=-49.06889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -11.72889, -49.06889 (célula com elevação 297.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 177.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Brigadeiro Lysias Rodrigues (SBPJ, Palmas-Tocantins), 3010 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -11.72889, -49.06889.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 31.72,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 27 homicídios registrados (SIM) / 85125 hab. (IBGE) = 31.72 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 22.21,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 58 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem praia no município nas fontes lidas; resumo de busca de 2008 cita praias do Araguaia em Formoso do Araguaia (fora, não verificado).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gurupi",
+          "titulo": "Gurupi – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: nenhuma fonte lida cita serra em Gurupi.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.natureza": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só o Parque Mutuca, parque urbano no córrego Mutuca; sem atrativo natural de destaque nas fontes lidas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gurupi",
+          "titulo": "Gurupi – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de comércio e serviços com Carnaval, Expo em maio e Parque Mutuca; sem patrimônio histórico citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: as fontes lidas não destacam paisagens; Parque Mutuca é o cartão-postal local.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota pela ausência de alertas a turistas nas fontes lidas; taxa oficial alta (31,7/100 mil) sozinha não baixa a nota abaixo de 6.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rede ampla de hotéis com dois de 4 estrelas (Portal Amazônia); momondo lista Oiti, Imperador, Via Norte, Veneza Plaza de R$ 260 a R$ 372.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gurupi",
+          "titulo": "Gurupi – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-153 corta a cidade (duplicada em 2024), Palmas a 238 km por estrada; aeroporto com voos regulares a 178 km em linha reta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção: só caminhada no Parque Mutuca.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção de rios ou piscinas naturais para banho no município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção a rio navegável ou passeio de barco.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nota por ausência de menção a atividades radicais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Moradores usam o Parque Mutuca à noite; Carnaval e festas juninas; sem polo noturno turístico citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pouca oferta turística; hospedagem voltada a negócios.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Possível com restrições: Parque Mutuca e restaurantes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.familia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque Mutuca e Expo em maio; poucas atrações estruturadas para famílias.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Carnaval atrai goianos e brasilienses; Expo de 10 dias em maio e Arraiá da Amizade.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gurupi",
+          "titulo": "Gurupi – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: cidade de negócios; fontes citam só eventos (Carnaval, Expo em maio), sem temporada de lazer",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 182,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Menor preço R$154 (Loft, momondo) /2 = R$77 + alimentação R$105. Composição: diária/2 pessoas + alimentação (3 refeições a R$35, média nacional Numbeo = R$105). Sem preço local de passeio: passeio fora da conta. Preços de 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 182,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 182 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média de 3 estrelas R$340 (momondo) /2 = R$170 + alimentação R$105. Composição: diária/2 pessoas + alimentação (3 refeições a R$35, média nacional Numbeo = R$105). Sem preço local de passeio: passeio fora da conta. Preços de 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 275 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 291,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local (Oiti Hotel, R$372, momondo; 4 estrelas, pouco acima do moderado) /2 = R$186 + alimentação R$105.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 291,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 291 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1709500. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1709500. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-16"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gurupi",
+          "titulo": "Hotéis em Gurupi – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of living in Brazil – Numbeo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://portalamazonia.com/tocantins/gurupiri-a-capital-da-amizade-na-amazonia/",
+          "titulo": "Conheça Gurupi, a capital da amizade – Portal Amazônia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem preço local de passeio; passeio fora da conta. Não há preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1784265 (P625)."
+}

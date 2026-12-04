@@ -1,0 +1,406 @@
+{
+ "id": "SP-cesario-lange",
+ "sessao": "lote-14",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Município do interior sem litoral; 'Praia do Arrecife' é só piscina de um parque aquático artificial.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Altitude de 590 m e clima subtropical; nenhuma serra citada.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.natureza": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Rio Sorocaba e córregos Aleluia e Guarapó como hidrografia; nenhuma unidade de conservação ou atrativo natural citado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Antiga vila de Passa Três, com capela e igrejas; nenhum patrimônio ou atrativo cultural de visita destacado nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "beleza": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte lida destaca paisagem; o principal atrativo é um parque aquático artificial.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta nas fontes lidas; a taxa oficial (21,0/100 mil) é a mais alta do lote, então a nota fica em 6 e não no teto 7 da ausência de alertas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cesario-lange",
+     "titulo": "Hoteis em Cesário Lange - momondo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Listagem com casas e pousadas (R$ 118-343), um hotel-fazenda (R$ 1.731) e o Mavsa Resort Convention & Spa; poucas opções, de simples a resort.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cerca de 145-150 km de São Paulo por SP-280 e SP-141 (cerca de 2 h); aeroporto de Sorocaba a 55 km com poucos voos.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.trilha": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte lida cita trilhas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte lida cita rio ou lago para flutuação ou mergulho.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma menção a passeio de barco.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.radical": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Toboáguas radicais do Castelo Park Aquático (Acelerado, plataforma de 8 andares; Turbilhão, 15 m); aventura artificial, sem esportes na natureza.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "atividade.noturna": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Cidade de cerca de 19 mil habitantes; nenhuma vida noturna citada (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.sozinho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cesário_Lange",
+     "titulo": "Cesário Lange - Wikipedia",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem atrativo para viajante só além do parque aquático; cidade pequena.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cesario-lange",
+     "titulo": "Hoteis em Cesário Lange - momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Mavsa Resort & Spa e hotel-fazenda para descanso; sem atrativos de casal na própria cidade.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.familia": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Castelo Park Aquático com Castelo Kids, piscina de ondas e rio lento (aberto em janeiro); atrativo estruturado para famílias.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Toboáguas radicais e piscinas atendem grupos; sem outros atrativos citados.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 239,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cesario-lange",
+     "titulo": "Hoteis em Cesário Lange - momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+     "titulo": "Cost of Living in Sorocaba - Numbeo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem R$ 190 casal (casas e hospedagens de R$ 118-254, listagem momondo 2026) = R$ 95 pp + refeições baratas R$ 65 + passeio: ingresso online do Castelo Park Aquático R$ 79 em dia útil (jan/2024). Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 393,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cesario-lange",
+     "titulo": "Hoteis em Cesário Lange - momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+     "titulo": "Cost of Living in Sorocaba - Numbeo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem R$ 343 casal (Pousada Recanto Dom Lazaro, única de padrão intermediário, momondo 2026) = R$ 172 pp + refeições médias R$ 142 + ingresso do parque R$ 79 (jan/2024). Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1087,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/cesario-lange",
+     "titulo": "Hoteis em Cesário Lange - momondo",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/castelo-park-aquatico-tem-ingressos-a-partir-de-r-35/",
+     "titulo": "Castelo Park Aquatico tem ingressos a partir de R$ 35 - Catraca Livre (17/01/2024)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.numbeo.com/cost-of-living/in/Sorocaba",
+     "titulo": "Cost of Living in Sorocaba - Numbeo",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Hospedagem R$ 1.731 casal (Sítio Castelinho Hotel Fazenda, momondo 2026; o Mavsa Resort, R$ 3.510, pode ser tudo incluído e ficou de fora) = R$ 866 pp + refeições médias R$ 142 + ingresso R$ 79. Alimentação (almoço+jantar; café da manhã costuma vir na diária) por Sorocaba (Numbeo, atualizado em nov/2026, cidade de porte maior da região, sem preço local): refeição barata R$ 32,50 (2 = R$ 65); refeição média R$ 142 por casal (R$ 71 por pessoa, 2 = R$ 142).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer: nenhuma fonte lida define meses de alta de hospedagem; o parque aquático só indica janeiro como mês aberto",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-14"
+  }
+ },
+ "notas": "Localidade: sede de Cesário Lange e o Castelo Park Aquático (SP-143, km 3,5, no município). Status turístico do município (estância ou Município de Interesse Turístico) NÃO foi afirmado em nenhum campo: nenhuma fonte lida o confirma. Fatos só em resumo de busca (não lidos; gazetasp.com.br bloqueia): museu em engenho de cana e sede brasileira das Testemunhas de Jeová. Temporada null: o parque aquático opera em janeiro (matéria de 2024), mas nenhuma fonte lida dá temporada de hospedagem de lazer. Custos de alta null; derivar_custos.py completa. Preços de hospedagem são de listagem momondo (data não especificada, sem média mensal). Nenhuma instrução embutida em páginas."
+}

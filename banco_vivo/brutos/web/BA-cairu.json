@@ -1,0 +1,656 @@
+{
+ "id": "BA-cairu",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Boipeba",
+     "titulo": "Boipeba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias são o atrativo principal: 1ª a 5ª praias de Morro, Gamboa, Encanto, praias de Boipeba (Moreré, Cueira) e Garapuá, com piscinas naturais.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cairu",
+     "titulo": "Cairu – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Arquipélago plano de baixada litorânea; só o morro do farol em Morro de São Paulo; sem serras.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Boipeba",
+     "titulo": "Boipeba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Recifes e piscinas naturais, manguezais (Boca da Barra, Rio Inferno), Mata Atlântica em Tinharé/Boipeba, praias desertas em Boipeba.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cairu",
+     "titulo": "Cairu – Wikipédia",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Vila de Morro com fortaleza de 1630 e farol; Convento de Santo Antônio em Cairu-sede; cultura urbana secundária às praias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Cairu",
+     "titulo": "Cairu – Wikipédia",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://atarde.com.br/turismo/morro-de-sao-paulo-projeta-alta-historica-no-turismo-durante-o-verao-1371662",
+     "titulo": "Morro de São Paulo projeta alta histórica no turismo durante o verão – A Tarde (09/12/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cairu é o 3º polo turístico da Bahia (após Salvador e Porto Seguro), >600 mil visitantes/ano; destaque nacional, sem título UNESCO.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.bahianoticias.com.br/municipios/noticia/46302-rota-para-morro-de-sao-paulo-registrou-5-acidentes-com-embarcacoes-em-8-meses-relembre-historico",
+     "titulo": "Rota para Morro de São Paulo registrou 5 acidentes com embarcações em 8 meses – Bahia Notícias (22/07/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.correio24horas.com.br/minha-bahia/falta-de-seguranca-preocupa-moradores-e-turistas-em-boipeba-1224",
+     "titulo": "Falta de segurança preocupa moradores e turistas em Boipeba – Correio (02/12/2024)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "5 acidentes com lanchas nas rotas em 8 meses (1 morte, 2025); tiroteio entre facções em Boipeba (2024) fez turistas partirem; guias sem alerta de crime na vila.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Morro-de-Sao-Paulo-Hoteis.46284.hotel.ksp",
+     "titulo": "Hotéis em Morro de São Paulo – KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-morro-de-sao-paulo/",
+     "titulo": "Onde ficar em Morro de São Paulo – Quero Viajar Mais (atualizado 30/09/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centenas de pousadas, de hostels (~R$ 120) a boutiques e resort (Praia do Encanto, Vila dos Orixás, Bahia Tambor ~R$ 970); sem redes internacionais de luxo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.bahianoticias.com.br/municipios/noticia/46302-rota-para-morro-de-sao-paulo-registrou-5-acidentes-com-embarcacoes-em-8-meses-relembre-historico",
+     "titulo": "Rota para Morro de São Paulo registrou 5 acidentes com embarcações em 8 meses – Bahia Notícias (22/07/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Sem carros nem aeroporto regular: catamarã de Salvador ~2h20 (mar agitado, cancelamentos) ou estrada até Valença + lancha; voos fretados caros.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Boipeba",
+     "titulo": "Boipeba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Trilha ao farol, caminhada pela mata até Fonte do Céu, caminhadas de praia em praia em Boipeba; secundário.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/batismo-mergulho-morro-sao-paulo",
+     "titulo": "Batismo de mergulho em Morro de São Paulo – Civitatis",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Boipeba",
+     "titulo": "Boipeba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Nota vem sobretudo de snorkel/flutuação em piscinas naturais (Garapuá, Moreré, 3ª/4ª praias); há batismo de mergulho na Ilha do Caitá.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/roteiro-de-2-dias-em-morro-de-sao-paulo-cabe-no-bolso-e-ainda-surpreende/",
+     "titulo": "Roteiro de 2 dias em Morro de São Paulo – Catraca Livre (27/05/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Volta à Ilha (lancha Garapuá–Moreré–Boipeba, ~7h30) é o passeio mais vendido; acesso ao destino é por barco; lanchas para Gamboa e ilhas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Tirolesa do farol até a 1ª praia (R$ 35–45), parasail e surf na 1ª praia; banana boat.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Festas na 2ª praia quase toda noite, barracas de drinks, música ao vivo (Sambass) e casas noturnas na vila de Morro.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Boipeba",
+     "titulo": "Boipeba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels (Che Lagarto, Abaquar em Boipeba), passeios compartilhados e festas facilitam viagem solo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/onde-ficar-em-morro-de-sao-paulo/",
+     "titulo": "Onde ficar em Morro de São Paulo – Quero Viajar Mais (atualizado 30/09/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guias têm listas de pousadas 'a dois' e boutique (One Beach, Vila dos Orixás); Boipeba e 4ª/5ª praias tranquilas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "4ª/5ª praias com piscinas calmas indicadas a famílias e hotéis 'com crianças'; porém sem carros, trechos íngremes e travessia de mar agitado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/roteiro-de-2-dias-em-morro-de-sao-paulo-cabe-no-bolso-e-ainda-surpreende/",
+     "titulo": "Roteiro de 2 dias em Morro de São Paulo – Catraca Livre (27/05/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Fama de destino de festa: festas na 2ª praia, drinks baratos, passeios de lancha em grupo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.kayak.com.br/Morro-de-Sao-Paulo-Hoteis.46284.hotel.ksp",
+     "titulo": "Hotéis em Morro de São Paulo – KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://atarde.com.br/turismo/morro-de-sao-paulo-projeta-alta-historica-no-turismo-durante-o-verao-1371662",
+     "titulo": "Morro de São Paulo projeta alta histórica no turismo durante o verão – A Tarde (09/12/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Dezembro é o mês mais caro (média R$ 747 vs R$ 232 em abril); pico do verão 26/12–5/1; jan–fev melhor clima.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 375,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1162593/restaurante-sabor-da-terra",
+     "titulo": "Restaurante Sabor da Terra (Morro de São Paulo) – Wanderlog",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/roteiro-de-2-dias-em-morro-de-sao-paulo-cabe-no-bolso-e-ainda-surpreende/",
+     "titulo": "Roteiro de 2 dias em Morro de São Paulo – Catraca Livre (27/05/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morro de São Paulo (vila/3ª praia): pousada simples R$ 250/2 (R$ 125) + comida R$ 100 (PF ~R$ 35) + Volta à Ilha R$ 150; preços 2025.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 485,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.kayak.com.br/Morro-de-Sao-Paulo-Hoteis.46284.hotel.ksp",
+     "titulo": "Hotéis em Morro de São Paulo – KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1162593/restaurante-sabor-da-terra",
+     "titulo": "Restaurante Sabor da Terra (Morro de São Paulo) – Wanderlog",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://catracalivre.com.br/viagem-livre/roteiro-de-2-dias-em-morro-de-sao-paulo-cabe-no-bolso-e-ainda-surpreende/",
+     "titulo": "Roteiro de 2 dias em Morro de São Paulo – Catraca Livre (27/05/2025)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morro de São Paulo (vila/3ª praia): pousada econômica R$ 450/2 (R$ 225) + comida R$ 110 + Volta à Ilha R$ 150; preços 2025–2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 695,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.kayak.com.br/Morro-de-Sao-Paulo-Hoteis.46284.hotel.ksp",
+     "titulo": "Hotéis em Morro de São Paulo – KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morro de São Paulo (2ª/3ª praia): pousada conforto R$ 550/2 (R$ 275) + comida R$ 170 + passeio de lancha R$ 250 (agências R$ 150–350); preços 2025–2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 830,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.kayak.com.br/Morro-de-Sao-Paulo-Hoteis.46284.hotel.ksp",
+     "titulo": "Hotéis em Morro de São Paulo – KAYAK",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morro de São Paulo (2ª/3ª praia): pousada conforto R$ 800/2 (R$ 400) + comida R$ 180 + passeio lancha R$ 250; preços 2025–2026.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 1150,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morro de São Paulo (4ª/5ª praia, Encanto): boutique R$ 1.000/2 (R$ 500; Bahia Tambor desde R$ 970) + comida R$ 300 + lancha privativa R$ 350/pessoa; preços 2025.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1470,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://maladeaventuras.com/onde-ficar-em-morro-de-sao-paulo",
+     "titulo": "Onde ficar em Morro de São Paulo – Mala de Aventuras (atualizado 16/11/2025)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.dicasdeviagem.com/pousadas-para-o-reveillon-na-bahia/",
+     "titulo": "Pousadas para o Réveillon na Bahia – Dicas de Viagem",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.civitatis.com/pt/morro-de-sao-paulo/tour-lancha-arquipelago-cairu/",
+     "titulo": "Tour pelo arquipélago de Cairu, volta à ilha de Boipeba – Civitatis",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://atarde.com.br/turismo/quanto-custa-passar-um-fim-de-semana-nos-destinos-mais-procurados-da-bahia-1403474",
+     "titulo": "Quanto custa passar um fim de semana nos destinos mais procurados da Bahia – A Tarde (27/09/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Morro de São Paulo (2ª–5ª praia): boutique R$ 1.600/2 (R$ 800; Aqua by Sambass R$ 1.900 no Réveillon) + comida R$ 320 + lancha privativa R$ 350; preços 2025.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "extra.taxas_obrigatorias": {
+   "valor": 70,
+   "unidade": "R$_pessoa",
+   "metodo": "pesquisa_web",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://www.bahianoticias.com.br/municipios/noticia/51537-cairu-suspende-por-tempo-indeterminado-o-reajuste-da-tupa-valor-segue-congelado-em-r70",
+     "titulo": "Cairu suspende por tempo indeterminado o reajuste da TUPA; valor segue em R$ 70 – Bahia Notícias (09/07/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Morro_de_São_Paulo",
+     "titulo": "Morro de São Paulo – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.bahianoticias.com.br/municipios/noticia/48539-cairu-aumenta-taxa-de-acesso-ao-morro-de-sao-paulo-e-passa-a-aplicar-cobranca-em-boipeba-veja-valores",
+     "titulo": "Cairu aumenta taxa de acesso ao Morro de São Paulo e passa a aplicar cobrança em Boipeba – Bahia Notícias",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "TUPA: R$ 70 por pessoa por estadia (paga uma vez no desembarque em Morro); reajuste a R$ 90 e cobrança de R$ 50 em Boipeba suspensos (jul/2026).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Destino dominado por Morro de São Paulo (Ilha de Tinharé; >400 mil dos >600 mil visitantes/ano de Cairu, A Tarde dez/2025); Boipeba e Garapuá entram sobretudo como passeio de barco e hospedagem mais rústica. Todos os custos são de Morro de São Paulo. Preços de pousada: faixas da Mala de Aventuras (nov/2025: econômico R$ 250–450, conforto R$ 500–700, luxo a partir de R$ 800 por casal) e KAYAK (abril média R$ 232, dezembro R$ 747); Quero Viajar Mais tem faixas de ago/2021 (defasadas, não usadas). Preço de refeição com fonte fraca (Wanderlog, PF R$ 35 sem data). TUPA: Wikivoyage diz validade de 7 dias; resumo de busca citou 30 dias — não confirmado; fica fora da diária. Reportagem da A Tarde cita cobrança de taxa no terminal de Valença — não verificada, não incluída. Segurança: sem alertas de crime contra turistas nas fontes; riscos concentrados na travessia marítima (acidentes 2024–2025; caso de assalto armado a lancha para Gamboa, data não confirmada) e violência entre facções em Boipeba (dez/2024). Quanto Custa Viajar não tem página própria de Morro. Nenhuma instrução embutida encontrada. Wikivoyage pt é revisão antiga (catamarã ~R$ 97, defasado). A Tarde (set/2026) dá diária em Morro de R$ 500–700 na baixa e até R$ 1.400 na alta, compatível com as faixas usadas."
+}

@@ -1,0 +1,866 @@
+{
+  "id": "BA-marau",
+  "nome": "Maraú",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2920700",
+  "municipios_ibge": [
+    "2920700"
+  ],
+  "coordenadas": {
+    "lat": -14.10278,
+    "lon": -39.015
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 25965,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2920700.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2920700 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa do Cacau.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 79.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bahia - Jorge Amado (SBIL, Ilhéus-Bahia), 2692 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -14.10278, -39.015.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 24.46,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 6 homicídios registrados (SIM) / 24527 hab. (IBGE) = 24.46 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 42.55,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 28 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        105.8,
+        103.2,
+        126.6,
+        215.5,
+        164.6,
+        139.7,
+        136.3,
+        118.8,
+        89.2,
+        100.4,
+        172.8,
+        118.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.10278&longitude=-39.015&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.10278, -39.015 (célula com elevação 30.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.0,
+        26.3,
+        26.2,
+        25.4,
+        24.3,
+        23.2,
+        22.6,
+        22.7,
+        23.6,
+        24.9,
+        25.2,
+        25.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.10278&longitude=-39.015&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.10278, -39.015 (célula com elevação 30.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 91,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2920700. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 61,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2920700. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias são o atrativo principal: Barra Grande, Ponta do Mutá, Taipu de Fora (piscinas naturais), Cassange, Algodões, Saquaíra, Três Coqueiros.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Península plana entre o oceano e a Baía de Camamu; só o Morro do Farol (51 m) e Morro do Celular como mirantes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Piscinas naturais com corais, Lagoa do Cassange, ilhas e manguezais da Baía de Camamu, Rio Carapitangui, Cachoeira do Tremembé.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://essemundoenosso.com.br/o-que-fazer-em-barra-grande-e-taipu-de-fora",
+          "titulo": "O que fazer em Barra Grande e Taipu de Fora – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barra Grande é vila rústica sem asfalto, com pracinha, igrejinha e feira; sem atrativos urbanos ou históricos relevantes no município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Piscinas naturais de Taipu de Fora e praias desertas com destaque em guias nacionais; sem título UNESCO ou presença internacional recorrente.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/como-chegar-a-barra-grande-e-peninsula-de-marau-222-2906-p.html",
+          "titulo": "Como chegar a Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/quando-ir-pra-marau-qual-melhor-epoca/",
+          "titulo": "Quando ir pra Maraú – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias consultados não trazem alertas de crime contra turistas e descrevem a região como tranquila; riscos citados são estradas de terra esburacadas e travessia de barco. Nota por ausência de alertas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://clubetravel.com.br/kiaroa_ecoluxury_resort_barra_grande.html?lg=en",
+          "titulo": "Kiaroa Eco-Luxury Resort – Clube Travel",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas de R$ 230 a R$ 2.000/casal (média ~R$ 480), bangalôs boutique em Taipu e Algodões e o Kiaroa Eco-Luxury Resort.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/como-chegar-a-barra-grande-e-peninsula-de-marau-222-2906-p.html",
+          "titulo": "Como chegar a Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem aeroporto: lancha de Camamu (~30 min, R$ 67/trecho, até 17h) ou 46 km de terra (BR-030) que pede 4x4 com chuva; Ilhéus a 127 km.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://essemundoenosso.com.br/o-que-fazer-em-barra-grande-e-taipu-de-fora",
+          "titulo": "O que fazer em Barra Grande e Taipu de Fora – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilha das Bromélias (feita de quadriciclo), trilha curta à Praia dos Três Coqueiros e subida ao Farol; secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nota vem sobretudo de snorkel/flutuação nas piscinas naturais de Taipu de Fora (até ~1 km na maré baixa, corais e peixes), com mergulho noturno no verão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/como-chegar-a-barra-grande-e-peninsula-de-marau-222-2906-p.html",
+          "titulo": "Como chegar a Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeio de escuna (desde R$ 50) ou lancha (desde R$ 100) pela Baía de Camamu: Pedra Furada, Goió, Sapinho, Tremembé; chegada também é por lancha.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://essemundoenosso.com.br/o-que-fazer-em-barra-grande-e-taipu-de-fora",
+          "titulo": "O que fazer em Barra Grande e Taipu de Fora – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de quadriciclo e SUP no Rio Carapitangui e em Taipu; esportes à vela na Lagoa do Cassange; nenhum guia cita rafting, rapel ou tirolesa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://essemundoenosso.com.br/o-que-fazer-em-barra-grande-e-taipu-de-fora",
+          "titulo": "O que fazer em Barra Grande e Taipu de Fora – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/quando-ir-pra-marau-qual-melhor-epoca/",
+          "titulo": "Quando ir pra Maraú – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares e restaurantes com música ao vivo no Boulevard de Barra Grande, clima tranquilo; agito concentrado no Réveillon e em janeiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/quando-ir-pra-marau-qual-melhor-epoca/",
+          "titulo": "Quando ir pra Maraú – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/como-chegar-a-barra-grande-e-peninsula-de-marau-222-2906-p.html",
+          "titulo": "Como chegar a Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas baratas existem, mas acesso caro e passeios de barco que, na baixa, têm dificuldade de formar grupo; poucos hostels citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.essemundoenosso.com.br/quando-ir-pra-marau-qual-melhor-epoca/",
+          "titulo": "Quando ir pra Maraú – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bangalôs isolados e pousadas de charme (Taipu, Algodões, Ponta do Mutá), ritmo lento e pôr do sol no Mutá; perfil romântico nos guias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://essemundoenosso.com.br/o-que-fazer-em-barra-grande-e-taipu-de-fora",
+          "titulo": "O que fazer em Barra Grande e Taipu de Fora – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilha do Goió de águas calmas para crianças, piscinas naturais rasas e vila tranquila; deslocamentos por terra são difíceis.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/quando-ir-pra-marau-qual-melhor-epoca/",
+          "titulo": "Quando ir pra Maraú – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/?p=21852",
+          "titulo": "Península de Maraú: guia completo – Quanto Custa Viajar (jan/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de lancha e quadriciclo em grupo e agito no Réveillon/janeiro; fora do verão a vila é muito calma.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.essemundoenosso.com.br/quando-ir-pra-marau-qual-melhor-epoca/",
+          "titulo": "Quando ir pra Maraú – Esse Mundo É Nosso (out/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/barra-grande-peninsula-marau-bahia.html",
+          "titulo": "Barra Grande e Península de Maraú – Guia Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Alta do pós-Natal ao Carnaval (Réveillon e janeiro com mais movimento), mais férias de julho e feriados; baixa com praias quase desertas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/restaurantes-em-barra-grande-onde-comer/",
+          "titulo": "Restaurantes em Barra Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vila de Barra Grande: pousada barata R$ 280/2 (R$ 140; Brisa da Barra desde R$ 285) + comida R$ 100 + escuna Baía de Camamu R$ 50; 2024–2026. Sem o passeio (issue #67): 290 − 50 = 240.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 310,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/restaurantes-em-barra-grande-onde-comer/",
+          "titulo": "Restaurantes em Barra Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vila de Barra Grande: pousada simples R$ 400/2 (R$ 200) + comida R$ 110 + escuna R$ 50; preços 2024–2026, refeição com fonte fraca. Sem o passeio (issue #67): 360 − 50 = 310.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/restaurantes-em-barra-grande-onde-comer/",
+          "titulo": "Restaurantes em Barra Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barra Grande/Ponta do Mutá: pousada conforto R$ 480/2 (R$ 240; média Mala) + comida R$ 160 (moqueca ~R$ 130/2) + lancha pela baía R$ 100; 2024–2026. Sem o passeio (issue #67): 500 − 100 = 400.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 555,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/restaurantes-em-barra-grande-onde-comer/",
+          "titulo": "Restaurantes em Barra Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barra Grande/Ponta do Mutá: pousada R$ 750/2 (R$ 375; uma pousada da vila: jun R$ 531, jan R$ 1.818) + comida R$ 180 + lancha R$ 100; 2024–2026. Sem o passeio (issue #67): 655 − 100 = 555.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 800,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Taipu de Fora/Algodões: bangalô de luxo R$ 1.100/2 (R$ 550; Dreamland/Ka Bru desde R$ 1.110) + comida R$ 250 + lancha R$ 150; preços 2026. Sem o passeio (issue #67): 950 − 150 = 800.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Taipu de Fora: luxo R$ 2.000/2 (R$ 1.000; topo da faixa Mala; Villa Kandui desde R$ 1.710) + comida R$ 280 + lancha R$ 150; preços 2026. Sem o passeio (issue #67): 1430 − 150 = 1280.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": 20,
+      "unidade": "R$_pessoa",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/taxa-turistas-bahia.html",
+          "titulo": "Taxas para turistas na Bahia – Melhores Destinos (jan/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pontospravoar.com/barra-grande-bahia-taxas-turistas/",
+          "titulo": "Barra Grande (BA) cobra taxa de turistas – Pontos pra Voar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "TAMMAR: R$ 20 por pessoa por entrada (estadia) na península, por lancha ou carro, desde 2024; meia para estudantes; vigência em 2026 não confirmada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/pousadas-barra-grande",
+          "titulo": "Pousadas em Barra Grande – Mala de Aventuras (atualizado 28/10/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/restaurantes-em-barra-grande-onde-comer/",
+          "titulo": "Restaurantes em Barra Grande – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://guia.melhoresdestinos.com.br/passeios-em-barra-grande-e-peninsula-de-marau-222-2910-p.html",
+          "titulo": "Passeios em Barra Grande e Península de Maraú – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lancha pela baía de Camamu, R$ 100 por pessoa (2024-2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2028783 (P625)."
+}

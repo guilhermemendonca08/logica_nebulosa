@@ -1,0 +1,709 @@
+{
+  "id": "MT-barao-de-melgaco",
+  "nome": "Barão de Melgaço",
+  "uf": "MT",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5101605",
+  "municipios_ibge": [
+    "5101605"
+  ],
+  "coordenadas": {
+    "lat": -16.27889,
+    "lon": -55.95778
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 7071,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5101605.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município de apoio ao turismo",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 5101605 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística  Pantanal Mato-Grossense.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        189.5,
+        170.4,
+        153.4,
+        77.0,
+        26.2,
+        9.0,
+        2.7,
+        14.2,
+        21.9,
+        73.5,
+        130.9,
+        178.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.27889&longitude=-55.95778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.27889, -55.95778 (célula com elevação 130.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.7,
+        27.4,
+        27.4,
+        27.1,
+        25.4,
+        24.2,
+        24.1,
+        26.2,
+        29.0,
+        29.3,
+        28.2,
+        28.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-16.27889&longitude=-55.95778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -16.27889, -55.95778 (célula com elevação 130.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 72.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Marechal Rondon (SBCY, Cuiabá-Mato Grosso), 9518 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -16.27889, -55.95778.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 0.0,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 0 homicídios registrados (SIM) / 7253 hab. (IBGE) = 0.00 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 4.24,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 1 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5101605. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5101605. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida cita praia; o atrativo é o Pantanal (rios e baías), sem balneário organizado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município de planície alagável (cerca de 97% do território sujeito a alagamento, segundo o Correio Braziliense); nenhuma serra citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município quase todo no Pantanal: pousadas de observação de fauna, safáris, pesca e passeios de rio; Estado-Parque Encontro das Águas ocupa 43% do município (Wikipedia).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Sede pequena (cerca de 7 mil habitantes) sem atrativo urbano ou histórico citado nas fontes lidas; a visita é às pousadas pantaneiras.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Paisagem de Pantanal com rios e fauna (Pantanal Norte); as fontes lidas não dão destaque internacional ao trecho do município.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Só por ausência de alertas nas fontes lidas (limite 7); taxa de homicídios medida é 0,0. Turista fica em pousadas isoladas, com risco de natureza em passeios.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.kayak.com/Mimoso-Hotels-Rio-Mutum-Lodge.420812.ksp",
+          "titulo": "Pousada do Rio Mutum – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://thehotelguru.com/hotel/pousada-rio-mutum-mato-grosso",
+          "titulo": "Pousada Rio Mutum – The Hotel Guru",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada do Rio Mutum: 22 chalés, faixa de preço $$$, nota 9,4 no Kayak; mas poucas opções registradas nas fontes lidas, sem rede hoteleira na sede.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.kayak.com/Mimoso-Hotels-Rio-Mutum-Lodge.420812.ksp",
+          "titulo": "Pousada do Rio Mutum – Kayak",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cerca de 130 km e 2h30 de Cuiabá, em grande parte asfaltado (Far and Wild); aeroporto de Cuiabá com voos regulares; pousada tem traslado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://thehotelguru.com/hotel/pousada-rio-mutum-mato-grosso",
+          "titulo": "Pousada Rio Mutum – The Hotel Guru",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada do Rio Mutum oferece caminhadas e trilhas no parque de savana, além de cavalgada e safári de jipe (páginas de hotel); atividade secundária.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum snorkel ou flutuação citado; o contato com a água é pesca de piranha e passeio de barco.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeios de barco no rio Mutum a partir do atracadouro da pousada e pacotes de barco; pesca de piranha. Sistema de baías Chacororé-Sinhá Mariana também em Barão.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Atividades citadas são contemplativas (safári, pesca, cavalgada); nenhum esporte radical.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Só o safári noturno guiado da pousada (observação de fauna); sede pequena sem vida noturna citada.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousadas de ecoturismo com guias funcionam para quem viaja só, mas o preço e o isolamento restringem.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Chalés com cama king e piscina, nascer do sol no rio e jantar regional (Correio Braziliense, Far and Wild).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://thehotelguru.com/hotel/pousada-rio-mutum-mato-grosso",
+          "titulo": "Pousada Rio Mutum – The Hotel Guru",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Far and Wild e Hotel Guru dizem que a pousada serve a famílias, com piscina, cavalgada e safáris.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://farandwild.travel/us/south-america/brazil/pantanal/pousada-do-rio-mutum",
+          "titulo": "Pousada do Rio Mutum – Far and Wild",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pesca de piranha, safáris e barco em grupo; sem vida noturna.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        3,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://guiapescaesportiva.com.br/blog/calendario-pesca-mato-grosso-2026/",
+          "titulo": "Calendário de Pesca 2026 em Mato Grosso – Guia Pesca Esportiva",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Guia de pesca 2026: março abre a temporada e esgota a hospedagem em Barão de Melgaço, Poconé e Cáceres; agosto é alta temporada de pesca em Barão de Melgaço; setembro é o mês mais concorrido do estado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "Pousadas pantaneiras de pensão completa de Barão de Melgaço são todas de padrão superior (pacotes de pesca all inclusive); sem hospedagem simples da sede com preço lido.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "Sem padrão econômico observado; derivar_custos.py completa.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 933,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pousadapantanalnorte.com.br/",
+          "titulo": "Pousada Pantanal Norte (Porto Canga, Barão de Melgaço) – pacotes",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Pousada Pantanal Norte (Porto Canga, Rio Cuiabá, no município): pacote Black Friday 3 noites para 2 pessoas R$ 5.600 = R$ 2.800 por pessoa/3 noites = R$ 933 por noite; inclui hospedagem, pensão completa, bebidas, guia, barco e gasolina (passeio já incluso); válido 01/02 a 15/03/2027 sem Carnaval, tabela de 2026.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 1267,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pousadapantanalnorte.com.br/",
+          "titulo": "Pousada Pantanal Norte (Porto Canga, Barão de Melgaço) – pacotes",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 933 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1733,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://reservadopantanal.com.br/pacotes/",
+          "titulo": "Pacotes de pesca – Reserva do Pantanal (tarifas 2027, Rio Cuiabá, Barão de Melgaço)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Reserva do Pantanal (Rio Cuiabá, Barão de Melgaço), apartamento luxo em dupla, 3 noites e 2 dias R$ 5.200 por pessoa = R$ 1.733 por noite; pensão completa, bebidas, barco com guia, gasolina e iscas inclusos (alimentação e passeio já inclusos); tarifas 2027, sem separar por mês.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 2354,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://reservadopantanal.com.br/pacotes/",
+          "titulo": "Pacotes de pesca – Reserva do Pantanal (tarifas 2027, Rio Cuiabá, Barão de Melgaço)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 1733 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.pousadapantanalnorte.com.br/",
+          "titulo": "Pousada Pantanal Norte (Porto Canga, Barão de Melgaço) – pacotes",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bar%C3%A3o_de_Melga%C3%A7o,_Mato_Grosso",
+          "titulo": "Barão de Melgaço, Mato Grosso – Wikipedia (en)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/03/01/134006/pdf/R13-REV-0103-DIG.pdf",
+          "titulo": "Correio Braziliense, caderno de viagem (01/03/2026), Pousada Rio Mutum no Pantanal",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Pacote com pensão completa, guia, barco e gasolina incluídos; passeio sem preço separado, não observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1806364 (P625)."
+}

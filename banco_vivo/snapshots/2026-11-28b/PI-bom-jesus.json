@@ -1,0 +1,710 @@
+{
+  "id": "PI-bom-jesus",
+  "nome": "Bom Jesus",
+  "uf": "PI",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2201903",
+  "municipios_ibge": [
+    "2201903"
+  ],
+  "coordenadas": {
+    "lat": -9.07389,
+    "lon": -44.35889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-28",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 30965,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2201903.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Categoria do município base 2201903 na categorização vigente (classes nominais adotadas em 2025); região turística: Polo das Nascentes.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        142.7,
+        148.1,
+        124.1,
+        66.7,
+        17.0,
+        1.9,
+        0.7,
+        1.1,
+        2.7,
+        38.3,
+        104.2,
+        104.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.07389&longitude=-44.35889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.07389, -44.35889 (célula com elevação 291.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.2,
+        26.0,
+        25.9,
+        26.3,
+        26.7,
+        26.5,
+        26.5,
+        28.0,
+        29.8,
+        30.4,
+        28.1,
+        27.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.07389&longitude=-44.35889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.07389, -44.35889 (célula com elevação 291.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 341.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Dom Ricardo Weberberger (SNBR, Barreiras-Bahia), 468 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -9.07389, -44.35889.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 38.2,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Ano 2022: 11 homicídios registrados (SIM) / 28796 hab. (IBGE) = 38.20 por 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 22.57,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 18 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2201903. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 12,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2201903. Dados OSM de 2026-11-28. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Município do cerrado no sul do Piauí, a mais de 600 km da capital; sem litoral nem praia fluvial citada (rio Gurguéia é só fonte de água).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Relevo de platôs e terreno irregular (sede a 277 m); a Wikipédia diz que parte do município fica no Parque Nacional Serra das Confusões, mas nenhuma fonte de turismo o apresenta como atrativo.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cânions do Viana, a ~30 km da cidade, em rocha vermelha e laranja, percurso de ~30 km; turismo ainda pouco organizado e pouco explorado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Catedral de Nossa Senhora das Mercês e sede de diocese, mas a cidade é polo do agronegócio (soja, MATOPIBA); nenhuma fonte a apresenta como atrativo urbano.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cânions do Viana com paredões coloridos descritos como belos e pouco conhecidos; destaque regional em formação, sem listas nacionais lidas.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas nas fontes lidas; só recomendam guia local nos cânions. Nota por ausência de menção; a taxa oficial de homicídios entra à parte.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.es.kayak.com/Bom-Jesus-Hoteles-Hotel-Brasao.3723606.ksp",
+          "titulo": "Hotel Brasão, Bom Jesus – Kayak",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Brasão (diária R$ 99 a 245), Gurguéia Palace (4 estrelas) e um hostel; oferta limitada, sem luxo, e o blog pede reservar antes porque a cidade é pequena.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "transporte.acesso": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Aeroporto regular mais próximo em Barreiras (BA), a ~340 km em linha reta; cidade a ~600 km de Teresina; aeroporto local de pista 1,2 km sem voos regulares lidos; cânions exigem 4x4 ou carro alugado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Caminhada pelos Cânions do Viana (rota de ~30 km, com guia, melhor de manhã); única trilha citada, mas é a atividade principal do roteiro.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cânions sem água corrente (só formam lagos na chuva, segundo o blog); nenhum rio ou lagoa de flutuação citado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco citado; só o rio Gurguéia como manancial.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeio de 4x4/safari pelos cânions e rali (Sertões 2019) na área; sem rapel, tirolesa ou outros esportes de aventura citados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cidade pequena do interior; nenhuma vida noturna turística citada; hotel com restaurante e bar de convenções.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cânions pedem guia local e veículo; cidade com poucas opções turísticas; possível, com restrições.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeio de um dia nos cânions e hotel com piscina; destino pouco estruturado para casais.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Cânions acessíveis por veículo, com sombra e vento; calor intenso e pouca infraestrutura (levar água e comida).",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Safari em grupo (veículo de 12 lugares a R$ 500) pelos cânions; fora isso, pouca atração.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Bom_Jesus_(Piauí)",
+          "titulo": "Bom Jesus (Piauí) – Wikipédia",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/425-davidson-pelo-mundo-bom-jesus-no-piaui-e-seus-canions",
+          "titulo": "Bom Jesus no Piauí e seus cânions – Bahia Notícias",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: Nenhuma fonte lida fala de temporada turística ou época de maior procura; só clima (setembro a dezembro mais ameno), que não é temporada. Sem temporada de lazer.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Brasão, mínimo R$ 99 (quantocustaviajar, preços de fev/2020, defasados) ÷ 2 = R$ 49,50 + alimentação 3 refeições baratas × R$ 35 = R$ 105 (Numbeo, média nacional, 27/11/2026) + passeio aos Cânions: aluguel 4x4 R$ 450 ÷ 4 pessoas + guia R$ 110 ÷ 4 = R$ 140 (2020, grupo de 4 suposto) = R$ 295. Sem o passeio (issue #67): 295 − 140 = 155.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Hotel Brasão, máximo R$ 245 (fev/2020, categoria superior) ÷ 2 = R$ 122,50 + alimentação (almoço R$ 35 + jantar médio R$ 85, Numbeo média nacional) = R$ 120 + passeio aos Cânions R$ 140 (4x4 R$ 450 e guia R$ 110 ÷ 4, 2020) = R$ 383. Sem o passeio (issue #67): 383 − 140 = 243.",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (243).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 155 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 243 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Derivado (R1, issue #22): sem luxo distinto do moderado no destino, luxo = moderado (243).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/canions-do-viana-bom-jesus-piaui/",
+          "titulo": "Cânions do Viana, Bom Jesus (PI) – Quanto Custa Viajar",
+          "acesso": "2026-11-28"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-28"
+        }
+      ],
+      "evidencia": "Passeio aos Cânions: 4x4 R$ 450 e guia R$ 110 divididos por 4, R$ 140 por pessoa (2020). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-28",
+      "sessao": "lote-19"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q891715 (P625)."
+}

@@ -1,0 +1,698 @@
+{
+  "id": "BA-una",
+  "nome": "Una",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2932507",
+  "municipios_ibge": [
+    "2932507"
+  ],
+  "coordenadas": {
+    "lat": -15.29278,
+    "lon": -39.075
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 18117,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2932507.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2932507 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa do Cacau.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        99.0,
+        86.2,
+        113.8,
+        159.1,
+        109.6,
+        107.9,
+        94.6,
+        86.5,
+        78.8,
+        100.8,
+        178.9,
+        140.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.29278&longitude=-39.075&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.29278, -39.075 (célula com elevação 9.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        26.2,
+        25.9,
+        25.1,
+        23.8,
+        22.7,
+        21.9,
+        22.2,
+        23.3,
+        24.5,
+        24.9,
+        25.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-15.29278&longitude=-39.075&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -15.29278, -39.075 (célula com elevação 9.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 10.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "UNA/COMANDATUBA (SBTC, Una-Bahia), 160 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -15.29278, -39.075.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 93.76,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 17 homicídios registrados (SIM) / 18131 hab. (IBGE) = 93.76 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 58.41,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 32 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2932507. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 0,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2932507. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ilha_de_Comandatuba",
+          "titulo": "Ilha de Comandatuba – Wikipedia (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Una_(Bahia)",
+          "titulo": "Una (Bahia) – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias calmas com coqueirais pouco exploradas: 21 km semidesertos em Comandatuba, Lençóis, Acuípe, Ilha do Desejo, Independência.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Una_(Bahia)",
+          "titulo": "Una (Bahia) – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Planície costeira com rios e manguezais; nenhuma fonte cita serras ou relevo como atrativo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Una_(Bahia)",
+          "titulo": "Una (Bahia) – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ecoparque de Una (trilha de 2 km com passarelas na copa, mico-leão-de-cara-dourada), manguezais e rios Una e Maruim; Rebio de Una fechada à visitação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Una_(Bahia)",
+          "titulo": "Una (Bahia) – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sede pequena (~18 mil hab.) de economia agrícola; atrativo cultural limitado a vilarejos com a puxada de mastro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ilha_de_Comandatuba",
+          "titulo": "Ilha de Comandatuba – Wikipedia (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias desertas e Mata Atlântica com destaque regional; a fama nacional vem do resort de Comandatuba, não da paisagem; sem título internacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias e matérias sobre Una e o resort não trazem alertas a turistas; riscos citados são estradas de terra alagáveis no inverno. Nota por ausência de alertas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Oferta concentrada em um grande resort all inclusive de luxo (Transamérica, ~360 unidades) e poucas pousadas e cabanas simples em Lençóis e Comandatuba.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/186-o-bahia-pioneiro-resort-de-comandatuba-se-reinventou-ao-garantir-conexao-com-todo-o-pais",
+          "titulo": "Resort de Comandatuba e conexão aérea – Bahia Notícias (nov/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilhéus (voos regulares) a ~60 km pela BA-001; aeroporto de Comandatuba teve voos Azul/LATAM (2021–2023), situação atual não confirmada; ilha só por balsa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilha de ~2 km do Ecoparque com passarelas suspensas e passeios de ecobike pela mata; secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte consultada cita mergulho ou snorkel; costa aberta e rios. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lancha ao redor da ilha (~2h30), canais de manguezal com banho de lama, rios Una e Maruim; passeios de lancha e jet ski no resort.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Jet ski, boia cross, buggy e quadriciclo no resort, SUP e caiaque; nenhuma fonte cita surf, kitesurf ou rafting.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/186-o-bahia-pioneiro-resort-de-comandatuba-se-reinventou-ao-garantir-conexao-com-todo-o-pais",
+          "titulo": "Resort de Comandatuba e conexão aérea – Bahia Notícias (nov/2022)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fontes não descrevem vida noturna fora da programação do resort (festas de Natal e Réveillon). Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Destino de resort all inclusive em ilha isolada; sem hostels ou circuito de mochileiros citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Resort indicado a casais em busca de exclusividade, com spa e golfe; poucas alternativas fora dele.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/bnhall/travelling/186-o-bahia-pioneiro-resort-de-comandatuba-se-reinventou-ao-garantir-conexao-com-todo-o-pais",
+          "titulo": "Resort de Comandatuba e conexão aérea – Bahia Notícias (nov/2022)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Resort all inclusive estruturado para famílias com crianças (atividades, quadras, zoológico pequeno, tarifas com 2 crianças sem custo extra).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/comandatuba-island-tourism-guide/",
+          "titulo": "Comandatuba Island tourism guide – bahia.ws (atualizado jul/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Melhores Destinos cita grupos de amigos no resort; atividades com quadriciclo, buggy e jet ski, mas sem vida noturna independente.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.panrotas.com.br/hotelaria/mercado/2023/02/transamerica-comandatuba-registra-100-de-ocupacao-no-carnaval_194720.html",
+          "titulo": "Transamerica Comandatuba registra 100% de ocupação no Carnaval – Panrotas (fev/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Resort com 100% de ocupação no Réveillon e no Carnaval (2022–2023); julho não confirmado por fonte.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": null,
+      "motivo": "Nenhuma fonte com preço datado de pousada econômica em Una (só uma listagem Expedia de €42 sem ano para a Pousada Ilha do Desejo, Pedras de Una); nem preço de refeição local.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": null,
+      "motivo": "Sem preço de pousada econômica em alta temporada em Una; oferta fora do resort é pequena e pouco coberta por guias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "Nenhuma fonte com preço de hospedagem de padrão médio em Una (Lençóis, vila de Comandatuba); oferta concentrada no resort de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "Sem preço de hospedagem de padrão médio em alta temporada em Una.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 940,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.melhoresdestinos.com.br/promocao/transamerica-comandatuba-pacote-e-diaria",
+          "titulo": "Transamerica Comandatuba: pacote e diária – Melhores Destinos (mai/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.melhoresdestinos.com.br/transamerica-resort-comandatuba",
+          "titulo": "Transamerica Resort Comandatuba – Melhores Destinos",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/una-tourism-guide",
+          "titulo": "Una tourism guide – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilha de Comandatuba, Transamérica all inclusive: R$ 1.681/2 (R$ 840, refeições incluídas; mai/2024) + lancha a Canavieiras ~R$ 100; 2024.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "Tarifa de alta temporada do Transamérica não encontrada (só promoções 'a partir de'; Réveillon e Carnaval com 100% de ocupação, preço não divulgado); KAYAK 404.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q22060576 (P625)."
+}

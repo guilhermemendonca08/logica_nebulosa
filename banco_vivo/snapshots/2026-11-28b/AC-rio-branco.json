@@ -1,0 +1,818 @@
+{
+  "id": "AC-rio-branco",
+  "nome": "Rio Branco",
+  "uf": "AC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "1200401",
+  "municipios_ibge": [
+    "1200401"
+  ],
+  "coordenadas": {
+    "lat": -9.97806,
+    "lon": -67.81167
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 390058,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 1200401.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 1200401 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos da Revolução.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        253.1,
+        251.2,
+        272.2,
+        171.4,
+        107.5,
+        47.3,
+        15.3,
+        38.8,
+        60.9,
+        117.2,
+        201.2,
+        272.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.97806&longitude=-67.81167&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.97806, -67.81167 (célula com elevação 142.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.6,
+        25.4,
+        25.4,
+        25.3,
+        24.8,
+        24.4,
+        25.1,
+        26.3,
+        27.4,
+        27.1,
+        26.3,
+        25.8
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.97806&longitude=-67.81167&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.97806, -67.81167 (célula com elevação 142.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 15.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Plácido de Castro (SBRB, Rio Branco-Acre), 1548 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -9.97806, -67.81167.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 25.5,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 93 homicídios registrados (SIM) / 364756 hab. (IBGE) = 25.50 por 100 mil. A taxa publicada no Ipeadata (2050.72) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 31.9,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 382 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 20,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=1200401. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 47,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=1200401. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Capital interiorana às margens do Rio Acre; guias não citam praias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Relevo praticamente plano; a Serra do Divisor fica em Cruzeiro do Sul, a centenas de km (voo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "No município: Parque Chico Mendes (trilhas, minizoo), Horto Florestal, lago da UFAC com jacarés e capivaras. Resex Chico Mendes (Xapuri, 189 km) e geoglifos são passeios de fora.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Palácio Rio Branco, Calçadão da Gameleira, Novo Mercado Velho, Passarela Joaquim Macedo e museus: atrativos urbanos de interesse regional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Interesse local: orla da Gameleira e passarela iluminada sobre o Rio Acre; sem destaque nacional de paisagem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agazetadoacre.com/2024/03/noticias/geral/defesa-civil-interdita-parte-do-calcadao-da-gameleira-em-rio-branco-atingido-por-cheia-do-rio-acre-risco-potencial",
+          "titulo": "Defesa Civil interdita parte do Calçadão da Gameleira atingido por cheia do Rio Acre - A Gazeta do Acre (03/2024)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://wanderlog.com/place/details/10538443/cal%C3%A7ad%C3%A3o-da-gameleira",
+          "titulo": "Calçadão da Gameleira - Wanderlog (avaliações)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias quase não trazem alertas de crime; riscos citados: cheias do Rio Acre (Gameleira interditada em 2024), calor de ~37 °C e fumaça em ago-set, jacarés no lago da UFAC.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-rio-branco-acre/",
+          "titulo": "Onde ficar em Rio Branco, Acre - 360meridianos (atual. 18/04/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Oferta de 1 a 4 estrelas (ibis, Nobile Suites Gran Lumni, Inácio Palace, pousadas); sem 5 estrelas; 4 estrelas a ~R$ 413 no momondo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto (RBR) a ~18 km com poucos voos diários, quase sempre com conexão (Brasília); BR-364 liga a Porto Velho (~9 h de ônibus).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.civitatis.com/br/rio-branco/excursao-geoglifos-jaco-sa/",
+          "titulo": "Excursão aos geoglifos Jacó Sá - Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilha guiada de flora e fauna em Rio Branco (Civitatis, R$ 150) e trilhas no Parque Chico Mendes; secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não citam mergulho, snorkel ou flutuação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não citam passeios de barco no Rio Acre; só travessias e a passarela de pedestres.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Voo de balão (Eme Amazônia, zona rural de Rio Branco) para ver geoglifos; não há rapel, rafting ou tirolesa citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares do Calçadão da Gameleira, Novo Mercado Velho e Studio Beer com música ao vivo; QCV descreve vida noturna modesta.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Possível com hospedagem barata e hostel, mas poucas atrações e passeios estruturados; atrai turismo religioso (Santo Daime) e de negócios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Programa curto (orla, mercado, balão); oferta de hotéis de padrão superior limitada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parques gratuitos (Chico Mendes, Maternidade, Horto Florestal) e museus; poucas atrações dedicadas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Rio_Branco",
+          "titulo": "Rio Branco - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares da Gameleira e do Mercado Velho; vida noturna modesta.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/o-que-fazer-em-rio-branco-acre",
+          "titulo": "O que fazer em Rio Branco, Acre - 360meridianos (atual. 09/03/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agazetadoacre.com/2016/01/noticias/rede-hoteleira-do-acre-usa-a-criatividade-para-atrair-publico-durante-periodo-de-ferias",
+          "titulo": "Rede hoteleira do Acre usa a criatividade para atrair público durante período de férias - A Gazeta do Acre (09/01/2016)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agazeta.net/?p=136032",
+          "titulo": "Expoacre 2024 - A Gazeta (agazeta.net)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Seca de mai a set (menos chuva em jun-jul) e Expoacre (31/08-08/09 em 2024); jan-fev são os meses de menor movimento hoteleiro. Hóspedes são majoritariamente a negócios.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 125,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços nov/2026, Gameleira/Centro: pousada ou hotel 1 estrela ~R$ 130 p/2 (R$ 65) + comida R$ 60 + transporte/atrações gratuitas (Palácio, parques) R$ 20. Sem o passeio (issue #67): 145 − 20 = 125.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços nov/2026, Gameleira/Centro: hotel simples R$ 160 p/2 (R$ 80) + comida R$ 65 + transporte R$ 20; aumento sazonal estimado (sem dado publicado). Sem o passeio (issue #67): 165 − 20 = 145.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/rio-branco/excursao-geoglifos-jaco-sa/",
+          "titulo": "Excursão aos geoglifos Jacó Sá - Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026, Centro: Inácio Palace/3 estrelas R$ 210 p/2 (R$ 105) + comida R$ 100 + trilha guiada de flora e fauna R$ 150 (Civitatis). Sem o passeio (issue #67): 355 − 150 = 205.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 235,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/rio-branco/excursao-geoglifos-jaco-sa/",
+          "titulo": "Excursão aos geoglifos Jacó Sá - Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026, Centro: 3 estrelas R$ 250 p/2 (R$ 125) + comida R$ 110 + trilha guiada R$ 150. Sem o passeio (issue #67): 385 − 150 = 235.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 385,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/rio-branco/excursao-geoglifos-jaco-sa/",
+          "titulo": "Excursão aos geoglifos Jacó Sá - Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026, Centro: 4 estrelas (Nobile Suites Gran Lumni) ~R$ 413 p/2 (R$ 205) + comida R$ 180 + excursão geoglifos Jacó Sá R$ 520 (Civitatis). Sem o passeio (issue #67): 905 − 520 = 385.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 440,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/rio-branco/excursao-geoglifos-jaco-sa/",
+          "titulo": "Excursão aos geoglifos Jacó Sá - Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2026, Centro: 4 estrelas R$ 480 p/2 (R$ 240) + comida R$ 200 + geoglifos R$ 520. Sem o passeio (issue #67): 960 − 520 = 440.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        286.1,
+        298.9,
+        285.6,
+        204.3,
+        98.7,
+        44.8,
+        28.2,
+        57.0,
+        93.6,
+        144.0,
+        208.8,
+        260.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82915 RIO BRANCO-AC (alt. 160.71 m), a 6.6 km das coordenadas do destino. Anual 2011 mm; Open-Meteo 2015–2024 = 1808 mm (-10%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 150,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/rio-branco",
+          "titulo": "Hotéis em Rio Branco - momondo (dados nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.civitatis.com/br/rio-branco/excursao-geoglifos-jaco-sa/",
+          "titulo": "Excursão aos geoglifos Jacó Sá - Civitatis",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/rio-branco",
+          "titulo": "Quanto custa viajar para Rio Branco - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilha guiada de flora e fauna, R$ 150 por pessoa (Civitatis, 2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q171612 (P625)."
+}

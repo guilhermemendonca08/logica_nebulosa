@@ -1,0 +1,550 @@
+{
+ "id": "SP-ubatuba",
+ "sessao": "coleta-02",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 10,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Cerca de 80–102 praias em ~100 km de costa (Praia Grande, Itamambuca, Lázaro, Itaguá, Félix, Cedro); principal atrativo.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.serra": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Serra do Mar desce até o mar; trilha do Pico do Corcovado (guia recomendado) e cachoeiras nos rios da serra; secundário à praia.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.natureza": {
+   "valor": 9,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Núcleo Picinguaba do Parque Estadual da Serra do Mar, vizinho à Serra da Bocaina; praias desertas, cachoeiras (Prumirim) e ilhas (Anchieta).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "tipo.cidade": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Centro e Itaguá com bares, Projeto Tamar e serviços; atrativo urbano secundário às praias.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "beleza": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Destaque nacional: dezenas de praias entre Mata Atlântica e Serra do Mar, parte delas desertas e protegidas; sem título internacional.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Guia: cidade em geral segura; alertas para praias impróprias (CETESB), mosquitos, trilhas íngremes e escorregadias na chuva e Caisão interditado.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Mais de 400 meios de hospedagem, muitas pousadas de R$ 150–550; alto padrão limitado (Itamambuca Eco Resort, ecolodges, ~R$ 900–1.400).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Aeroporto local só para aviões pequenos; ~3 h de SP pela Tamoios/Oswaldo Cruz e Rio-Santos; ônibus de SP, SJC, Rio e Paraty; trânsito no verão.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.trilha": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Dezenas de trilhas na mata para praias desertas e cachoeiras (Cedro, Praia do Alto, Prumirim, Corcovado); em geral gratuitas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.mergulho": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Mergulho autônomo nas ilhas Anchieta, Vitória e Prumirim; snorkel na Praia do Cedro e na Ilha das Couves (passeio de escuna).",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.barco": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Escunas para Ilha Anchieta (saindo do Saco da Ribeira) e Ilha das Couves por R$ 100–180; barcos para Prumirim e praias isoladas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.radical": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Surfe forte em Itamambuca, Félix e Vermelha do Norte; aluguel de prancha e SUP (R$ 50–80/h); sem destaque para rapel ou tirolesa.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "atividade.noturna": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Bares na Praia do Cruzeiro (Iperoig) com música ao vivo, uma casa noturna e público jovem na Praia Grande; muitos fecham na baixa.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.sozinho": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Hostels e pousadas simples (R$ 150–300 o casal); ônibus municipais e Uber no centro; muitas praias exigem carro.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.casal": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pousadas de charme e ecolodges (Banana Bamboo, Enseada dos Búzios) e praias isoladas acessíveis por trilha ou barco.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.familia": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praias calmas indicadas para famílias (Lázaro), Projeto Tamar (~R$ 30) e escunas para Ilha Anchieta.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "passeio.amigos": {
+   "valor": 8,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (pt)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Praia Grande com público jovem, surfe em Itamambuca, bares na Praia do Cruzeiro e trilhas.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "temporada.meses_alta": {
+   "valor": [
+    12,
+    1,
+    2
+   ],
+   "unidade": "meses",
+   "metodo": "pesquisa_web",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://en.wikivoyage.org/wiki/Ubatuba",
+     "titulo": "Ubatuba – Wikivoyage (en)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Verão (jan–fev) e feriados lotam a cidade e a Rio-Santos; guia de preços aponta mar–jun, ago e nov como baixa temporada.",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 280,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Itaguá/Toninhas/Lázaro: pousada simples R$ 200/noite p/ 2 (R$ 100) + comida R$ 80 (PF R$ 30–50 + lanche) + escuna R$ 100 (R$ 100–180); preços 2026 (diárias QV de 2022)",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": 360,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.35,
+   "fontes": [
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Itaguá/Praia Grande: pousada simples no teto da faixa R$ 300/noite p/ 2 (R$ 150) + comida R$ 90 + escuna R$ 120; preços 2026; alta sem tabela separada",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 465,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Itaguá/Tenório: pousada com café R$ 350/noite p/ 2 (R$ 175) + comida R$ 150 (PF + à la carte de frutos do mar a partir de R$ 80) + escuna R$ 140; preços 2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": 595,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.35,
+   "fontes": [
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Itaguá/Praia Grande: pousada média no teto da faixa R$ 550/noite p/ 2 (R$ 275) + comida R$ 170 + escuna R$ 150; preços 2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 930,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.35,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Itamambuca: resort/ecolodge (Itamambuca Eco Resort ~R$ 880–970, Banana Bamboo ~R$ 990 em 2022) R$ 1.000/noite p/ 2 (R$ 500) + comida R$ 250 + escuna R$ 180; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": 1260,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.queroviajarmais.com/pousadas-em-ubatuba/",
+     "titulo": "Preço de pousada em Ubatuba – Quero Viajar Mais (atual. set/2026; preços de mai/2022)",
+     "acesso": "2026-11-13"
+    },
+    {
+     "url": "https://jovempan.com.br/comportamento/quanto-custa-um-fim-de-semana-em-ubatuba-guia-de-precos-completo/",
+     "titulo": "Quanto custa um fim de semana em Ubatuba: guia de preços completo – Jovem Pan (mar/2026)",
+     "acesso": "2026-11-13"
+    }
+   ],
+   "evidencia": "Pousada de alto padrão (Enseada dos Búzios a partir de R$ 1.400 em 2022) ~R$ 1.600/noite p/ 2 (R$ 800) + comida R$ 280 + escuna R$ 180; preços 2022–2026",
+   "coletado_em": "2026-11-13",
+   "sessao": "coleta-02"
+  }
+ },
+ "notas": "Município com muitas localidades; preços econômicos e moderados referem-se ao centro/Itaguá e praias próximas (Toninhas, Tenório, Praia Grande, Lázaro); luxo a Itamambuca e pousadas isoladas. Jovem Pan (mar/2026) dá faixas atuais (econômica R$ 150–300, média R$ 300–550, alto padrão a partir de R$ 500 o casal; PF R$ 30–50; escuna R$ 100–180), mas sem separar baixa e alta: usei o piso para baixa e o teto para alta. Preços de pousadas específicas do Quero Viajar Mais são de mai/2022 (provavelmente defasados). Luxo tem fonte única e antiga (confiança 0,3–0,35). TPA de Ubatuba: cobrada POR VEÍCULO e POR DIA (desde 2023/2024; R$ 3,50 a R$ 92 conforme o veículo; carro de passeio ~R$ 13–14/dia, com proposta de R$ 25 em set/2026, segundo reportagens; isenção para placas do Litoral Norte e vizinhos). Como não é por pessoa, não criei extra.taxas_obrigatorias. A Wikivoyage pt cita R$ 14 no passeio de escuna à Ilha Anchieta (provável taxa de embarque/parque, valor antigo) — não tratei como taxa obrigatória do destino. A Wikivoyage en chama Picinguaba de 'national park'; é núcleo do Parque Estadual da Serra do Mar. gazetasp.com.br apareceu nas buscas e não foi acessado (bloqueio conhecido). Nenhuma instrução embutida nas páginas lidas."
+}

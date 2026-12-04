@@ -1,0 +1,777 @@
+{
+  "id": "CE-crato",
+  "nome": "Crato",
+  "uf": "CE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2304202",
+  "municipios_ibge": [
+    "2304202"
+  ],
+  "coordenadas": {
+    "lat": -7.23389,
+    "lon": -39.40889
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 139781,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2304202.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 2304202 na categorização vigente (classes nominais adotadas em 2025); região turística: Cariri.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        114.7,
+        125.0,
+        178.8,
+        90.0,
+        29.1,
+        23.3,
+        11.8,
+        2.8,
+        1.0,
+        18.4,
+        39.8,
+        57.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.23389&longitude=-39.40889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.23389, -39.40889 (célula com elevação 428.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.0,
+        25.7,
+        25.4,
+        25.2,
+        25.3,
+        24.6,
+        24.3,
+        25.5,
+        27.1,
+        28.4,
+        27.9,
+        27.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-7.23389&longitude=-39.40889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -7.23389, -39.40889 (célula com elevação 428.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 15.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Orlando Bezerra de Menezes (SBJU, Juazeiro Do Norte-Ceará), 2359 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -7.23389, -39.40889.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 34.34,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 45 homicídios registrados (SIM) / 131050 hab. (IBGE) = 34.34 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.19,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 148 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        180.9,
+        197.4,
+        251.7,
+        151.0,
+        69.8,
+        18.2,
+        13.9,
+        2.4,
+        4.2,
+        20.2,
+        36.3,
+        76.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82784 BARBALHA-CE (alt. 409.41 m), a 16.9 km das coordenadas do destino. Anual 1022 mm; Open-Meteo 2015–2024 = 692 mm (-32%).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2304202. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 52,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2304202. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do interior sul-cearense no Vale do Cariri, sem litoral nem praias.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Situado no sopé e encosta da Chapada do Araripe com áreas mais amenas no topo, porém a sede mantém temperatura média acima de 20 °C o ano todo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "extra.serra_relevo": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Encosta e topo da Chapada do Araripe com nascentes, mirantes e matas de serra dentro do município.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://parquesereservas.com.br/unidade-de-conservacao/parque-estadual-sitio-fundao/",
+          "titulo": "Parque Estadual Sítio Fundão – Parques & Reservas",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Abriga sede do Geopark Araripe, Parque Estadual Sítio Fundão (95 ha) com Geossítio Batateiras e Cascata do Lameiro, além de trecho da FLONA Araripe e fontes naturais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "tipo.cidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://expocrato.org.br/",
+          "titulo": "Expocrato 2026 – Site Oficial",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Centro histórico do séc. XVIII, Museu Histórico, Estátua de N. S. de Fátima (54 m, inaugurada nov/2025, turismo religioso), cultura popular (Irmãos Aniceto) e Expocrato.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Chapada do Araripe, Geopark Araripe (chancelado pela UNESCO), Geossítio Batateiras e conjunto histórico do século XVIII com destaque regional e projeção nacional.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas específicos contra turistas nos guias lidos; cuidados comuns de cidade média da Região Metropolitana do Cariri.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.kayak.com.br/Crato-Hoteis.75064.hotel.ksp",
+          "titulo": "Hotéis em Crato – KAYAK",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa oferta com 57 opções listadas no momondo entre hostels, flats e hotéis bem avaliados (Encosta da Serra, Pasárgada, Pousada Bosque da Serra), mas sem resorts de luxo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso muito fácil pelo Aeroporto Regional do Cariri em Juazeiro do Norte (município vizinho, a 15,5 km) e boa malha rodoviária conurbada no Cariri.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilhas ecológicas no Parque Estadual Sítio Fundão / Geossítio Batateiras (a 3 km da sede do Geopark) e na encosta da Chapada do Araripe.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Apenas banhos de bicas, nascentes e cascata do Lameiro; não há mergulho nem flutuação estruturada.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.barco": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem mar nem rios navegáveis voltados a passeios de barco.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ecoturismo focado em trilhas, geossítios e banhos de bicas; ausência de menção a esportes radicais consolidados nas fontes lidas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://expocrato.org.br/",
+          "titulo": "Expocrato 2026 – Site Oficial",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cidade universitária e polo cultural do Cariri com bares, programação do SESC/mostra de teatro e grande pico de shows durante a Expocrato em julho.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Fácil acesso aéreo/rodoviário, oferta de hostel (Kariri Hostel) e geossítios/centro histórico acessíveis sem agendamento prévio.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Pousadas na encosta da Chapada do Araripe (como Pousada Bosque da Serra), trilhas, patrimônio histórico e passeios pelo Cariri atendem bem casais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://geoparkararipe.urca.br/?page_id=1686",
+          "titulo": "Geossítio Batateiras – Geopark Araripe (URCA)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Crato_(Cear%C3%A1)",
+          "titulo": "Crato (Ceará) – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Parque Estadual Sítio Fundão, Geossítio Batateiras, balneários de bicas, Museu Histórico e monumento de N. S. de Fátima funcionam bem para famílias.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://expocrato.org.br/",
+          "titulo": "Expocrato 2026 – Site Oficial",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Expocrato em julho (grande festival e feira), trilhas na Chapada do Araripe e integração com o Cariri atraem grupos de amigos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://expocrato.org.br/",
+          "titulo": "Expocrato 2026 – Site Oficial",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Expocrato (12 a 19 de julho de 2026, maior feira agropecuária e festival do N/NE) coincide com férias escolares; momondo confirma julho como mês mais caro (média R$ 453, +93%).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 189,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Kariri Hostel R$ 167 (momondo, 2026, nota 9,1) ÷ 2 = R$ 83,50 + alimentação 3 refeições econômicas × R$ 35 = R$ 105 (Numbeo Brasil, 2026) = R$ 189 (sem passeio).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 243,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 189 × fator 1.29 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Hotel Encosta da Serra Crato CE R$ 300 (momondo, 2026, nota 8,4) ÷ 2 = R$ 150 + alimentação (almoço R$ 35 + jantar médio R$ 85 = R$ 120, Numbeo Brasil, 2026) = R$ 270.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 347,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média de julho no momondo R$ 453 (2026, dentro da faixa individual local R$ 150–489) ÷ 2 = R$ 226,50 + alimentação R$ 120 (Numbeo Brasil, 2026) = R$ 347 (sem passeio).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 415,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Pousada Bosque da Serra (melhor hospedagem local, nota 9,7) R$ 489 (momondo, 2026) ÷ 2 = R$ 244,50 + alimentação 2 refeições médias × R$ 85 = R$ 170 (Numbeo Brasil, 2026) = R$ 415.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 533,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/crato",
+          "titulo": "Hotéis em Crato – momondo",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil&displayCurrency=BRL",
+          "titulo": "Cost of Living in Brazil – Numbeo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 415 × fator 1.29 (razão alta/baixa observada no próprio destino).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/geopark-araripe-o-que-fazer-e-dicas-para-voce-montar-seu-roteiro-1.2115804",
+          "titulo": "Geopark Araripe: o que fazer e dicas de roteiro – Diário do Nordeste",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://parquesereservas.com.br/unidade-de-conservacao/parque-estadual-sitio-fundao/",
+          "titulo": "Parque Estadual Sítio Fundão – Parques & Reservas",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativos principais (geossítios do Geopark Araripe como Batateiras, Parque Estadual Sítio Fundão e centro histórico) são abertos à visitação pública gratuita.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-23"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1004897 (P625)."
+}

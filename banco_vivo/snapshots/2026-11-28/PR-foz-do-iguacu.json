@@ -1,0 +1,729 @@
+{
+  "id": "PR-foz-do-iguacu",
+  "nome": "Foz do Iguaçu",
+  "uf": "PR",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4108304",
+  "municipios_ibge": [
+    "4108304"
+  ],
+  "coordenadas": {
+    "lat": -25.54,
+    "lon": -54.5875
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 299112,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4108304.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 4108304 na categorização vigente (classes nominais adotadas em 2025); região turística: Cataratas do Iguaçu e Caminhos ao Lago de Itaipu.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        192.3,
+        136.2,
+        151.1,
+        107.5,
+        160.2,
+        102.9,
+        105.2,
+        93.0,
+        108.0,
+        220.5,
+        156.2,
+        191.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25.54&longitude=-54.5875&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -25.54, -54.5875 (célula com elevação 179.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        25.9,
+        25.0,
+        22.7,
+        19.0,
+        17.7,
+        17.3,
+        19.0,
+        21.8,
+        23.4,
+        24.6,
+        26.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-25.54&longitude=-54.5875&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -25.54, -54.5875 (célula com elevação 179.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 147,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4108304. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 205,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4108304. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 12.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cataratas (SBFI, Foz Do Iguaçu-Paraná), 8912 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -25.54, -54.5875.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 38.19,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 109 homicídios registrados (SIM) / 285415 hab. (IBGE) = 38.19 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 23.33,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 187 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade no interior do Paraná, sem litoral; atrativos são cataratas, usina e fronteira.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_do_Igua%C3%A7u",
+          "titulo": "Parque Nacional do Iguaçu – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Relevo de planalto com cânion do rio Iguaçu; nenhuma fonte apresenta serra ou montanha como atrativo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_do_Igua%C3%A7u",
+          "titulo": "Parque Nacional do Iguaçu – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cataratas do Iguaçu no Parque Nacional (Patrimônio da UNESCO, 1986) são o principal atrativo; também Parque das Aves.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade média com atrativos próprios: usina de Itaipu, Marco das Três Fronteiras com shows e compras na vizinha Ciudad del Este.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.8,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Parque_Nacional_do_Igua%C3%A7u",
+          "titulo": "Parque Nacional do Iguaçu – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Nacional do Iguaçu é Patrimônio Natural da UNESCO desde 1986; cataratas entre as atrações mais famosas do país.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Wikivoyage alerta para assaltos a pedestres na Ponte da Amizade e atenção à bagagem em ônibus; nas atrações, cuidados comuns.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Oferta ampla: hostels, hotéis 3–4 estrelas, resorts (Vivaz) e Belmond Hotel das Cataratas dentro do parque.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto internacional a ~15 km do centro com voos frequentes de São Paulo, Rio e Santiago; ônibus 120 liga aeroporto, centro e cataratas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://cataratasdoiguacu.com.br/",
+          "titulo": "Cataratas do Iguaçu – site oficial da concessionária do Parque Nacional",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque tem Trilha das Cataratas, Caminho do Poço Preto, Bananeiras e outras incluídas no ingresso; trilhas curtas e secundárias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita mergulho ou snorkel; águas do rio Iguaçu não são usadas para isso.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.umviajante.com.br/macuco-safari-foz-do-iguacu-vale-a-pena-e-perigoso-preco-ingresso",
+          "titulo": "Macuco Safari Foz do Iguaçu: vale a pena? – Um Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Macuco Safari leva botes até perto das quedas e é um dos passeios mais procurados do parque.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/macuco-safari-foz-do-iguacu-vale-a-pena-e-perigoso-preco-ingresso",
+          "titulo": "Macuco Safari Foz do Iguaçu: vale a pena? – Um Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Macuco Safari (aventura com bote), voo de helicóptero sobre as cataratas e bike no parque; radical presente, mas não central.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://cataratasdoiguacu.com.br/",
+          "titulo": "Cataratas do Iguaçu – site oficial da concessionária do Parque Nacional",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Shows noturnos no Marco das Três Fronteiras e visitas noturnas nas cataratas; Wikivoyage não lista bares de destaque.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/dicas-foz-do-iguacu/38012-quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Um Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels com dormitório e ônibus urbano até as principais atrações permitem viajar sem carro e sem grupo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://cataratasdoiguacu.com.br/",
+          "titulo": "Cataratas do Iguaçu – site oficial da concessionária do Parque Nacional",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel de luxo dentro do parque e experiências de amanhecer e pôr do sol nas cataratas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/macuco-safari-foz-do-iguacu-vale-a-pena-e-perigoso-preco-ingresso",
+          "titulo": "Macuco Safari Foz do Iguaçu: vale a pena? – Um Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passarelas das cataratas, Parque das Aves, resort com parque aquático; Macuco Safari com meia para 7–11 anos e grátis até 6.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Foz_do_Igua%C3%A7u",
+          "titulo": "Foz do Iguaçu – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/macuco-safari-foz-do-iguacu-vale-a-pena-e-perigoso-preco-ingresso",
+          "titulo": "Macuco Safari Foz do Iguaçu: vale a pena? – Um Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Combina aventura (Macuco), compras na fronteira, lado argentino e passeios em grupo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        7,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/dicas-foz-do-iguacu/38012-quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Um Viajante",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Grupo Dicas: alta em julho, dezembro e janeiro, além de feriados prolongados; meia estação mar–mai, ago–set e início de nov.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 188,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel econômico R$ 150–250/noite p/2 (R$ 100) + alimentação R$ 80–100 (R$ 90) + ingresso Cataratas R$ 102 (dez/2024). Sem o passeio (issue #67): 290 − 102 = 188.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 218,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel econômico topo da faixa R$ 250/noite p/2 (R$ 125) + alimentação R$ 90 + Cataratas R$ 102. Alta estimada pelo topo da faixa. Sem o passeio (issue #67): 320 − 102 = 218.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel 3–4 estrelas R$ 300–450/noite p/2 (R$ 190) + alimentação R$ 130 + Cataratas R$ 102 e Itaipu panorâmica R$ 50–60 (R$ 160). Sem o passeio (issue #67): 480 − 160 = 320.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 355,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel 3–4 estrelas R$ 450/noite p/2 (R$ 225) + alimentação R$ 130 + Cataratas e Itaipu (R$ 160). Alta estimada pelo topo da faixa. Sem o passeio (issue #67): 515 − 160 = 355.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 600,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/macuco-safari-foz-do-iguacu-vale-a-pena-e-perigoso-preco-ingresso",
+          "titulo": "Macuco Safari Foz do Iguaçu: vale a pena? – Um Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel 5 estrelas ~R$ 800/noite p/2 (R$ 400) + alimentação R$ 200 + Macuco Safari ~R$ 385 e ingresso do parque R$ 102 (R$ 485). Sem o passeio (issue #67): 1085 − 485 = 600.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 800,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.umviajante.com.br/macuco-safari-foz-do-iguacu-vale-a-pena-e-perigoso-preco-ingresso",
+          "titulo": "Macuco Safari Foz do Iguaçu: vale a pena? – Um Viajante",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotel 5 estrelas acima de R$ 1.000, adotado R$ 1.200/noite p/2 (R$ 600) + alimentação R$ 200 + Macuco e parque R$ 485. Sem preço do Belmond. Sem o passeio (issue #67): 1285 − 485 = 800.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.grupodicas.com/quanto-custa-viajar-para-foz-do-iguacu",
+          "titulo": "Quanto custa viajar para Foz do Iguaçu? – Grupo Dicas",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://catracalivre.com.br/viagem-livre/ingressos-para-visitar-as-cataratas-do-iguacu-estao-mais-caros/",
+          "titulo": "Ingressos para visitar as Cataratas do Iguaçu estão mais caros – Catraca Livre",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ingresso das Cataratas R$ 102 mais Itaipu panorâmica R$ 50-60, R$ 160 por pessoa (2024). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q202316 (P625)."
+}

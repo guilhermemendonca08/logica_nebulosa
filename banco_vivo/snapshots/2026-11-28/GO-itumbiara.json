@@ -1,0 +1,840 @@
+{
+  "id": "GO-itumbiara",
+  "nome": "Itumbiara",
+  "uf": "GO",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "5211503",
+  "municipios_ibge": [
+    "5211503"
+  ],
+  "coordenadas": {
+    "lat": -18.42,
+    "lon": -49.21778
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 114331,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 5211503.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 5211503 na categorização vigente (classes nominais adotadas em 2025); região turística: Região Turística Lagos do Paranaíba.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 100.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nelson Rodrigues Guimarães (SBCN, Caldas Novas-Goiás), 247 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -18.42, -49.21778.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 15.75,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 17 homicídios registrados (SIM) / 107970 hab. (IBGE) = 15.75 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 26.82,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 86 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        179.1,
+        170.0,
+        114.9,
+        41.7,
+        12.2,
+        3.4,
+        1.2,
+        3.8,
+        19.7,
+        107.5,
+        162.6,
+        176.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.42&longitude=-49.21778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.42, -49.21778 (célula com elevação 456.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.8,
+        25.5,
+        25.6,
+        24.9,
+        22.9,
+        22.0,
+        22.1,
+        24.2,
+        27.5,
+        27.6,
+        26.0,
+        25.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-18.42&longitude=-49.21778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -18.42, -49.21778 (célula com elevação 456.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 2,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=5211503. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=5211503. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem litoral nem praia fluvial estruturada citada; só orla urbana do Rio Paranaíba (Av. Beira Rio) e o lago da represa, usados para náutica e pesca.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Relevo de planalto às margens do Paranaíba; nenhuma fonte cita serra ou mirante de montanha como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lago da represa (778 km²) e Rio Paranaíba são o principal atrativo; Cachoeira do Salitre na zona rural, na divisa com Buriti Alegre.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Polo comercial e agroindustrial; ponte Affonso Penna (marcas de 1932), Museu Major Valeriano, festas religiosas e Arraiá; turismo urbano secundário.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Lago (cartão-postal) e pôr do sol na orla do Paranaíba, de interesse local a regional; nenhuma fonte cita paisagem de destaque nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://itumbiara.go.gov.br/iluminacao-de-led-realca-beleza-da-orla-do-rio-paranaiba/",
+          "titulo": "Iluminação de LED realça beleza da orla do Rio Paranaíba – Prefeitura de Itumbiara",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum alerta a turistas encontrado (nota por ausência de menção); prefeitura instalou LED na orla em 2025 citando segurança noturna. Riscos de lago não citados.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cerca de 10–13 hotéis de 2 a 4 estrelas voltados a negócios e passagem (Beira Rio, Ipê Plaza, Palace); diárias R$ 190–410; sem resort nem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "BR-153 a ~205 km de Goiânia; aeroporto de Uberlândia (voos regulares, fora do município) a ~130 km/2 h; aeroporto local só executivo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só a Cachoeira do Salitre, na zona rural (divisa com Buriti Alegre), com trilhas e escaladas; nenhum roteiro de trilha detalhado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhum ponto de mergulho ou flutuação citado; o lago é usado para lancha, jet ski e pesca. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeios de lancha, jet ski e pesca embarcada de tucunaré no lago da represa; pesca citada como destaque nacional pela Goiás Turismo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.radical": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itumbiara",
+          "titulo": "Itumbiara – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Escalada na Cachoeira do Salitre (zona rural), jet ski no lago e kartódromo para 5 mil pessoas; nenhuma operadora de aventura citada.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.goiasinterior.com.br/conteudo/editorias/cidades/itumbiara/arraia-de-itumbiara-atrai-publico-recorde-em-2025.html",
+          "titulo": "Arraiá de Itumbiara atrai público recorde em 2025 – Goiás Interior",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Av. Beira Rio concentra bares, quiosques e música ao vivo; Arraiá em julho com shows nacionais e público recorde (2025).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pesca esportiva e estadias curtas de trabalho ou passagem; fora da pesca e da orla, poucos atrativos para viajante só.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pôr do sol na Av. Beira Rio e hotéis com vista para o rio; nenhuma pousada de charme ou roteiro romântico citado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://gazetaculturismo.com.br/itumbiara-go-conheca-a-cidade-que-atrai-turistas-com-lago-ponte-historica-e-festas-tradicionais/20057/",
+          "titulo": "Itumbiara (GO): conheça a cidade que atrai turistas com lago, ponte histórica e festas – Gazeta Culturismo (27/10/2025)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.goiasinterior.com.br/conteudo/editorias/cidades/itumbiara/arraia-de-itumbiara-atrai-publico-recorde-em-2025.html",
+          "titulo": "Arraiá de Itumbiara atrai público recorde em 2025 – Goiás Interior",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Orla com quiosques, clubes de lazer, passeios de lancha e Arraiá gratuito em julho; atrativos de um fim de semana.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.goiasinterior.com.br/conteudo/editorias/cidades/itumbiara/arraia-de-itumbiara-atrai-publico-recorde-em-2025.html",
+          "titulo": "Arraiá de Itumbiara atrai público recorde em 2025 – Goiás Interior",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pesca esportiva de tucunaré com competições, jet ski, bares da Beira Rio e Arraiá com shows; perfil típico de grupos de pescadores.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://melhoreslugares.com.br/destinos/itumbiara",
+          "titulo": "Itumbiara: O Que Fazer, Onde Ficar e Quando Ir 2026 – Melhores Lugares (rev. 26/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.goiasinterior.com.br/conteudo/editorias/cidades/itumbiara/arraia-de-itumbiara-atrai-publico-recorde-em-2025.html",
+          "titulo": "Arraiá de Itumbiara atrai público recorde em 2025 – Goiás Interior",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estiagem (abr/mai–set) indicada para náutica e pesca; Arraiá em julho (22–27/07/2025). momondo não confirma: abril mais caro, março mais barato.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 170,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, Centro: hotel/studio simples R$ 200/2 (R$ 100; momondo R$ 188–229) + comida R$ 70 (Numbeo Uberlândia, proxy) + passeio R$ 10 (orla grátis). Sem o passeio (issue #67): 180 − 10 = 170.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, julho/fins de semana: hotel simples R$ 260/2 (R$ 130; momondo 2* média R$ 267) + comida R$ 75 (Numbeo Uberlândia, proxy) + passeio R$ 10. Sem o passeio (issue #67): 215 − 10 = 205.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026: hotel 3* (Palace, Orion) R$ 290/2 (R$ 145) + comida R$ 130 (jantar médio R$ 200 p/2, Numbeo Uberlândia) + passeio/táxi R$ 30. Sem o passeio (issue #67): 305 − 30 = 275.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 305,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços 2026, alta (momondo: 3* média R$ 313, pico R$ 342): hotel R$ 350/2 (R$ 175) + comida R$ 130 (Numbeo Uberlândia) + passeio R$ 30. Sem o passeio (issue #67): 335 − 30 = 305.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 355,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://revistaforum.com.br/forumtudo/2026/02/13/o-refugio-nautico-no-interior-de-goias-que-une-pesca-de-elite-e-o-por-do-sol-mais-famoso-do-rio-paranaiba-em-2026",
+          "titulo": "O refúgio náutico no interior de Goiás... – Revista Fórum (13/02/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem hotel de luxo: melhor hotel local (Hotel Beira Rio 4*, R$ 409/2 = R$ 205, 2026) + comida R$ 150 + passeio de lancha/pesca R$ 50 (estimado, sem preço publicado). Sem o passeio (issue #67): 405 − 50 = 355.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 395,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local na alta (momondo 4* média R$ 421; adoto R$ 490/2 = R$ 245, 2026) + comida R$ 150 (Numbeo Uberlândia) + passeio R$ 50 (estimado). Sem o passeio (issue #67): 445 − 50 = 395.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa de visitação por pessoa encontrada; não há fonte que afirme a ausência.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.booking.com/city/br/itumbiara.pt-br.html",
+          "titulo": "Os melhores hotéis de Itumbiara – Booking.com",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/itumbiara",
+          "titulo": "Hotéis em Itumbiara – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Uberlandia-Brazil?displayCurrency=BRL",
+          "titulo": "Cost of Living in Uberlândia – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: passeio estimado na coleta, sem preço observado (issue #67): Passeio/táxi de ~R$ 30 sem atrativo nomeado; não é preço observado (2026).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q193350 (P625)."
+}

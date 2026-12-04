@@ -1,0 +1,630 @@
+{
+  "id": "CE-taua",
+  "nome": "Tauá",
+  "uf": "CE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2313302",
+  "municipios_ibge": [
+    "2313302"
+  ],
+  "coordenadas": {
+    "lat": -6.00278,
+    "lon": -40.29278
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 65035,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2313302.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município de apoio ao turismo",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 2313302 na categorização vigente (classes nominais adotadas em 2025); região turística: Sertão dos Inhamuns.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        135.3,
+        145.3,
+        186.7,
+        102.5,
+        38.6,
+        14.1,
+        17.7,
+        1.1,
+        1.4,
+        4.9,
+        12.7,
+        41.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.00278&longitude=-40.29278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -6.00278, -40.29278 (célula com elevação 400.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        25.6,
+        25.1,
+        24.8,
+        25.2,
+        25.2,
+        25.4,
+        26.5,
+        27.6,
+        28.5,
+        28.3,
+        27.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-6.00278&longitude=-40.29278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -6.00278, -40.29278 (célula com elevação 400.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 176.3,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Orlando Bezerra de Menezes (SBJU, Juazeiro Do Norte-Ceará), 2359 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -6.00278, -40.29278.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 4.9,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 61227 hab. (IBGE) = 4.90 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 13.37,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 24 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2313302. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 5,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2313302. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tau%C3%A1",
+          "titulo": "Tauá – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município no sertão dos Inhamuns, interior semiárido do Ceará, sem litoral nem praia de mar.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tau%C3%A1",
+          "titulo": "Tauá – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ferias.tur.br/fotogr/167762/taua-ce-serrotequinamuiu-fotoaragao/taua/",
+          "titulo": "Serrote Quinamuiú em Tauá – Férias Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Clima semiárido quente o ano inteiro (menor média mensal 24,8 °C, sem clima de serra); possui o Serrote Quinamuiú como elevação local.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tau%C3%A1",
+          "titulo": "Tauá – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ferias.tur.br/fotogr/167762/taua-ce-serrotequinamuiu-fotoaragao/taua/",
+          "titulo": "Serrote Quinamuiú em Tauá – Férias Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Inserido no bioma caatinga com o Serrote Quinamuiú (formações rochosas e vegetação nativa) e a nascente do rio Jaguaribe.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.festberro.com.br/sobre",
+          "titulo": "Sobre o FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Polo regional (~65 mil hab.) com Igreja Matriz de N. Sra. do Rosário (1762, tombamento estadual), Museu Regional dos Inhamuns (1903) e o FestBerro.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ferias.tur.br/fotogr/167762/taua-ce-serrotequinamuiu-fotoaragao/taua/",
+          "titulo": "Serrote Quinamuiú em Tauá – Férias Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Interesse local/regional (Serrote Quinamuiú, igreja setecentista e paisagem da caatinga); sem reconhecimento nacional.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas de violência contra turistas nas fontes lidas; guia recomenda apenas percorrer a BR-020 de dia e manter hidratação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://vivataua.com.br/?view=detalhe_empresa&id_empresa=268",
+          "titulo": "Hotel Julião – Viva Tauá",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://vivataua.com.br/?view=detalhe_empresa&id_empresa=854",
+          "titulo": "Pousada Sales – Viva Tauá",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.booking.com/city/br/taua.pt-br.html",
+          "titulo": "Hotéis em Tauá – Booking.com",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Oferta limitada e simples de hotéis e pousadas locais (ex.: Hotel Julião, Pousada Sales), sem inventário direto no Booking e sem opções de luxo.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tau%C3%A1",
+          "titulo": "Tauá – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Acesso rodoviário asfaltado pela BR-020 (~337 km, 5h–5h30 de Fortaleza) e terminal rodoviário, porém distante 176,3 km do aeroporto comercial mais próximo (Juazeiro do Norte).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.ferias.tur.br/fotogr/167762/taua-ce-serrotequinamuiu-fotoaragao/taua/",
+          "titulo": "Serrote Quinamuiú em Tauá – Férias Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Caminhada e contemplação no Serrote Quinamuiú como atividade secundária; sem rede extensa de trilhas descrita nas fontes lidas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tau%C3%A1",
+          "titulo": "Tauá – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município semiárido no sertão dos Inhamuns, sem mar ou águas cristalinas para mergulho ou flutuação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tau%C3%A1",
+          "titulo": "Tauá – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida menciona passeios de barco estruturados em Tauá (nota por ausência de menção).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Nenhuma fonte lida cita oferta estruturada de esportes radicais no município (nota por ausência de menção).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/sobre",
+          "titulo": "Sobre o FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Noites festivas com shows nacionais de forró ocorrem pontualmente no FestBerro (novembro); fora do evento, cidade interiorana pacata.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Centro histórico compacto a pé e terminal rodoviário permitem visita solo, mas distância e perfil regional reduzem o apelo de lazer.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Possível para cultura, culinária sertaneja e FestBerro, mas sem infraestrutura romântica ou de lazer voltada a casais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Adequado para visitar Museu dos Inhamuns, centro histórico e FestBerro em família, mas distante de aeroportos e com oferta turística restrita.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/sobre",
+          "titulo": "Sobre o FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativo em grupo durante o FestBerro (shows de forró, vaquejada e gastronomia), porém com poucas opções de lazer fora do evento.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.festberro.com.br/sobre",
+          "titulo": "Sobre o FestBerro 2026",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.ferias.tur.br/fotogr/167762/taua-ce-serrotequinamuiu-fotoaragao/taua/",
+          "titulo": "Serrote Quinamuiú em Tauá – Férias Turismo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: sem temporada de lazer definida (demanda concentrada em evento agropecuário pontual FestBerro em nov. e negócios)",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 162,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://vivataua.com.br/?view=detalhe_empresa&id_empresa=854",
+          "titulo": "Pousada Sales – Viva Tauá",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Tauá: Pousada Sales quarto casal/duplo R$ 140/2 (R$ 70; Viva Tauá 2026) + alimentação baixo custo proxy Fortaleza QCV R$ 92; 2026.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 162,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://vivataua.com.br/?view=detalhe_empresa&id_empresa=854",
+          "titulo": "Pousada Sales – Viva Tauá",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza/alimentacao",
+          "titulo": "Alimentação em Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 162 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": null,
+      "motivo": "sem tarifa publicada online para hotel de padrão moderado em Tauá",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": null,
+      "motivo": "não há hotel de luxo distinto do moderado",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": null,
+      "motivo": "sem temporada de lazer",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.festberro.com.br/visite-taua",
+          "titulo": "Visite Tauá – FestBerro 2026",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Atrativos principais têm acesso gratuito: centro histórico, Igreja Matriz de 1762, Serrote Quinamuiú e entrada do FestBerro.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2021015 (P625)."
+}

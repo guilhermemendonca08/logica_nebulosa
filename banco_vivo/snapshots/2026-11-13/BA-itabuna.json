@@ -1,0 +1,719 @@
+{
+  "id": "BA-itabuna",
+  "nome": "Itabuna",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2914802",
+  "municipios_ibge": [
+    "2914802"
+  ],
+  "coordenadas": {
+    "lat": -14.78583,
+    "lon": -39.28
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 196041,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2914802.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2914802 na categorização vigente (classes nominais adotadas em 2025); região turística: Costa do Cacau.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 26.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bahia - Jorge Amado (SBIL, Ilhéus-Bahia), 2692 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -14.78583, -39.28.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 46.06,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 86 homicídios registrados (SIM) / 186708 hab. (IBGE) = 46.06 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 50.28,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 309 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        104.2,
+        91.0,
+        95.1,
+        134.1,
+        87.3,
+        75.4,
+        68.7,
+        68.2,
+        60.9,
+        101.0,
+        200.0,
+        131.7
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.78583&longitude=-39.28&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.78583, -39.28 (célula com elevação 64.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.2,
+        25.5,
+        25.3,
+        24.7,
+        23.4,
+        22.2,
+        21.4,
+        21.6,
+        22.6,
+        24.0,
+        24.3,
+        25.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-14.78583&longitude=-39.28&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -14.78583, -39.28 (célula com elevação 64.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 1,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2914802. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 3,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2914802. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Município sem litoral; praias de Ilhéus, vizinho pela BR-415, são o lazer de praia mais próximo (fora do município).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade do interior cacaueiro; nenhuma fonte cita serra ou relevo como atrativo. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só o Rio Cachoeira urbano e paisagem rural do cacau citados; nenhum parque ou cachoeira de interesse turístico nas fontes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Polo comercial e de serviços (capital regional com Ilhéus): Shopping Jequitibá, Av. Cinquentenário, Catedral de São José, Teatro Candinha Dória; poucos atrativos turísticos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fontes destacam reestruturação urbana e serviços, não paisagem; entre pouco atrativo e interesse local.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias e matérias não trazem alertas para visitantes (nota por ausência); assumidos cuidados comuns de cidade média de ~190 mil hab. com comércio movimentado.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis e pousadas simples e executivos de R$ 94 a ~R$ 308 (Rede Andrade, Veneza, Tarik Fontes Plaza); nenhum hotel de luxo ou resort.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.emsampa.com.br/rotas_rodoviarias_V/campinas_itabuna.htm",
+          "titulo": "Rotas rodoviárias Campinas–Itabuna – emsampa",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto de Ilhéus (voos diários) a ~27–33 km; entroncamento BR-101/BR-415 e rodoviária regional; aeroporto próprio fechado desde 2004.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita trilhas de interesse turístico no município. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Município interior sem mar; nenhuma fonte cita flutuação em rios ou mergulho. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita passeios de barco; Rio Cachoeira só como paisagem urbana. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte cita rapel, tirolesa, rafting ou similares em Itabuna. Nota por ausência de menção.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade de ~190 mil hab. com teatro, shopping e festas (Forró do Povo, São João); guias não descrevem vida noturna turística.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis baratos atendem viajante a trabalho; sem hostels nem roteiro de lazer descrito por guias.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma fonte posiciona Itabuna como destino para casais; lazer romântico fica em Ilhéus/Itacaré.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Shopping e teatro; Correio sugere combinar com praias de Ilhéus; poucos atrativos para família no município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.correiobraziliense.com.br/cbradar/essa-cidade-surpreende-com-reestruturacao-urbana-que-vem-melhorando-a-qualidade-de-vida/",
+          "titulo": "Essa cidade surpreende com reestruturação urbana – Correio Braziliense (mai/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Itabuna",
+          "titulo": "Itabuna – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Forró do Povo e festas juninas atraem público regional; não é destino de viagem de grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": null,
+      "motivo": "Cidade de comércio e serviços sem temporada de lazer nas fontes; momondo aponta novembro como mês mais caro e março o mais barato, padrão de demanda de negócios, não de lazer.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 120,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel simples R$ 94/2 (R$ 47; Rede Andrade) + comida R$ 70 (proxy Ilhéus: almoço R$ 18–46) + passeio R$ 0; preços nov/2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel/pousada simples R$ 130/2 (R$ 65; Príncipe R$ 132, Amazonas R$ 121) + comida R$ 75 (proxy Ilhéus) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 210,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel médio R$ 200/2 (R$ 100; Hotel Veneza R$ 198) + comida R$ 110 (proxy Ilhéus: jantar R$ 26–66) + passeio R$ 0; nov/2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel médio R$ 250/2 (R$ 125; momondo: mês mais caro +26%) + comida R$ 115 (proxy Ilhéus) + passeio R$ 0; 2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 335,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: melhor hotel listado R$ 308/2 (R$ 154; Tarik Fontes Plaza) + comida R$ 180 (restaurantes melhores, proxy) + passeio R$ 0; nov/2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 385,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/itabuna",
+          "titulo": "Hotéis em Itabuna – momondo (preços nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/ilheus/",
+          "titulo": "Ilhéus – Quanto Custa Viajar (refeições usadas como proxy regional)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: Tarik Fontes Plaza +26% (alta do momondo) ~R$ 390/2 (R$ 195) + comida R$ 190 (proxy) + passeio R$ 0; 2026; sem hotel de luxo real.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q460750 (P625)."
+}

@@ -1,0 +1,869 @@
+{
+  "id": "BA-vera-cruz",
+  "nome": "Vera Cruz",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2933208",
+  "municipios_ibge": [
+    "2933208"
+  ],
+  "coordenadas": {
+    "lat": -12.96,
+    "lon": -38.60889
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 45386,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2933208.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 2933208 na categorização vigente (classes nominais adotadas em 2025); região turística: Baía de Todos os Santos.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        83.7,
+        71.1,
+        133.9,
+        241.6,
+        255.6,
+        174.0,
+        127.5,
+        102.4,
+        67.6,
+        64.2,
+        123.1,
+        78.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.96&longitude=-38.60889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.96, -38.60889 (célula com elevação 10.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.6,
+        27.0,
+        26.9,
+        26.3,
+        25.5,
+        24.7,
+        24.0,
+        23.9,
+        24.5,
+        25.6,
+        26.0,
+        26.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.96&longitude=-38.60889&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.96, -38.60889 (célula com elevação 10.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 31.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "DEPUTADO LUÍS EDUARDO MAGALHÃES (SBSV, Salvador-Bahia), 30002 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -12.96, -38.60889.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 126.97,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 54 homicídios registrados (SIM) / 42529 hab. (IBGE) = 126.97 por 100 mil. A taxa publicada no Ipeadata (202.17) diverge; usado o cálculo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 111.94,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 146 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        76.9,
+        98.7,
+        147.3,
+        284.9,
+        302.2,
+        237.6,
+        194.1,
+        129.7,
+        99.3,
+        91.0,
+        108.2,
+        63.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.75,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83229 SALVADOR (ONDINA)-BA (alt. 47.35 m), a 12.3 km das coordenadas do destino. Anual 1833 mm; Open-Meteo 2015–2024 = 1524 mm (-17%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 26,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2933208. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 35,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2933208. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/vera-cruz-cria-secretaria-de-economia-criativa-e-aposta-em-turismo-de-experiencia-1398848",
+          "titulo": "Vera Cruz cria Secretaria de Economia Criativa e aposta em turismo de experiência – A Tarde (17/08/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Vera Cruz tem a maior parte das praias da ilha (Mar Grande, Penha, Barra Grande, Tairu, Aratuba, Berlinque, Cacha-Pregos); ocupa ~80–87% da ilha.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vera_Cruz_(Bahia)",
+          "titulo": "Vera Cruz (Bahia) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ilha baixa na Baía de Todos os Santos; nenhuma fonte cita serra ou relevo montanhoso.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.natureza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Manguezal extenso em Cacha-Pregos ('Pantanal Baiano'), piscinas naturais de recifes e bancos de areia em Aratuba/Berlinque; observação de aves.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://atarde.com.br/bahia/vera-cruz-cria-secretaria-de-economia-criativa-e-aposta-em-turismo-de-experiencia-1398848",
+          "titulo": "Vera Cruz cria Secretaria de Economia Criativa e aposta em turismo de experiência – A Tarde (17/08/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estruturas coloniais do séc. XVI e memoriais (Mar, Pescador) citados; o centro histórico tombado da ilha fica no município de Itaparica (fora).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-itaparica-na-bahia",
+          "titulo": "Ilha de Itaparica, Bahia: guia completo (2025) – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praias calmas de coqueiros, recifes e manguezal na Baía de Todos os Santos; destaque regional, sem reconhecimento nacional amplo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.bahianoticias.com.br/noticia/319435-salvador-e-regiao-metropolitana-registram-mais-de-650-tiroteios-em-seis-meses-e-acoes-policiais-batem-recorde",
+          "titulo": "Salvador e RMS registram mais de 650 tiroteios em seis meses – Bahia Notícias (29/07/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/turista-morre-e-esposa-fica-ferida-apos-ataque-a-tiros-em-bar-na-bahia-1301248",
+          "titulo": "Turista morre e esposa fica ferida após ataque a tiros em bar na Bahia – A Tarde (30/12/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.correio24horas.com.br/minha-bahia/ilha-de-itaparica-entre-o-paraiso-turistico-e-a-disputa-do-trafico-0126",
+          "titulo": "Ilha de Itaparica: entre o paraíso turístico e a disputa do tráfico – Correio (jan/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Vera Cruz: 13 tiroteios e 12 mortos no 1º sem./2026 (Fogo Cruzado); turista morto em bar de Barra Grande (dez/2024); disputa de facções em Mar Grande.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-itaparica-na-bahia",
+          "titulo": "Ilha de Itaparica, Bahia: guia completo (2025) – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Oferta de pousadas, flats e casas de temporada (momondo R$ 138–694/noite); nenhum hotel de luxo nas fontes; Club Med da ilha não opera.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vera_Cruz_(Bahia)",
+          "titulo": "Vera Cruz (Bahia) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/22524-itaparica-terminal-em-bom-despacho-tem-grande-fila-de-embarque-para-salvador",
+          "titulo": "Terminal em Bom Despacho tem grande fila de embarque para Salvador – Bahia Notícias",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Travessia obrigatória: lancha Salvador–Mar Grande ~40 min (R$ 10,40–13, 2026) ou ferry ~1 h a Bom Despacho, filas em feriados; aeroporto em Salvador.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só trilhas curtas e observação de aves nos manguezais, com guia local recomendado; nenhum roteiro de trilha detalhado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.mergulho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Snorkel/flutuação em piscinas naturais de recifes e bancos de areia na maré baixa (Cacha-Pregos, Aratuba, Berlinque); sem operadoras citadas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.barco": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Passeios com pescadores saindo de Cacha-Pregos (manguezal, Ilha do Amor, Fonte do Tororó), caiaque e SUP; lancha regular a Salvador.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-ilha-de-itaparica/",
+          "titulo": "Itaparica Island: Beaches, How to Get There and Tips – bahia.ws (atual. 19/10/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Fontes citam só caiaque e stand-up paddle; nenhuma menciona kitesurf, rapel ou tirolesa. Nota por ausência de menção.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vera_Cruz_(Bahia)",
+          "titulo": "Vera Cruz (Bahia) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-itaparica-na-bahia",
+          "titulo": "Ilha de Itaparica, Bahia: guia completo (2025) – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Movimento de veranistas de Salvador nos fins de semana e pousada com música ao vivo; guias não citam vida noturna. Nota por ausência de menção.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vera_Cruz_(Bahia)",
+          "titulo": "Vera Cruz (Bahia) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/noticia/319435-salvador-e-regiao-metropolitana-registram-mais-de-650-tiroteios-em-seis-meses-e-acoes-policiais-batem-recorde",
+          "titulo": "Salvador e RMS registram mais de 650 tiroteios em seis meses – Bahia Notícias (29/07/2026)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Transporte interno por kombis informais, hospedagem barata em casas/quartos, mas alertas de violência armada no município.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-itaparica-na-bahia",
+          "titulo": "Ilha de Itaparica, Bahia: guia completo (2025) – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Praias tranquilas, pôr do sol de Cacha-Pregos e chalés/pousadas bem avaliados; sem hotéis de charme ou luxo citados.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-itaparica-na-bahia",
+          "titulo": "Ilha de Itaparica, Bahia: guia completo (2025) – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vera_Cruz_(Bahia)",
+          "titulo": "Vera Cruz (Bahia) – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cacha-Pregos com águas rasas e sem ondas, indicada para crianças; tradição de casas de veraneio de famílias de Salvador.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Vera_Cruz_(Bahia)",
+          "titulo": "Vera Cruz (Bahia) – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.routard.com/fr/guide/ameriques/bresil/etat-de-bahia/ilha-de-itaparica/cacha-pregos",
+          "titulo": "Visiter Cacha Pregos – Le Routard",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Casas de temporada para grupos (até 12 pessoas), veraneio de fim de semana e passeios de barco; pouca vida noturna citada.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/blog/ilha-de-itaparica-na-bahia",
+          "titulo": "Ilha de Itaparica, Bahia: guia completo (2025) – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Alta de dezembro a março (verão, férias, Carnaval) segundo QCV; momondo indica dezembro como mês mais caro em Vera Cruz.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 149,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Mar Grande/Vera Cruz: quarto/casa simples R$ 150/2 (R$ 75; momondo R$ 138–176) + comida R$ 76 (QCV Salvador, proxy) + lancha ida/volta R$ 21; 2026. Sem o passeio (issue #67): 170 − 21 = 149.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 229,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Mar Grande/Vera Cruz: hospedagem simples R$ 300/2 (R$ 150; dezembro é o mês mais caro no momondo) + comida R$ 80 + lancha ida/volta R$ 21; 2026. Sem o passeio (issue #67): 250 − 21 = 229.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Mar Grande: flat/pousada R$ 320/2 (R$ 160; momondo R$ 303–310) + comida R$ 118 (QCV Salvador) + escuna Frades+Itaparica R$ 100; 2026. Sem o passeio (issue #67): 380 − 100 = 280.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Mar Grande: flat/pousada R$ 550/2 (R$ 275; alta de dezembro) + comida R$ 125 + escuna Frades+Itaparica R$ 100; preços 2026. Sem o passeio (issue #67): 500 − 100 = 400.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 485,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: casa de praia R$ 650/2 (R$ 325; momondo R$ 650–694) + comida R$ 157 + lancha privativa R$ 550/2 (R$ 275); 2026. Sem o passeio (issue #67): 760 − 275 = 485.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 725,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: casa de praia R$ 1.100/2 (R$ 550; alta de dezembro) + comida R$ 170 + lancha privativa rateada R$ 275; 2026. Sem o passeio (issue #67): 1000 − 275 = 725.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 100,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/vera-cruz-bahia",
+          "titulo": "Hotéis em Vera Cruz (BA) – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/salvador/alimentacao",
+          "titulo": "Alimentação em Salvador – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://atarde.com.br/bahia/quanto-custa-alugar-uma-lancha-e-visitar-as-ilhas-de-salvador-1395667",
+          "titulo": "Quanto custa alugar uma lancha e visitar as ilhas de Salvador – A Tarde (17/07/2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Escuna Frades e Itaparica, R$ 100 por pessoa (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q22062840 (P625)."
+}

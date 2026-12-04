@@ -1,0 +1,784 @@
+{
+  "id": "CE-jericoacoara",
+  "nome": "Jericoacoara",
+  "uf": "CE",
+  "tipo_destino": "regiao",
+  "municipio_base_ibge": "2307254",
+  "municipios_ibge": [
+    "2307254"
+  ],
+  "coordenadas": {
+    "lat": -2.79306,
+    "lon": -40.52028
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 28707,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2307254. Destino é parte do município: valor é do município inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2307254 na categorização vigente (classes nominais adotadas em 2025); região turística: Rota das Emoções CE.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        138.7,
+        245.0,
+        360.0,
+        307.6,
+        130.5,
+        43.2,
+        31.9,
+        6.4,
+        4.4,
+        9.1,
+        20.8,
+        42.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-2.79306&longitude=-40.52028&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -2.79306, -40.52028 (célula com elevação 1.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.2,
+        26.7,
+        26.3,
+        26.4,
+        26.9,
+        27.1,
+        27.2,
+        27.7,
+        27.9,
+        28.0,
+        28.1,
+        28.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-2.79306&longitude=-40.52028&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -2.79306, -40.52028 (célula com elevação 1.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 81,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2307254. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 79,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2307254. Dados OSM de 2026-11-13. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 22.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Comandante Ariston Pessoa (SBJE, Cruz-Ceará), 885 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -2.79306, -40.52028.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 74.35,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 19 homicídios registrados (SIM) / 25555 hab. (IBGE) = 74.35 por 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 59.1,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 39 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil. Destino é parte do município (ou região com vários): taxa do município base inteiro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.praia": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Praia_de_Jericoacoara",
+          "titulo": "Praia de Jericoacoara – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vila de praia dentro do Parque Nacional; praia de Jericoacoara e duna do pôr do sol são os atrativos centrais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Praia_de_Jericoacoara",
+          "titulo": "Praia de Jericoacoara – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Relevo de dunas e planície costeira; só o pequeno morro do Serrote, sem serra propriamente dita.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Praia_de_Jericoacoara",
+          "titulo": "Praia de Jericoacoara – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Parque Nacional (2002) com campo de dunas, lagoas (Azul, Paraíso), Pedra Furada e mangue de Tatajuba.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Vila pequena de ruas de areia, sem iluminação pública por lei; atrativos urbanos limitados à igreja e ao comércio.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "beleza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Praia_de_Jericoacoara",
+          "titulo": "Praia de Jericoacoara – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Washington Post (1994) a pôs entre as 10 praias mais bonitas do mundo; Huffington Post (2014) a classificou em 4º. Sem título UNESCO.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.travelsafe-abroad.com/br/brasil/jericoacoara/",
+          "titulo": "O Jericoacoara é seguro? – Travel Safe Abroad",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://mpce.mp.br/mp-denuncia-quatro-homens-e-representa-por-ato-infracional-quatro-adolescentes-envolvidos-em-homicidio-de-jovem-paulista-em-jericoacoara/",
+          "titulo": "MP denuncia quatro homens e representa quatro adolescentes por homicídio de jovem paulista em Jericoacoara — MPCE (08/08/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.diariodocentrodomundo.com.br/faccoes-dominam-paraisos-turisticos-do-nordeste-e-lucram-com-o-trafico-saiba-como-funciona/",
+          "titulo": "Facções dominam paraísos turísticos do Nordeste e lucram com o tráfico — DCM, com informações do G1 (jul/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/seguranca/turistas-sao-espancados-em-jericoacoara-e-caso-repercute-nacionalmente-1.1837289",
+          "titulo": "Turistas são espancados em Jericoacoara e caso repercute nacionalmente — Diário do Nordeste (18/10/2017)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias: cuidados comuns (furtos, dunas à noite, mar no kite). Reportagens: turista de 16 anos morto por facção na vila (dez/2024, MPCE); tráfico controlado por facção (2025).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Oferta ampla: pousadas econômicas desde ~R$ 214, intermediárias, e luxo (Rancho do Peixe, Vila Kalango, Casa de Areia, Chili Beach).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "transporte.acesso": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://brasilturis.com.br/2026/07/22/azul-completa-nove-anos-em-jericoacoara-com-mais-de-414-mil-passageiros-transportados/",
+          "titulo": "Azul completa nove anos em Jericoacoara – Brasilturis",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Fortaleza a ~280–300 km; aeroporto regional com poucas rotas; último trecho por dunas exige 4x4/jardineira, carros barrados na vila.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.trilha": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Caminhadas clássicas à Pedra Furada (praia ou pelo Serrote) e pelas dunas; trilhas guiadas organizadas por hostels.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mar raso, pouco próprio até para nadar; nenhuma fonte cita mergulho ou snorkel como atividade.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.barco": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Barcos são secundários: travessia na Lagoa Azul, balsa do rio Guriú e visita ao berçário de cavalos-marinhos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.radical": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Praia_de_Jericoacoara",
+          "titulo": "Praia de Jericoacoara – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Citada como um dos melhores pontos de windsurf do mundo e polo de kitesurf com várias escolas certificadas IKO.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "atividade.noturna": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Rua principal concentra bares e barracas; noites de forró às quartas e sábados; Wikivoyage pt diz que as opções variam por dia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.sozinho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara? – 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels com dormitório, buggy compartilhado com desconhecidos, escolas de kite e caminhadas em grupo organizadas por hostels.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.casal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas de charme e luxo, inclusive voltadas a lua de mel (Jeribá), e pôr do sol na duna como ritual diário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://diariodoturismo.com.br/taxa-de-turismo-jericoacoara-2026-veja-valor-atualizado-e-quem-precisa-pagar/",
+          "titulo": "Taxa de turismo Jericoacoara 2026 – Diário do Turismo",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lagoas calmas e praia rasa; mas transfer longo por dunas, sem caixa eletrônico na vila e farmácia limitada. Menores de 12 isentos da taxa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "passeio.amigos": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Jericoacoara",
+          "titulo": "Jericoacoara – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara? – 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Buggy dividido entre 4, kitesurf, forró e bares na rua principal favorecem grupos.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        1,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.360meridianos.com/quando-ir-a-jericoacoara-melhor-epoca/",
+          "titulo": "Quando ir a Jericoacoara? Melhor época, mês a mês – 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "360meridianos: alta de agosto a dezembro (vento e seca) mais férias de janeiro e julho; chuvas fev–mai.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada econômica R$ 214–250/noite p/2 c/ café (R$ 120) + 2 refeições simples R$ 70 + buggy compartilhado R$ 80. Hospedagem 2026; demais 2021–22. Sem o passeio (issue #67): 270 − 80 = 190.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 260,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada econômica topo da faixa R$ 350/noite p/2 (R$ 175) + refeições R$ 85 + buggy compartilhado R$ 80. Alta estimada pelo topo da faixa 2026. Sem o passeio (issue #67): 340 − 80 = 260.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 345,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara? – 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada conforto R$ 450/noite p/2 (R$ 225) + 2 refeições R$ 60 cada (R$ 120) + buggy privativo R$ 420/4 (R$ 105). Preços 2026/2021–22. Sem o passeio (issue #67): 450 − 105 = 345.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 445,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada conforto R$ 630/noite p/2 (R$ 315) + refeições R$ 130 + buggy privativo R$ 105. Alta estimada pelo topo da faixa 2026. Sem o passeio (issue #67): 550 − 105 = 445.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 855,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousada de luxo desde R$ 1.210/noite p/2 (R$ 605) + refeições R$ 250 + buggy privativo p/2 R$ 450 (R$ 225). Hospedagem 2026. Sem o passeio (issue #67): 1080 − 225 = 855.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Luxo R$ 1.710–2.110/noite p/2 (~R$ 955) + refeições R$ 250 + buggy privativo p/2 (R$ 225). Alta estimada pelo topo da faixa 2026. Sem o passeio (issue #67): 1430 − 225 = 1205.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": 41.5,
+      "unidade": "R$_pessoa",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://diariodoturismo.com.br/taxa-de-turismo-jericoacoara-2026-veja-valor-atualizado-e-quem-precisa-pagar/",
+          "titulo": "Taxa de turismo Jericoacoara 2026 – Diário do Turismo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "TTS 2026: R$ 41,50 por pessoa para até 10 dias, + R$ 4,15 por dia excedente; isentos <12, >60, PcD, moradores. Reajuste anual pela Ufirm.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    },
+    "custo.passeio": {
+      "valor": 105,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.maladeaventuras.com/melhores-pousadas-em-jericoacoara",
+          "titulo": "Pousadas em Jericoacoara 2026 – Mala de Aventuras",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara – Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/quanto-custa-viajar-para-jericoacoara/",
+          "titulo": "Quanto custa viajar para Jericoacoara? – 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Buggy privativo, R$ 420 para 4 pessoas (R$ 105 por pessoa); preços de 2021-22. (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-01"
+    }
+  },
+  "observacoes": "Vila de Jericoacoara, no município de Jijoca de Jericoacoara (IBGE 2307254). O Parque Nacional de Jericoacoara também ocupa partes de Cruz e Camocim. Coordenadas: item Wikidata Q10352810 (praia/vila). Coordenadas: Wikidata Q10352810 (P625)."
+}

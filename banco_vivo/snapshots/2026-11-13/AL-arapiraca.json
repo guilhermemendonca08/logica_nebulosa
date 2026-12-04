@@ -1,0 +1,741 @@
+{
+  "id": "AL-arapiraca",
+  "nome": "Arapiraca",
+  "uf": "AL",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2700300",
+  "municipios_ibge": [
+    "2700300"
+  ],
+  "coordenadas": {
+    "lat": -9.75,
+    "lon": -36.65
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 243998,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2700300.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2700300 na categorização vigente (classes nominais adotadas em 2025); região turística: REGIÃO DO AGRESTE.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        43.7,
+        39.6,
+        83.2,
+        65.4,
+        112.5,
+        111.6,
+        91.2,
+        50.6,
+        35.7,
+        21.2,
+        29.4,
+        25.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.75&longitude=-36.65&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.75, -36.65 (célula com elevação 273.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.1,
+        26.4,
+        26.2,
+        25.5,
+        24.2,
+        22.7,
+        21.9,
+        22.1,
+        23.1,
+        24.9,
+        25.9,
+        26.2
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.75&longitude=-36.65&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.75, -36.65 (célula com elevação 273.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 97.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Zumbi dos Palmares (SBMO, Maceió-Alagoas), 10348 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -9.75, -36.65.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 33.23,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 78 homicídios registrados (SIM) / 234696 hab. (IBGE) = 33.23 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.18,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 261 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 14,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2700300. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 38,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2700300. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade do Agreste a ~125 km de Maceió e do litoral; nenhuma praia no município.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Município situado numa 'ampla planície' a ~265 m; serras citadas só em cidades vizinhas (Palmeira dos Índios, fora do município).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.tribunadosertao.com.br/cidades/2026/02/10/856106-arapiraca-investe-no-ecoturismo-e-na-educacao-ambiental",
+          "titulo": "Arapiraca investe no ecoturismo e na educação ambiental – Tribuna do Sertão (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Áreas verdes urbanas (Bosque das Arapiracas, Parque Ceci Cunha) e o Lago da Perucaba; APA Jurema voltada a educação ambiental, não à visitação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/arapiraca-muito-alem-do-arroz-temperado/",
+          "titulo": "Arapiraca: muito além do arroz temperado – TNH1 (abr/2023)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Segunda maior cidade de AL e polo comercial do Agreste: feira livre, Lago da Perucaba, Planetário, Matriz e gastronomia; poucos atrativos de destaque.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.tribunadosertao.com.br/cidades/2026/02/10/856106-arapiraca-investe-no-ecoturismo-e-na-educacao-ambiental",
+          "titulo": "Arapiraca investe no ecoturismo e na educação ambiental – Tribuna do Sertão (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Interesse local: Lago da Perucaba é o cartão-postal; nenhuma fonte cita paisagem de destaque regional ou nacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": null,
+      "motivo": "Nenhum guia ou reportagem sobre segurança do turista em Arapiraca (Wikivoyage pt vazio no tema); só notícias gerais de policiamento (Ronda no Bairro, 2026), que não tratam de visitantes.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cerca de uma dezena de hotéis urbanos (ibis, Falcão, Confiança, Nacional) de R$ 145 a R$ 440; sem resort ou luxo; oferta executiva simples.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "~125 km de Maceió por rodovias estaduais (AL-110/115/220) e terminal rodoviário; o aeroporto local não tem voos regulares citados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.tribunadosertao.com.br/cidades/2026/02/10/856106-arapiraca-investe-no-ecoturismo-e-na-educacao-ambiental",
+          "titulo": "Arapiraca investe no ecoturismo e na educação ambiental – Tribuna do Sertão (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma trilha citada (nota por ausência de menção); só corredor ecológico urbano e caminhada em volta do lago.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade do interior sem mar, rio para flutuação ou grutas citadas (nota por ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.tribunadosertao.com.br/cidades/2026/02/10/856106-arapiraca-investe-no-ecoturismo-e-na-educacao-ambiental",
+          "titulo": "Arapiraca investe no ecoturismo e na educação ambiental – Tribuna do Sertão (fev/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Único corpo d'água turístico é o Lago da Perucaba (urbano); nenhuma fonte consultada cita passeio de barco (nota por ausência).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma atividade de aventura citada nas fontes (nota por ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/arapiraca-muito-alem-do-arroz-temperado/",
+          "titulo": "Arapiraca: muito além do arroz temperado – TNH1 (abr/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://tribunadosertao.com.br/geral/2026/06/30/931236-arapiraca-se-despede-do-maior-sao-joao-do-interior-celebrando-a-cultura-nordestina",
+          "titulo": "Arapiraca se despede do maior São João do interior – Tribuna do Sertão (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://tribunadosertao.com.br/geral/2026/06/29/930541-sao-joao-de-arapiraca-decola-com-noite-historica-e-reune-multidao-no-lago-da-perucaba",
+          "titulo": "São João de Arapiraca reúne multidão no Lago da Perucaba – Tribuna do Sertão (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares com música ao vivo (Pub Treze, Vila Vinil) e o 'maior São João do interior' de AL no Lago da Perucaba em junho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis executivos e rodoviária atendem quem vem a trabalho, mas o lazer turístico é limitado; possível, com restrições.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/arapiraca-muito-alem-do-arroz-temperado/",
+          "titulo": "Arapiraca: muito além do arroz temperado – TNH1 (abr/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Gastronomia e pôr do sol no lago; nenhuma fonte posiciona a cidade como destino para casais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.tribunadosertao.com.br/cidades/2026/02/10/856106-arapiraca-investe-no-ecoturismo-e-na-educacao-ambiental",
+          "titulo": "Arapiraca investe no ecoturismo e na educação ambiental – Tribuna do Sertão (fev/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Arapiraca",
+          "titulo": "Arapiraca – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Lago da Perucaba, Planetário e parques urbanos (Bosque, Ceci Cunha); atrativos para um dia, sem estrutura turística familiar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/arapiraca-muito-alem-do-arroz-temperado/",
+          "titulo": "Arapiraca: muito além do arroz temperado – TNH1 (abr/2023)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://tribunadosertao.com.br/geral/2026/06/30/931236-arapiraca-se-despede-do-maior-sao-joao-do-interior-celebrando-a-cultura-nordestina",
+          "titulo": "Arapiraca se despede do maior São João do interior – Tribuna do Sertão (jun/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares e o São João no Lago da Perucaba funcionam para grupos; fora de junho, pouco atrativo de lazer.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://tribunadosertao.com.br/geral/2026/06/30/931236-arapiraca-se-despede-do-maior-sao-joao-do-interior-celebrando-a-cultura-nordestina",
+          "titulo": "Arapiraca se despede do maior São João do interior – Tribuna do Sertão (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://tribunadosertao.com.br/geral/2026/06/29/930541-sao-joao-de-arapiraca-decola-com-noite-historica-e-reune-multidao-no-lago-da-perucaba",
+          "titulo": "São João de Arapiraca reúne multidão no Lago da Perucaba – Tribuna do Sertão (jun/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem temporada de lazer definida; o evento de maior público é o São João (fim de junho). Kayak aponta outubro como mês mais caro, sem explicar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 145,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços nov/2026, Centro: hotel simples R$ 150/noite p/2 (R$ 75) + comida R$ 60 (refeição barata R$ 29, Numbeo) + passeio R$ 10 (lago/Planetário).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 175,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro, mês caro (Kayak: média +14% em outubro): hotel simples R$ 200/2 (R$ 100) + comida R$ 65 + passeio R$ 10; preços 2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços nov/2026, Centro: Falcão/Confiança R$ 230/noite p/2 (R$ 115) + comida R$ 120 (Numbeo: jantar médio R$ 90 p/pessoa + almoço R$ 29) + passeio R$ 15.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 295,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro, mês caro (média Kayak R$ 397 em outubro): hotel 3* R$ 300/2 (R$ 150) + comida R$ 130 + passeio R$ 15; preços 2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 400,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Topo local, não é luxo: ibis Arapiraca R$ 408–441/noite p/2 (R$ 210) + comida R$ 160 + passeio/transporte R$ 30; nov/2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 445,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Arapiraca-Hoteis.51789.hotel.ksp",
+          "titulo": "Hotéis em Arapiraca – Kayak (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/arapiraca",
+          "titulo": "Hotéis em Arapiraca – momondo (consulta nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Arapiraca-Brazil",
+          "titulo": "Cost of Living in Arapiraca – Numbeo (atualizado mai/2025, 1 colaborador)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Topo local no mês caro: ibis ~R$ 425 + 14% (média Kayak de outubro) ≈ R$ 485/2 (R$ 243) + comida R$ 170 + transporte R$ 30; derivado, 2026.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q626175 (P625)."
+}

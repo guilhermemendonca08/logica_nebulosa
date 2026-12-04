@@ -1,0 +1,740 @@
+{
+  "id": "SC-gravatal",
+  "nome": "Gravatal",
+  "uf": "SC",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "4206207",
+  "municipios_ibge": [
+    "4206207"
+  ],
+  "coordenadas": {
+    "lat": -28.33083,
+    "lon": -49.035
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 13323,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 4206207.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        206.5,
+        164.6,
+        134.7,
+        102.4,
+        146.9,
+        108.6,
+        89.3,
+        69.9,
+        109.1,
+        148.2,
+        144.6,
+        139.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-28.33083&longitude=-49.035&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -28.33083, -49.035 (célula com elevação 18.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        24.9,
+        24.4,
+        23.5,
+        21.6,
+        18.5,
+        16.8,
+        16.4,
+        17.4,
+        19.1,
+        20.2,
+        21.6,
+        23.7
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-28.33083&longitude=-49.035&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -28.33083, -49.035 (célula com elevação 18.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 38.4,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Regional Sul (SBJA, Jaguaruna-Santa Catarina), 429 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -28.33083, -49.035.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 8.04,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 1 homicídios registrados (SIM) / 12435 hab. (IBGE) = 8.04 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 2.8,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 1 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Município do interior (30 m de altitude, 142 km de Florianópolis); nenhuma fonte cita praia ou lago balneável como atrativo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.serra": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade a 30 m; só mirantes e a Pedra do Índio (550 m) nos morros do entorno, sem perfil de serra.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pedra do Índio, Mirante Tataywarê e Gruta da Nossa Senhora da Saúde, a 3,5–5 km da cidade; atrativos secundários frente às termas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "tipo.cidade": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Igreja de Santo Antônio, praça e Monumento à Água; sem patrimônio ou vida urbana relevante. Atrativo central é termal (ver extra.tipo_termal).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "extra.tipo_termal": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Fontes de água a ~37 °C; seis hotéis com piscinas termais direto da fonte e parque aquático: principal motivo de visita e abundante.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "beleza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Mirantes sobre o vale, um deles com vista parcialmente tapada pela vegetação; interesse local, sem reconhecimento além do termal.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia sobre Gravatal não traz alertas a turistas; nota só pela ausência de menção (limite 7). Pedra do Índio exige estrada íngreme.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Seis hotéis termais (spa, tobogã, cabanas), pousadas e apartamentos de R$ 159 a R$ 1.316; sem hotel de luxo de rede.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "23 km de Tubarão, 142 km de Florianópolis; aeroporto de Jaguaruna a 51 km por estrada; guia recomenda carro para os pontos turísticos.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pedra do Índio: 1 km a pé (ou 500 m de 4x4 após 5 km de estrada íngreme) e Mirante Tataywarê; sem rede de trilhas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem rio ou lago para flutuação citado; banho é em piscinas termais, que não contam como mergulho.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Wikipédia cita apenas o antigo Porto de Gravatal, sem passeio de barco atual.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.radical": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nenhuma atividade radical (rapel, tirolesa, voo livre) citada; tobogã é de parque aquático, e não conta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "atividade.noturna": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Guia não cita bares ou vida noturna; só buffet de hotel aberto ao público. Nota por ausência de menção.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.sozinho": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pouco a fazer além das termas; carro recomendado e hotéis termais cobrados por casal (média por noite alta).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cabanas e apartamentos de casal com piscina termal, spa; momondo mostra média de quartos românticos e spa acima de R$ 1.600.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.familia": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Parque aquático (Aquativo, ingresso R$ 40 criança), tobogã e piscinas térmicas nos hotéis; quartos família no momondo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "passeio.amigos": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Termas e parque aquático funcionam para grupos, mas sem vida noturna ou atividades de aventura citadas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "temporada.meses_alta": {
+      "valor": [],
+      "unidade": "meses",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Gravatal",
+          "titulo": "Gravatal – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R5, issue #22): sem temporada de lazer definida nas fontes, lista vazia (nenhum mês de alta; com R4, alta = baixa). Motivo original: destino de ano inteiro; guia só aponta pico em feriados prolongados e fins de semana, sem temporada de lazer definida por mês (momondo indica dezembro mais caro, fonte única)",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 185,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Pousada ~R$ 200/2 (R$ 100; momondo R$ 159–259) + comida R$ 85 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + Aquativo adulto R$ 80; preços 2026, fora de temporada. Sem o passeio (issue #67): 265 − 80 = 185.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 185,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 185 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 405,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Termas Park Hotel, termal mais barato, R$ 535/2 (R$ 268) + comida R$ 135 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + passeio R$ 40 (Pedra do Índio R$ 10 e extras); 2026. Sem o passeio (issue #67): 445 − 40 = 405.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 405,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 405 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 855,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Topo local (sem luxo de rede): Hotel Internacional R$ 1.316/2 (R$ 658) + comida R$ 195 (Numbeo Brasil 2026 (proxy nacional, sem preço local)) + passeio R$ 40; preço momondo 2026, data não informada. Sem o passeio (issue #67): 895 − 40 = 855.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 855,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 855 × fator 1.00 (sem temporada de lazer: sem sobrepreço sazonal).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 13,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=4206207. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=4206207. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    },
+    "custo.passeio": {
+      "valor": 40,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/gravatal",
+          "titulo": "Hotéis em Gravatal – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/gravatal-sc/",
+          "titulo": "Termas do Gravatal: 6 hotéis termais e 7 pontos turísticos – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Passeio de R$ 40 incluindo Pedra do Índio (R$ 10) e extras (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-13"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1764929 (P625)."
+}

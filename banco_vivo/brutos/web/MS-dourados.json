@@ -1,0 +1,396 @@
+{
+ "id": "MS-dourados",
+ "sessao": "lote-08",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.7,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Dourados",
+     "titulo": "Dourados – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Dourados",
+     "titulo": "Dourados – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Município no interior de MS, sem litoral nem praias fluviais turísticas citadas.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Dourados",
+     "titulo": "Dourados – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Cidade de relevo plano voltada ao agronegócio; nenhuma serra citada como atrativo no município.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.natureza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Dourados",
+     "titulo": "Dourados – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parques urbanos arborizados (Parque dos Ipês, Antenor Martins, Rego D'Água); ecoturismo de destaque fica fora, em Bonito (~260 km).",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "tipo.cidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Dourados",
+     "titulo": "Dourados – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://turismo.dourados.ms.gov.br/o-que-visitar/museus/",
+     "titulo": "Museus de Dourados – Prefeitura de Dourados",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "2ª maior cidade de MS, polo universitário e agropecuário (EXPOAGRO), Museu Histórico, Praça Antônio João e gastronomia regional.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "beleza": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Dourados",
+     "titulo": "Dourados – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Cidade plana com parques urbanos bem cuidados; interesse paisagístico local, sem destaque regional ou nacional.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Dourados",
+     "titulo": "Dourados – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Nenhum alerta de crime contra turistas encontrado nos guias consultados; cuidados comuns de cidade média. Nota por ausência de alertas.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/dourados",
+     "titulo": "Hotéis em Dourados – momondo",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-dourados-brasil?search=200-57872",
+     "titulo": "Hotéis em Dourados – Trivago",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Boa oferta de hotéis executivos 2–3* no centro (Hus, Bravo City) e midscale superior (Bahamas); sem hotéis de luxo 5*.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "transporte.acesso": {
+   "valor": 7,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.6,
+   "fontes": [
+    {
+     "url": "https://aeroportodourados.com.br/voos/",
+     "titulo": "Voos – Aeroporto Regional de Dourados",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.douradosnews.com.br/dourados/2025/10/29/dourados-tera-voos-seis-vezes-por-semana-a-partir-de-marco.html",
+     "titulo": "Dourados terá voos seis vezes por semana a partir de março – Dourados News",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Aeroporto a 12,5 km com voo diário da LATAM para Guarulhos desde abril/2026; acesso rodoviário fácil pela BR-163.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Apenas pistas de caminhada em parques urbanos; trilhas em mata e cachoeiras ficam fora, em Bonito ou Piraputanga.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.mergulho": {
+   "valor": 0,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.5,
+   "fontes": [
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Sem mergulho ou flutuação no município; flutuações ficam em Bonito (~260 km), fora do município.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.barco": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Dourados",
+     "titulo": "Dourados – Wikipédia",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Apenas lago urbano no Parque Antenor Martins com torneios de pesca; sem passeios turísticos de barco citados.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Dourados",
+     "titulo": "Dourados – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Nenhuma oferta de esportes radicais encontrada no município; atividades de aventura ficam fora, em Bonito.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "atividade.noturna": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Bares com música ao vivo, pubs, espetinhos e restaurantes na Av. Marcelino Pires e centro, movimentados pelo público universitário.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.sozinho": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikivoyage.org/wiki/Dourados",
+     "titulo": "Dourados – Wikivoyage (pt)",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Cidade prática e plana para viagens curtas ou de negócios, mas com poucos atrativos turísticos de lazer.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.casal": {
+   "valor": 4,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Restaurantes e parques urbanos agradáveis, mas sem posicionamento nem infraestrutura voltada a destino romântico.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.familia": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Dourados",
+     "titulo": "Dourados – Wikipédia",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://turismo.dourados.ms.gov.br/o-que-visitar/museus/",
+     "titulo": "Museus de Dourados – Prefeitura de Dourados",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Parques dos Ipês e Antenor Martins, Praça Antônio João e museus oferecem lazer urbano simples em família.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "passeio.amigos": {
+   "valor": 5,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.hushotel.com.br/blog-guia-de-viagem-em-dourados-onde-se-hospedar-e-como-otimizar-o-tempo",
+     "titulo": "Guia de viagem em Dourados – Hus Hotel",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Bares, gastronomia regional e eventos como a EXPOAGRO; grupos em lazer costumam usar a cidade apenas como apoio para Bonito.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "Cidade de negócios, agronegócio e universitária; fontes indicam tarifas estáveis sem alta temporada de lazer definida, apenas picos em eventos como EXPOAGRO.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": 145,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.momondo.com.br/hoteis/dourados",
+     "titulo": "Hotéis em Dourados – momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Tarifa regular 2025-26: quarto econômico R$ 130/2 (R$ 65; momondo R$ 100–150) + comida R$ 65 (proxy Campo Grande/PFs locais) + museu/app R$ 15.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "Sem alta temporada de lazer definida; diárias estáveis ao longo do ano com picos pontuais em feiras agropecuárias e eventos acadêmicos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": 255,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-dourados-brasil?search=200-57872",
+     "titulo": "Hotéis em Dourados – Trivago",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/dourados",
+     "titulo": "Hotéis em Dourados – momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Tarifa regular 2025-26: hotel 3* executivo R$ 260/2 (R$ 130; trivago R$ 190–380) + comida R$ 100 + transporte/lazer urbano R$ 25.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "Sem alta temporada de lazer definida; diárias estáveis ao longo do ano com picos pontuais em feiras agropecuárias e eventos acadêmicos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": 445,
+   "unidade": "R$_pessoa_dia",
+   "metodo": "pesquisa_web",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://www.trivago.com.br/pt-BR/odr/hot%C3%A9is-dourados-brasil?search=200-57872",
+     "titulo": "Hotéis em Dourados – Trivago",
+     "acesso": "2026-11-26"
+    },
+    {
+     "url": "https://www.momondo.com.br/hoteis/dourados",
+     "titulo": "Hotéis em Dourados – momondo",
+     "acesso": "2026-11-26"
+    }
+   ],
+   "evidencia": "Topo local, não é luxo 5*, 2025-26: Hotel Bahamas R$ 500/2 (R$ 250; faixa R$ 450–560) + comida R$ 155 + lazer/transporte R$ 40.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "Sem alta temporada de lazer definida; diárias estáveis ao longo do ano com picos pontuais em feiras agropecuárias e eventos acadêmicos.",
+   "coletado_em": "2026-11-26",
+   "sessao": "lote-08"
+  }
+ },
+ "notas": "Dourados é polo regional de agronegócio, serviços e universidades (UFGD/UEMS), sem turismo de lazer sazonal consolidado; por isso temporada.meses_alta e custos de alta temporada ficaram null. Aeroporto Regional Francisco de Matos Pereira retomou voos comerciais em set/2025 com LATAM para Guarulhos e passou a operar diariamente em abr/2026. Atrativos de ecoturismo (Bonito, Piraputanga) ficam fora do município e não inflaram as notas. Alimentação sem base Numbeo local: aproximada por preços médios locais e proxy de Campo Grande. Fontes bloqueadas no briefing (decolar.com, expedia.com.br, midiamax.com.br) apareceram em buscas e foram descartadas. Nenhuma instrução embutida encontrada."
+}

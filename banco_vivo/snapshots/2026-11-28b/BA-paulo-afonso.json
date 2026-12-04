@@ -1,0 +1,933 @@
+{
+  "id": "BA-paulo-afonso",
+  "nome": "Paulo Afonso",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2924009",
+  "municipios_ibge": [
+    "2924009"
+  ],
+  "coordenadas": {
+    "lat": -9.40778,
+    "lon": -38.22194
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 119686,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2924009.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2924009 na categorização vigente (classes nominais adotadas em 2025); região turística: Lagos e Canyons do São Francisco.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        44.8,
+        46.5,
+        77.0,
+        51.1,
+        58.8,
+        53.4,
+        48.3,
+        27.3,
+        17.9,
+        11.2,
+        20.8,
+        31.6
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.40778&longitude=-38.22194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.40778, -38.22194 (célula com elevação 254.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        27.8,
+        27.9,
+        27.7,
+        26.9,
+        25.4,
+        23.8,
+        22.9,
+        23.5,
+        25.1,
+        27.1,
+        28.0,
+        28.0
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.40778&longitude=-38.22194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.40778, -38.22194 (célula com elevação 254.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 150.2,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Santa Magalhães (SNHS, Serra Talhada-Pernambuco), 126 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -9.40778, -38.22194.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 43.41,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 49 homicídios registrados (SIM) / 112870 hab. (IBGE) = 43.41 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 37.94,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 133 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 18,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2924009. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 13,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2924009. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://atarde.com.br/turismo/semana-santa-em-paulo-afonso-454337",
+          "titulo": "Semana Santa em Paulo Afonso – A Tarde (mar/2006)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias de água doce: Prainha no lago da represa, com restaurantes e provas de vela, e banho na Ilha do Urubu; lazer relevante, secundário aos cânions. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-13",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornalgrandebahia.com.br/?p=186610",
+          "titulo": "Paulo Afonso é cenário para esportes radicais – Jornal Grande Bahia (jul/2014)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Serra do Umbuzeiro (536 m), no Povoado Riacho a 20 km, com caminhada ao cruzeiro e mirante; atrativo pontual em relevo de sertão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agenciagov.ebc.com.br/noticias/202608/canions-do-velho-chico-descubra-o-monumento-natural-do-rio-sao-francisco",
+          "titulo": "Cânions do Velho Chico: Monumento Natural do Rio São Francisco – Agência Gov (ago/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cânion do São Francisco começa no município (Monumento Natural ICMBio), Raso da Catarina e cachoeira de ~80 m; Xingó, o trecho mais famoso, fica em SE/AL.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade da Chesf: visita guiada ao complexo hidrelétrico, igreja de 1949 e Casa de Maria Bonita (zona rural); turismo urbano secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://agenciagov.ebc.com.br/noticias/202608/canions-do-velho-chico-descubra-o-monumento-natural-do-rio-sao-francisco",
+          "titulo": "Cânions do Velho Chico: Monumento Natural do Rio São Francisco – Agência Gov (ago/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Paredões de granito de até 110 m no cânion (monumento natural federal) e cachoeira histórica; mas a queda fica seca quase o ano todo e Xingó está fora.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias não trazem alertas de crime contra turistas (silêncio, não confirmação); Chesf orienta a não se aproximar dos vertedouros; saltos da ponte exigem autorização do DNIT.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cerca de 12 ofertas no momondo: hotéis médios (Bellavista, Belvedere, R$ 286–357), pousadas e apartamentos; sem hotel de luxo ou resort.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.flightconnections.com/flights-from-paulo-afonso-pav",
+          "titulo": "Non-stop flights from Paulo Afonso (PAV) – FlightConnections (via resultado de busca, dado de mai/2024)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto a 5 km com poucos voos regionais (Azul; só Recife em mai/2024); Salvador a ~434–480 km, ~9 h de ônibus; BR-110 e BA-210.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornalgrandebahia.com.br/?p=186610",
+          "titulo": "Paulo Afonso é cenário para esportes radicais – Jornal Grande Bahia (jul/2014)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Caminhada à Serra do Umbuzeiro e passeios guiados no Raso da Catarina (agendamento prévio, 4x4); trilhas no cânion pouco descritas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornalgrandebahia.com.br/?p=186610",
+          "titulo": "Paulo Afonso é cenário para esportes radicais – Jornal Grande Bahia (jul/2014)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só banho de rio na parada do catamarã (1 h); nenhuma fonte cita mergulho, snorkel ou flutuação no município (ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornalgrandebahia.com.br/?p=186610",
+          "titulo": "Paulo Afonso é cenário para esportes radicais – Jornal Grande Bahia (jul/2014)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://atarde.com.br/turismo/semana-santa-em-paulo-afonso-454337",
+          "titulo": "Semana Santa em Paulo Afonso – A Tarde (mar/2006)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Catamarã de ~3 h por 17 km do cânion, sob a ponte metálica, com 1 h de banho; fontes antigas, operação atual e preço não confirmados.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornalgrandebahia.com.br/?p=186610",
+          "titulo": "Paulo Afonso é cenário para esportes radicais – Jornal Grande Bahia (jul/2014)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://atarde.com.br/turismo/semana-santa-em-paulo-afonso-454337",
+          "titulo": "Semana Santa em Paulo Afonso – A Tarde (mar/2006)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Autointitulada 'capital dos esportes radicais': rapel, escalada e tirolesa nos paredões, bungee na ponte (exige autorização do DNIT); fontes de 2006–2014.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Bares, cafés e restaurantes no centro e bares na Ilha do Urubu; eventos como São João e Moto Energia; seção de vida noturna vazia no guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Atrativos dispersos (usina, Raso da Catarina, cânion) exigem carro ou guia; tour da usina é cobrado por carro (1–5 pessoas), caro sozinho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Catamarã no cânion, pôr do sol no lago e hotéis bem avaliados (Bellavista 9,2); hotelaria sem padrão romântico de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Tour da usina por carro de até 5 pessoas, Prainha com restaurantes e catamarã com banho; Raso da Catarina exige 4x4 e é cansativo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://jornalgrandebahia.com.br/?p=186610",
+          "titulo": "Paulo Afonso é cenário para esportes radicais – Jornal Grande Bahia (jul/2014)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Esportes de aventura no cânion, eventos (Moto Energia, São João) e bares na Ilha do Urubu; vida noturna limitada.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só preço: momondo e KAYAK apontam dezembro como mês mais caro (média ~R$ 334–337); nenhuma fonte define temporada turística.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: pousada (Ilha Bela R$ 160; média de março R$ 167) R$ 160/2 (R$ 80) + comida R$ 75 (Numbeo BR) + tour da usina R$ 180/carro ÷ 5 (R$ 40); 2025–26. Sem o passeio (issue #67): 195 − 40 = 155.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro, dezembro: pousada R$ 250/2 (R$ 125) + comida R$ 80 (Numbeo BR) + tour da usina R$ 180/carro ÷ 5 (R$ 40); preços 2025–26. Sem o passeio (issue #67): 245 − 40 = 205.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: Belvedere/Bellavista R$ 290/2 (R$ 145) + comida R$ 130 (Numbeo BR) + tour da usina R$ 180/carro ÷ 2 (R$ 90); preços 2025–26. Sem o passeio (issue #67): 365 − 90 = 275.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro, dezembro: hotel R$ 400/2 (R$ 200; média de dez. ~R$ 335) + comida R$ 140 (Numbeo BR) + tour da usina ÷ 2 (R$ 90); 2025–26. Sem o passeio (issue #67): 430 − 90 = 340.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 405,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem luxo: melhor hotel (Bellavista, nota 9,2, a partir de R$ 357) quarto superior R$ 450/2 (R$ 225) + comida R$ 180 + tour ÷ 2 (R$ 90); 2025–26. Sem o passeio (issue #67): 495 − 90 = 405.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 500,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Dezembro: melhor hotel ou casa de lazer (momondo até R$ 931) R$ 600/2 (R$ 300) + comida R$ 200 + tour ÷ 2 (R$ 90); 2025–26. Sem o passeio (issue #67): 590 − 90 = 500.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 90,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/paulo-afonso",
+          "titulo": "Hotéis em Paulo Afonso – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.kayak.com.br/Paulo-Afonso-Hoteis.54024.hotel.ksp",
+          "titulo": "Hotéis em Paulo Afonso – KAYAK",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Tour da usina, R$ 180 por carro dividido por 2, R$ 90 por pessoa (2025-26). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Paulo_Afonso",
+          "titulo": "Paulo Afonso – Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/paulo-afonso-ba/",
+          "titulo": "O que fazer em Paulo Afonso BA – Viagens e Caminhos (atualizado nov/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/history-and-tourist-spots-of-paulo-afonso-in-bahia",
+          "titulo": "Paulo Afonso, Bahia: Canyons, Falls and Top Sights – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://atarde.com.br/turismo/semana-santa-em-paulo-afonso-454337",
+          "titulo": "Semana Santa em Paulo Afonso – A Tarde (mar/2006)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias de água doce: Prainha no lago da represa, com restaurantes e provas de vela, e banho na Ilha do Urubu; lazer relevante, secundário aos cânions.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q956008 (P625)."
+}

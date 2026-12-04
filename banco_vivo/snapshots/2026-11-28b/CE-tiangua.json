@@ -1,0 +1,830 @@
+{
+  "id": "CE-tiangua",
+  "nome": "Tianguá",
+  "uf": "CE",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2313401",
+  "municipios_ibge": [
+    "2313401"
+  ],
+  "coordenadas": {
+    "lat": -3.73194,
+    "lon": -40.99194
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 87757,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2313401.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 2313401 na categorização vigente (classes nominais adotadas em 2025); região turística: Mirante da Ibiapaba.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 115.6,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Comandante Ariston Pessoa (SBJE, Cruz-Ceará), 885 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -3.73194, -40.99194.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 65.03,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 53 homicídios registrados (SIM) / 81506 hab. (IBGE) = 65.03 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 45.5,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 107 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.praia": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Município serrano sem litoral; só a 'prainha' do Açude Jaburu (~20 km), usada nos fins de semana e para pesca.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/o-que-fazer-na-serra-da-ibiapaba-veja-dicas-imperdiveis-de-cachoeiras-e-trilhas-na-regiao-1.3539197",
+          "titulo": "O que fazer na Serra da Ibiapaba? – Diário do Nordeste (27/07/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede a ~775 m no planalto da Ibiapaba, clima ameno (médias 22–24 °C), subida da Serra Grande e mirantes (Cabeça da Nega, Espelho da Vida). Sem clima de serra (mês mais frio com média de 21,9 °C, ≥ 20 °C): teto 4 em tipo.serra (issue #86); a nota do relevo (8) está em extra.serra_relevo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "migrar_serra_clima"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cachoeiras Cana Verde (30 m) e São Gonçalo, RPPN Cachoeira da Floresta (250 ha, 6 trilhas) e parte do PARNA de Ubajara (ladeira da serra).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Catedral de Sant'Ana (1882), antigo convento franciscano, Cristo Ressuscitado de 16 m e casarão de 1880; interesse local.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/o-que-fazer-na-serra-da-ibiapaba-veja-dicas-imperdiveis-de-cachoeiras-e-trilhas-na-regiao-1.3539197",
+          "titulo": "O que fazer na Serra da Ibiapaba? – Diário do Nordeste (27/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Escarpa da Ibiapaba com mirantes e cachoeiras de alcance regional; as atrações mais famosas (teleférico, Gruta de Ubajara) ficam em Ubajara, fora do município.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/seguranca/adolescente-e-morto-a-tiros-em-via-publica-no-centro-de-tiangua-1.3799367",
+          "titulo": "Adolescente é morto a tiros em via pública no centro de Tianguá – Diário do Nordeste",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/seguranca/cabo-da-pm-e-quatro-criminosos-morrem-em-operacao-policial-em-tiangua-1.3726305",
+          "titulo": "Cabo da PM e quatro criminosos morrem em operação policial em Tianguá – Diário do Nordeste",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Imprensa noticia com frequência violência ligada a facções na sede (adolescente morto a tiros no centro, operação policial com mortes); nenhum caso com turistas encontrado.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hotéis e pousadas de R$ 105 a R$ 402 (Hotel Cascata, Muda Hotel, Villa Suíça Ibiapaba); média 4 estrelas R$ 412; sem luxo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "transporte.acesso": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/o-que-fazer-na-serra-da-ibiapaba-veja-dicas-imperdiveis-de-cachoeiras-e-trilhas-na-regiao-1.3539197",
+          "titulo": "O que fazer na Serra da Ibiapaba? – Diário do Nordeste (27/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Cerca de 310–350 km de Fortaleza pela BR-222 (~5 h de carro); ônibus Guanabara frequentes; aeroporto regular mais próximo é o de Jericoacoara (Cruz).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.trilha": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Trilhas Mangabeira, Marinema (com descidas por corda), Espia e Pinga, além de 6 trilhas na RPPN Cachoeira da Floresta; condutor no PARNA.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Só banho em piscina natural da Cascatinha e em cachoeiras (sazonais, out–jul); nenhuma fonte cita mergulho ou flutuação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.barco": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhum passeio de barco citado; só pesca esportiva no Açude Jaburu.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/ceara-visto-de-cima-os-lugares-ideais-para-experimentar-passeios-de-balao-paraquedas-e-mais-1.3278269",
+          "titulo": "Ceará visto de cima: lugares para voo livre e mais – Diário do Nordeste (15/09/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://www.buser.com.br/destinos/pontos-turisticos/ce/tiangua/rampa-de-voo-livre-de-tiangua",
+          "titulo": "Rampa de Voo Livre de Tianguá – Buser",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Rampa de voo livre no Sítio do Bosco (asa-delta/parapente), rapel e tirolesa na RPPN Cachoeira da Floresta.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "atividade.noturna": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Nenhuma fonte descreve vida noturna (seção vazia no Wikivoyage); só festas sazonais (juninas, Sant'Ana em julho, carnaval).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Hostel (Casa da Maia) e hotéis baratos; trilhas do PARNA exigem condutor; pouca estrutura voltada a viajante solo.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Clima ameno, mirantes e chalés (Balneário Cascata Chalés, Villa Suíça); poucas pousadas de charme citadas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Prainha do Açude Jaburu, piscina natural da Cascatinha e Cristo; parte das trilhas é difícil (descidas por corda).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/o-que-fazer-na-serra-da-ibiapaba-veja-dicas-imperdiveis-de-cachoeiras-e-trilhas-na-regiao-1.3539197",
+          "titulo": "O que fazer na Serra da Ibiapaba? – Diário do Nordeste (27/07/2024)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/verso/ceara-visto-de-cima-os-lugares-ideais-para-experimentar-passeios-de-balao-paraquedas-e-mais-1.3278269",
+          "titulo": "Ceará visto de cima: lugares para voo livre e mais – Diário do Nordeste (15/09/2022)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikivoyage (en, esboço)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Camping no Sítio do Bosco, voo livre, rapel e trilhas; festas sazonais.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        12
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/inverno-no-ceara-veja-cinco-cidades-para-sentir-frio-em-julho-no-estado-1.3663856",
+          "titulo": "Inverno no Ceará: cidades para sentir frio em julho – Diário do Nordeste (26/06/2025)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "momondo: dezembro é o mês mais caro (~R$ 555) e agosto o mais barato; junho–julho são os meses mais frios da serra, com festas juninas e de Sant'Ana.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede de Tianguá: hotel simples R$ 130/noite p/2 (R$ 65; Hotel Cascata R$ 105, momondo 2026) + comida R$ 90 (QCV Fortaleza, proxy) + condutor de trilha R$ 30 (ICMBio R$ 10–50, 2024). Sem o passeio (issue #67): 185 − 30 = 155.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 205,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede de Tianguá: hotel simples R$ 220/noite p/2 (R$ 110; dezembro é o mês mais caro) + comida R$ 95 + condutor R$ 30. Alta estimada; 2026. Sem o passeio (issue #67): 235 − 30 = 205.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 245,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede de Tianguá: pousada/flat R$ 230/noite p/2 (R$ 115; Pousada Vasconcelos R$ 220, 3 estrelas R$ 210) + comida R$ 128 + condutor R$ 30. 2026. Sem o passeio (issue #67): 275 − 30 = 245.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 340,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede de Tianguá: pousada R$ 400/noite p/2 (R$ 200) + comida R$ 140 + condutor R$ 30. Alta estimada; 2026. Sem o passeio (issue #67): 370 − 30 = 340.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 360,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede de Tianguá: melhor hotel local, não luxo: Villa Suíça/Muda R$ 400/noite p/2 (R$ 200) + comida R$ 160 + condutor exclusivo R$ 50. 2026. Sem o passeio (issue #67): 410 − 50 = 360.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 505,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede de Tianguá: melhor hotel local: R$ 650/noite p/2 em alta (R$ 325; 4 estrelas média R$ 412) + comida R$ 180 + condutor R$ 50. Alta estimada. Sem o passeio (issue #67): 555 − 50 = 505.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        108.9,
+        170.3,
+        236.4,
+        175.8,
+        61.8,
+        24.8,
+        15.2,
+        6.3,
+        5.2,
+        10.8,
+        23.3,
+        45.8
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.73194&longitude=-40.99194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -3.73194, -40.99194 (célula com elevação 775.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        22.5,
+        22.1,
+        21.9,
+        22.0,
+        22.4,
+        22.3,
+        22.5,
+        23.2,
+        23.8,
+        24.1,
+        24.0,
+        23.5
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.73194&longitude=-40.99194&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -3.73194, -40.99194 (célula com elevação 775.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2313401. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 6,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2313401. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/tiangua",
+          "titulo": "Hotéis em Tianguá – momondo",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/fortaleza",
+          "titulo": "Quanto custa viajar para Fortaleza – Quanto Custa Viajar",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/parque-nacional-de-ubajara-tudo-o-que-voce-precisa-saber-antes-de-ir-1.3552329",
+          "titulo": "Parque Nacional de Ubajara: tudo o que você precisa saber – Diário do Nordeste (31/08/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Condutor de trilha, R$ 30 por pessoa (faixa ICMBio R$ 10-50, 2024). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    },
+    "extra.serra_relevo": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Tianguá",
+          "titulo": "Tianguá – Wikipédia",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://diariodonordeste.verdesmares.com.br/estilo-de-vida/viagem/o-que-fazer-na-serra-da-ibiapaba-veja-dicas-imperdiveis-de-cachoeiras-e-trilhas-na-regiao-1.3539197",
+          "titulo": "O que fazer na Serra da Ibiapaba? – Diário do Nordeste (27/07/2024)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Sede a ~775 m no planalto da Ibiapaba, clima ameno (médias 22–24 °C), subida da Serra Grande e mirantes (Cabeça da Nega, Espelho da Vida).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-03"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q965707 (P625)."
+}

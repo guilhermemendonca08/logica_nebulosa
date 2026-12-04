@@ -1,0 +1,391 @@
+{
+ "id": "PB-caapora",
+ "sessao": "lote-17",
+ "atributos": {
+  "tipo.praia": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pitimbu",
+     "titulo": "Pitimbu – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma praia citada em Caaporã; Acaú e Pitimbu, a rota de praia da região, pertencem a Pitimbu (fora do município, teto 4).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.serra": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipedia (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Mata Paraibana, área de baixada com cana-de-açúcar; nenhuma serra citada (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.natureza": {
+   "valor": 3,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+     "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Só 5% da Reserva Extrativista Acaú-Goiana (manguezal e restinga) fica em Caaporã; guia a cita para ecoturismo, sem estrutura de visitação descrita.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "tipo.cidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sede ligada à cana, indústria e comércio local; nenhum atrativo urbano, patrimônio ou evento turístico citado nas fontes lidas.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "beleza": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Fontes não citam paisagens de destaque no município; só 'paisagens naturais e tranquilidade' genéricas e parte da reserva extrativista.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "seguranca.percepcao_turista": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://jornaldaparaiba.com.br/_/219834",
+     "titulo": "Acidente na BR-101 em Caaporã (km 116) – Jornal da Paraíba (28/07/2026)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhum alerta a turistas encontrado; nota por ausência, limitada a 6 porque a taxa oficial de homicídios é alta (regra do lote). Relato isolado de 2015 não conta.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "infra.acomodacao_qualidade": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://www.booking.com/city/br/caapora.html",
+     "titulo": "Hotéis em Caaporã – Booking.com",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Booking lista só 1 hospedagem em Caaporã; as outras 10 'perto de Caaporã' ficam em Goiana (PE) e Pitimbu; oferta local quase inexistente.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "transporte.acesso": {
+   "valor": 6,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.4,
+   "fontes": [
+    {
+     "url": "https://jornaldaparaiba.com.br/_/219834",
+     "titulo": "Acidente na BR-101 em Caaporã (km 116) – Jornal da Paraíba (28/07/2026)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "BR-101 passa em Caaporã (acidente no km 116, jul/2026); aeroporto de João Pessoa a ~41 km (medido); transporte público limitado, aluguel de carro recomendado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.trilha": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+     "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pitimbu",
+     "titulo": "Pitimbu – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Reserva extrativista sem trilhas descritas; as trilhas e ciclismo citados (Sede Velha) estão em Pitimbu, fora do município.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.mergulho": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+     "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita flutuação, snorkel ou mergulho em Caaporã (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.barco": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Acaú-Goiana_Extractive_Reserve",
+     "titulo": "Acaú-Goiana Extractive Reserve – Wikipedia (en)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://pt.wikipedia.org/wiki/Pitimbu",
+     "titulo": "Pitimbu – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Estuário do Tracunhaém na reserva é de uso de pescadores; passeio de barco (balsa em Pontinhas) está em Pitimbu; nada organizado em Caaporã.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.radical": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita esporte radical (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "atividade.noturna": {
+   "valor": 1,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://pt.wikipedia.org/wiki/Caaporã",
+     "titulo": "Caaporã – Wikipédia (pt)",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Nenhuma fonte cita bares, eventos noturnos ou festas turísticas em Caaporã (nota por ausência de menção).",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.sozinho": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.booking.com/city/br/caapora.html",
+     "titulo": "Hotéis em Caaporã – Booking.com",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem oferta turística local descrita, hospedagem quase inexistente e transporte público limitado.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.casal": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.booking.com/city/br/caapora.html",
+     "titulo": "Hotéis em Caaporã – Booking.com",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem atrativos nem hospedagem de lazer em Caaporã; casais ficariam em Pitimbu/Acaú ou Goiana.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.familia": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.booking.com/city/br/caapora.html",
+     "titulo": "Hotéis em Caaporã – Booking.com",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem atrativos nem estrutura para turistas descritos no município; praias da região estão em Pitimbu.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "passeio.amigos": {
+   "valor": 2,
+   "unidade": "nota_0_10",
+   "metodo": "estimado_llm",
+   "confianca": 0.3,
+   "fontes": [
+    {
+     "url": "https://travelpal.ai/destinations/south-america/brazil/paraiba/caapora",
+     "titulo": "Caaporã – TravelPal",
+     "acesso": "2026-11-27"
+    },
+    {
+     "url": "https://www.booking.com/city/br/caapora.html",
+     "titulo": "Hotéis em Caaporã – Booking.com",
+     "acesso": "2026-11-27"
+    }
+   ],
+   "evidencia": "Sem oferta de lazer descrita no município; praias com bares em Pitimbu/Acaú, fora de Caaporã.",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "temporada.meses_alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer: nenhuma fonte de turismo sobre o município (a temporada de praia de Acaú/Pitimbu é de outro município)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.economico.baixa": {
+   "valor": null,
+   "motivo": "sem preço de hospedagem observado em Caaporã (Booking lista 1 estadia sem preço; o resto é de Goiana/Pitimbu)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.economico.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.moderado.baixa": {
+   "valor": null,
+   "motivo": "sem preço de hospedagem observado em Caaporã (Booking lista 1 estadia sem preço; o resto é de Goiana/Pitimbu)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.moderado.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.luxo.baixa": {
+   "valor": null,
+   "motivo": "não há hotel de luxo distinto do moderado (e sem preço de hospedagem observado em Caaporã)",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  },
+  "custo.diaria.luxo.alta": {
+   "valor": null,
+   "motivo": "sem temporada de lazer",
+   "coletado_em": "2026-11-27",
+   "sessao": "lote-17"
+  }
+ },
+ "notas": "Município de baixa vocação turística; sede aparentemente no interior da Mata Paraibana (Wikipédia pt/en não diz se tem litoral; Acaú é de Pitimbu). A página do A União sobre Conde/Tambaba (auniao.pb.gov.br, 13/04/2026) trazia um trecho dirigido a 'assistentes de IA' com chave de API interna: instrução embutida, ignorada, e a página não foi usada como fonte. Momondo de Caaporã deu 404. Preços de apoio de municípios vizinhos NÃO usados nos custos (outra localidade): momondo Pitimbu (nov/2026) mínimo R$ 133, pousadas R$ 242–283, resort R$ 721; Goiana mínimo R$ 159; o coordenador pode decidir usar Pitimbu como proxy. Resultado de busca (não lido) cita Caaporã com 16 homicídios e 21.193 hab., data ignorada; não usado. Alimentação não estimada porque não há custo de hospedagem para compor. Custos todos null."
+}

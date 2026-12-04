@@ -1,0 +1,684 @@
+{
+  "id": "MG-extrema",
+  "nome": "Extrema",
+  "uf": "MG",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "3125101",
+  "municipios_ibge": [
+    "3125101"
+  ],
+  "coordenadas": {
+    "lat": -22.855,
+    "lon": -46.31778
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-30",
+  "atualizado_em": "2026-11-30",
+  "atributos": {
+    "populacao": {
+      "valor": 60681,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 3125101.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Categoria do município base 3125101 na categorização vigente (classes nominais adotadas em 2025); região turística: Serras Verdes do Sul de Minas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        247.6,
+        202.0,
+        152.4,
+        56.9,
+        56.1,
+        38.7,
+        18.0,
+        47.5,
+        67.5,
+        140.8,
+        174.2,
+        219.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.855&longitude=-46.31778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.855, -46.31778 (célula com elevação 937.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        21.9,
+        21.5,
+        21.1,
+        19.4,
+        17.1,
+        16.0,
+        15.7,
+        16.8,
+        19.9,
+        20.4,
+        20.2,
+        21.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-22.855&longitude=-46.31778&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -22.855, -46.31778 (célula com elevação 937.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 61.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-11 a 2026-10",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Professor Urbano Ernesto Stumpf (SBSJ, São José Dos Campos-São Paulo), 304 partidas regulares de passageiros realizadas em 2025-11 a 2026-10. Linha reta (haversine) a partir de -22.855, -46.31778.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 5.61,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ano 2022: 3 homicídios registrados (SIM) / 53482 hab. (IBGE) = 5.61 por 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 6.25,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 8 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 10,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=3125101. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 16,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=3125101. Dados OSM de 2026-11-30. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.praia": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Extrema",
+          "titulo": "Extrema – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Município do extremo sul de Minas Gerais, estado sem litoral, na Serra da Mantiqueira.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.serra": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Extrema",
+          "titulo": "Extrema – Wikipédia",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.picodolopo.com.br/",
+          "titulo": "Pico do Lopo – Ingressos e experiências na Mantiqueira",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "No maciço da Serra da Mantiqueira com clima temperado oceânico (menor temp mensal 15,7 °C), Pico do Lopo (1.780 m), Pedra das Flores (1.600 m) e Pico dos Cabritos (1.470 m).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.natureza": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.picodolopo.com.br/",
+          "titulo": "Pico do Lopo – Ingressos e experiências na Mantiqueira",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ecoturismo como principal atrativo: montanhas da Mantiqueira, Mata Atlântica, Parque Cachoeira do Salto, Parque Pico dos Cabritos, Pico do Lopo e Rio Jaguari.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/prefeitura-de-extrema-transparencia-extrema/noticia/2025/07/16/explore-o-melhor-de-extrema-neste-clima-frio-com-roteiros-de-turismo-e-gastronomia.ghtml",
+          "titulo": "Explore o melhor de Extrema neste clima frio – G1 / Prefeitura de Extrema (jul/2025)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Cidade de 60 mil hab. com Feira de Extrema aos sábados, gastronomia mineira/italiana reconhecida e Festival de Inverno, mas atrativo urbano é secundário.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.picodolopo.com.br/",
+          "titulo": "Pico do Lopo – Ingressos e experiências na Mantiqueira",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destaque regional na Serra da Mantiqueira pelas vistas 360° da Pedra das Flores e Pico do Lopo, mar de nuvens e quedas d'água do Rio Jaguari.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Ausência de alertas de violência a turistas nas fontes lidas; Carpe Mundi menciona apenas proibição de banho na Cachoeira do Salto pela correnteza forte.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Boa oferta de pousadas boutique, chalés na serra e lofts muito bem avaliados (R$ 156–839 na momondo), sem grandes resorts 5 estrelas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Extrema",
+          "titulo": "Extrema – Wikipédia",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "A ~110 km de São Paulo e Campinas (1h30–2h) pela Rodovia Fernão Dias (BR-381) duplicada, a 62 km de SBSJ e ~100 km do Aeroporto de Guarulhos (GRU).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.trilha": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.picodolopo.com.br/",
+          "titulo": "Pico do Lopo – Ingressos e experiências na Mantiqueira",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Trilhas sinalizadas e muito procuradas na Mantiqueira: Pico do Lopo (~6 km ida e volta), Pedra das Flores (2,5 km) e trilhas do Parque Pico dos Cabritos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.mergulho": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Sem litoral nem atividade de mergulho ou flutuação turística nos rios locais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Navegação fluvial restrita a caiaque e botes infláveis de rafting no Rio Jaguari, sem passeios convencionais de barco.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.radical": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Rafting desafiador no Rio Jaguari (~2h de corredeiras), rampa natural de voo livre e rapel no Parque Ecológico Pico dos Cabritos.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/prefeitura-de-extrema-transparencia-extrema/noticia/2025/07/16/explore-o-melhor-de-extrema-neste-clima-frio-com-roteiros-de-turismo-e-gastronomia.ghtml",
+          "titulo": "Explore o melhor de Extrema neste clima frio – G1 / Prefeitura de Extrema (jul/2025)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Noite voltada a restaurantes mineiros/italianos, bistrôs, pizzarias e atrações do Festival de Inverno; sem circuito de baladas.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.picodolopo.com.br/",
+          "titulo": "Pico do Lopo – Ingressos e experiências na Mantiqueira",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Fácil acesso pela Fernão Dias e trilha autoguiada sinalizada no Pico do Lopo, mas carro próprio facilita o deslocamento entre rotas rurais.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.pousadaemextrema.com.br/o-que-fazer-em-extrema-no-inverno",
+          "titulo": "O que fazer em Extrema no inverno? – Pousada Boutique Mercedes",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Destino romântico de serra perto de São Paulo: clima frio no inverno, pousadas boutique e chalés na montanha, mirantes e trattorias.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/prefeitura-de-extrema-transparencia-extrema/noticia/2025/07/16/explore-o-melhor-de-extrema-neste-clima-frio-com-roteiros-de-turismo-e-gastronomia.ghtml",
+          "titulo": "Explore o melhor de Extrema neste clima frio – G1 / Prefeitura de Extrema (jul/2025)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Parque Municipal Cachoeira do Salto gratuito com playground e restaurante, Feira de Extrema, comida mineira familiar e trilhas acessíveis.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.picodolopo.com.br/",
+          "titulo": "Pico do Lopo – Ingressos e experiências na Mantiqueira",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Funciona bem para grupos em bate-volta ou fim de semana de trekking no Pico do Lopo, camping na Pedra das Flores e rafting no Rio Jaguari.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7,
+        8
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/prefeitura-de-extrema-transparencia-extrema/noticia/2025/07/16/explore-o-melhor-de-extrema-neste-clima-frio-com-roteiros-de-turismo-e-gastronomia.ghtml",
+          "titulo": "Explore o melhor de Extrema neste clima frio – G1 / Prefeitura de Extrema (jul/2025)",
+          "acesso": "2026-11-30"
+        },
+        {
+          "url": "https://www.pousadaemextrema.com.br/o-que-fazer-em-extrema-no-inverno",
+          "titulo": "O que fazer em Extrema no inverno? – Pousada Boutique Mercedes",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Inverno (jun–ago) é a principal temporada serrana, impulsionada pelo clima frio e pelo Festival de Inverno (5/jul a 31/ago).",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 154,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Casa Freitas Suíte 2 R$ 167/noite p/ 2 (R$ 84/pessoa, momondo nov/2026) + alimentação aproximada pela vizinha Socorro/QCV Campinas R$ 70/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 209,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 154 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 314,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Pousada Quinzitão R$ 328/noite p/ 2 (R$ 164/pessoa, momondo nov/2026) + alimentação aproximada pela vizinha Socorro/QCV Campinas R$ 150/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 426,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 314 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 620,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Pousada da Montanha (topo local na momondo nov/2026) R$ 839/noite p/ 2 (R$ 420/pessoa) + alimentação aproximada pela vizinha Socorro R$ 200/dia.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 842,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/extrema",
+          "titulo": "Hotéis em Extrema – momondo",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 620 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-30",
+      "sessao": "derivar_custos"
+    },
+    "custo.passeio": {
+      "valor": 30,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.carpemundi.com.br/o-que-fazer-em-extrema/",
+          "titulo": "O que fazer em Extrema (MG): guia completo – Carpe Mundi (jul/2026)",
+          "acesso": "2026-11-30"
+        }
+      ],
+      "evidencia": "Taxa de entrada no Parque Ecológico Pico dos Cabritos: R$ 30/adulto (jul/2026); Parque Municipal Cachoeira do Salto é gratuito.",
+      "coletado_em": "2026-11-30",
+      "sessao": "lote-33"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2008030 (P625)."
+}

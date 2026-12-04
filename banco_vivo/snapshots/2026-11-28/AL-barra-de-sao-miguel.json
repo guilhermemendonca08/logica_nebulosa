@@ -1,0 +1,834 @@
+{
+  "id": "AL-barra-de-sao-miguel",
+  "nome": "Barra de São Miguel",
+  "uf": "AL",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2700607",
+  "municipios_ibge": [
+    "2700607"
+  ],
+  "coordenadas": {
+    "lat": -9.83333,
+    "lon": -35.9
+  },
+  "mtur_categoria": "C",
+  "criado_em": "2026-11-27",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 8124,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2700607.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Categoria do município base 2700607 na categorização vigente (classes nominais adotadas em 2025); região turística: REGIÃO CAMINHO DAS ÁGUAS.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        69.9,
+        62.6,
+        117.7,
+        116.5,
+        220.1,
+        197.2,
+        173.4,
+        115.3,
+        78.5,
+        52.5,
+        58.1,
+        61.4
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.83333&longitude=-35.9&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.83333, -35.9 (célula com elevação 38.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.5,
+        26.8,
+        26.8,
+        26.5,
+        25.7,
+        24.7,
+        24.0,
+        24.0,
+        24.5,
+        25.4,
+        26.1,
+        26.4
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-9.83333&longitude=-35.9&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -9.83333, -35.9 (célula com elevação 38.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 37.8,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Zumbi dos Palmares (SBMO, Maceió-Alagoas), 10348 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -9.83333, -35.9.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 62.94,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Ano 2022: 5 homicídios registrados (SIM) / 7944 hab. (IBGE) = 62.94 por 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 56.55,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 14 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.praia": {
+      "valor": 9,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~8 km de costa com barreira de corais que forma piscinas naturais e mar calmo; Barra, Conchas e Niquim são o atrativo central. Gunga (Roteiro) e Francês (Marechal Deodoro) ficam fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Litoral baixo na foz do rio São Miguel; nenhuma fonte cita serra (nota por ausência de menção).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Reserva Ecológica dos Manguezais da Lagoa do Roteiro (742 ha, compartilhada com Roteiro), lagoa, recifes e criatório de ostras da Palateia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "tipo.cidade": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Vila de ~8 mil habitantes com igreja de São Joaquim e Santana, Corredor do Charme e orla com barracas; sem patrimônio histórico de destaque.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Piscina natural de corais, Lagoa do Roteiro com mangues e coqueirais e falésias do Gunga (fora); 'balneário mais badalado de Alagoas', entre destaque regional e nacional.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/serie-de-assassinatos-assusta-populacao-na-barra-de-sao-miguel-tres-pessoas-morreram-e-uma-sobreviveu/",
+          "titulo": "Série de atentados assusta população na Barra de São Miguel – TNH1 (06/04/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/policia-civil-vai-ate-a-praia-do-gunga-apurar-denuncia-de-extorsao-contra-turista/",
+          "titulo": "Polícia Civil vai à Praia do Gunga apurar denúncia de extorsão contra turista – TNH1 (08/01/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Abr/2026: 3 mortes em ataques a casas, sem prisões, ligação com tráfico não esclarecida; jan/2026: denúncias de extorsão em quiosque no Gunga (Roteiro); guias não alertam; leitora diz 'tranquila'.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~39 hospedagens no momondo: pousadas R$ 112–300, hotéis, flats, resorts (Barra Bali R$ 1.400; Kenoa R$ 2.220) e Ritz 5★; luxo presente, mas concentrado em poucas casas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto de Maceió (Zumbi dos Palmares) a ~38 km (medido), 30–45 min pela BR-101/AL-220 ou AL-101 Sul, com muitos voos; carro alugado recomendado, transporte público limitado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.trilha": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só caminhadas na Praia das Conchas e mountain bike/enduro como eventos; nenhuma trilha ecológica descrita.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.mergulho": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Flutuação/snorkel nas piscinas naturais da barreira de corais na maré baixa, citados como 'snorkeling' e 'natural pool diving' (não é mergulho autônomo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.barco": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://oantagonista.com.br/ladooa/turismo/vila-alagoana-a-30-km-de-maceio-transforma-o-mar-em-piscina-natural-gigante-gracas-a-uma-barreira-de-corais-rara-no-litoral-do-nordeste-e-vira-porta-de-entrada-da-praia-do-gunga/",
+          "titulo": "Vila alagoana a 30 km de Maceió… porta de entrada da Praia do Gunga – O Antagonista (21/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Barcos e lanchas saem da marina para recifes, Lagoa do Roteiro (mangues, bancos de areia, ostras) e Gunga todos os dias; passeios de caiaque e jet ski.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.radical": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Buggy e quadriciclo (~1,5 h até o Gunga), jet ski, ondas de surfe, Nordestino de Surf (set) e enduro de moto/jeep (abr); kitesurf não confirmado.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "atividade.noturna": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Bares e restaurantes (Vila Niquim, Life Beer Bar, Praêro Beach Club), Carnaval e festival de música em janeiro; nenhuma fonte descreve vida noturna.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/serie-de-assassinatos-assusta-populacao-na-barra-de-sao-miguel-tres-pessoas-morreram-e-uma-sobreviveu/",
+          "titulo": "Série de atentados assusta população na Barra de São Miguel – TNH1 (06/04/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia calma e passeios de um dia, mas oferta de hospedagem e transporte é pensada para casais e famílias e há alertas recentes de segurança.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.casal": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Apresentada como adequada a casais: mar calmo, pousadas bem avaliadas (9+) e resorts como Kenoa e Barra Bali.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.familia": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias da Barra e das Conchas descritas como boas para crianças (mar calmo, piscinas naturais), com restaurantes e passeios de um dia.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Buggy, barco, jet ski, beach club (Praêro) e eventos de surfe e mountain bike; vida noturna modesta.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        12,
+        1,
+        2
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.viagensecaminhos.com/barra-de-sao-miguel-al/",
+          "titulo": "Barra de São Miguel: praias e dicas de viagem – Viagens e Caminhos",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barra_de_São_Miguel_(Alagoas)",
+          "titulo": "Barra de São Miguel (Alagoas) – Wikipédia (pt)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Dez e jan são os meses mais cheios e caros ('evitar fim de dez a meados de jan'); fevereiro pelo Carnaval; festival de música em janeiro. Momondo (mar mais caro) só como apoio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 147,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "2026: Pousada Sua Casa R$ 153 (momondo, nov/2026; R$ 159 no guia) ÷2 = R$ 77 + comida R$ 70 (2 refeições baratas a R$ 35, média nacional Numbeo); sem passeio pago (preços de barco/buggy não achados).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 147 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "2026: Pousada Sete Mares R$ 300 (momondo, nov/2026; Village Barra R$ 305 no guia) ÷2 = R$ 150 + comida R$ 120 (R$ 35 + R$ 85, média nacional Numbeo); sem passeio pago.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 367,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 270 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 1280,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Kenoa Resort R$ 2.220 ('a partir de', guia jan/2026, sem data de estadia) ÷2 = R$ 1.110 + comida R$ 170 (2 jantares a R$ 85, Numbeo nacional); sem passeio pago.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1738,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R3, issue #22): baixa 1280 × fator 1.36 (mediana do fator observado em 238 destinos com temporada).",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 8,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2700607. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 4,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2700607. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-17"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barra-de-sao-miguel",
+          "titulo": "Hotéis em Barra de São Miguel – momondo (nov/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.dicasdeviagem.com/barra-de-sao-miguel/",
+          "titulo": "Barra de São Miguel – Dicas de Viagem (jan/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Custo de vida no Brasil – Numbeo (atual. 27/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta; preços de barco e buggy não foram achados.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q2027348 (P625)."
+}

@@ -1,0 +1,875 @@
+{
+  "id": "BA-barreiras",
+  "nome": "Barreiras",
+  "uf": "BA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2903201",
+  "municipios_ibge": [
+    "2903201"
+  ],
+  "coordenadas": {
+    "lat": -12.15278,
+    "lon": -44.99
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 172521,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2903201.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município com oferta turística complementar",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2903201 na categorização vigente (classes nominais adotadas em 2025); região turística: Caminhos do Oeste.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 8.5,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Dom Ricardo Weberberger (SNBR, Barreiras-Bahia), 457 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -12.15278, -44.99.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 36.94,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 59 homicídios registrados (SIM) / 159734 hab. (IBGE) = 36.94 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 27.57,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 131 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        172.2,
+        135.1,
+        152.3,
+        71.6,
+        18.3,
+        2.7,
+        0.6,
+        0.6,
+        10.1,
+        57.2,
+        169.0,
+        186.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 83236 BARREIRAS-BA (alt. 447.51 m), a 2.0 km das coordenadas do destino. Anual 976 mm; Open-Meteo 2015–2024 = 838 mm (-14%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        156.2,
+        138.0,
+        121.3,
+        84.9,
+        13.9,
+        1.3,
+        0.8,
+        1.5,
+        5.9,
+        32.7,
+        154.5,
+        127.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.15278&longitude=-44.99&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.15278, -44.99 (célula com elevação 467.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.6,
+        25.2,
+        25.4,
+        25.3,
+        24.8,
+        23.8,
+        23.3,
+        25.0,
+        27.1,
+        28.4,
+        26.3,
+        26.1
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-12.15278&longitude=-44.99&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -12.15278, -44.99 (célula com elevação 467.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 17,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2903201. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 33,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2903201. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem praia de areia citada; banho de rio no Rio de Ondas (7 km, com clubes, bares e pousadas) e no Cais do Rio Grande; balneário de corredeiras, não praia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Cidade no vale sob a Serra da Bandeira; Mirante da Serra do Mimo e outras serras no município; atrativo complementar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Rio de Ondas, Três Bocas e cachoeiras Acaba Vida (36 m) e Redondo (RPPN desde 2021) no município, mas a 58–90 km da sede; cavernas ficam em São Desidério.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Polo do agronegócio do oeste baiano; casarões do início do séc. XX, museu municipal e mercado; turismo urbano secundário.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Águas claras do Rio de Ondas e cachoeira de 36 m com piscina natural; destaque regional, sem reconhecimento nacional.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias sem alertas de crime contra turistas (silêncio, não confirmação); recomendam guia em trilhas pouco marcadas e evitar poços após chuva forte.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hotéis 2–3* voltados a negócios (Ventura, City House, Solar das Mangueiras, R$ 170–320), hostel e flats; sem hotel de luxo.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.panrotas.com.br/aviacao/empresas/2025/01/azul-inicia-novas-rotas-na-bahia-e-anuncia-voos-extras-para-carnaval-de-salvador_213137.html",
+          "titulo": "Azul inicia novas rotas na Bahia (Guanambi, Barreiras, Lençóis) – Panrotas (jan/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto na área urbana com voos regulares (Azul para Salvador desde jan/2025; Wikipédia cita Brasília e BH); Brasília a 613 km pela BR-020.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Trilhas no cerrado e acesso a pé às cachoeiras, com guia local recomendado; mirante da Serra do Mimo; pouca descrição de trilhas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só banho em piscinas naturais transparentes (Redondo, ~3 m); nenhuma fonte cita mergulho, snorkel ou flutuação organizada (ausência de menção).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Passeios de bote e canoagem no Rio de Ondas, canoagem e jet-ski no Rio Grande; atividade presente, sem operadoras citadas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boia-cross nas corredeiras do Rio de Ondas (até 2 h), rapel na Cachoeira do Acaba Vida e paredões para esportes de aventura.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/12272-circuito-rio-de-ondas-oferece-musica-e-lazer-aos-folioes-de-barreiras",
+          "titulo": "Circuito Rio de Ondas oferece música e lazer aos foliões de Barreiras – Bahia Notícias (fev/2018)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Restaurantes com música ao vivo, micareta Barreiras Folia, Carnaval com mais de 300 mil foliões e São João; seção 'Beba e saia' vazia no guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Há hostel barato e Rio de Ondas a 7 km da cidade; cachoeiras a 58–90 km exigem carro ou guia.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Mirante ao pôr do sol e cachoeiras com piscina natural; hotelaria de negócios, sem opções românticas de alto padrão.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guia descreve rios e cachoeiras com opções de lazer para famílias; clubes no Rio de Ondas; cachoeiras distantes por estrada de terra.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahianoticias.com.br/municipios/noticia/12272-circuito-rio-de-ondas-oferece-musica-e-lazer-aos-folioes-de-barreiras",
+          "titulo": "Circuito Rio de Ondas oferece música e lazer aos foliões de Barreiras – Bahia Notícias (fev/2018)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boia-cross e canoagem no Rio de Ondas, micareta Barreiras Folia e Carnaval com circuito no rio; trilhas e rapel.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://bahia.ws/en/guia-turismo-de-barreiras-na-bahia/",
+          "titulo": "Barreiras, Bahia: attractions, history and things to do – bahia.ws (atualizado out/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.bahia.ws/en/rio-de-ondas-acaba-vida-and-redondo-waterfalls-in-barreiras-bahia/",
+          "titulo": "Rio de Ondas, Acaba Vida and Redondo waterfalls in Barreiras – bahia.ws (atualizado nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Temporada de lazer na seca, maio–setembro, quando trilhas e estradas de terra melhoram (bahia.ws); momondo, porém, dá março como mês mais caro (R$ 265).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 160,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel 2* (Califórnia R$ 172; média de nov. R$ 152) R$ 170/2 (R$ 85) + comida R$ 75 (Numbeo BR); sem passeio pago (preço não achado); 2025–26.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 190,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel simples no pico R$ 220/2 (R$ 110; março, média R$ 265) + comida R$ 80 (Numbeo BR); sem passeio pago (preço não achado); 2025–26.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 270,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel 3* (Solar das Mangueiras R$ 256, City House R$ 273) R$ 280/2 (R$ 140) + comida R$ 130 (Numbeo BR); sem passeio pago; 2025–26.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 320,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro: hotel 3* no pico (Morubixaba R$ 320; média Trip.com R$ 306) R$ 360/2 (R$ 180) + comida R$ 140 (Numbeo BR); 2025–26.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 380,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Sem luxo: melhor flat/apartamento (momondo até R$ 402) ou suíte 3* R$ 400/2 (R$ 200) + comida R$ 180 (Numbeo BR, restaurante médio); 2025–26.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 450,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/barreiras",
+          "titulo": "Hotéis em Barreiras – momondo",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pico: melhor hotel/flat R$ 500/2 (R$ 250) + comida R$ 200 (Numbeo BR); sem passeio pago (boia-cross sem preço publicado); 2025–26.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.passeio": {
+      "valor": 60,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "derivado",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://br.trip.com/hotels/barreiras-hotels-list-4841/",
+          "titulo": "Melhores hotéis em Barreiras – Trip.com",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/country_result.jsp?country=Brazil",
+          "titulo": "Cost of Living in Brazil – Numbeo (média nacional, nov/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikivoyage.org/wiki/Barreiras",
+          "titulo": "Barreiras – Wikivoyage (pt)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Derivado (R6, issue #67): sem preço de passeio observado no destino, passeio = mediana dos passeios observados no banco (R$ 60, 248 destinos, fixada em 2026-11-28). Motivo original: sem preço de passeio lido (issue #67): Sem passeio pago na conta; preço não achado (2025-26); nenhum preço observado.",
+      "coletado_em": "2026-11-28",
+      "sessao": "derivar_custos"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q1384520 (P625)."
+}

@@ -1,0 +1,895 @@
+{
+  "id": "MA-imperatriz",
+  "nome": "Imperatriz",
+  "uf": "MA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2105302",
+  "municipios_ibge": [
+    "2105302"
+  ],
+  "coordenadas": {
+    "lat": -5.52583,
+    "lon": -47.47583
+  },
+  "mtur_categoria": "B",
+  "criado_em": "2026-11-14",
+  "atualizado_em": "2026-11-28",
+  "atributos": {
+    "populacao": {
+      "valor": 286383,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2105302.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Categoria do município base 2105302 na categorização vigente (classes nominais adotadas em 2025); região turística: Polo Chapada das Mesas.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 2.0,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Prefeito Renato Moreira (SBIZ, Imperatriz-Maranhão), 1410 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -5.52583, -47.47583.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 36.62,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Ano 2022: 100 homicídios registrados (SIM) / 273110 hab. (IBGE) = 36.62 por 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 42.53,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 337 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        209.9,
+        240.5,
+        280.7,
+        170.3,
+        58.2,
+        12.6,
+        9.0,
+        3.9,
+        12.3,
+        42.0,
+        130.3,
+        165.2
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.52583&longitude=-47.47583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -5.52583, -47.47583 (célula com elevação 135.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        25.9,
+        26.0,
+        25.9,
+        26.2,
+        26.8,
+        27.3,
+        27.8,
+        28.9,
+        29.7,
+        29.2,
+        27.8,
+        26.9
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-5.52583&longitude=-47.47583&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -5.52583, -47.47583 (célula com elevação 135.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        257.1,
+        240.5,
+        283.4,
+        196.8,
+        93.7,
+        13.9,
+        5.9,
+        6.6,
+        24.2,
+        65.1,
+        130.4,
+        174.3
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-14"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-14"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82564 IMPERATRIZ-MA (alt. 126.33 m), a 1.2 km das coordenadas do destino. Anual 1492 mm; Open-Meteo 2015–2024 = 1335 mm (-11%).",
+      "coletado_em": "2026-11-14",
+      "sessao": "coleta-04"
+    },
+    "tipo.praia": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://imperatriz.ma.gov.br/noticias/praia-do-cacau-sera-inaugurada-oficialmente-nesta-quinta-feira-30.html",
+          "titulo": "Praia do Cacau será inaugurada oficialmente nesta quinta-feira (30) – Prefeitura de Imperatriz (29/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias fluviais sazonais no Tocantins (Cacau, do Meio): surgem na seca (jul–set), 130 mil visitantes em 2026; não é praia de mar. Só praia de rio, lago ou represa: teto 4 em tipo.praia (issue #80); a nota anterior (5) está em extra.praia_fluvial.",
+      "coletado_em": "2026-11-27",
+      "sessao": "migrar_praia_fluvial"
+    },
+    "tipo.serra": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sede a ~95 m, às margens do Tocantins; as chapadas (Chapada das Mesas) ficam a ~220 km, fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.natureza": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "No município, só o rio Tocantins e suas praias e ilhas; cachoeiras e a Chapada das Mesas são bate-voltas fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "tipo.cidade": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Polo comercial, 2ª maior cidade do MA: Beira-Rio, catedral, Memorial, Centro Timbira, três shoppings; patrimônio histórico modesto.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "beleza": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Orla do Tocantins com pôr do sol e praias de rio de alcance regional; paisagens de destaque (Chapada das Mesas) ficam fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://oprogressonet.com/noticia/53268/pesquisa-aponta-imperatriz-como-a-cidade-mais-violenta-do-maranhao",
+          "titulo": "Pesquisa aponta Imperatriz como a cidade mais violenta do Maranhão – O Progresso (23/06/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://jornalpequeno.com.br/2026/10/06/assaltantes-fazem-dez-refens-durante-ataque-a-banco-em-imperatriz/",
+          "titulo": "Assaltantes fazem dez reféns durante ataque a banco em Imperatriz – Jornal Pequeno (06/10/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Atlas da Violência 2026: 22ª entre cidades de 100 mil+ (dados 2024); assalto a banco com reféns (out/2026); Wikivoyage alerta estrada a Belém à noite.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Imperatriz-Hoteis.52819.hotel.ksp",
+          "titulo": "Hotéis em Imperatriz (MA) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "~25 hotéis no momondo, de simples a 4★ (Imperial, Residence, Posseidon) e Ibis; diárias R$ 140–470; sem luxo.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "transporte.acesso": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://diegoemir.com/2026/04/confira-o-guia-completo-de-voos-diretos-partindo-de-sao-luis-e-imperatriz/",
+          "titulo": "Guia de voos diretos partindo de São Luís e Imperatriz – Diego Emir (15/04/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Aeroporto na cidade com voos diretos LATAM (Brasília, Guarulhos) e Azul (Confins, São Luís), poucos por dia; BR-010 Belém–Brasília.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.trilha": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Trilhas curtas só nas cachoeiras Três Marias e Macapá e na Chapada das Mesas, bate-voltas fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.mergulho": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Só banho nas praias do Tocantins; flutuação em poços (Encanto Azul, Poço Azul) só na região da Chapada, fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.barco": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Rio Tocantins com ilhas e restaurantes flutuantes na seca; nenhum passeio de barco estruturado nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Nada no município além de parque aquático com toboáguas; boia-cross/rafting no rio Balsas e rapel na Chapada ficam fora.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "atividade.noturna": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Micaretas (Levada Elétrica, Carnaitz), Arena de Shows, serestas na temporada de praia, Imperafest e panelada 24 h nas Quatro Bocas.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.sozinho": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/Imperatriz",
+          "titulo": "Imperatriz – Wikivoyage (en)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Cidade de negócios com hotelaria média e poucos atrativos próprios; base para bate-voltas regionais.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.casal": {
+      "valor": 4,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Orla e pôr do sol no Tocantins e praias sazonais; sem hospedagem de charme nas fontes.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.familia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://imperatriz.ma.gov.br/noticias/praia-do-cacau-sera-inaugurada-oficialmente-nesta-quinta-feira-30.html",
+          "titulo": "Praia do Cacau será inaugurada oficialmente nesta quinta-feira (30) – Prefeitura de Imperatriz (29/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias com guarda-vidas e área de banho demarcada na seca, parque aquático e shoppings; fora de jul–set, menos opções.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "passeio.amigos": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Temporada de praia com barracas, shows e beach soccer; micaretas e festas; aventura só fora do município.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        7,
+        8,
+        9
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://imperatriz.ma.gov.br/noticias/praia-do-cacau-sera-inaugurada-oficialmente-nesta-quinta-feira-30.html",
+          "titulo": "Praia do Cacau será inaugurada oficialmente nesta quinta-feira (30) – Prefeitura de Imperatriz (29/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias do Tocantins surgem na seca: temporada oficial de 2026 abriu em 30/07 e encerrou em meados de setembro; guia cita jun–set.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 140,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Imperatriz-Hoteis.52819.hotel.ksp",
+          "titulo": "Hotéis em Imperatriz (MA) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços nov/2026: quarto simples ~R$ 150 p/2 (momondo R$ 141–153; KAYAK 3★ desde R$ 146) = R$ 75 + comida R$ 65 (Numbeo São Luís) + praia grátis.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 155,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Quarto ~R$ 180 p/2 (+18%, mês mais caro no momondo) = R$ 90 + comida R$ 65 (Numbeo São Luís) + praia grátis; 2026; jul–set sem preço próprio.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 240,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Imperatriz-Hoteis.52819.hotel.ksp",
+          "titulo": "Hotéis em Imperatriz (MA) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Preços nov/2026: Ibis/Posseidon ~R$ 220 p/2 (momondo R$ 217–235) = R$ 110 + comida R$ 130 (Numbeo São Luís) + praia grátis.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 275,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "3★ ~R$ 290 p/2 (média 3★ R$ 247 +18%, momondo) = R$ 145 + comida R$ 130 (Numbeo São Luís) + praia grátis; 2026.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 385,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.kayak.com.br/Imperatriz-Hoteis.52819.hotel.ksp",
+          "titulo": "Hotéis em Imperatriz (MA) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Sem luxo: melhor hotel local (Bristol, R$ 370 no KAYAK, nov/2026) p/2 = R$ 185 + comida R$ 200 (Numbeo São Luís) + praia grátis.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 435,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Melhor hotel local: média 4★ R$ 470 (momondo, 2026) p/2 = R$ 235 + comida R$ 200 (Numbeo São Luís) + praia grátis.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa municipal por pessoa encontrada; acesso às praias do Tocantins é livre.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 13,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2105302. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 45,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2105302. Dados OSM de 2026-11-27. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "custo.passeio": {
+      "valor": 0,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/imperatriz",
+          "titulo": "Hotéis em Imperatriz (MA) – momondo",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.kayak.com.br/Imperatriz-Hoteis.52819.hotel.ksp",
+          "titulo": "Hotéis em Imperatriz (MA) – KAYAK",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://www.numbeo.com/cost-of-living/in/Sao-Luis-Brazil",
+          "titulo": "Cost of Living in São Luís – Numbeo (atual. 20/11/2026)",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praia gratuita; nenhum passeio pago na conta (2026). (Separado de custo.diaria.moderado.baixa, issue #67.)",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    },
+    "extra.praia_fluvial": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://folhadobico.com.br/imperatriz-praias-recebem-130-mil-pessoas-durante-temporada-oficial-no-rio-tocantins/",
+          "titulo": "Imperatriz: praias recebem 130 mil pessoas durante temporada oficial no Rio Tocantins – Folha do Bico (15/09/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://imperatriz.ma.gov.br/noticias/praia-do-cacau-sera-inaugurada-oficialmente-nesta-quinta-feira-30.html",
+          "titulo": "Praia do Cacau será inaugurada oficialmente nesta quinta-feira (30) – Prefeitura de Imperatriz (29/07/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://blog.jamjoy.com.br/blog/o-que-fazer-em-imperatriz-12-pontos-turisticos-da-segunda-maior-cidade-do-maranhao",
+          "titulo": "O que fazer em Imperatriz: 12 pontos turísticos – Jamjoy (04/05/2026)",
+          "acesso": "2026-11-27"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Imperatriz_(Maranhão)",
+          "titulo": "Imperatriz (Maranhão) – Wikipédia",
+          "acesso": "2026-11-27"
+        }
+      ],
+      "evidencia": "Praias fluviais sazonais no Tocantins (Cacau, do Meio): surgem na seca (jul–set), 130 mil visitantes em 2026; não é praia de mar.",
+      "coletado_em": "2026-11-27",
+      "sessao": "lote-06"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q504755 (P625)."
+}

@@ -1,0 +1,812 @@
+{
+  "id": "MA-sao-luis",
+  "nome": "São Luís",
+  "uf": "MA",
+  "tipo_destino": "municipio",
+  "municipio_base_ibge": "2111300",
+  "municipios_ibge": [
+    "2111300"
+  ],
+  "coordenadas": {
+    "lat": -2.53,
+    "lon": -44.30278
+  },
+  "mtur_categoria": "A",
+  "criado_em": "2026-11-13",
+  "atualizado_em": "2026-11-13",
+  "atributos": {
+    "populacao": {
+      "valor": 1090229,
+      "unidade": "habitantes",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2026/variaveis/9324",
+          "titulo": "IBGE — Estimativas de população residente 2026 (SIDRA, tabela 6579)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Estimativa IBGE 2026, município 2111300.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.mtur_categoria_2026": {
+      "valor": "Município turístico",
+      "unidade": "categoria",
+      "metodo": "oficial",
+      "confianca": 0.95,
+      "fontes": [
+        {
+          "url": "https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/relatorio-categorizacao-simplificado-xls",
+          "titulo": "MTur — Categorização dos municípios do Mapa do Turismo Brasileiro (vigente em 2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Categoria do município base 2111300 na categorização vigente (classes nominais adotadas em 2025); região turística: Polo  São Luís.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.chuva_mm_mensal": {
+      "valor": [
+        241.2,
+        341.4,
+        496.0,
+        403.4,
+        244.3,
+        121.0,
+        71.9,
+        40.1,
+        29.0,
+        34.7,
+        74.8,
+        115.0
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-2.53&longitude=-44.30278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -2.53, -44.30278 (célula com elevação 25.0 m); 0 dias sem dado. Soma diária por mês, média entre os anos. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "clima.temp_media_mensal": {
+      "valor": [
+        26.5,
+        26.0,
+        25.8,
+        26.0,
+        26.5,
+        26.4,
+        26.6,
+        27.1,
+        27.6,
+        27.8,
+        27.9,
+        27.6
+      ],
+      "unidade": "graus_C_jan_dez",
+      "metodo": "medido_api",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-2.53&longitude=-44.30278&start_date=2015-01-01&end_date=2024-12-31",
+          "titulo": "Open-Meteo Historical Weather API (reanálise ERA5)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Média mensal 2015–2024 (10 anos) no ponto -2.53, -44.30278 (célula com elevação 25.0 m); 0 dias sem dado. Média de temperature_2m_mean diária. Reanálise, não estação.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.aeroporto_km": {
+      "valor": 9.7,
+      "unidade": "km",
+      "metodo": "medido_api",
+      "confianca": 0.9,
+      "fontes": [
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Voos%20e%20opera%C3%A7%C3%B5es%20a%C3%A9reas/Voo%20Regular%20Ativo%20%28VRA%29/",
+          "titulo": "ANAC — Voo Regular Ativo (VRA), 2025-10 a 2026-09",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://sistemas.anac.gov.br/dadosabertos/Aerodromos/Aer%C3%B3dromos%20P%C3%BAblicos/Lista%20de%20aer%C3%B3dromos%20p%C3%BAblicos/AerodromosPublicos.csv",
+          "titulo": "ANAC — Lista de aeródromos públicos (Atualizado em: 2026-11-01)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "MARECHAL CUNHA MACHADO (SBSL, São Luís-Maranhão), 6639 partidas regulares de passageiros realizadas em 2025-10 a 2026-09. Linha reta (haversine) a partir de -2.53, -44.30278.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.taxa_homicidios": {
+      "valor": 26.98,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ano 2022: 280 homicídios registrados (SIM) / 1037775 hab. (IBGE) = 26.98 por 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxa_homicidios_media_3a": {
+      "valor": 26.21,
+      "unidade": "por_100mil_hab",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_HOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: número de homicídios (AVIOL12_HOMIC, SIM/DATASUS)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4709",
+          "titulo": "IBGE — população (Censo 2022, tabela 4709; estimativas, tabela 6579)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='AVIOL12_THOMIC')",
+          "titulo": "Ipeadata — Atlas da Violência: taxa de homicídios (AVIOL12_THOMIC), para conferência",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Anos 2020–2022: 855 homicídios registrados / soma das populações IBGE dos 3 anos x 100 mil.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.hospedagens_osm": {
+      "valor": 61,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de tourism=hotel|hostel|guest_house|motel|apartment|camp_site. Área: limite municipal IBGE:GEOCODIGO=2111300. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.restaurantes_osm": {
+      "valor": 2057,
+      "unidade": "contagem",
+      "metodo": "medido_api",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://overpass-api.de/api/interpreter",
+          "titulo": "OpenStreetMap via Overpass API",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Contagem de amenity=restaurant|cafe|bar|pub. Área: limite municipal IBGE:GEOCODIGO=2111300. Dados OSM de 2026-11-14. A cobertura do OSM varia entre cidades (indicador, não censo).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.praia": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Praias urbanas (Calhau, Ponta d'Areia, Olho d'Água) usadas para caminhada; guias apontam poluição e maré que recua ~1 km; praias melhores ficam em Raposa e Ribamar.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.serra": {
+      "valor": 0,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Ilha costeira plana; guias não citam serra ou relevo de montanha.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.natureza": {
+      "valor": 3,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Na cidade só o Parque Botânico da Vale e praias; dunas de Carimã ficam em Raposa e os Lençóis são outro destino (só passeio a partir daqui).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "tipo.cidade": {
+      "valor": 10,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.7,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://pt.wikipedia.org/wiki/Centro_Histórico_de_São_Luís",
+          "titulo": "Centro Histórico de São Luís - Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Centro histórico Patrimônio Mundial (UNESCO, 1997) com casarões azulejados, museus gratuitos, Teatro Arthur Azevedo e cultura do Bumba meu boi e do reggae.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "beleza": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://pt.wikipedia.org/wiki/Centro_Histórico_de_São_Luís",
+          "titulo": "Centro Histórico de São Luís - Wikipédia",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-sao-luis-no-maranhao/",
+          "titulo": "Onde ficar em São Luís no Maranhão - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Conjunto colonial azulejado de destaque nacional (UNESCO cultural, não natural); fontes citam degradação do centro e praias urbanas de interesse local.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "seguranca.percepcao_turista": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.360meridianos.com/onde-ficar-em-sao-luis-no-maranhao/",
+          "titulo": "Onde ficar em São Luís no Maranhão - 360meridianos",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guia diz segura para padrões brasileiros, mas pede evitar ruas vazias do centro histórico à noite; praias urbanas frequentemente impróprias para banho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "infra.acomodacao_qualidade": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Boa oferta de hostels no centro e hotéis na orla (Ponta d'Areia, Calhau); poucos de alto padrão (Blue Tree Premium, Luzeiros).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "transporte.acesso": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.5,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Aeroporto internacional Marechal Cunha Machado (SLZ) a ~13 km do centro, com ônibus, táxi de tarifa fixa e aplicativos; voos sobretudo nacionais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.trilha": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Guias da cidade não citam trilhas; caminhadas são urbanas (centro histórico, Avenida Litorânea).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.mergulho": {
+      "valor": 1,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Nenhuma das fontes cita mergulho ou flutuação; praias com grande variação de maré e água pouco transparente.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.barco": {
+      "valor": 5,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Travessia de ferry/barco a Alcântara (~1 h, horários conforme a maré) e barcos para praias de Carimã; não é foco do destino.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.radical": {
+      "valor": 2,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Só surfe ocasional no Araçagi e parques de aventura (Valparaíso); fontes não citam kitesurf, rapel ou tirolesa.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "atividade.noturna": {
+      "valor": 8,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/noticias/2025/06/pesquisa-de-demanda-turistica-do-sao-joao-aponta-aumento-na-ocupacao-hoteleira-em-sao-luis/",
+          "titulo": "Pesquisa de demanda turística do São João aponta aumento na ocupação hoteleira em São Luís - O Imparcial (jun/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "'Capital do reggae' com bares de reggae, Lagoa da Jansen, bares no Calhau e na Praia Grande; festas de Bumba meu boi em junho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.sozinho": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Hostels no centro histórico, muitos museus gratuitos e custo baixo; cautela à noite em ruas vazias do centro.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.casal": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Pousadas em casarões do centro histórico, gastronomia e pôr do sol na orla; funciona bem.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.familia": {
+      "valor": 6,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Museus e festas populares agradam famílias, mas praias urbanas são pouco próprias para banho e as atrações são sobretudo culturais.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "passeio.amigos": {
+      "valor": 7,
+      "unidade": "nota_0_10",
+      "metodo": "estimado_llm",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://en.wikivoyage.org/wiki/São_Luís",
+          "titulo": "São Luís - Wikivoyage (en)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/noticias/2025/06/pesquisa-de-demanda-turistica-do-sao-joao-aponta-aumento-na-ocupacao-hoteleira-em-sao-luis/",
+          "titulo": "Pesquisa de demanda turística do São João aponta aumento na ocupação hoteleira em São Luís - O Imparcial (jun/2025)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Reggae, bares na orla e São João atraem grupos; não é destino de festa de massa fora de junho.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "temporada.meses_alta": {
+      "valor": [
+        6,
+        7
+      ],
+      "unidade": "meses",
+      "metodo": "pesquisa_web",
+      "confianca": 0.6,
+      "fontes": [
+        {
+          "url": "https://oimparcial.com.br/noticias/2026/07/mesmo-apos-o-sao-joao-ferias-de-julho-e-lencois-maranhenses-garantem-alta-temporada-em-sao-luis/",
+          "titulo": "Mesmo após o São João, férias de julho e Lençóis Maranhenses garantem alta temporada em São Luís - O Imparcial (jul/2026)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://oimparcial.com.br/noticias/2025/06/pesquisa-de-demanda-turistica-do-sao-joao-aponta-aumento-na-ocupacao-hoteleira-em-sao-luis/",
+          "titulo": "Pesquisa de demanda turística do São João aponta aumento na ocupação hoteleira em São Luís - O Imparcial (jun/2025)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "São João (junho, ocupação 82% em 2025, Obstur-MA) e férias de julho (84% em 2025) são os picos; jul–dez é a estação seca.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.baixa": {
+      "valor": 200,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro Histórico: pousada/hostel ~R$ 150/noite p/2 (R$ 75; Hospedaria Colonial R$ 128) + comida R$ 70 + passeio R$ 50 (city tour R$ 50–100).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.economico.alta": {
+      "valor": 250,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Centro Histórico: pousada ~R$ 220/noite p/2 (R$ 110) + comida R$ 80 + passeio R$ 60 (alta de jun–jul estimada).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.baixa": {
+      "valor": 380,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Ponta d'Areia/Calhau: hotel médio ~R$ 300/noite p/2 (R$ 150; QCV R$ 250–450) + comida R$ 130 + passeio R$ 100.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.moderado.alta": {
+      "valor": 490,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.4,
+      "fontes": [
+        {
+          "url": "https://quantocustaviajar.com/brasil/sao-luis",
+          "titulo": "Quanto custa viajar para São Luís - Quanto Custa Viajar",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Ponta d'Areia/Calhau: hotel ~R$ 450/noite p/2 (R$ 225; Luzeiros a partir de R$ 450) + comida R$ 140 + passeio R$ 120.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.baixa": {
+      "valor": 850,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.queroviajarmais.com/onde-ficar-em-sao-luis-do-maranhao/",
+          "titulo": "Onde ficar em São Luís do Maranhão em 2026 - Quero Viajar Mais (atualizado 30/09/2026)",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Calhau/Ponta d'Areia: 5 estrelas ~R$ 600/noite p/2 (R$ 300; momondo média R$ 710) + comida R$ 250 + passeio privado R$ 300.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "custo.diaria.luxo.alta": {
+      "valor": 1130,
+      "unidade": "R$_pessoa_dia",
+      "metodo": "pesquisa_web",
+      "confianca": 0.3,
+      "fontes": [
+        {
+          "url": "https://www.momondo.com.br/hoteis/sao-luis",
+          "titulo": "Hotéis em São Luís - momondo (preços médios por categoria)",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://www.viciadaemviajar.com/o-que-fazer-em-sao-luis/",
+          "titulo": "O que fazer em São Luís - Viciada em Viajar",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Preços 2025-26, Calhau/Ponta d'Areia: 5 estrelas ~R$ 900/noite p/2 (R$ 450) + comida R$ 280 + passeio R$ 400 (bate-volta a Alcântara R$ 560).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.taxas_obrigatorias": {
+      "valor": null,
+      "motivo": "Nenhuma taxa municipal de visitação encontrada para São Luís nas fontes consultadas.",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    },
+    "extra.chuva_normal_inmet_mm_mensal": {
+      "valor": [
+        235.4,
+        308.0,
+        452.8,
+        431.4,
+        312.0,
+        174.3,
+        110.8,
+        22.5,
+        2.9,
+        2.8,
+        9.7,
+        54.5
+      ],
+      "unidade": "mm_mes_jan_dez",
+      "metodo": "oficial",
+      "confianca": 0.85,
+      "fontes": [
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-PREC.xlsx",
+          "titulo": "INMET — Normais Climatológicas do Brasil 1991–2020, precipitação",
+          "acesso": "2026-11-13"
+        },
+        {
+          "url": "https://portal.inmet.gov.br/uploads/normais/Normal-Climatologica-ESTA%C3%87%C3%95ES.xlsx",
+          "titulo": "INMET — Normais 1991–2020, lista de estações",
+          "acesso": "2026-11-13"
+        }
+      ],
+      "evidencia": "Normal INMET 1991–2020, estação 82280 SÃO LUIS-MA (alt. 32.58 m), a 9.9 km das coordenadas do destino. Anual 2117 mm; Open-Meteo 2015–2024 = 2213 mm (+5%).",
+      "coletado_em": "2026-11-13",
+      "sessao": "coleta-02"
+    }
+  },
+  "observacoes": "Coordenadas: Wikidata Q28441 (P625)."
+}
